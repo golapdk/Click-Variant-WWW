@@ -1,0 +1,557 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Navbar from '../components/Navbar.astro';
+import CTASection from '../components/CTASection.astro';
+import Footer from '../components/Footer.astro';
+
+// Structured data built after faqItems and plan data are defined — see bottom of frontmatter
+
+// Exact values from plan.entity.ts
+const plans = [
+  {
+    name: 'Free',
+    icon: '🌱',
+    price: '$0',
+    period: 'forever',
+    tagline: 'Try it out, no commitment',
+    color: 'from-slate-500 to-gray-600',
+    cardBorder: 'border-gray-100',
+    cardShadow: 'shadow-sm',
+    popular: false,
+    includes: [
+      { label: '1 workspace', ok: true },
+      { label: '1 container (website)', ok: true },
+      { label: '1 active experiment', ok: true },
+      { label: '1 team member', ok: true },
+      { label: '10,000 events / month', ok: true },
+      { label: 'Visual editor', ok: true },
+      { label: 'A/B test type', ok: true },
+      { label: 'Basic analytics', ok: true },
+      { label: 'Heatmaps', ok: false },
+      { label: 'Declare winner', ok: false },
+      { label: 'Audience rules', ok: false },
+      { label: 'Scheduled experiments', ok: false },
+      { label: 'Redirect experiments', ok: false },
+      { label: 'Banner templates', ok: false },
+      { label: 'Export reports', ok: false },
+      { label: 'Share reports', ok: false },
+      { label: 'AI optimization', ok: false },
+    ],
+    cta: 'Start Free',
+    ctaStyle: 'border border-gray-300 text-gray-700 hover:bg-gray-50',
+  },
+  {
+    name: 'Pro',
+    icon: '🚀',
+    price: '$20',
+    period: 'per month',
+    tagline: 'For growing teams',
+    color: 'from-[#943ff0] to-[#7c3aed]',
+    cardBorder: 'border-[#943ff0]',
+    cardShadow: 'shadow-xl shadow-purple-200',
+    popular: true,
+    includes: [
+      { label: '5 workspaces', ok: true },
+      { label: '5 containers (websites)', ok: true },
+      { label: '20 active experiments', ok: true },
+      { label: '5 team members', ok: true },
+      { label: '200,000 events / month', ok: true },
+      { label: 'Visual editor + HTML editor', ok: true },
+      { label: 'All experiment types', ok: true },
+      { label: 'Full analytics & reports', ok: true },
+      { label: 'Heatmaps & click maps', ok: true },
+      { label: 'Declare experiment winner', ok: true },
+      { label: 'Audience targeting rules', ok: true },
+      { label: 'Scheduled experiments', ok: true },
+      { label: 'Redirect experiments', ok: true },
+      { label: 'Banner & popup templates', ok: true },
+      { label: 'Export reports', ok: true },
+      { label: 'Share reports', ok: true },
+      { label: 'AI optimization', ok: false },
+    ],
+    cta: 'Start Pro Trial',
+    ctaStyle: 'bg-gradient-to-r from-[#943ff0] to-[#7c3aed] text-white hover:opacity-90 shadow-md',
+  },
+  {
+    name: 'Pro Plus',
+    icon: '✨',
+    price: '$99',
+    period: 'per month',
+    tagline: 'Unlimited power + AI',
+    color: 'from-[#f15162] to-[#f4705a]',
+    cardBorder: 'border-gray-100',
+    cardShadow: 'shadow-sm',
+    popular: false,
+    includes: [
+      { label: 'Unlimited workspaces', ok: true },
+      { label: 'Unlimited containers', ok: true },
+      { label: 'Unlimited active experiments', ok: true },
+      { label: 'Unlimited team members', ok: true },
+      { label: 'Unlimited events / month', ok: true },
+      { label: 'Everything in Pro', ok: true },
+      { label: 'AI auto-optimization', ok: true },
+      { label: 'AI experiment planner', ok: true },
+      { label: 'AI variant generation', ok: true },
+      { label: 'Priority support & SLA', ok: true },
+      { label: 'Dedicated account manager', ok: true },
+    ],
+    cta: 'Start Pro Plus Trial',
+    ctaStyle: 'bg-gradient-to-r from-[#f15162] to-[#f4705a] text-white hover:opacity-90 shadow-md',
+  },
+];
+
+const comparison = [
+  { feature: 'Workspaces',            free: '1',     pro: '5',       plus: 'Unlimited' },
+  { feature: 'Containers (websites)', free: '1',     pro: '5',       plus: 'Unlimited' },
+  { feature: 'Active experiments',    free: '1',     pro: '20',      plus: 'Unlimited' },
+  { feature: 'Team members',          free: '1',     pro: '5',       plus: 'Unlimited' },
+  { feature: 'Events / month',        free: '10K',   pro: '200K',    plus: 'Unlimited' },
+  { feature: 'A/B test type',         free: '✓',     pro: '✓',       plus: '✓' },
+  { feature: 'Redirect experiments',  free: '—',     pro: '✓',       plus: '✓' },
+  { feature: 'Banner templates',      free: '—',     pro: '✓',       plus: '✓' },
+  { feature: 'Heatmaps & click maps', free: '—',     pro: '✓',       plus: '✓' },
+  { feature: 'Declare winner',        free: '—',     pro: '✓',       plus: '✓' },
+  { feature: 'Audience rules',        free: '—',     pro: '✓',       plus: '✓' },
+  { feature: 'Scheduled experiments', free: '—',     pro: '✓',       plus: '✓' },
+  { feature: 'Export reports',        free: '—',     pro: '✓',       plus: '✓' },
+  { feature: 'Share reports',         free: '—',     pro: '✓',       plus: '✓' },
+  { feature: 'Analytics',             free: 'Basic', pro: 'Full',    plus: 'Full' },
+  { feature: 'AI optimization',       free: '—',     pro: '—',       plus: '✓' },
+  { feature: 'AI experiment planner', free: '—',     pro: '—',       plus: '✓' },
+  { feature: 'AI variant generation', free: '—',     pro: '—',       plus: '✓' },
+  { feature: 'Priority support',      free: '—',     pro: '—',       plus: '✓' },
+];
+
+const faqItems = [
+  {
+    q: 'Is there a free trial for paid plans?',
+    a: 'Yes — both Pro and Pro Plus come with a 14-day free trial. No credit card required to start.',
+  },
+  {
+    q: 'What counts as an "event"?',
+    a: 'An event is recorded each time a visitor loads a page where one of your active experiments is running. Visitors on pages with no active experiment are not counted.',
+  },
+  {
+    q: 'What is a "container"?',
+    a: 'A container represents one website or domain. You install one JavaScript snippet per container and can run multiple experiments within it.',
+  },
+  {
+    q: 'What is a "workspace"?',
+    a: 'A workspace is an isolated environment — useful if you manage multiple brands or clients. Each workspace has its own containers, team members, and experiments.',
+  },
+  {
+    q: 'Can I upgrade or downgrade anytime?',
+    a: 'Absolutely. Upgrades take effect immediately. Downgrades apply at the next billing cycle.',
+  },
+  {
+    q: 'Will A/B testing slow down my site?',
+    a: 'No. Our snippet is asynchronous, loads from a global CDN, and includes an anti-flicker mechanism. Typical overhead is under 15ms and invisible to visitors.',
+  },
+  {
+    q: 'What AI features does Pro Plus include?',
+    a: 'Pro Plus includes AI Auto-Optimization (automatically shifts traffic to winning variants), AI Experiment Planner (recommends what to test next), and AI Variant Generation (creates variant copy and design suggestions).',
+  },
+];
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": faqItems.map(item => ({
+    "@type": "Question",
+    "name": item.q,
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": item.a
+    }
+  }))
+};
+
+const productSchema = {
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "ClickVariant",
+  "description": "No-code A/B testing platform for any website. Visual editor, redirect tests, popups, heatmaps, and AI-powered optimization.",
+  "brand": { "@type": "Brand", "name": "ClickVariant" },
+  "url": "https://www.clickvariant.com",
+  "offers": [
+    {
+      "@type": "Offer",
+      "name": "Free Plan",
+      "price": "0",
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock",
+      "description": "1 workspace, 1 container, 1 experiment, 10,000 events/month. No credit card required."
+    },
+    {
+      "@type": "Offer",
+      "name": "Pro Plan",
+      "price": "20",
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock",
+      "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "price": "20",
+        "priceCurrency": "USD",
+        "unitText": "MONTH"
+      },
+      "description": "5 workspaces, 5 containers, 20 experiments, 200,000 events/month, heatmaps, audience targeting."
+    },
+    {
+      "@type": "Offer",
+      "name": "Pro Plus Plan",
+      "price": "99",
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock",
+      "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "price": "99",
+        "priceCurrency": "USD",
+        "unitText": "MONTH"
+      },
+      "description": "Unlimited workspaces, containers, experiments and events. Includes AI auto-optimization, AI experiment planner, and AI variant generation."
+    }
+  ]
+};
+---
+
+<Layout
+  title="Plans & Pricing — Free, Pro $20/mo, Pro Plus $99/mo"
+  description="Simple, transparent pricing. Start free with no credit card. Upgrade to Pro ($20/mo) or Pro Plus ($99/mo) for more experiments, heatmaps, and AI features."
+  canonicalPath="/plans-and-pricing/"
+  structuredData={[faqSchema, productSchema]}
+>
+  <Navbar />
+  <main id="main-content">
+
+    <!-- Hero -->
+    <section class="relative overflow-hidden py-20 lg:py-28" style="background: linear-gradient(135deg, #1e1e3f 0%, #29294c 60%, #3d3d7a 100%);">
+      <div class="absolute inset-0 pointer-events-none">
+        <div class="absolute -top-32 -right-32 w-96 h-96 rounded-full" style="background: radial-gradient(circle, rgba(148,63,240,0.25) 0%, transparent 70%)"></div>
+        <div class="absolute -bottom-32 -left-32 w-96 h-96 rounded-full" style="background: radial-gradient(circle, rgba(241,81,98,0.15) 0%, transparent 70%)"></div>
+      </div>
+      <div class="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-white">
+        <div class="inline-flex items-center gap-2 bg-white/10 border border-white/20 rounded-full px-4 py-1.5 mb-6">
+          <span class="text-xs font-semibold text-[#bf82ff] uppercase tracking-wider">Transparent Pricing</span>
+        </div>
+        <h1 class="text-3xl sm:text-4xl lg:text-6xl font-extrabold mb-5 leading-tight">
+          Simple pricing.<br/>
+          <span style="background: linear-gradient(125deg,#f15162,#f4705a); -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text;">No surprises.</span>
+        </h1>
+        <p class="text-lg text-gray-300 mb-4 max-w-xl mx-auto">
+          Start free. Upgrade as you grow. Every plan includes a 14-day trial — no credit card needed.
+        </p>
+
+        <!-- Visual plan selector hint -->
+        <div class="flex flex-wrap justify-center gap-4 mt-8">
+          {[
+            { name: 'Free', color: '#6b7280', price: '$0' },
+            { name: 'Pro', color: '#943ff0', price: '$20/mo' },
+            { name: 'Pro Plus', color: '#f15162', price: '$99/mo' },
+          ].map(p => (
+            <div class="flex items-center gap-2 bg-white/10 border border-white/20 rounded-xl px-5 py-2.5">
+              <div class="w-2.5 h-2.5 rounded-full flex-shrink-0" style={`background:${p.color}`}></div>
+              <span class="text-sm font-semibold text-white">{p.name}</span>
+              <span class="text-sm text-gray-400">{p.price}</span>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing cards -->
+    <section class="py-20 bg-gray-50">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid md:grid-cols-3 gap-6 lg:gap-8 items-start">
+          {plans.map(plan => (
+            <div class={`relative rounded-2xl bg-white border-2 flex flex-col ${plan.cardBorder} ${plan.cardShadow} ${plan.popular ? 'lg:scale-[1.02]' : ''}`}>
+              {plan.popular && (
+                <div class="absolute -top-4 left-1/2 -translate-x-1/2">
+                  <span class="text-white text-xs font-bold px-5 py-1.5 rounded-full shadow-lg" style="background: linear-gradient(to right, #943ff0, #7c3aed)">⭐ Most Popular</span>
+                </div>
+              )}
+
+              <div class="p-7 border-b border-gray-100">
+                <!-- Icon + name -->
+                <div class="flex items-center gap-3 mb-5">
+                  <div class={`w-12 h-12 rounded-xl bg-gradient-to-br ${plan.color} flex items-center justify-center text-xl shadow-md`}>{plan.icon}</div>
+                  <div>
+                    <div class="text-xl font-extrabold text-[#29294c]">{plan.name}</div>
+                    <div class="text-xs text-gray-500">{plan.tagline}</div>
+                  </div>
+                </div>
+
+                <!-- Price -->
+                <div class="flex items-baseline gap-1.5 mb-1">
+                  <span class="text-5xl font-black text-[#29294c]">{plan.price}</span>
+                  {plan.period !== 'forever' && <span class="text-sm text-gray-500">/{plan.period}</span>}
+                  {plan.period === 'forever' && <span class="text-sm text-gray-500">/ forever</span>}
+                </div>
+                {plan.name !== 'Free' && (
+                  <p class="text-xs text-gray-400">Billed monthly · Cancel anytime · 14-day trial</p>
+                )}
+                {plan.name === 'Free' && (
+                  <p class="text-xs text-gray-400">No credit card · No time limit</p>
+                )}
+
+                <a href="https://app.clickvariant.com/auth/sign-up" class={`mt-5 block w-full text-center py-3 text-sm font-semibold rounded-xl transition-all ${plan.ctaStyle}`}>
+                  {plan.cta}
+                </a>
+              </div>
+
+              <div class="p-7 flex-1">
+                <div class="text-xs font-semibold text-gray-400 uppercase tracking-wider mb-4">What's included</div>
+                <ul class="space-y-2.5">
+                  {plan.includes.map(item => (
+                    <li class={`flex items-center gap-2.5 text-sm ${item.ok ? 'text-gray-700' : 'text-gray-350'}`}>
+                      {item.ok ? (
+                        <span class={`flex-shrink-0 w-4 h-4 rounded-full flex items-center justify-center bg-gradient-to-br ${plan.color}`}>
+                          <svg aria-hidden="true" class="w-2.5 h-2.5 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                        </span>
+                      ) : (
+                        <span class="flex-shrink-0 w-4 h-4 rounded-full bg-gray-100 flex items-center justify-center">
+                          <svg aria-hidden="true" class="w-2.5 h-2.5 text-gray-350" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+                        </span>
+                      )}
+                      <span class={item.ok ? '' : 'text-gray-350 line-through decoration-gray-200'}>{item.label}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <!-- Visual "What you can do" section -->
+    <section class="py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-14">
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-[#29294c] mb-3">What you can do on each plan</h2>
+          <p class="text-gray-500 max-w-xl mx-auto">Pick the right fit for your team size and testing goals.</p>
+        </div>
+
+        <!-- Visual plan cards with use-cases -->
+        <div class="grid md:grid-cols-3 gap-8 mb-16">
+          <!-- Free use case -->
+          <div class="rounded-2xl bg-gray-50 border border-gray-100 p-7">
+            <div class="text-xs font-bold uppercase tracking-widest text-gray-400 mb-3">Free plan · Best for</div>
+            <h3 class="text-lg font-extrabold text-[#29294c] mb-4">Solo founders & personal projects</h3>
+            <ul class="space-y-3 text-sm text-gray-600">
+              {['Test a single landing page headline', 'Learn A/B testing concepts risk-free', 'Validate ideas before investing in paid traffic', '1 website, 10K monthly visitors'].map(u => (
+                <li class="flex items-start gap-2">
+                  <span class="text-base">→</span> {u}
+                </li>
+              ))}
+            </ul>
+            <!-- Mini mockup -->
+            <div class="mt-6 rounded-xl bg-white border border-gray-200 p-4">
+              <div class="flex items-center gap-2 mb-3">
+                <div class="w-2 h-2 rounded-full bg-green-400"></div>
+                <span class="text-xs text-gray-500 font-mono">1 experiment running</span>
+              </div>
+              <div class="space-y-1.5">
+                <div class="h-2 bg-gray-200 rounded w-full"></div>
+                <div class="h-2 bg-gray-200 rounded w-3/4"></div>
+                <div class="h-6 rounded bg-gray-100 mt-2 flex items-center px-2">
+                  <div class="h-1.5 bg-green-300 rounded" style="width:38%"></div>
+                  <span class="text-xs text-gray-400 ml-auto">Basic</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pro use case -->
+          <div class="rounded-2xl border-2 border-[#943ff0] bg-purple-50/30 p-7">
+            <div class="text-xs font-bold uppercase tracking-widest text-[#943ff0] mb-3">Pro · $20/mo · Best for</div>
+            <h3 class="text-lg font-extrabold text-[#29294c] mb-4">Marketing teams & growing SaaS</h3>
+            <ul class="space-y-3 text-sm text-gray-600">
+              {['Run 20 simultaneous experiments', 'Test across 5 websites', '200K tracked events / month', 'Heatmaps, audience targeting, full reports', 'Redirect URL tests & banner templates', 'Invite up to 5 collaborators'].map(u => (
+                <li class="flex items-start gap-2">
+                  <span class="text-[#943ff0]">→</span> {u}
+                </li>
+              ))}
+            </ul>
+            <!-- Mini mockup -->
+            <div class="mt-6 rounded-xl bg-white border border-purple-100 p-4">
+              <div class="flex items-center justify-between mb-3">
+                <span class="text-xs text-gray-500 font-mono">20 experiments</span>
+                <span class="text-xs bg-purple-100 text-[#943ff0] font-semibold px-2 py-0.5 rounded-full">Full reports</span>
+              </div>
+              <div class="space-y-1.5">
+                <div class="flex items-center gap-2">
+                  <div class="h-2 bg-[#943ff0] rounded flex-1" style="width:68%"></div>
+                  <span class="text-xs text-gray-400">68% CR ↑</span>
+                </div>
+                <div class="h-2 bg-purple-200 rounded w-full"></div>
+                <div class="h-6 rounded bg-purple-50 mt-2 flex items-center px-2 gap-1">
+                  <span class="text-xs text-[#943ff0] font-semibold">🏆 Winner declared</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pro Plus use case -->
+          <div class="rounded-2xl bg-orange-50/30 border border-orange-100 p-7">
+            <div class="text-xs font-bold uppercase tracking-widest text-[#f15162] mb-3">Pro Plus · $99/mo · Best for</div>
+            <h3 class="text-lg font-extrabold text-[#29294c] mb-4">Agencies & high-traffic businesses</h3>
+            <ul class="space-y-3 text-sm text-gray-600">
+              {['Unlimited everything — no caps', 'AI auto-optimization shifts traffic to winners', 'AI experiment planner suggests what to test', 'AI generates variant copy & design ideas', 'Manage unlimited client websites', 'Priority support & dedicated account manager'].map(u => (
+                <li class="flex items-start gap-2">
+                  <span class="text-[#f15162]">→</span> {u}
+                </li>
+              ))}
+            </ul>
+            <!-- Mini mockup -->
+            <div class="mt-6 rounded-xl bg-white border border-orange-100 p-4">
+              <div class="flex items-center justify-between mb-3">
+                <span class="text-xs text-gray-500 font-mono">∞ experiments</span>
+                <span class="text-xs bg-orange-100 text-[#f15162] font-semibold px-2 py-0.5 rounded-full">✨ AI active</span>
+              </div>
+              <div class="space-y-1.5">
+                <div class="flex items-center gap-2">
+                  <div class="h-2 rounded flex-1" style="background:linear-gradient(to right,#f15162,#f4705a);width:85%"></div>
+                  <span class="text-xs text-gray-400">Auto-optimized</span>
+                </div>
+                <div class="h-2 bg-orange-200 rounded w-full"></div>
+                <div class="h-6 rounded bg-orange-50 mt-2 flex items-center px-2 gap-1">
+                  <span class="text-xs text-[#f15162] font-semibold">🤖 AI suggested 3 new tests</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Full comparison table -->
+        <div class="rounded-2xl border border-gray-100 shadow-sm overflow-hidden">
+          <div class="px-8 py-5 border-b border-gray-100 bg-gray-50/50 flex items-center justify-between">
+            <h3 class="text-lg font-bold text-[#29294c]">Full feature comparison</h3>
+            <div class="hidden md:grid grid-cols-3 gap-4 w-72 text-center">
+              <span class="text-sm font-bold text-gray-500">Free</span>
+              <span class="text-sm font-bold text-[#943ff0]">Pro</span>
+              <span class="text-sm font-bold text-[#f15162]">Pro Plus</span>
+            </div>
+          </div>
+          <div class="overflow-x-auto">
+            <table class="w-full text-sm">
+              <thead class="md:hidden">
+                <tr class="border-b border-gray-100 bg-gray-50">
+                  <th class="text-left px-6 py-3 text-xs font-semibold text-gray-500">Feature</th>
+                  <th class="text-center px-3 py-3 text-xs font-bold text-gray-500">Free</th>
+                  <th class="text-center px-3 py-3 text-xs font-bold text-[#943ff0]">Pro</th>
+                  <th class="text-center px-3 py-3 text-xs font-bold text-[#f15162]">Pro+</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-gray-50">
+                {comparison.map((row, i) => (
+                  <tr class={i % 2 === 0 ? 'bg-white' : 'bg-gray-50/40'}>
+                    <td class="px-6 md:px-8 py-3.5 font-medium text-gray-700">{row.feature}</td>
+                    <td class="text-center px-4 py-3.5 text-gray-500">{row.free}</td>
+                    <td class="text-center px-4 py-3.5 font-medium text-[#943ff0]">{row.pro}</td>
+                    <td class="text-center px-4 py-3.5 font-semibold text-[#29294c]">{row.plus}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- AI features spotlight (Pro Plus) -->
+    <section class="py-20 bg-gray-50 border-y border-gray-100">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+          <div>
+            <div class="inline-flex items-center gap-2 bg-orange-100 rounded-full px-4 py-1.5 mb-4">
+              <span class="text-xs font-bold text-[#f15162] uppercase tracking-wider">✨ Pro Plus exclusive</span>
+            </div>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-[#29294c] mb-5">
+              AI that optimizes your tests<br/><span style="background:linear-gradient(125deg,#f15162,#f4705a);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">while you sleep</span>
+            </h2>
+            <div class="space-y-5">
+              {[
+                { icon: '🤖', title: 'AI Auto-Optimization', desc: 'Automatically shifts traffic toward winning variants as results become statistically significant — no manual intervention needed.' },
+                { icon: '🧠', title: 'AI Experiment Planner', desc: 'Analyzes your site and tells you what to test next — high-impact pages, under-tested elements, and prioritized recommendations.' },
+                { icon: '✍️', title: 'AI Variant Generation', desc: 'Generates multiple copy and design variations for your elements — headlines, CTAs, descriptions — ready to test in one click.' },
+              ].map(f => (
+                <div class="flex items-start gap-4 bg-white rounded-xl p-4 border border-orange-50 shadow-sm">
+                  <div class="text-2xl flex-shrink-0">{f.icon}</div>
+                  <div>
+                    <div class="text-sm font-bold text-[#29294c] mb-1">{f.title}</div>
+                    <div class="text-sm text-gray-500 leading-relaxed">{f.desc}</div>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+          <!-- AI dashboard mockup -->
+          <div class="bg-white rounded-2xl border border-gray-100 shadow-lg overflow-hidden">
+            <div class="bg-gradient-to-r from-[#f15162] to-[#f4705a] px-5 py-3 flex items-center gap-3">
+              <div class="flex gap-1.5"><div class="w-2.5 h-2.5 rounded-full bg-white/40"></div><div class="w-2.5 h-2.5 rounded-full bg-white/40"></div><div class="w-2.5 h-2.5 rounded-full bg-white/40"></div></div>
+              <span class="text-white text-xs font-semibold">AI Optimization Dashboard</span>
+            </div>
+            <div class="p-5 space-y-4">
+              <div class="bg-orange-50 rounded-xl p-4 border border-orange-100">
+                <div class="text-xs font-bold text-[#f15162] mb-2">🤖 Auto-Optimizer active</div>
+                <div class="space-y-2">
+                  <div class="flex items-center justify-between text-xs">
+                    <span class="text-gray-500">Control</span>
+                    <span class="text-gray-400">30% traffic</span>
+                  </div>
+                  <div class="w-full bg-gray-100 rounded-full h-2"><div class="h-2 rounded-full bg-gray-300" style="width:30%"></div></div>
+                  <div class="flex items-center justify-between text-xs">
+                    <span class="text-[#f15162] font-semibold">Variant A 🏆</span>
+                    <span class="text-[#f15162] font-semibold">70% traffic</span>
+                  </div>
+                  <div class="w-full bg-gray-100 rounded-full h-2"><div class="h-2 rounded-full bg-gradient-to-r from-[#f15162] to-[#f4705a]" style="width:70%"></div></div>
+                </div>
+              </div>
+              <div class="bg-purple-50 rounded-xl p-4 border border-purple-100">
+                <div class="text-xs font-bold text-[#943ff0] mb-2">🧠 AI Planner suggests</div>
+                <ul class="space-y-1.5 text-xs text-gray-600">
+                  <li class="flex items-center gap-2"><span class="text-[#943ff0]">●</span> Test pricing page CTA (High impact)</li>
+                  <li class="flex items-center gap-2"><span class="text-orange-400">●</span> Test hero headline (Medium impact)</li>
+                  <li class="flex items-center gap-2"><span class="text-blue-400">●</span> Test checkout flow (Medium impact)</li>
+                </ul>
+              </div>
+              <div class="bg-gray-50 rounded-xl p-4 border border-gray-100">
+                <div class="text-xs font-bold text-gray-600 mb-2">✍️ AI Generated variants</div>
+                <div class="space-y-2 text-xs">
+                  <div class="bg-white rounded-lg px-3 py-2 border border-gray-200">"Start your free A/B test today"</div>
+                  <div class="bg-white rounded-lg px-3 py-2 border border-gray-200">"Double your conversions with data"</div>
+                  <div class="bg-white rounded-lg px-3 py-2 border border-gray-200">"Test smarter. Grow faster."</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="py-20 bg-white">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12">
+          <h2 class="text-3xl font-extrabold text-[#29294c] mb-3">Frequently asked questions</h2>
+          <p class="text-gray-500">Still have questions? <a href="mailto:support@clickvariant.com" class="text-[#943ff0] hover:underline">Email our team</a>.</p>
+        </div>
+        <div class="space-y-3">
+          {faqItems.map(item => (
+            <details class="group bg-gray-50 border border-gray-100 rounded-xl overflow-hidden">
+              <summary class="flex items-center justify-between px-6 py-4 cursor-pointer text-sm font-semibold text-[#29294c] list-none">
+                {item.q}
+                <svg aria-hidden="true" class="w-5 h-5 text-gray-400 group-open:rotate-180 transition-transform flex-shrink-0 ml-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+                </svg>
+              </summary>
+              <div class="px-6 pb-5 text-sm text-gray-600 leading-relaxed border-t border-gray-100 pt-4">{item.a}</div>
+            </details>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <CTASection />
+  </main>
+  <Footer />
+</Layout>

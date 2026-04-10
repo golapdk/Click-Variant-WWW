@@ -1,0 +1,58 @@
+# ClickVariant
+
+> No-code A/B testing and experimentation platform for any website. Run tests on text, colors, layouts, popups, and redirects — no developer required.
+
+## What is ClickVariant?
+
+ClickVariant is a SaaS A/B testing tool that lets marketers, designers, and product teams run experiments on any website without writing code. Install one JavaScript snippet, use the visual editor to build variants, and let real-time analytics tell you which version converts better.
+
+## Key Features
+
+- **Visual Editor**: Point-and-click editing of any page element — text, colors, fonts, images, HTML
+- **A/B & Redirect Tests**: Split traffic across variants; test entirely different page designs via URL redirects
+- **Popups & Banners**: Exit-intent popups, announcement banners, slide-in widgets — all configured without code
+- **Analytics & Heatmaps**: Real-time conversion dashboards, click maps, scroll heatmaps, exportable reports
+- **Audience Targeting**: Target experiments to specific visitor segments, devices, or traffic sources
+- **AI Experiment Planner** (Pro Plus): AI recommends which elements to test based on your goals
+- **AI Variant Generator** (Pro Plus): Generates copy alternatives for headlines, CTAs, and body text
+- **AI Auto-Optimization** (Pro Plus): Automatically shifts traffic to winning variants and declares winners
+
+## Pricing
+
+| Plan     | Price      | Key Limits                                               |
+|----------|------------|----------------------------------------------------------|
+| Free     | $0/month   | 1 workspace, 1 container, 1 experiment, 10K events/mo   |
+| Pro      | $20/month  | 5 workspaces, 5 containers, 20 experiments, 200K events |
+| Pro Plus | $99/month  | Unlimited everything + all AI features                  |
+
+All plans include a 14-day free trial on Pro and Pro Plus. No credit card required to start.
+
+## Pages
+
+- Homepage: https://www.clickvariant.com/
+- Plans & Pricing: https://www.clickvariant.com/plans-and-pricing/
+- About Us: https://www.clickvariant.com/about-us/
+- Get Started: https://www.clickvariant.com/request-demo/
+- App Login: https://app.clickvariant.com/auth/sign-in
+- App Sign Up: https://app.clickvariant.com/auth/sign-up
+
+## Integrations
+
+Works with any website platform: WordPress, Shopify, Webflow, Wix, Squarespace, Next.js, React, and any custom HTML site.
+
+## Company
+
+ClickVariant was founded in 2022 with the mission to democratize A/B testing — making it accessible to small and mid-sized teams without dedicated CRO engineers or expensive enterprise contracts.
+
+## Technical Notes
+
+- Anti-flicker snippet prevents layout shift during variant rendering
+- Asynchronous script loading — under 15ms overhead
+- GDPR-compliant; no personal data sold
+- 99.9% uptime SLA
+- Snippet loads from global CDN
+
+## Contact
+
+- Support: support@clickvariant.com
+- App: https://app.clickvariant.com

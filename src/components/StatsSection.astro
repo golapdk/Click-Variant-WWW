@@ -1,0 +1,27 @@
+---
+const stats = [
+  { value: '2 min', label: 'Average install time', emoji: '⚡' },
+  { value: '10K+', label: 'Experiments run', emoji: '🔬' },
+  { value: '99.9%', label: 'Uptime SLA', emoji: '🟢' },
+  { value: '0 code', label: 'Required to start', emoji: '✨' },
+  { value: '∞', label: 'Variants per test', emoji: '🔀' },
+];
+---
+
+<section class="py-16 bg-brand-navy relative overflow-hidden">
+  <div class="absolute inset-0 pointer-events-none">
+    <div class="absolute -top-24 -right-24 w-64 h-64 rounded-full" style="background: radial-gradient(circle, rgba(98,98,181,0.25) 0%, transparent 70%)"></div>
+    <div class="absolute -bottom-24 -left-24 w-64 h-64 rounded-full" style="background: radial-gradient(circle, rgba(241,81,98,0.15) 0%, transparent 70%)"></div>
+  </div>
+  <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4 sm:gap-6 lg:gap-8">
+      {stats.map(s => (
+        <div class="text-center">
+          <div class="text-3xl mb-2">{s.emoji}</div>
+          <div class="text-2xl sm:text-3xl lg:text-4xl font-extrabold gradient-text mb-1">{s.value}</div>
+          <div class="text-xs sm:text-sm text-gray-400">{s.label}</div>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

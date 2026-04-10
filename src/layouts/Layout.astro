@@ -1,0 +1,151 @@
+---
+import '@fontsource-variable/inter';
+import interLatinUrl from '@fontsource-variable/inter/files/inter-latin-wght-normal.woff2?url';
+export interface Props {
+  title: string;
+  description?: string;
+  canonicalPath?: string;       // e.g. "/plans-and-pricing/"
+  ogImage?: string;             // full URL or path; defaults to /og-image.svg
+  noIndex?: boolean;
+  structuredData?: object | object[];
+}
+
+const {
+  title,
+  description = 'Run A/B tests on any website without touching your code. Change text, colors, layouts, and more — then let data decide what works. Free plan available.',
+  canonicalPath = '/',
+  ogImage = '/og-image.svg',
+  noIndex = false,
+  structuredData,
+} = Astro.props;
+
+const SITE = 'https://www.clickvariant.com';
+const canonicalUrl = `${SITE}${canonicalPath}`;
+const ogImageUrl = ogImage.startsWith('http') ? ogImage : `${SITE}${ogImage}`;
+const fullTitle = `${title} | ClickVariant`;
+
+// Base structured data always present on every page
+const orgSchema = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "ClickVariant",
+  "url": SITE,
+  "logo": `${SITE}/favicon.svg`,
+  "sameAs": [],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "email": "support@clickvariant.com",
+    "contactType": "customer support"
+  }
+};
+
+const websiteSchema = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "ClickVariant",
+  "url": SITE,
+  "description": "No-code A/B testing and experimentation platform for any website.",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": {
+      "@type": "EntryPoint",
+      "urlTemplate": `${SITE}/search?q={search_term_string}`
+    },
+    "query-input": "required name=search_term_string"
+  }
+};
+
+const schemas = [
+  orgSchema,
+  websiteSchema,
+  ...(structuredData ? (Array.isArray(structuredData) ? structuredData : [structuredData]) : []),
+];
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Primary SEO -->
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonicalUrl} />
+    <meta name="robots" content={noIndex ? 'noindex, nofollow' : 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1'} />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="ClickVariant" />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="ClickVariant — No-code A/B testing for any website" />
+    <meta property="og:locale" content="en_US" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@clickvariant" />
+    <meta name="twitter:title" content={fullTitle} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImageUrl} />
+    <meta name="twitter:image:alt" content="ClickVariant — No-code A/B testing for any website" />
+
+    <!-- Additional SEO signals -->
+    <meta name="author" content="ClickVariant" />
+    <meta name="keywords" content="A/B testing, split testing, conversion rate optimization, CRO, no-code testing, visual editor, website optimization, landing page testing" />
+    <meta name="theme-color" content="#943ff0" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Fonts: self-hosted, preloaded for zero render-blocking -->
+    <link rel="preload" as="font" type="font/woff2" href={interLatinUrl} crossorigin />
+
+    <!-- Structured Data (JSON-LD) -->
+    {schemas.map(schema => (
+      <script type="application/ld+json" set:html={JSON.stringify(schema)} />
+    ))}
+
+    <style>
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; overflow-x: hidden; }
+      /* Prevent horizontal scrollbar without clipping in-flow content */
+      body { overflow-x: clip; max-width: 100%; }
+      /* Global keyboard focus ring */
+      :focus-visible {
+        outline: 2px solid #943ff0;
+        outline-offset: 3px;
+        border-radius: 4px;
+      }
+      :focus:not(:focus-visible) { outline: none; }
+      body { font-family: 'Inter Variable', 'Inter', system-ui, sans-serif; margin: 0; }
+      .gradient-text {
+        background: linear-gradient(125deg, #f15162 5%, #f4705a 125%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+      }
+      @keyframes fadeUp {
+        from { opacity: 0; transform: translateY(24px); }
+        to   { opacity: 1; transform: translateY(0); }
+      }
+      .fade-up { animation: fadeUp 0.6s ease both; }
+      .fade-up-2 { animation: fadeUp 0.6s 0.15s ease both; }
+      .fade-up-3 { animation: fadeUp 0.6s 0.3s ease both; }
+      @media (prefers-reduced-motion: reduce) {
+        *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+      }
+    </style>
+  </head>
+  <body class="bg-white text-gray-900 antialiased">
+    <!-- Skip to main content -->
+    <a
+      href="#main-content"
+      class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[9999] focus:px-4 focus:py-2 focus:bg-brand-navy focus:text-white focus:rounded-lg focus:font-semibold focus:text-sm focus:shadow-lg"
+    >Skip to main content</a>
+    <slot />
+  </body>
+</html>

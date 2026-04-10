@@ -1,0 +1,47 @@
+---
+export interface Props {
+  class?: string;
+  height?: string;
+  light?: boolean;
+}
+const { class: cls = '', height = 'h-14', light = false } = Astro.props;
+---
+
+<a
+  href="/"
+  class={`inline-flex items-center gap-3 no-underline select-none ${cls}`}
+  style="text-decoration: none;"
+  aria-label="ClickVariant — home"
+>
+  <!-- Icon: circle + C mark, no text elements -->
+  <svg
+    viewBox="30 30 200 200"
+    class={`${height} w-auto flex-shrink-0`}
+    xmlns="http://www.w3.org/2000/svg"
+    aria-hidden="true"
+  >
+    <defs>
+      <clipPath id="cv-clip">
+        <circle cx="130" cy="130" r="100"/>
+      </clipPath>
+    </defs>
+    <circle cx="130" cy="130" r="100" fill="#5B2EE8"/>
+    <path
+      d="M 175 52 A 85 85 0 1 0 175 208 L 162 196 A 68 68 0 1 1 162 64 Z"
+      fill="white"
+      clip-path="url(#cv-clip)"
+    />
+    <polygon points="162,64 175,52 180,72 165,76" fill="white" clip-path="url(#cv-clip)"/>
+    <polygon points="162,196 175,208 180,188 165,184" fill="white" clip-path="url(#cv-clip)"/>
+  </svg>
+
+  <!-- Wordmark: HTML for crisp rendering at any size -->
+  <span class="flex flex-col leading-none" aria-hidden="true">
+    <span style={`font-family: 'Arial Black', Arial, sans-serif; font-weight: 900; letter-spacing: -0.03em; color: ${light ? '#ffffff' : '#12102A'}; line-height: 1.1; font-size: 1.45em;`}>
+      Click
+    </span>
+    <span style={`font-family: 'Arial Black', Arial, sans-serif; font-weight: 900; letter-spacing: 0.08em; color: #5B2EE8; line-height: 1.2; font-size: 0.72em;`}>
+      Variant
+    </span>
+  </span>
+</a>

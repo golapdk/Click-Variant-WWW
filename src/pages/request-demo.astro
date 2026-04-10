@@ -1,0 +1,222 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Navbar from '../components/Navbar.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout
+  title="Get Started Free — Run Your First A/B Test in 2 Minutes"
+  description="Create your free ClickVariant account. No credit card required. Install one snippet, build a variant with our visual editor, and start testing in under 2 minutes."
+  canonicalPath="/request-demo/"
+>
+  <Navbar />
+  <main id="main-content">
+    <section class="min-h-[calc(100vh-4rem)] bg-gray-50 py-16 lg:py-24">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-start">
+
+          <!-- Left: Info -->
+          <div class="lg:sticky lg:top-24">
+            <div class="inline-flex items-center gap-2 bg-brand-navy/5 rounded-full px-4 py-1.5 mb-6">
+              <span class="text-xs font-semibold text-brand-navy uppercase tracking-wider">Get Started</span>
+            </div>
+            <h1 class="text-4xl sm:text-5xl font-extrabold text-brand-navy mb-5">
+              Your first test<br/>
+              <span class="gradient-text">live in 2 minutes</span>
+            </h1>
+            <p class="text-lg text-gray-600 leading-relaxed mb-8">
+              No credit card. No developer. Just sign up, install one snippet, and start testing what actually moves your conversion rate.
+            </p>
+
+            <!-- Steps -->
+            <div class="space-y-5 mb-10">
+              {[
+                { n: '1', icon: '📝', title: 'Create your account', desc: 'Sign up in 30 seconds. Free plan available, no card required.' },
+                { n: '2', icon: '📌', title: 'Install the snippet', desc: 'Copy one line of code into your site\'s <head> — or use Google Tag Manager.' },
+                { n: '3', icon: '✏️', title: 'Build your variant', desc: 'Click on anything on your page and change it with our visual editor.' },
+                { n: '4', icon: '📊', title: 'See results roll in', desc: 'Real-time analytics show you which variant wins as visitors arrive.' },
+              ].map(s => (
+                <div class="flex items-start gap-4">
+                  <div class="w-9 h-9 rounded-xl bg-brand-gradient flex items-center justify-center text-white text-sm font-bold flex-shrink-0 shadow-md">{s.n}</div>
+                  <div>
+                    <div class="text-sm font-semibold text-brand-navy">{s.icon} {s.title}</div>
+                    <div class="text-xs text-gray-500 mt-0.5">{s.desc}</div>
+                  </div>
+                </div>
+              ))}
+            </div>
+
+            <!-- What you get mockup -->
+            <div class="bg-white rounded-2xl border border-gray-100 shadow-md overflow-hidden mb-6">
+              <div class="bg-brand-navy px-4 py-3 flex items-center gap-3">
+                <div class="flex gap-1.5">
+                  <div class="w-2 h-2 rounded-full bg-red-400"></div>
+                  <div class="w-2 h-2 rounded-full bg-yellow-400"></div>
+                  <div class="w-2 h-2 rounded-full bg-green-400"></div>
+                </div>
+                <span class="text-xs text-gray-400 font-mono">app.clickvariant.com/dashboard</span>
+              </div>
+              <div class="p-4">
+                <div class="flex items-center justify-between mb-3">
+                  <div class="text-sm font-bold text-brand-navy">Welcome back! 👋</div>
+                  <div class="text-xs bg-green-50 text-green-700 border border-green-200 rounded-full px-2 py-0.5 font-medium">Free Plan</div>
+                </div>
+                <div class="grid grid-cols-3 gap-2 mb-3">
+                  {[
+                    { label: 'Experiments', value: '1', max: '1' },
+                    { label: 'Visitors', value: '4.2K', max: '10K' },
+                    { label: 'Containers', value: '1', max: '1' },
+                  ].map(s => (
+                    <div class="bg-gray-50 rounded-lg p-2 text-center border border-gray-100">
+                      <div class="text-base font-bold text-brand-navy">{s.value}</div>
+                      <div class="text-xs text-gray-400">/ {s.max} {s.label}</div>
+                    </div>
+                  ))}
+                </div>
+                <!-- Active experiment -->
+                <div class="bg-violet-50 border border-violet-200 rounded-xl p-3">
+                  <div class="flex items-center gap-2 mb-2">
+                    <div class="w-1.5 h-1.5 rounded-full bg-green-400 animate-pulse"></div>
+                    <span class="text-xs font-semibold text-violet-800">Homepage CTA — Running</span>
+                  </div>
+                  <div class="flex items-center gap-2 mb-1">
+                    <div class="text-xs text-gray-500 w-16">Control</div>
+                    <div class="flex-1 h-1.5 bg-gray-200 rounded-full"><div class="h-full bg-gray-400 rounded-full" style="width:32%"></div></div>
+                    <div class="text-xs font-semibold text-gray-600 w-8 text-right">3.2%</div>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <div class="text-xs text-gray-500 w-16">Variant A</div>
+                    <div class="flex-1 h-1.5 bg-violet-100 rounded-full"><div class="h-full bg-violet-500 rounded-full" style="width:58%"></div></div>
+                    <div class="text-xs font-bold text-violet-700 w-8 text-right">5.8%</div>
+                  </div>
+                  <div class="text-center mt-2 text-xs font-bold text-green-600">+81.2% lift 🚀</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Social proof -->
+            <div class="bg-white rounded-2xl p-5 border border-gray-100 shadow-sm">
+              <div class="flex items-center gap-3 mb-3">
+                <div class="w-10 h-10 rounded-full bg-gradient-to-br from-rose-500 to-orange-400 flex items-center justify-center text-white font-bold text-sm">AN</div>
+                <div>
+                  <div class="text-sm font-semibold text-brand-navy">Ayesha Nair</div>
+                  <div class="text-xs text-gray-500">Head of Growth, Finly</div>
+                </div>
+              </div>
+              <p class="text-sm text-gray-700 italic">"We increased sign-up rate by 34% in the first month. Setup literally took 10 minutes. ClickVariant paid for itself in week one."</p>
+              <div class="flex text-yellow-400 text-sm mt-3">★★★★★</div>
+            </div>
+          </div>
+
+          <!-- Right: Form -->
+          <div class="bg-white rounded-2xl border border-gray-100 shadow-md p-8">
+            <h2 class="text-xl font-bold text-brand-navy mb-2">Create your free account</h2>
+            <p class="text-sm text-gray-500 mb-6">Free plan forever. Upgrade only when you need more.</p>
+
+            <form class="space-y-5" onsubmit="handleSubmit(event)">
+              <p class="text-xs text-gray-500 -mt-2">Fields marked <span aria-hidden="true">*</span><span class="sr-only">with an asterisk</span> are required.</p>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="first_name" class="block text-xs font-semibold text-gray-700 mb-1.5">First Name <span aria-hidden="true">*</span></label>
+                  <input type="text" id="first_name" name="first_name" required aria-required="true" placeholder="Sarah"
+                    class="w-full rounded-lg border border-gray-200 px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-brand-coral/50 focus:border-brand-coral transition-colors" />
+                </div>
+                <div>
+                  <label for="last_name" class="block text-xs font-semibold text-gray-700 mb-1.5">Last Name <span aria-hidden="true">*</span></label>
+                  <input type="text" id="last_name" name="last_name" required aria-required="true" placeholder="Johnson"
+                    class="w-full rounded-lg border border-gray-200 px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-brand-coral/50 focus:border-brand-coral transition-colors" />
+                </div>
+              </div>
+
+              <div>
+                <label for="work_email" class="block text-xs font-semibold text-gray-700 mb-1.5">Work Email <span aria-hidden="true">*</span></label>
+                <input type="email" id="work_email" name="work_email" required aria-required="true" placeholder="sarah@company.com"
+                  class="w-full rounded-lg border border-gray-200 px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-brand-coral/50 focus:border-brand-coral transition-colors" />
+              </div>
+
+              <div>
+                <label for="website" class="block text-xs font-semibold text-gray-700 mb-1.5">Your Website URL</label>
+                <input type="url" id="website" name="website" placeholder="https://yoursite.com"
+                  class="w-full rounded-lg border border-gray-200 px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-brand-coral/30 focus:border-brand-coral transition-colors" />
+              </div>
+
+              <div>
+                <label for="platform" class="block text-xs font-semibold text-gray-700 mb-1.5">What platform is your site on?</label>
+                <select id="platform" name="platform"
+                  class="w-full rounded-lg border border-gray-200 px-3 py-2.5 text-sm text-gray-700 focus:outline-none focus:ring-2 focus:ring-brand-coral/30 focus:border-brand-coral transition-colors bg-white">
+                  <option value="" disabled selected>Select platform</option>
+                  <option>WordPress</option>
+                  <option>Shopify</option>
+                  <option>Webflow</option>
+                  <option>Wix</option>
+                  <option>Squarespace</option>
+                  <option>Custom / React / Next.js</option>
+                  <option>Other</option>
+                </select>
+              </div>
+
+              <fieldset>
+                <legend class="block text-xs font-semibold text-gray-700 mb-2">What do you want to test first?</legend>
+                <div class="grid grid-cols-2 gap-2">
+                  {['Headlines & copy', 'CTA buttons', 'Landing page layouts', 'Popups & banners', 'Pricing page', 'Product pages'].map(opt => (
+                    <label class="flex items-center gap-2 cursor-pointer group">
+                      <input type="checkbox" name="test_goal" value={opt}
+                        class="w-4 h-4 rounded border-gray-300 text-brand-coral focus:ring-brand-coral/50" />
+                      <span class="text-xs text-gray-700 group-hover:text-brand-navy transition-colors">{opt}</span>
+                    </label>
+                  ))}
+                </div>
+              </fieldset>
+
+              <div>
+                <label for="plan" class="block text-xs font-semibold text-gray-700 mb-1.5">Interested plan</label>
+                <select id="plan" name="plan"
+                  class="w-full rounded-lg border border-gray-200 px-3 py-2.5 text-sm text-gray-700 focus:outline-none focus:ring-2 focus:ring-brand-coral/30 focus:border-brand-coral transition-colors bg-white">
+                  <option>Free</option>
+                  <option>Pro — $20/month</option>
+                  <option>Pro Plus — $99/month</option>
+                  <option>Not sure yet</option>
+                </select>
+              </div>
+
+              <div>
+                <button type="submit"
+                  class="w-full py-3.5 text-base font-semibold text-white rounded-xl bg-brand-gradient hover:opacity-90 transition-opacity shadow-md shadow-brand-coral/20">
+                  Create Free Account →
+                </button>
+              </div>
+
+              <p class="text-xs text-gray-400 text-center">
+                By signing up you agree to our <a href="/terms/" class="text-brand-coral hover:underline">Terms</a> and <a href="/privacy/" class="text-brand-coral hover:underline">Privacy Policy</a>.
+                No spam, ever.
+              </p>
+            </form>
+
+            <!-- Success -->
+            <div id="success-msg" class="hidden text-center py-8">
+              <div class="text-5xl mb-4">🎉</div>
+              <h3 class="text-xl font-bold text-brand-navy mb-2">Account created!</h3>
+              <p class="text-gray-600 text-sm mb-4">Check your email to confirm and log in. Your first experiment is waiting.</p>
+              <a href="https://app.clickvariant.com/auth/sign-in" class="inline-flex items-center gap-2 px-5 py-2.5 text-sm font-semibold text-white rounded-xl bg-brand-gradient hover:opacity-90 transition-opacity">
+                Go to Dashboard →
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <Footer />
+</Layout>
+
+<script>
+  function handleSubmit(e: Event) {
+    e.preventDefault();
+    const form = e.target as HTMLFormElement;
+    const success = document.getElementById('success-msg');
+    form.classList.add('hidden');
+    success?.classList.remove('hidden');
+  }
+  (window as any).handleSubmit = handleSubmit;
+</script>
