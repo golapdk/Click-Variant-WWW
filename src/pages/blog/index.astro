@@ -1,0 +1,137 @@
+---
+import { getCollection } from 'astro:content';
+import Layout from '../../layouts/Layout.astro';
+import Navbar from '../../components/Navbar.astro';
+import Footer from '../../components/Footer.astro';
+import BlogCard from '../../components/BlogCard.astro';
+
+const allPosts = await getCollection('blog', ({ data }) => !data.draft);
+const posts = allPosts.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+
+const allTags = [...new Set(posts.flatMap(p => p.data.tags))].sort();
+---
+
+<Layout
+  title="Blog — A/B Testing, CRO & Growth"
+  description="Practical guides on A/B testing, conversion rate optimisation, and growth experimentation from the ClickVariant team."
+  canonicalPath="/blog/"
+>
+  <Navbar />
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section class="bg-gradient-to-br from-brand-navy to-[#3d3d7a] text-white py-20 lg:py-28">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <p class="text-sm font-semibold text-brand-coral uppercase tracking-widest mb-4">ClickVariant Blog</p>
+        <h1 class="text-4xl lg:text-5xl font-black mb-5 leading-tight">
+          A/B Testing, CRO &<br class="hidden sm:block" /> Growth Experimentation
+        </h1>
+        <p class="text-lg text-gray-300 max-w-2xl mx-auto">
+          Practical guides, real data, and no-fluff advice for teams who want to test faster and grow smarter.
+        </p>
+      </div>
+    </section>
+
+    <!-- Tag filters -->
+    {allTags.length > 0 && (
+      <div class="border-b border-gray-100 bg-white sticky top-[64px] lg:top-[80px] z-30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex gap-2 overflow-x-auto scrollbar-hide">
+          <a
+            href="/blog/"
+            class="flex-shrink-0 px-4 py-1.5 text-sm font-medium rounded-full bg-brand-navy text-white transition-colors"
+          >
+            All
+          </a>
+          {allTags.map(tag => (
+            <a
+              href={`/blog/tag/${tag}/`}
+              class="flex-shrink-0 px-4 py-1.5 text-sm font-medium rounded-full border border-gray-200 text-gray-600 hover:border-brand-purple hover:text-brand-purple transition-colors capitalize"
+            >
+              {tag}
+            </a>
+          ))}
+        </div>
+      </div>
+    )}
+
+    <!-- Posts grid -->
+    <section class="py-16 lg:py-20 bg-gray-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        {posts.length === 0 ? (
+          <div class="text-center py-24">
+            <p class="text-gray-400 text-lg">No posts yet — check back soon.</p>
+          </div>
+        ) : (
+          <>
+            <!-- Featured post -->
+            {posts[0] && (
+              <div class="mb-12">
+                <article class="group grid md:grid-cols-2 gap-0 bg-white rounded-2xl border border-gray-100 shadow-sm hover:shadow-md transition-shadow overflow-hidden">
+                  <a href={`/blog/${posts[0].slug}/`} class="block bg-gradient-to-br from-brand-navy to-brand-purple min-h-[260px] flex items-center justify-center overflow-hidden">
+                    {posts[0].data.image ? (
+                      <img src={posts[0].data.image} alt={posts[0].data.imageAlt || posts[0].data.title} class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="eager" />
+                    ) : (
+                      <span class="text-white/10 text-8xl font-black select-none">CV</span>
+                    )}
+                  </a>
+                  <div class="flex flex-col justify-center p-8 lg:p-10">
+                    <div class="flex flex-wrap gap-2 mb-4">
+                      <span class="px-2 py-0.5 text-xs font-semibold text-white bg-brand-coral rounded-full">Featured</span>
+                      {posts[0].data.tags.slice(0, 2).map(tag => (
+                        <span class="px-2 py-0.5 text-xs font-medium text-brand-purple bg-purple-50 rounded-full capitalize">{tag}</span>
+                      ))}
+                    </div>
+                    <h2 class="text-2xl lg:text-3xl font-black text-brand-navy mb-3 leading-snug">
+                      <a href={`/blog/${posts[0].slug}/`} class="hover:text-brand-purple transition-colors">{posts[0].data.title}</a>
+                    </h2>
+                    <p class="text-gray-600 leading-relaxed mb-6">{posts[0].data.description}</p>
+                    <div class="flex items-center justify-between">
+                      <time class="text-sm text-gray-400" datetime={posts[0].data.pubDate.toISOString()}>
+                        {posts[0].data.pubDate.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}
+                      </time>
+                      <a href={`/blog/${posts[0].slug}/`} class="text-sm font-semibold text-brand-purple hover:text-brand-navy transition-colors flex items-center gap-1">
+                        Read more
+                        <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+                      </a>
+                    </div>
+                  </div>
+                </article>
+              </div>
+            )}
+
+            <!-- Rest of posts -->
+            {posts.length > 1 && (
+              <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                {posts.slice(1).map(post => (
+                  <BlogCard
+                    title={post.data.title}
+                    description={post.data.description}
+                    pubDate={post.data.pubDate}
+                    slug={post.slug}
+                    tags={post.data.tags}
+                    author={post.data.author}
+                    image={post.data.image}
+                    imageAlt={post.data.imageAlt}
+                  />
+                ))}
+              </div>
+            )}
+          </>
+        )}
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="bg-brand-navy py-16 text-center text-white">
+      <div class="max-w-2xl mx-auto px-4">
+        <h2 class="text-3xl font-black mb-4">Ready to start testing?</h2>
+        <p class="text-gray-300 mb-8">Run your first A/B test in minutes. No developer needed.</p>
+        <a href="https://app.clickvariant.com/auth/sign-up" class="inline-block px-8 py-4 bg-brand-gradient text-white font-semibold rounded-xl hover:opacity-90 transition-opacity shadow-lg">
+          Start Free Trial
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <Footer />
+</Layout>
