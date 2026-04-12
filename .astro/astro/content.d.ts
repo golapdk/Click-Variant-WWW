@@ -146,70 +146,77 @@ declare module 'astro:content' {
   slug: "2026-04-13-ab-testing-for-saas-founders";
   body: string;
   collection: "blog";
-  data: InferEntrySchema<"blog">
+  data: any
 } & { render(): Render[".md"] };
 "2026-04-13-agentic-ai-ab-testing-2026.md": {
 	id: "2026-04-13-agentic-ai-ab-testing-2026.md";
   slug: "2026-04-13-agentic-ai-ab-testing-2026";
   body: string;
   collection: "blog";
-  data: InferEntrySchema<"blog">
+  data: any
 } & { render(): Render[".md"] };
 "2026-04-13-cheapest-ab-testing-tool-2026.md": {
 	id: "2026-04-13-cheapest-ab-testing-tool-2026.md";
   slug: "2026-04-13-cheapest-ab-testing-tool-2026";
   body: string;
   collection: "blog";
-  data: InferEntrySchema<"blog">
+  data: any
 } & { render(): Render[".md"] };
 "2026-04-13-shopify-ab-testing-2026.md": {
 	id: "2026-04-13-shopify-ab-testing-2026.md";
   slug: "2026-04-13-shopify-ab-testing-2026";
   body: string;
   collection: "blog";
-  data: InferEntrySchema<"blog">
+  data: any
 } & { render(): Render[".md"] };
 "2026-04-13-vwo-alternative-2026.md": {
 	id: "2026-04-13-vwo-alternative-2026.md";
   slug: "2026-04-13-vwo-alternative-2026";
   body: string;
   collection: "blog";
-  data: InferEntrySchema<"blog">
+  data: any
 } & { render(): Render[".md"] };
 "ab-testing-mistakes-to-avoid.md": {
 	id: "ab-testing-mistakes-to-avoid.md";
   slug: "ab-testing-mistakes-to-avoid";
   body: string;
   collection: "blog";
-  data: InferEntrySchema<"blog">
+  data: any
 } & { render(): Render[".md"] };
 "ab-testing-sample-size-calculator.md": {
 	id: "ab-testing-sample-size-calculator.md";
   slug: "ab-testing-sample-size-calculator";
   body: string;
   collection: "blog";
-  data: InferEntrySchema<"blog">
+  data: any
 } & { render(): Render[".md"] };
 "conversion-rate-optimization-checklist.md": {
 	id: "conversion-rate-optimization-checklist.md";
   slug: "conversion-rate-optimization-checklist";
   body: string;
   collection: "blog";
-  data: InferEntrySchema<"blog">
+  data: any
 } & { render(): Render[".md"] };
 "google-optimize-alternative-2026.md": {
 	id: "google-optimize-alternative-2026.md";
   slug: "google-optimize-alternative-2026";
   body: string;
   collection: "blog";
-  data: InferEntrySchema<"blog">
+  data: any
+} & { render(): Render[".md"] };
+"saas-pricing-page-ab-test.md": {
+	id: "saas-pricing-page-ab-test.md";
+  slug: "saas-pricing-page-ab-test";
+  body: string;
+  collection: "blog";
+  data: any
 } & { render(): Render[".md"] };
 "what-to-ab-test-first.md": {
 	id: "what-to-ab-test-first.md";
   slug: "what-to-ab-test-first";
   body: string;
   collection: "blog";
-  data: InferEntrySchema<"blog">
+  data: any
 } & { render(): Render[".md"] };
 };
 
@@ -221,5 +228,5 @@ declare module 'astro:content' {
 
 	type AnyEntryMap = ContentEntryMap & DataEntryMap;
 
-	export type ContentConfig = typeof import("../../src/content/config.js");
+	export type ContentConfig = never;
 }
