@@ -4,6 +4,7 @@ description: "Agentic AI is running experiments without human review. Here's wha
 pubDate: 2026-04-13
 author: "ClickVariant Team"
 tags: ["a/b testing", "ai", "cro", "agentic ai", "growth"]
+image: /blog/images/2026-04-13-agentic-ai-ab-testing-2026.jpg
 ---
 
 Your A/B testing tool shouldn't need you to read the results before it knows what to do next.

@@ -4,6 +4,7 @@ description: "Most SaaS founders make product decisions based on gut feel. Here'
 pubDate: 2026-04-13
 author: "ClickVariant Team"
 tags: ["a/b testing", "saas", "cro", "founders", "growth"]
+image: /blog/images/2026-04-13-ab-testing-for-saas-founders.jpg
 ---
 
 Most SaaS founders are making product decisions based on vibes. The headline felt right. The button colour seemed good. The pricing tiers made intuitive sense. But intuition isn't a growth strategy — and in a competitive market, it's a slow way to leave money on the table.
