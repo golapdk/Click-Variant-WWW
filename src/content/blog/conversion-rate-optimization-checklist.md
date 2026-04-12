@@ -5,6 +5,7 @@ pubDate: 2026-04-09
 author: "ClickVariant Team"
 tags: ["cro", "landing pages", "a/b testing"]
 draft: false
+image: /blog/images/conversion-rate-optimization-checklist.jpg
 ---
 
 Most CRO advice skips the basics and jumps straight to "test your headline." But if your page has a 12-second load time, a confusing value proposition, or a form with 11 required fields, no amount of headline testing will move the needle.

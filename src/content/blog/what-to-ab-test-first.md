@@ -5,6 +5,7 @@ pubDate: 2026-04-07
 author: "ClickVariant Team"
 tags: ["a/b testing", "cro", "strategy"]
 draft: false
+image: /blog/images/what-to-ab-test-first.jpg
 ---
 
 When teams get access to an A/B testing tool, the common instinct is to test everything. Button colours, headlines, images, form layouts, navigation—all at once.

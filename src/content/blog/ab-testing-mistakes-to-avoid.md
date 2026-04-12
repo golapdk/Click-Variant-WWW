@@ -5,6 +5,7 @@ pubDate: 2026-04-08
 author: "ClickVariant Team"
 tags: ["a/b testing", "statistics", "cro"]
 draft: false
+image: /blog/images/ab-testing-mistakes-to-avoid.jpg
 ---
 
 A/B testing looks simple: show half your visitors version A, the other half version B, pick the winner. But between the concept and the execution lies a long list of ways to get invalid results—and make worse decisions than if you'd never tested at all.

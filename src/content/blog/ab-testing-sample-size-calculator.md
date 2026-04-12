@@ -5,6 +5,7 @@ pubDate: 2026-04-10
 author: "ClickVariant Team"
 tags: ["a/b testing", "statistics", "cro"]
 draft: false
+image: /blog/images/ab-testing-sample-size-calculator.jpg
 ---
 
 One of the most common mistakes teams make when running A/B tests is calling a winner too early. You see variant B at 8% conversion vs variant A at 6% and think you have a winner—but you only have 200 visitors. That's not a winner. That's noise.
