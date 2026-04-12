@@ -105,3 +105,8 @@ The items above the fold and in the trust section typically have the highest imp
 Once your baseline is solid, move to structured A/B testing for incremental gains. ClickVariant lets you run tests on any element of your page without touching code—so you can validate changes from this checklist against real traffic before committing.
 
 Fix the obvious first. Then test the rest.
+
+**Style:** Flat design illustration, dark navy background (#0a0a2e), purple and coral accents, minimalist, professional SaaS blog header
+**Size:** 1360x768 (16:9 landscape)
+**Prompt:** A glowing clipboard with a purple checklist, checkmarks lighting up in sequence, surrounded by small floating UI elements: a CTA button, a form field, a headline bar, and an upward trending conversion funnel in coral. Dark navy background, clean minimalist SaaS style, no text.
+**Filename:** conversion-rate-optimization-checklist.jpg

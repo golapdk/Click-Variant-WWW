@@ -101,3 +101,8 @@ When evaluating any Google Optimize replacement, check:
 If you want the closest thing to Google Optimize at a price that makes sense for a growing team, **ClickVariant at $20/month** is the answer.
 
 [Start your free trial at clickvariant.com](https://app.clickvariant.com/auth/sign-up) — no credit card required.
+
+**Style:** Flat design illustration, dark navy background (#0a0a2e), purple and coral accents, minimalist, professional SaaS blog header
+**Size:** 1360x768 (16:9 landscape)
+**Prompt:** A glowing purple magnifying glass hovering over a split browser window, left side fading out with a broken grey X mark and a sunset gradient, right side glowing with a clean purple and coral A/B split test interface and an upward trending graph. Dark navy background with subtle grid lines, no text.
+**Filename:** google-optimize-alternative-2026.jpg

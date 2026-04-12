@@ -97,3 +97,8 @@ Everything above is useful—but the most important thing is to start. An imperf
 Pick your highest-traffic page. Form one clear hypothesis ("If we make the CTA more specific, more visitors will click it because they'll know what to expect"). Build the simplest possible variant. Run it for long enough to reach your sample size target.
 
 Do that consistently and your conversion rate will go up. Guaranteed.
+
+**Style:** Flat design illustration, dark navy background (#0a0a2e), purple and coral accents, minimalist, professional SaaS blog header
+**Size:** 1360x768 (16:9 landscape)
+**Prompt:** A glowing prioritization pyramid with three tiers, the top tier highlighted in coral with a number 1 badge, surrounded by small floating icons of a webpage, a button, a headline strip, and a bar chart. Coral ranking arrows on the left side. Dark navy background, clean minimalist style, no text.
+**Filename:** what-to-ab-test-first.jpg

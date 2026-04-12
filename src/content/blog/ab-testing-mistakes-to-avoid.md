@@ -86,3 +86,8 @@ Before launching any A/B test:
 - [ ] Segment analysis plan defined before results are seen
 
 Getting these right won't guarantee wins—but it will guarantee that your results are real. That's the foundation everything else is built on.
+
+**Style:** Flat design illustration, dark navy background (#0a0a2e), purple and coral accents, minimalist, professional SaaS blog header
+**Size:** 1360x768 (16:9 landscape)
+**Prompt:** A split screen, left side showing a red warning triangle over a jagged downward graph line, right side showing a clean upward purple graph with a green shield checkmark. Subtle caution triangles fading in the background. Dark navy, coral and purple accents, no text.
+**Filename:** ab-testing-mistakes-to-avoid.jpg

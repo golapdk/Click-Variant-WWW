@@ -101,3 +101,8 @@ Go to **Experiment Settings → Statistical Settings** and enter your required s
 ---
 
 Getting sample size right is foundational. Every other optimization practice—from test prioritization to result analysis—breaks down if you're calling winners on underpowered tests. Calculate before you build.
+
+**Style:** Flat design illustration, dark navy background (#0a0a2e), purple and coral accents, minimalist, professional SaaS blog header
+**Size:** 1360x768 (16:9 landscape)
+**Prompt:** Two tall bar charts side by side labeled A and B, the B bar taller and glowing in coral, a magnifying glass examining the data with floating percentage numbers and a semicircular confidence meter gauge, abstract data points scattered in background. Dark navy background, no text.
+**Filename:** ab-testing-sample-size-calculator.jpg
