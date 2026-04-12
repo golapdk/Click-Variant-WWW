@@ -4,7 +4,6 @@ description: "Google Optimize is gone. Here are the best replacements for every 
 pubDate: 2026-04-12
 author: "ClickVariant Team"
 tags: ["a/b testing", "google optimize", "cro", "tools"]
-image: "/blog/google-optimize-alternative.png"
 imageAlt: "Google Optimize alternatives comparison"
 ---
 

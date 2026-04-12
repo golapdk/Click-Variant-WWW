@@ -1,0 +1,113 @@
+---
+import { getCollection } from 'astro:content';
+import Layout from '../../../layouts/Layout.astro';
+import Navbar from '../../../components/Navbar.astro';
+import Footer from '../../../components/Footer.astro';
+import BlogCard from '../../../components/BlogCard.astro';
+import { tagToSlug, slugToLabel } from '../../../utils/tags';
+
+export async function getStaticPaths() {
+  const allPosts = await getCollection('blog', ({ data }) => !data.draft);
+  const allTags = [...new Set(allPosts.flatMap(p => p.data.tags))];
+
+  return allTags.map(tag => ({
+    params: { tag: tagToSlug(tag) },
+    props: {
+      tagSlug: tagToSlug(tag),
+      tagLabel: tag,
+      posts: allPosts
+        .filter(p => p.data.tags.includes(tag))
+        .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()),
+    },
+  }));
+}
+
+const { tagSlug, tagLabel, posts } = Astro.props;
+
+const allPosts = await getCollection('blog', ({ data }) => !data.draft);
+const allTags = [...new Set(allPosts.flatMap(p => p.data.tags))].sort();
+---
+
+<Layout
+  title={`${tagLabel} — Blog`}
+  description={`A/B testing and CRO articles tagged "${tagLabel}" from the ClickVariant blog.`}
+  canonicalPath={`/blog/tag/${tagSlug}/`}
+>
+  <Navbar />
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section class="bg-gradient-to-br from-brand-navy to-[#3d3d7a] text-white py-16 lg:py-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <a href="/blog/" class="inline-flex items-center gap-2 text-sm text-gray-400 hover:text-white transition-colors mb-6">
+          <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
+          All posts
+        </a>
+        <p class="text-sm font-semibold text-brand-coral uppercase tracking-widest mb-3">Tag</p>
+        <h1 class="text-4xl lg:text-5xl font-black capitalize mb-3">{tagLabel}</h1>
+        <p class="text-gray-400">{posts.length} {posts.length === 1 ? 'post' : 'posts'}</p>
+      </div>
+    </section>
+
+    <!-- Tag filters -->
+    <div class="border-b border-gray-100 bg-white sticky top-[64px] lg:top-[80px] z-30">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex gap-2 overflow-x-auto">
+        <a href="/blog/" class="flex-shrink-0 px-4 py-1.5 text-sm font-medium rounded-full border border-gray-200 text-gray-600 hover:border-brand-purple hover:text-brand-purple transition-colors">
+          All
+        </a>
+        {allTags.map(t => (
+          <a
+            href={`/blog/tag/${tagToSlug(t)}/`}
+            class={`flex-shrink-0 px-4 py-1.5 text-sm font-medium rounded-full capitalize transition-colors ${
+              t === tagLabel
+                ? 'bg-brand-navy text-white'
+                : 'border border-gray-200 text-gray-600 hover:border-brand-purple hover:text-brand-purple'
+            }`}
+          >
+            {t}
+          </a>
+        ))}
+      </div>
+    </div>
+
+    <!-- Posts -->
+    <section class="py-16 lg:py-20 bg-gray-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        {posts.length === 0 ? (
+          <div class="text-center py-24">
+            <p class="text-gray-400 text-lg">No posts with this tag yet.</p>
+            <a href="/blog/" class="mt-4 inline-block text-brand-purple hover:underline">View all posts</a>
+          </div>
+        ) : (
+          <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            {posts.map(post => (
+              <BlogCard
+                title={post.data.title}
+                description={post.data.description}
+                pubDate={post.data.pubDate}
+                slug={post.slug}
+                tags={post.data.tags}
+                author={post.data.author}
+                image={post.data.image}
+                imageAlt={post.data.imageAlt}
+              />
+            ))}
+          </div>
+        )}
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="bg-brand-navy py-16 text-center text-white">
+      <div class="max-w-2xl mx-auto px-4">
+        <h2 class="text-3xl font-black mb-4">Ready to start testing?</h2>
+        <p class="text-gray-300 mb-8">Run your first A/B test in minutes. No developer needed.</p>
+        <a href="https://app.clickvariant.com/auth/sign-up" class="inline-block px-8 py-4 bg-brand-gradient text-white font-semibold rounded-xl hover:opacity-90 transition-opacity shadow-lg">
+          Start Free Trial
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <Footer />
+</Layout>

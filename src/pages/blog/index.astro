@@ -4,6 +4,7 @@ import Layout from '../../layouts/Layout.astro';
 import Navbar from '../../components/Navbar.astro';
 import Footer from '../../components/Footer.astro';
 import BlogCard from '../../components/BlogCard.astro';
+import { tagToSlug } from '../../utils/tags';
 
 const allPosts = await getCollection('blog', ({ data }) => !data.draft);
 const posts = allPosts.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
@@ -44,7 +45,7 @@ const allTags = [...new Set(posts.flatMap(p => p.data.tags))].sort();
           </a>
           {allTags.map(tag => (
             <a
-              href={`/blog/tag/${tag}/`}
+              href={`/blog/tag/${tagToSlug(tag)}/`}
               class="flex-shrink-0 px-4 py-1.5 text-sm font-medium rounded-full border border-gray-200 text-gray-600 hover:border-brand-purple hover:text-brand-purple transition-colors capitalize"
             >
               {tag}
@@ -67,12 +68,11 @@ const allTags = [...new Set(posts.flatMap(p => p.data.tags))].sort();
             {posts[0] && (
               <div class="mb-12">
                 <article class="group grid md:grid-cols-2 gap-0 bg-white rounded-2xl border border-gray-100 shadow-sm hover:shadow-md transition-shadow overflow-hidden">
-                  <a href={`/blog/${posts[0].slug}/`} class="block bg-gradient-to-br from-brand-navy to-brand-purple min-h-[260px] flex items-center justify-center overflow-hidden">
-                    {posts[0].data.image ? (
-                      <img src={posts[0].data.image} alt={posts[0].data.imageAlt || posts[0].data.title} class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="eager" />
-                    ) : (
-                      <span class="text-white/10 text-8xl font-black select-none">CV</span>
-                    )}
+                  <a href={`/blog/${posts[0].slug}/`} class="block bg-gradient-to-br from-brand-navy to-brand-purple min-h-[260px] flex items-center justify-center overflow-hidden relative">
+                    {posts[0].data.image
+                      ? <img src={posts[0].data.image} alt={posts[0].data.imageAlt || posts[0].data.title} class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300 absolute inset-0" loading="eager" onerror="this.style.display='none'" />
+                      : null}
+                    <span class="text-white/10 text-8xl font-black select-none">CV</span>
                   </a>
                   <div class="flex flex-col justify-center p-8 lg:p-10">
                     <div class="flex flex-wrap gap-2 mb-4">
