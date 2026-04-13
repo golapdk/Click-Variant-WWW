@@ -92,6 +92,19 @@ const articleSchema = {
       </div>
     </header>
 
+    <!-- Hero image -->
+    {post.data.image && (
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 -mt-8 relative z-10">
+        <img
+          src={post.data.image}
+          alt={post.data.imageAlt || post.data.title}
+          class="w-full rounded-2xl shadow-xl object-cover"
+          style="max-height: 420px;"
+          loading="eager"
+        />
+      </div>
+    )}
+
     <!-- Body -->
     <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
       <div class="prose prose-lg prose-slate max-w-none

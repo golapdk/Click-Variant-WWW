@@ -4,6 +4,7 @@ description: "Shopify launched free A/B testing in 2026. But Rollouts has seriou
 pubDate: 2026-04-13
 author: "ClickVariant Team"
 tags: ["a/b testing", "shopify", "cro", "shopify rollouts"]
+image: /blog/images/2026-04-13-shopify-ab-testing-2026.jpg
 ---
 
 Shopify just launched free A/B testing. Here's the catch.
