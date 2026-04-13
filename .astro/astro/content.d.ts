@@ -183,6 +183,13 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
+"ab-testing-for-startups-2026.md": {
+	id: "ab-testing-for-startups-2026.md";
+  slug: "ab-testing-for-startups-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
 "ab-testing-indian-d2c-brands.md": {
 	id: "ab-testing-indian-d2c-brands.md";
   slug: "ab-testing-indian-d2c-brands";
@@ -200,6 +207,13 @@ declare module 'astro:content' {
 "ab-testing-sample-size-calculator.md": {
 	id: "ab-testing-sample-size-calculator.md";
   slug: "ab-testing-sample-size-calculator";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"affordable-ab-testing-2026.md": {
+	id: "affordable-ab-testing-2026.md";
+  slug: "affordable-ab-testing-2026";
   body: string;
   collection: "blog";
   data: InferEntrySchema<"blog">
@@ -225,6 +239,13 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
+"landing-page-ab-testing-2026.md": {
+	id: "landing-page-ab-testing-2026.md";
+  slug: "landing-page-ab-testing-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
 "no-code-ab-testing-tool.md": {
 	id: "no-code-ab-testing-tool.md";
   slug: "no-code-ab-testing-tool";
@@ -232,9 +253,23 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
+"posthog-alternative-marketers.md": {
+	id: "posthog-alternative-marketers.md";
+  slug: "posthog-alternative-marketers";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
 "saas-pricing-page-ab-test.md": {
 	id: "saas-pricing-page-ab-test.md";
   slug: "saas-pricing-page-ab-test";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"statsig-alternative-2026.md": {
+	id: "statsig-alternative-2026.md";
+  slug: "statsig-alternative-2026";
   body: string;
   collection: "blog";
   data: InferEntrySchema<"blog">

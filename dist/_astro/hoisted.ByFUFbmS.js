@@ -1,1 +1,0 @@
-const e=document.getElementById("mobile-menu-btn"),t=document.getElementById("mobile-menu");e?.addEventListener("click",()=>{const n=!t?.classList.contains("hidden");t?.classList.toggle("hidden"),e.setAttribute("aria-expanded",String(!n)),e.setAttribute("aria-label",n?"Open navigation menu":"Close navigation menu")});
