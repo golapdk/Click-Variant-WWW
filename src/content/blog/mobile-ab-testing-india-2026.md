@@ -6,7 +6,7 @@ author: "ClickVariant Team"
 tags: ["a/b testing", "mobile", "india", "cro", "d2c", "saas", "conversion rate"]
 ---
 
-India's internet is mobile. More than 70% of all website traffic in India comes from smartphones. Yet most A/B testing frameworks, case studies, and best practices were built for desktop-first markets in the US and Europe.
+India's internet is mobile. More than 70% of all website traffic in India comes from smartphones. Yet most A/B testing frameworks, case studies, and best practices were built for desktop-first markets in the US and Europe. (If you're also targeting Singapore and Southeast Asia, read our [Singapore A/B testing guide](https://clickvariant.com/blog/ab-testing-singapore-2026/) for SEA-specific benchmarks.)
 
 The result: Indian brands are running desktop A/B tests on pages that 70% of their audience views on a phone — and wondering why the results don't move.
 
@@ -61,7 +61,7 @@ Hindi, Tamil, Telugu, Kannada, Marathi — India has 22 official languages. Even
 
 **Expected impact:** 8–15% improvement in checkout initiation rate (more users starting checkout), though UPI completion may vary.
 
-**India-specific insight (upgrowth.in, 2026):** 60%+ of Indian ecommerce orders are COD. Even brands trying to shift to prepaid should test whether showing COD prominently as a reassurance signal — even if you're trying to steer users toward UPI — improves overall checkout starts.
+**India-specific insight (upgrowth.in, 2026):** 60%+ of Indian ecommerce orders are COD. For a comprehensive guide to D2C conversion testing, see our [A/B testing guide for Indian D2C brands](https://clickvariant.com/blog/ab-testing-indian-d2c-brands/). Even brands trying to shift to prepaid should test whether showing COD prominently as a reassurance signal — even if you're trying to steer users toward UPI — improves overall checkout starts.
 
 ---
 

@@ -43,7 +43,7 @@ ClickVariant was built for startups and growth teams in emerging markets. The $2
 - **Geo-targeting**: Run different variants for Singapore vs. Malaysia vs. Indonesia visitors on the same page — test whether a Singapore-specific value prop outperforms a regional generic one
 - **No developer needed**: Visual editor works with any website stack — most Singapore SaaS teams can launch experiments without pulling an engineer
 - **Statistical significance on all plans**: Bayesian + frequentist methods — you get the confidence intervals, not just the raw numbers
-- **PDPA-compatible**: First-party cookie assignment, consent management platform integration
+- **PDPA-compatible**: First-party cookie assignment, consent management platform integration — see our [cookieless A/B testing guide](https://clickvariant.com/blog/cookieless-ab-testing-2026/) for setup details
 
 **Best for:** Singapore SaaS startups (seed–Series B), SEA-focused D2C brands, regional teams testing localisation of landing pages.
 
@@ -120,7 +120,7 @@ For Singapore buyers, pricing anchored in SGD feels local. USD can feel like an 
 **What to test:** Pricing page showing $20 USD vs. S$27 SGD — track demo/trial conversion rate.
 
 ### Test 5: Mobile CTA Size and Position
-With 89% of Singapore users on mobile, your CTA needs to be optimised for thumb navigation. Test CTA placement (above fold vs. sticky bottom), size, and copy specifically for mobile visitors.
+With 89% of Singapore users on mobile, your CTA needs to be optimised for thumb navigation. For a deeper mobile testing playbook, see our [mobile A/B testing guide for the India/SEA market](https://clickvariant.com/blog/mobile-ab-testing-india-2026/). Test CTA placement (above fold vs. sticky bottom), size, and copy specifically for mobile visitors.
 
 **What to test:** Fixed-position bottom CTA bar vs. inline above-fold CTA — track mobile-specific conversion.
 

@@ -93,7 +93,7 @@ The user completed setup but hasn't reached their activation event. They've conn
 
 ## The 5 A/B Tests That Move Activation Most
 
-Based on our experience and the most-cited onboarding research, these are the tests with the highest expected impact on activation rate.
+Based on our experience and the most-cited onboarding research, these are the tests with the highest expected impact on activation rate. (Not sure which pages to tackle first? Read our [A/B testing prioritisation guide](https://clickvariant.com/blog/what-to-ab-test-first/).)
 
 ### Test 1: Remove Credit Card from Trial
 

@@ -113,7 +113,7 @@ ClickVariant's lightweight JS SDK is designed to work with consent management pl
 
 ## How Cookieless A/B Testing Affects Your Data
 
-**Sample size impact:** If a portion of your users deny cookie consent, they won't be included in your experiments. This reduces your effective sample size and increases the time needed to reach statistical significance.
+**Sample size impact:** If a portion of your users deny cookie consent, they won't be included in your experiments. This reduces your effective sample size and increases the time needed to [reach statistical significance](https://clickvariant.com/blog/ab-testing-sample-size-calculator/).
 
 **Rule of thumb:** Expect 15–30% of users to deny cookie consent in European markets, 5–15% in Indian and SEA markets where DPDP and similar laws are earlier stage. This is significant but manageable if you plan for it.
 
@@ -167,6 +167,6 @@ Cookieless A/B testing is not a theoretical future problem. Under India's DPDP A
 
 The good news: the transition is manageable. First-party cookies cover most use cases. Server-side testing covers the rest. And for teams who want to move fast without a developer, ClickVariant handles first-party cookie assignment automatically.
 
-Privacy regulations are tightening. Start building your consent-first experimentation setup now — before a compliance issue forces you to pause your testing program entirely.
+Privacy regulations are tightening. Start building your consent-first experimentation setup now — before a compliance issue forces you to pause your testing program entirely. New to A/B testing? Read our [guide for startups running their first experiments](https://clickvariant.com/blog/ab-testing-for-startups-2026/).
 
 [Start cookieless A/B testing at clickvariant.com](https://clickvariant.com)
