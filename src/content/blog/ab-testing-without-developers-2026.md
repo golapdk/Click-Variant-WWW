@@ -4,6 +4,7 @@ description: "Stop waiting for developer bandwidth to run A/B tests. Here's how 
 pubDate: 2026-04-16
 author: "ClickVariant Team"
 tags: ["a/b testing", "no-code", "growth", "cro", "no developer"]
+image: /blog/images/ab-testing-without-developers-2026.png
 ---
 
 The most expensive A/B test is the one that never runs.

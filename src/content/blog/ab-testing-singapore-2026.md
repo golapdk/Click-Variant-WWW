@@ -4,6 +4,7 @@ description: "Looking for an A/B testing tool for your Singapore startup? This g
 pubDate: 2026-04-15
 author: "ClickVariant Team"
 tags: ["a/b testing", "singapore", "southeast asia", "sea", "cro", "startups"]
+image: /blog/images/ab-testing-singapore-2026.png
 ---
 
 Singapore is Southeast Asia's testing laboratory. The city-state has the highest per-capita SaaS spend in the region, a sophisticated English-language digital buyer, and regulatory standards (PDPA) that align with global best practices.

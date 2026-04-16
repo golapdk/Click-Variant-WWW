@@ -4,6 +4,7 @@ description: "Most SaaS founders spend money on ads before fixing onboarding. He
 pubDate: 2026-04-15
 author: "ClickVariant Team"
 tags: ["a/b testing", "onboarding", "saas", "activation rate", "cro", "plg"]
+image: /blog/images/onboarding-funnel-optimization.png
 ---
 
 Most SaaS founders have the same problem: they keep spending more on acquisition while their activation rate quietly destroys the economics.

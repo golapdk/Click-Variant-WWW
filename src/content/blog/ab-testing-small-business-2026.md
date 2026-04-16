@@ -4,6 +4,7 @@ description: "Running a small business and want to improve your website conversi
 pubDate: 2026-04-16
 author: "ClickVariant Team"
 tags: ["a/b testing", "small business", "cro", "tools", "affordable"]
+image: /blog/images/ab-testing-small-business-2026.png
 ---
 
 Small businesses don't need enterprise A/B testing software. They need something that works, doesn't cost a fortune, and doesn't require a developer to run every experiment.

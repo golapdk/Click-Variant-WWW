@@ -4,6 +4,7 @@ description: "Third-party cookies are going away. Here's how to run A/B tests wi
 pubDate: 2026-04-15
 author: "ClickVariant Team"
 tags: ["a/b testing", "cookieless", "privacy", "cro", "dpdp", "gdpr"]
+image: /blog/images/cookieless-ab-testing-2026.png
 ---
 
 Third-party cookies are disappearing — and your A/B testing setup might not survive the transition.

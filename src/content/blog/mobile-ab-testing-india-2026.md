@@ -4,6 +4,7 @@ description: "India is 70% mobile traffic but most A/B tests are designed for de
 pubDate: 2026-04-15
 author: "ClickVariant Team"
 tags: ["a/b testing", "mobile", "india", "cro", "d2c", "saas", "conversion rate"]
+image: /blog/images/mobile-ab-testing-india-2026.png
 ---
 
 India's internet is mobile. More than 70% of all website traffic in India comes from smartphones. Yet most A/B testing frameworks, case studies, and best practices were built for desktop-first markets in the US and Europe. (If you're also targeting Singapore and Southeast Asia, read our [Singapore A/B testing guide](https://clickvariant.com/blog/ab-testing-singapore-2026/) for SEA-specific benchmarks.)

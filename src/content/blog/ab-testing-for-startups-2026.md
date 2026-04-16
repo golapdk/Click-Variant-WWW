@@ -4,6 +4,7 @@ description: "Most startups run A/B tests wrong — or not at all. Here's the ex
 pubDate: 2026-04-14
 author: "ClickVariant Team"
 tags: ["A/B Testing", "Startups", "CRO", "Growth"]
+image: /blog/images/ab-testing-for-startups-2026.png
 ---
 
 Most startups treat A/B testing like a luxury — something you do once you have a proper growth team, a dedicated analyst, and enough traffic to justify the setup time.

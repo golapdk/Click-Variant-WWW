@@ -4,6 +4,7 @@ description: "A/B testing doesn't have to cost $500/month. But cheap and free to
 pubDate: 2026-04-14
 author: "ClickVariant Team"
 tags: ["A/B Testing", "Affordable", "CRO Tools", "Pricing"]
+image: /blog/images/affordable-ab-testing-2026.png
 ---
 
 "Affordable A/B testing" means something different depending on who's asking.
