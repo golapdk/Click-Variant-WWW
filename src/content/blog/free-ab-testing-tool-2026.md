@@ -5,6 +5,15 @@ pubDate: 2026-04-16
 author: "ClickVariant Team"
 tags: ["a/b testing", "free", "cro", "tools", "comparison"]
 image: /blog/images/free-ab-testing-tool-2026.png
+faqs:
+  - q: "Is there a truly free A/B testing tool in 2026?"
+    a: "Yes. ClickVariant offers a permanent free plan with 1 active experiment, 10,000 monthly events, visual editor, and real-time analytics. No credit card required, no trial expiry. GrowthBook is also free but requires self-hosting and developer setup."
+  - q: "What happened to VWO's free plan?"
+    a: "VWO discontinued its free plan in January 2026 following the Wingify acquisition by Everstone Capital and merger with AB Tasty. The combined entity is enterprise-focused. VWO's SMB pricing now starts at ~$199/month."
+  - q: "What can I do with ClickVariant's free plan?"
+    a: "ClickVariant's free plan includes: 1 workspace, 1 container (website), 1 active experiment at a time, 10,000 events per month, visual editor, A/B tests, real-time analytics, and exit-intent popups. It's sufficient for teams running one experiment at a time on a single site."
+  - q: "When should I upgrade from a free A/B testing plan?"
+    a: "Upgrade when you need to run more than 1 experiment simultaneously, exceed 10,000 monthly events, or test across multiple websites. ClickVariant's Pro plan at $20/month supports 20 simultaneous experiments, 200,000 events, and 5 workspaces."
 ---
 
 "Free" is the most searched word in the A/B testing tool category — and the most misleading.

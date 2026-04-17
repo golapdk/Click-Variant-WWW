@@ -4,6 +4,17 @@ description: "VWO and AB Tasty merged. If you're an SMB looking for a VWO altern
 pubDate: 2026-04-13
 author: "ClickVariant Team"
 tags: ["a/b testing", "vwo alternative", "cro", "ab tasty alternative"]
+faqs:
+  - q: "What happened to VWO after the AB Tasty merger in 2026?"
+    a: "In January 2026, VWO parent company Wingify was acquired by Everstone Capital and merged with AB Tasty, forming a $400–500M enterprise entity. VWO's free plan was discontinued and SMB pricing now starts at ~$199/month, pushing many smaller teams to look for alternatives."
+  - q: "What is the cheapest VWO alternative in 2026?"
+    a: "ClickVariant is the most affordable direct VWO alternative at $20/month (₹1,650/month in India). It includes a visual editor, A/B and redirect tests on 5 projects, and full analytics — comparable to VWO's core feature set at roughly 10x lower cost."
+  - q: "Does ClickVariant have a free plan?"
+    a: "Yes. ClickVariant offers a permanent free plan with 1 experiment, 1 workspace, and 10,000 monthly events. No credit card required. VWO discontinued its free plan in January 2026."
+  - q: "How does ClickVariant compare to VWO on features?"
+    a: "ClickVariant matches VWO on core A/B testing: visual editor, redirect tests, real-time analytics, audience targeting, and statistical significance (both Bayesian and frequentist). ClickVariant also includes exit-intent popups free on all plans — a feature VWO charges extra for."
+  - q: "How long does it take to migrate from VWO to ClickVariant?"
+    a: "Migration typically takes under 30 minutes: install the ClickVariant JavaScript snippet, rebuild your experiments with the visual editor, and redirect traffic. ClickVariant's visual editor has a similar interface to VWO, so no developer help is needed."
 ---
 
 In January 2026, VWO and AB Tasty merged into a single enterprise entity backed by Everstone Capital — reportedly valued between $400 million and $500 million. If you're a startup founder or a small marketing team, that news should make you pay attention.

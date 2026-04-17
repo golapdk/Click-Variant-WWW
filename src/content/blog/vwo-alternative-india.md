@@ -4,6 +4,17 @@ description: "VWO now costs ₹25,000+/month after the Everstone acquisition. Th
 pubDate: 2026-04-13
 author: "ClickVariant Team"
 tags: ["a/b testing", "vwo alternative", "india", "cro", "wingify"]
+faqs:
+  - q: "Why did VWO become unaffordable for Indian startups?"
+    a: "In January 2026, Wingify (VWO's parent company, founded in Delhi) was acquired by Everstone Capital for ~$200M and merged with French enterprise tool AB Tasty. VWO India pricing now starts at ₹15,000/month and reaches ₹80,000/month. The free plan was discontinued. Most Indian startups cannot justify these costs."
+  - q: "What is the best VWO alternative for Indian startups in 2026?"
+    a: "ClickVariant is the most price-competitive VWO alternative for Indian teams at ₹1,650/month (Pro plan). It includes a visual editor, A/B tests, redirect tests, exit-intent popups, heatmaps, and full analytics — covering the same features VWO offered to SMBs, at roughly 10–50x lower cost."
+  - q: "How much does ClickVariant cost in India?"
+    a: "ClickVariant pricing in India: Free plan at ₹0/month (1 experiment, 10K events), Pro at ₹1,650/month (20 experiments, 200K events, 5 sites), Pro Plus at ₹8,250/month (unlimited everything + AI features). Compare to VWO India at ₹15,000–80,000/month."
+  - q: "Does ClickVariant support Indian payment methods?"
+    a: "ClickVariant supports INR pricing and Indian payment methods. GST invoicing support is being added. For teams needing GST invoices for B2B procurement, contact support@clickvariant.com."
+  - q: "Can Indian D2C brands on Shopify use ClickVariant?"
+    a: "Yes. ClickVariant works with Shopify by adding a single JavaScript snippet to your theme. It supports A/B testing product pages, checkout flows, and landing pages. Exit-intent popups are free on all plans — particularly useful for India's 70% cart abandonment rate."
 ---
 
 If you've been searching for a **VWO alternative India** founders actually use, you're not alone — and the story behind that search is worth telling.

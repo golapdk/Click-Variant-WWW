@@ -6,6 +6,15 @@ author: "ClickVariant Team"
 tags: ["cro", "landing pages", "a/b testing"]
 draft: false
 image: /blog/images/conversion-rate-optimization-checklist.jpg
+faqs:
+  - q: "What is conversion rate optimization (CRO)?"
+    a: "Conversion rate optimization is the process of improving a website or landing page to increase the percentage of visitors who complete a desired action (sign up, purchase, request demo). CRO combines analytics, user research, and A/B testing to systematically raise conversion rates."
+  - q: "What is a good conversion rate for a landing page?"
+    a: "The global average landing page conversion rate is 2.35%, but top-performing pages convert at 5–11%. Indian e-commerce sites average 1.5–2%. SaaS free trial sign-up pages typically convert at 3–8% when properly optimized. A/B testing individual elements can lift rates by 10–30%."
+  - q: "What should I fix before running A/B tests?"
+    a: "Fix these first: (1) page load time over 3 seconds — every 1-second delay reduces conversion by 7%, (2) unclear headline — visitors need to understand your value proposition in 5 seconds, (3) broken or missing CTA, (4) no social proof. Tests on broken pages produce misleading results."
+  - q: "How do I start conversion rate optimization for my website?"
+    a: "Start with ClickVariant's free plan: install the snippet, audit your page against the 25-point CRO checklist, identify the highest-impact change, create a variant in the visual editor, and run your first A/B test. You need no developer and can start in under 30 minutes."
 ---
 
 Most CRO advice skips the basics and jumps straight to "test your headline." But if your page has a 12-second load time, a confusing value proposition, or a form with 11 required fields, no amount of headline testing will move the needle.

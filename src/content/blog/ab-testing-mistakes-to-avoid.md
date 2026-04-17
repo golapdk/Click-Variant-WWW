@@ -6,6 +6,15 @@ author: "ClickVariant Team"
 tags: ["a/b testing", "statistics", "cro"]
 draft: false
 image: /blog/images/ab-testing-mistakes-to-avoid.jpg
+faqs:
+  - q: "Why do most A/B tests fail to produce valid results?"
+    a: "The most common reasons A/B tests fail: stopping too early (before reaching required sample size), testing multiple changes at once (making it impossible to isolate the cause of any lift), running tests during anomalous periods (sales, outages), and ignoring novelty effects in first 48 hours."
+  - q: "What is the most common A/B testing mistake?"
+    a: "Stopping a test when you see statistical significance, also called 'peeking.' Research shows that checking results daily and stopping at first 95% significance inflates your real false positive rate above 25% — meaning 1 in 4 'winners' are actually noise."
+  - q: "How long must an A/B test run to avoid false positives?"
+    a: "Run tests for a minimum of 2 full business weeks (14 days) to capture weekly traffic patterns, and until reaching the pre-calculated sample size. Never stop based solely on reaching significance — both conditions must be met."
+  - q: "What is sample ratio mismatch in A/B testing?"
+    a: "Sample ratio mismatch (SRM) occurs when the actual traffic split between variants doesn't match the intended split (e.g., you set 50/50 but see 55/45). SRM indicates a technical problem in the experiment setup and invalidates all results. Always check your actual traffic split before declaring a winner."
 ---
 
 A/B testing looks simple: show half your visitors version A, the other half version B, pick the winner. But between the concept and the execution lies a long list of ways to get invalid results—and make worse decisions than if you'd never tested at all.
