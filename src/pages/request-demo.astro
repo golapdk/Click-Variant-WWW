@@ -2,12 +2,27 @@
 import Layout from '../layouts/Layout.astro';
 import Navbar from '../components/Navbar.astro';
 import Footer from '../components/Footer.astro';
+
+const SITE = 'https://clickvariant.com';
+const pageSchema = {
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Get Started Free — ClickVariant A/B Testing",
+  "url": `${SITE}/request-demo/`,
+  "description": "Create your free ClickVariant account. No credit card required. Run your first A/B test in 2 minutes.",
+  "potentialAction": {
+    "@type": "RegisterAction",
+    "target": "https://app.clickvariant.com/auth/sign-up",
+    "name": "Sign up free"
+  }
+};
 ---
 
 <Layout
   title="Get Started Free — Run Your First A/B Test in 2 Minutes"
-  description="Create your free ClickVariant account. No credit card required. Install one snippet, build a variant with our visual editor, and start testing in under 2 minutes."
+  description="Create your free ClickVariant account. No credit card required. Run your first A/B test in 2 minutes."
   canonicalPath="/request-demo/"
+  structuredData={pageSchema}
 >
   <Navbar />
   <main id="main-content">
