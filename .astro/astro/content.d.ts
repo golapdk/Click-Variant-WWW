@@ -183,34 +183,6 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
-"2026-04-17-landing-page-ab-testing-guide.md": {
-	id: "2026-04-17-landing-page-ab-testing-guide.md";
-  slug: "2026-04-17-landing-page-ab-testing-guide";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
-"2026-04-17-posthog-alternative-marketers.md": {
-	id: "2026-04-17-posthog-alternative-marketers.md";
-  slug: "2026-04-17-posthog-alternative-marketers";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
-"2026-04-17-statsig-alternative-2026.md": {
-	id: "2026-04-17-statsig-alternative-2026.md";
-  slug: "2026-04-17-statsig-alternative-2026";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
-"2026-04-17-vwo-alternative-india.md": {
-	id: "2026-04-17-vwo-alternative-india.md";
-  slug: "2026-04-17-vwo-alternative-india";
-  body: string;
-  collection: "blog";
-  data: InferEntrySchema<"blog">
-} & { render(): Render[".md"] };
 "ab-tasty-alternative-2026.md": {
 	id: "ab-tasty-alternative-2026.md";
   slug: "ab-tasty-alternative-2026";
