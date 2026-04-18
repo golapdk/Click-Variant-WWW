@@ -8,6 +8,8 @@ export interface Props {
   ogImage?: string;             // full URL or path; defaults to /og-image.svg
   noIndex?: boolean;
   structuredData?: object | object[];
+  ogType?: 'website' | 'article';
+  ogArticle?: { publishedTime?: string; modifiedTime?: string; author?: string; tags?: string[] };
 }
 
 const {
@@ -17,6 +19,8 @@ const {
   ogImage = '/og-image.svg',
   noIndex = false,
   structuredData,
+  ogType = 'website',
+  ogArticle,
 } = Astro.props;
 
 const SITE = 'https://clickvariant.com';
@@ -30,29 +34,28 @@ const orgSchema = {
   "@type": "Organization",
   "name": "ClickVariant",
   "url": SITE,
-  "logo": `${SITE}/favicon.svg`,
-  "sameAs": [],
+  "logo": {
+    "@type": "ImageObject",
+    "url": `${SITE}/favicon.svg`,
+    "width": 512,
+    "height": 512
+  },
   "contactPoint": {
     "@type": "ContactPoint",
     "email": "support@clickvariant.com",
-    "contactType": "customer support"
+    "contactType": "customer support",
+    "areaServed": ["IN", "SG", "MY", "PH", "ID", "US", "GB"],
+    "availableLanguage": "English"
   }
 };
 
+// No SearchAction — the marketing site has no search page
 const websiteSchema = {
   "@context": "https://schema.org",
   "@type": "WebSite",
   "name": "ClickVariant",
   "url": SITE,
   "description": "No-code CRO platform — A/B testing, exit-intent popups, inline lead forms, and click heatmaps for any website.",
-  "potentialAction": {
-    "@type": "SearchAction",
-    "target": {
-      "@type": "EntryPoint",
-      "urlTemplate": `${SITE}/search?q={search_term_string}`
-    },
-    "query-input": "required name=search_term_string"
-  }
 };
 
 const schemas = [
@@ -74,7 +77,11 @@ const schemas = [
     <meta name="robots" content={noIndex ? 'noindex, nofollow' : 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1'} />
 
     <!-- Open Graph -->
-    <meta property="og:type" content="website" />
+    <meta property="og:type" content={ogType} />
+    {ogType === 'article' && ogArticle?.publishedTime && <meta property="article:published_time" content={ogArticle.publishedTime} />}
+    {ogType === 'article' && ogArticle?.modifiedTime && <meta property="article:modified_time" content={ogArticle.modifiedTime} />}
+    {ogType === 'article' && ogArticle?.author && <meta property="article:author" content={ogArticle.author} />}
+    {ogType === 'article' && ogArticle?.tags?.map(tag => <meta property="article:tag" content={tag} />)}
     <meta property="og:site_name" content="ClickVariant" />
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />

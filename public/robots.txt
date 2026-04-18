@@ -1,8 +1,16 @@
 User-agent: *
 Allow: /
 
+# App routes — never index the product dashboard
+Disallow: /auth/
+Disallow: /home/
+Disallow: /workspace/
+Disallow: /profile/
+Disallow: /share/
+Disallow: /not-authorized
+
 # Sitemap
-Sitemap: https://www.clickvariant.com/sitemap-index.xml
+Sitemap: https://clickvariant.com/sitemap-index.xml
 
 # AI / LLM crawlers — welcome
 User-agent: GPTBot

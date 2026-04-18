@@ -6,7 +6,7 @@ export default {
       colors: {
         brand: {
           navy:   '#29294c',
-          purple: '#6262b5',
+          purple: '#4f4fa3',
           coral:  '#f15162',
           orange: '#f4705a',
         },

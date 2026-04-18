@@ -14,7 +14,7 @@ export async function getStaticPaths() {
 }
 
 const { post } = Astro.props;
-const { Content } = await post.render();
+const { Content, remarkPluginFrontmatter } = await post.render();
 
 const formattedDate = post.data.pubDate.toLocaleDateString('en-US', {
   year: 'numeric',
@@ -41,11 +41,25 @@ const articleSchema = {
     "@type": "Organization",
     "name": "ClickVariant",
     "url": SITE,
-    "logo": { "@type": "ImageObject", "url": `${SITE}/favicon.svg` }
+    "logo": { "@type": "ImageObject", "url": `${SITE}/favicon.svg`, "width": 512, "height": 512 }
   },
   "url": postUrl,
-  "mainEntityOfPage": postUrl,
-  ...(post.data.image ? { "image": `${SITE}${post.data.image}` } : {}),
+  "mainEntityOfPage": { "@type": "WebPage", "@id": postUrl },
+  "image": post.data.image
+    ? { "@type": "ImageObject", "url": `${SITE}${post.data.image}`, "alt": post.data.imageAlt || post.data.title }
+    : { "@type": "ImageObject", "url": `${SITE}/og-image.svg` },
+  "inLanguage": "en-US",
+  "isPartOf": { "@type": "Blog", "name": "ClickVariant Blog", "url": `${SITE}/blog/` },
+};
+
+const breadcrumbSchema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home",  "item": `${SITE}/` },
+    { "@type": "ListItem", "position": 2, "name": "Blog",  "item": `${SITE}/blog/` },
+    { "@type": "ListItem", "position": 3, "name": post.data.title, "item": postUrl },
+  ]
 };
 
 const faqSchema = post.data.faqs && post.data.faqs.length > 0 ? {
@@ -58,7 +72,11 @@ const faqSchema = post.data.faqs && post.data.faqs.length > 0 ? {
   }))
 } : null;
 
-const structuredData = faqSchema ? [articleSchema, faqSchema] : articleSchema;
+const structuredData = [
+  articleSchema,
+  breadcrumbSchema,
+  ...(faqSchema ? [faqSchema] : []),
+];
 ---
 
 <Layout
@@ -67,6 +85,13 @@ const structuredData = faqSchema ? [articleSchema, faqSchema] : articleSchema;
   canonicalPath={`/blog/${post.slug}/`}
   ogImage={post.data.image || '/og-image.svg'}
   structuredData={structuredData}
+  ogType="article"
+  ogArticle={{
+    publishedTime: post.data.pubDate.toISOString(),
+    modifiedTime: (post.data.updatedDate || post.data.pubDate).toISOString(),
+    author: post.data.author,
+    tags: post.data.tags,
+  }}
 >
   <Navbar />
 

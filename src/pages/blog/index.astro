@@ -10,12 +10,39 @@ const allPosts = await getCollection('blog', ({ data }) => !data.draft);
 const posts = allPosts.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 
 const allTags = [...new Set(posts.flatMap(p => p.data.tags))].sort();
+
+const SITE = 'https://clickvariant.com';
+
+const itemListSchema = {
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "ClickVariant Blog",
+  "description": "Practical guides on A/B testing, conversion rate optimisation, and growth experimentation.",
+  "url": `${SITE}/blog/`,
+  "numberOfItems": posts.length,
+  "itemListElement": posts.map((post, i) => ({
+    "@type": "ListItem",
+    "position": i + 1,
+    "url": `${SITE}/blog/${post.slug}/`,
+    "name": post.data.title,
+  })),
+};
+
+const breadcrumbSchema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": `${SITE}/` },
+    { "@type": "ListItem", "position": 2, "name": "Blog", "item": `${SITE}/blog/` },
+  ],
+};
 ---
 
 <Layout
   title="Blog — A/B Testing, CRO & Growth"
   description="Practical guides on A/B testing, conversion rate optimisation, and growth experimentation from the ClickVariant team."
   canonicalPath="/blog/"
+  structuredData={[itemListSchema, breadcrumbSchema]}
 >
   <Navbar />
 

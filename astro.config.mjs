@@ -7,14 +7,24 @@ export default defineConfig({
   integrations: [
     tailwind(),
     sitemap({
-      filter: (page) => !page.includes('/404'),
+      // Exclude 404 and tag pages with thin content from sitemap
+      filter: (page) => !page.includes('/404') && !page.includes('/blog/tag/'),
       serialize(item) {
-        return {
-          ...item,
-          changefreq: 'weekly',
-          priority: item.url.endsWith('.com/') ? 1.0 : 0.8,
-          lastmod: new Date().toISOString(),
-        };
+        const url = item.url;
+        let priority = 0.7;
+        let changefreq = 'weekly';
+
+        if (url.endsWith('clickvariant.com/'))           { priority = 1.0;  changefreq = 'daily'; }
+        else if (url.endsWith('/blog/'))                  { priority = 0.85; changefreq = 'daily'; }
+        else if (url.includes('/plans-and-pricing/'))     { priority = 0.85; changefreq = 'weekly'; }
+        else if (url.includes('/blog/') && !url.includes('/blog/tag/'))
+                                                          { priority = 0.9;  changefreq = 'weekly'; } // individual posts
+        else if (url.includes('/about-us/') || url.includes('/request-demo/'))
+                                                          { priority = 0.75; changefreq = 'monthly'; }
+        else if (url.includes('/privacy/') || url.includes('/terms/'))
+                                                          { priority = 0.3;  changefreq = 'monthly'; }
+
+        return { ...item, changefreq, priority, lastmod: new Date().toISOString() };
       },
     }),
   ],

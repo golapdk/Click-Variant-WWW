@@ -32,6 +32,7 @@ const allTags = [...new Set(allPosts.flatMap(p => p.data.tags))].sort();
   title={`${tagLabel} — Blog`}
   description={`A/B testing and CRO articles tagged "${tagLabel}" from the ClickVariant blog.`}
   canonicalPath={`/blog/tag/${tagSlug}/`}
+  noIndex={posts.length < 3}
 >
   <Navbar />
 
