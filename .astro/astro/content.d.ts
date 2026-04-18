@@ -274,6 +274,13 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
+"exit-intent-popup-ab-testing.md": {
+	id: "exit-intent-popup-ab-testing.md";
+  slug: "exit-intent-popup-ab-testing";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
 "free-ab-testing-tool-2026.md": {
 	id: "free-ab-testing-tool-2026.md";
   slug: "free-ab-testing-tool-2026";
@@ -291,6 +298,13 @@ declare module 'astro:content' {
 "landing-page-ab-testing-2026.md": {
 	id: "landing-page-ab-testing-2026.md";
   slug: "landing-page-ab-testing-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"landing-page-ab-testing-guide.md": {
+	id: "landing-page-ab-testing-guide.md";
+  slug: "landing-page-ab-testing-guide";
   body: string;
   collection: "blog";
   data: InferEntrySchema<"blog">
@@ -347,6 +361,13 @@ declare module 'astro:content' {
 "visual-ab-testing-2026.md": {
 	id: "visual-ab-testing-2026.md";
   slug: "visual-ab-testing-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"vwo-alternative-india-2026.md": {
+	id: "vwo-alternative-india-2026.md";
+  slug: "vwo-alternative-india-2026";
   body: string;
   collection: "blog";
   data: InferEntrySchema<"blog">
