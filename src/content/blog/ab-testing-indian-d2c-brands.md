@@ -4,6 +4,15 @@ description: "Indian D2C stores convert at 1.5–2%. An A/B testing playbook bui
 pubDate: 2026-04-13
 author: "ClickVariant Team"
 tags: ["a/b testing", "india", "d2c", "ecommerce", "cro", "shopify"]
+faqs:
+  - q: "What is the average conversion rate for Indian D2C brands?"
+    a: "Most Indian D2C Shopify stores convert at 0.8–2.5%. Top performers with active CRO programmes convert at 3–5%. The gap between average and top performing is almost entirely explained by systematic A/B testing over time."
+  - q: "What should Indian D2C brands test first?"
+    a: "Start with the product detail page CTA on your highest-selling product. Test 'Add to Cart' versus 'Buy Now — Free Delivery' or similar copy. This is high-traffic, high-conversion-impact, and visually testable without code. A 10–20% improvement here compounds directly into revenue."
+  - q: "Do Indian D2C brands need a developer to run A/B tests?"
+    a: "No. Tools like ClickVariant use a visual editor — click any element on the page, edit it, and launch the test. The only developer work is a one-time script tag installation in your Shopify theme.liquid file, which takes 5 minutes."
+  - q: "How do I test for Indian mobile users specifically?"
+    a: "ClickVariant's device targeting lets you create mobile-only variants. Since Indian D2C traffic is 70–90% mobile, you should run mobile-specific tests for your most important pages rather than testing the desktop layout and assuming results translate."
 ---
 
 India's D2C market is one of the fastest-growing in the world. But most Indian brands are converting at half the global average. The gap isn't traffic — it's testing.

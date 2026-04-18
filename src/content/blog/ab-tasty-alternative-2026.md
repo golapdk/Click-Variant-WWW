@@ -4,6 +4,15 @@ description: "AB Tasty merged with VWO in Jan 2026 into an enterprise-only platf
 pubDate: 2026-04-13
 author: "ClickVariant Team"
 tags: ["a/b testing", "ab tasty alternative", "cro", "vwo alternative", "tools"]
+faqs:
+  - q: "Is AB Tasty still a good option after the VWO merger?"
+    a: "The AB Tasty and VWO merger in January 2026 created an enterprise-focused entity. SMB and startup plans are being phased out or repriced. If you were on an affordable AB Tasty plan, it is worth evaluating alternatives before your next renewal."
+  - q: "What is the cheapest AB Tasty alternative?"
+    a: "ClickVariant at $20/month (Pro) is the most affordable full-featured alternative. It includes a visual element picker, A/B tests, redirect experiments, heatmaps, exit-intent popups, and full statistical significance on all plans including free."
+  - q: "How do I migrate from AB Tasty to a new tool?"
+    a: "Export your experiment data from AB Tasty before the account closes. Document active experiments, rebuild them in the new tool, and run them in parallel for one test cycle to validate data accuracy. Most migrations take 1–3 days for a lean team."
+  - q: "Does ClickVariant have a free plan?"
+    a: "Yes. ClickVariant's free plan includes A/B tests, exit-intent popups, heatmaps, and full statistical significance reports. Pro ($20/month) adds redirect experiments, audience targeting, export, and all popup trigger types."
 ---
 
 AB Tasty just merged with VWO. If you're a small business, a startup, or a growth team without a six-figure testing budget, you're no longer their target customer — and searching for an **AB Tasty alternative** right now is exactly the right move.
