@@ -29,16 +29,21 @@ const plans = [
       { label: 'A/B test type', ok: true },
       { label: 'Exit-intent popup', ok: true },
       { label: 'Popup template (time trigger)', ok: true },
+      { label: 'Heatmap experiments (standalone)', ok: true },
+      { label: 'Inline form builder (up to 3 fields)', ok: true },
+      { label: '1,000 form submissions / month', ok: true },
       { label: 'Full analytics & reports', ok: true },
       { label: 'Declare winner', ok: true },
-      { label: 'Heatmaps', ok: false },
-      { label: 'Popup template (all triggers)', ok: false },
+      { label: 'Popup template (all 4 triggers)', ok: false },
+      { label: 'Multi-step forms', ok: false },
+      { label: 'Form webhooks & email notifications', ok: false },
+      { label: 'CAPTCHA on forms', ok: false },
+      { label: 'Heatmap overlay on A/B results', ok: false },
       { label: 'Audience rules', ok: false },
       { label: 'Scheduled experiments', ok: false },
       { label: 'Redirect experiments', ok: false },
       { label: 'Banner templates', ok: false },
-      { label: 'Export reports', ok: false },
-      { label: 'Share reports', ok: false },
+      { label: 'Export & share reports', ok: false },
       { label: 'AI optimization', ok: false },
     ],
     cta: 'Start Free',
@@ -64,15 +69,21 @@ const plans = [
       { label: 'Visual editor + HTML editor', ok: true },
       { label: 'All experiment types', ok: true },
       { label: 'Popup template (all 4 triggers)', ok: true },
+      { label: 'Inline forms (unlimited fields)', ok: true },
+      { label: '10,000 form submissions / month', ok: true },
+      { label: 'Multi-step forms', ok: true },
+      { label: 'Form CAPTCHA protection', ok: true },
+      { label: 'Form webhooks & email notifications', ok: true },
       { label: 'Full analytics & reports', ok: true },
       { label: 'Heatmaps & click maps', ok: true },
+      { label: 'Heatmap overlay on A/B results', ok: true },
       { label: 'Declare experiment winner', ok: true },
       { label: 'Audience targeting rules', ok: true },
       { label: 'Scheduled experiments', ok: true },
       { label: 'Redirect experiments', ok: true },
       { label: 'Banner templates', ok: true },
-      { label: 'Export reports', ok: true },
-      { label: 'Share reports', ok: true },
+      { label: 'Funnel analysis', ok: true },
+      { label: 'Export & share reports', ok: true },
       { label: 'AI optimization', ok: false },
     ],
     cta: 'Start Pro Trial',
@@ -96,9 +107,11 @@ const plans = [
       { label: 'Unlimited events / month', ok: true },
       { label: 'Unlimited heatmap clicks / month', ok: true },
       { label: 'Everything in Pro', ok: true },
+      { label: 'Unlimited form submissions', ok: true },
+      { label: 'Progressive profiling on forms', ok: true },
       { label: 'AI auto-optimization', ok: true },
       { label: 'AI experiment planner', ok: true },
-      { label: 'AI variant generation', ok: true },
+      { label: 'AI variant generation (coming soon)', ok: true },
       { label: 'Priority support & SLA', ok: true },
       { label: 'Dedicated account manager', ok: true },
     ],
@@ -114,23 +127,30 @@ const comparison = [
   { feature: 'Team members',          free: '1',     pro: '5',       plus: 'Unlimited' },
   { feature: 'Events / month',        free: '10K',   pro: '200K',    plus: 'Unlimited' },
   { feature: 'Heatmap clicks / month', free: '10K',  pro: '200K',    plus: 'Unlimited' },
-  { feature: 'A/B test type',               free: '✓',              pro: '✓',       plus: '✓' },
-  { feature: 'Exit-intent popup',           free: '✓',              pro: '✓',       plus: '✓' },
-  { feature: 'Popup template',              free: 'Time trigger',   pro: '✓ All 4 triggers', plus: '✓ All 4 triggers' },
-  { feature: 'Redirect experiments',        free: '—',              pro: '✓',       plus: '✓' },
-  { feature: 'Banner templates',            free: '—',              pro: '✓',       plus: '✓' },
-  { feature: 'Heatmaps & click maps',       free: '—',              pro: '✓',       plus: '✓' },
-  { feature: 'Declare winner',              free: '✓',              pro: '✓',       plus: '✓' },
-  { feature: 'Audience rules',             free: '—',              pro: '✓',       plus: '✓' },
-  { feature: 'Scheduled experiments',       free: '—',              pro: '✓',       plus: '✓' },
-  { feature: 'Analytics & reports',         free: '✓ Full',         pro: '✓ Full',  plus: '✓ Full' },
-  { feature: 'Export reports',              free: '—',              pro: '✓',       plus: '✓' },
-  { feature: 'Share reports',              free: '—',              pro: '✓',       plus: '✓' },
-  { feature: 'Funnel analysis',             free: '—',              pro: '✓',       plus: '✓' },
-  { feature: 'AI optimization',       free: '—',     pro: '—',       plus: '✓' },
-  { feature: 'AI experiment planner', free: '—',     pro: '—',       plus: '✓' },
-  { feature: 'AI variant generation', free: '—',     pro: '—',       plus: '✓' },
-  { feature: 'Priority support',      free: '—',     pro: '—',       plus: '✓' },
+  { feature: 'A/B test',                        free: '✓',                    pro: '✓',                      plus: '✓' },
+  { feature: 'Exit-intent popup',               free: '✓ Free',               pro: '✓',                      plus: '✓' },
+  { feature: 'Popup triggers',                  free: 'Time delay only',       pro: '✓ All 4 triggers',       plus: '✓ All 4 triggers' },
+  { feature: 'Redirect experiments',            free: '—',                    pro: '✓',                      plus: '✓' },
+  { feature: 'Banner templates',                free: '—',                    pro: '✓',                      plus: '✓' },
+  { feature: 'Heatmap (standalone)',            free: '✓ Free',               pro: '✓',                      plus: '✓' },
+  { feature: 'Heatmap overlay on A/B results',  free: '—',                    pro: '✓',                      plus: '✓' },
+  { feature: 'Inline form builder',             free: '✓ (3 fields max)',      pro: '✓ Unlimited fields',     plus: '✓ Unlimited' },
+  { feature: 'Form submissions / month',        free: '1,000',                pro: '10,000',                 plus: 'Unlimited' },
+  { feature: 'Multi-step forms',                free: '—',                    pro: '✓',                      plus: '✓' },
+  { feature: 'Form CAPTCHA protection',         free: '—',                    pro: '✓',                      plus: '✓' },
+  { feature: 'Webhooks & email notifications',  free: '—',                    pro: '✓',                      plus: '✓' },
+  { feature: 'GDPR consent fields',             free: '✓',                    pro: '✓',                      plus: '✓' },
+  { feature: 'Progressive profiling',           free: '—',                    pro: '—',                      plus: '✓' },
+  { feature: 'Declare winner',                  free: '✓',                    pro: '✓',                      plus: '✓' },
+  { feature: 'Audience targeting rules',        free: '—',                    pro: '✓',                      plus: '✓' },
+  { feature: 'Scheduled experiments',           free: '—',                    pro: '✓',                      plus: '✓' },
+  { feature: 'Analytics & reports',             free: '✓ Full',               pro: '✓ Full',                 plus: '✓ Full' },
+  { feature: 'Funnel analysis',                 free: '—',                    pro: '✓',                      plus: '✓' },
+  { feature: 'Export & share reports',          free: '—',                    pro: '✓',                      plus: '✓' },
+  { feature: 'AI auto-optimization',            free: '—',                    pro: '—',                      plus: '✓' },
+  { feature: 'AI experiment planner',           free: '—',                    pro: '—',                      plus: '✓' },
+  { feature: 'AI variant generation',           free: '—',                    pro: '—',                      plus: 'Soon' },
+  { feature: 'Priority support',                free: '—',                    pro: '—',                      plus: '✓' },
 ];
 
 const faqItems = [
@@ -140,7 +160,15 @@ const faqItems = [
   },
   {
     q: 'What counts as an "event"?',
-    a: 'An event is recorded each time a visitor loads a page where one of your active experiments is running. Visitors on pages with no active experiment are not counted.',
+    a: 'An event is recorded each time a visitor loads a page where one of your active experiments is running. Visitors on pages with no active experiment are not counted. Form submissions and heatmap clicks are counted separately under their own limits.',
+  },
+  {
+    q: 'What is the inline form builder?',
+    a: 'The inline form builder lets you embed lead capture forms anywhere on your website. Free plan supports up to 3 fields and 1,000 submissions/month. Pro gives unlimited fields and 10,000 submissions/month. Pro Plus is unlimited. Features include multi-step forms, CAPTCHA protection, GDPR consent fields, email notifications, and webhooks.',
+  },
+  {
+    q: 'Are heatmaps really free?',
+    a: 'Yes — standalone heatmap experiments (recording click data on any page) are free on all plans. The heatmap overlay feature inside A/B test results (seeing where users clicked on each variant) requires Pro or higher.',
   },
   {
     q: 'What is a "container"?',
@@ -160,7 +188,7 @@ const faqItems = [
   },
   {
     q: 'What AI features does Pro Plus include?',
-    a: 'Pro Plus includes AI Auto-Optimization (automatically shifts traffic to winning variants), AI Experiment Planner (recommends what to test next), and AI Variant Generation (creates variant copy and design suggestions).',
+    a: 'Pro Plus includes AI Auto-Optimization (automatically shifts traffic to winning variants) and AI Experiment Planner (recommends what to test next based on your site). AI Variant Generation — which creates copy and design suggestions — is coming soon.',
   },
 ];
 const faqSchema = {
@@ -180,7 +208,7 @@ const productSchema = {
   "@context": "https://schema.org",
   "@type": "Product",
   "name": "ClickVariant",
-  "description": "No-code A/B testing platform for any website. Visual editor, redirect tests, popups, heatmaps, and AI-powered optimization.",
+  "description": "No-code CRO platform for any website. A/B testing, inline lead forms, exit-intent popups, standalone heatmaps, redirect tests, banners, and AI-powered optimization.",
   "brand": { "@type": "Brand", "name": "ClickVariant" },
   "url": "https://www.clickvariant.com",
   "offers": [
@@ -218,7 +246,7 @@ const productSchema = {
         "priceCurrency": "USD",
         "unitText": "MONTH"
       },
-      "description": "Unlimited workspaces, containers, experiments and events. Includes AI auto-optimization, AI experiment planner, and AI variant generation."
+      "description": "Unlimited workspaces, containers, experiments and events. Includes AI auto-optimization and AI experiment planner. AI variant generation coming soon."
     }
   ]
 };
@@ -348,7 +376,7 @@ const productSchema = {
             <div class="text-xs font-bold uppercase tracking-widest text-gray-400 mb-3">Free plan · Best for</div>
             <h3 class="text-lg font-extrabold text-[#29294c] mb-4">Solo founders & personal projects</h3>
             <ul class="space-y-3 text-sm text-gray-600">
-              {['Test a single landing page headline', 'Learn A/B testing concepts risk-free', 'Validate ideas before investing in paid traffic', '1 website, 10K monthly visitors'].map(u => (
+              {['Test a landing page headline with A/B', 'Add an exit-intent popup to capture leads', 'Embed a lead form (up to 3 fields, 1K submissions)', 'Track click behaviour with a free heatmap'].map(u => (
                 <li class="flex items-start gap-2">
                   <span class="text-base">→</span> {u}
                 </li>
@@ -376,7 +404,7 @@ const productSchema = {
             <div class="text-xs font-bold uppercase tracking-widest text-[#943ff0] mb-3">Pro · $20/mo · Best for</div>
             <h3 class="text-lg font-extrabold text-[#29294c] mb-4">Marketing teams & growing SaaS</h3>
             <ul class="space-y-3 text-sm text-gray-600">
-              {['Run 20 simultaneous experiments', 'Test across 5 websites', '200K tracked events / month', 'Heatmaps, audience targeting, full reports', 'Redirect URL tests & banner templates', 'Invite up to 5 collaborators'].map(u => (
+              {['Run 20 simultaneous experiments across 5 sites', 'Unlimited form fields + 10K submissions/month', 'Multi-step forms, CAPTCHA, webhooks', 'Heatmaps, audience targeting, scheduled tests', 'Redirect URL tests & banner templates', 'Export & share reports with stakeholders'].map(u => (
                 <li class="flex items-start gap-2">
                   <span class="text-[#943ff0]">→</span> {u}
                 </li>
@@ -406,7 +434,7 @@ const productSchema = {
             <div class="text-xs font-bold uppercase tracking-widest text-[#f15162] mb-3">Pro Plus · $99/mo · Best for</div>
             <h3 class="text-lg font-extrabold text-[#29294c] mb-4">Agencies & high-traffic businesses</h3>
             <ul class="space-y-3 text-sm text-gray-600">
-              {['Unlimited everything — no caps', 'AI auto-optimization shifts traffic to winners', 'AI experiment planner suggests what to test', 'AI generates variant copy & design ideas', 'Manage unlimited client websites', 'Priority support & dedicated account manager'].map(u => (
+              {['Unlimited everything — no caps', 'AI auto-optimization shifts traffic to winners', 'AI experiment planner suggests what to test', 'AI variant generation — coming soon', 'Manage unlimited client websites', 'Priority support & dedicated account manager'].map(u => (
                 <li class="flex items-start gap-2">
                   <span class="text-[#f15162]">→</span> {u}
                 </li>
@@ -483,7 +511,7 @@ const productSchema = {
               {[
                 { icon: '🤖', title: 'AI Auto-Optimization', desc: 'Automatically shifts traffic toward winning variants as results become statistically significant — no manual intervention needed.' },
                 { icon: '🧠', title: 'AI Experiment Planner', desc: 'Analyzes your site and tells you what to test next — high-impact pages, under-tested elements, and prioritized recommendations.' },
-                { icon: '✍️', title: 'AI Variant Generation', desc: 'Generates multiple copy and design variations for your elements — headlines, CTAs, descriptions — ready to test in one click.' },
+                { icon: '✍️', title: 'AI Variant Generation', desc: 'Coming soon — will generate multiple copy and design variations for headlines, CTAs, and descriptions ready to test in one click.' },
               ].map(f => (
                 <div class="flex items-start gap-4 bg-white rounded-xl p-4 border border-orange-50 shadow-sm">
                   <div class="text-2xl flex-shrink-0">{f.icon}</div>
@@ -530,7 +558,7 @@ const productSchema = {
                 <div class="space-y-2 text-xs">
                   <div class="bg-white rounded-lg px-3 py-2 border border-gray-200">"Start your free A/B test today"</div>
                   <div class="bg-white rounded-lg px-3 py-2 border border-gray-200">"Double your conversions with data"</div>
-                  <div class="bg-white rounded-lg px-3 py-2 border border-gray-200">"Test smarter. Grow faster."</div>
+                  <div class="bg-white rounded-lg px-3 py-2 border border-gray-200">"Convert more visitors. No code."</div>
                 </div>
               </div>
             </div>

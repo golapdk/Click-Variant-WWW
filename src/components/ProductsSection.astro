@@ -6,13 +6,13 @@
 
     <div class="text-center mb-16">
       <div class="inline-flex items-center gap-2 bg-brand-navy/5 rounded-full px-4 py-1.5 mb-4">
-        <span class="text-xs font-semibold text-brand-navy uppercase tracking-wider">Features</span>
+        <span class="text-xs font-semibold text-brand-navy uppercase tracking-wider">CRO Platform</span>
       </div>
       <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-brand-navy mb-4">
-        Everything you need to <span class="gradient-text">optimize your site</span>
+        Every tool to <span class="gradient-text">convert more visitors</span>
       </h2>
       <p class="text-lg text-gray-600 max-w-2xl mx-auto">
-        From your first A/B test to advanced multivariate experiments — ClickVariant gives you the tools to grow conversion rates systematically.
+        A/B testing, lead forms, popups, heatmaps, and AI — all in one platform. No extra subscriptions, no switching tools.
       </p>
     </div>
 
@@ -328,7 +328,7 @@
     </div>
 
     <!-- Feature 4: Analytics -->
-    <div id="feature-analytics" class="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center scroll-mt-24">
+    <div id="feature-analytics" class="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center mb-20 lg:mb-28 scroll-mt-24">
       <!-- Analytics mockup (left) -->
       <div class="relative order-last lg:order-first">
         <div class="bg-white rounded-2xl shadow-2xl border border-gray-200 overflow-hidden">
@@ -412,6 +412,192 @@
         </ul>
         <a href="/plans-and-pricing" class="inline-flex items-center gap-2 px-5 py-3 text-sm font-semibold text-white rounded-xl bg-brand-gradient hover:opacity-90 transition-opacity shadow-md">
           See all analytics features
+          <svg aria-hidden="true" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <!-- Feature 5: Inline Forms -->
+    <div id="feature-forms" class="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center mb-20 lg:mb-28 scroll-mt-24">
+      <div class="fade-up">
+        <div class="inline-flex items-center gap-2 bg-emerald-50 border border-emerald-100 rounded-full px-3 py-1 mb-4">
+          <span class="text-xs font-semibold text-emerald-600 uppercase tracking-wider">📋 Lead Capture Forms</span>
+        </div>
+        <h3 class="text-2xl sm:text-3xl font-extrabold text-brand-navy mb-4">
+          Capture leads anywhere.<br/><span class="gradient-text">Know exactly why they convert.</span>
+        </h3>
+        <p class="text-gray-600 leading-relaxed mb-6">Embed a lead form on any page with one line of HTML. Track submission rates, field-by-field completion, and run A/B tests on your form copy — all built in. No third-party form tool needed.</p>
+        <ul class="space-y-3 mb-8">
+          {[
+            'Drag-and-drop field builder (text, email, phone, select, checkbox, consent)',
+            'Multi-step forms with progress indicator (Pro)',
+            'Field completion analytics — see where users drop off',
+            'CAPTCHA: Cloudflare Turnstile or reCAPTCHA v2/v3 (Pro)',
+            'GDPR-compliant consent fields with audit trail',
+            'Webhooks + email notifications on every submission (Pro)',
+            'Export all submissions to CSV',
+          ].map(b => (
+            <li class="flex items-start gap-3">
+              <div class="w-5 h-5 rounded-full bg-emerald-500 flex items-center justify-center flex-shrink-0 mt-0.5">
+                <svg aria-hidden="true" class="w-3 h-3 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+              </div>
+              <span class="text-sm text-gray-700">{b}</span>
+            </li>
+          ))}
+        </ul>
+        <div class="flex flex-wrap gap-3">
+          <a href="https://app.clickvariant.com/auth/sign-up" class="inline-flex items-center gap-2 px-5 py-3 text-sm font-semibold text-white rounded-xl bg-brand-gradient hover:opacity-90 transition-opacity shadow-md">
+            Build your first form — free
+            <svg aria-hidden="true" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/></svg>
+          </a>
+          <span class="inline-flex items-center text-xs text-gray-500 bg-green-50 border border-green-200 rounded-full px-3 py-1 font-medium">Free: 3 fields · 1,000 submissions/mo</span>
+        </div>
+      </div>
+      <!-- Form mockup -->
+      <div class="relative">
+        <div class="bg-white rounded-2xl shadow-2xl border border-gray-200 overflow-hidden">
+          <div class="bg-gray-100 border-b border-gray-200 px-4 py-2.5 flex items-center gap-3">
+            <div class="flex gap-1.5">
+              <div class="w-2.5 h-2.5 rounded-full bg-red-400"></div>
+              <div class="w-2.5 h-2.5 rounded-full bg-yellow-400"></div>
+              <div class="w-2.5 h-2.5 rounded-full bg-green-400"></div>
+            </div>
+            <div class="flex-1 bg-white rounded border border-gray-200 px-3 py-1 text-xs text-gray-500 font-mono">yoursite.com/landing</div>
+          </div>
+          <div class="p-5">
+            <!-- Form preview -->
+            <div class="border border-emerald-200 rounded-xl p-4 bg-emerald-50/30 mb-4">
+              <div class="text-sm font-bold text-brand-navy mb-3">Get early access</div>
+              <div class="space-y-2.5">
+                <div>
+                  <div class="text-xs text-gray-500 mb-1">Full name</div>
+                  <div class="bg-white border border-gray-200 rounded-lg px-3 py-2 text-xs text-gray-400">Sarah Johnson</div>
+                </div>
+                <div>
+                  <div class="text-xs text-gray-500 mb-1">Work email</div>
+                  <div class="bg-white border border-emerald-400 rounded-lg px-3 py-2 text-xs text-gray-700 ring-2 ring-emerald-100">sarah@example.com</div>
+                </div>
+                <div>
+                  <div class="text-xs text-gray-500 mb-1">Company size</div>
+                  <div class="bg-white border border-gray-200 rounded-lg px-3 py-2 text-xs text-gray-400">11–50 employees ▾</div>
+                </div>
+                <button class="w-full bg-gradient-to-r from-emerald-500 to-teal-500 text-white text-xs font-semibold rounded-lg py-2.5">Request access →</button>
+              </div>
+            </div>
+            <!-- Field completion analytics -->
+            <div class="text-xs font-bold text-gray-700 mb-2">Field completion analytics</div>
+            <div class="space-y-1.5">
+              {[
+                { name: 'Full name', pct: 98 },
+                { name: 'Work email', pct: 94 },
+                { name: 'Company size', pct: 71 },
+              ].map(f => (
+                <div class="flex items-center gap-2">
+                  <span class="text-xs text-gray-500 w-24 truncate">{f.name}</span>
+                  <div class="flex-1 bg-gray-100 rounded-full h-1.5">
+                    <div class="bg-emerald-500 h-1.5 rounded-full" style={`width:${f.pct}%`}></div>
+                  </div>
+                  <span class="text-xs font-semibold text-gray-700 w-8 text-right">{f.pct}%</span>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+        <div class="hidden sm:flex absolute -top-4 -right-4 bg-white rounded-xl px-3 py-2 shadow-xl border border-gray-100 items-center gap-2">
+          <div class="text-lg">📨</div>
+          <div>
+            <div class="text-xs font-bold text-brand-navy">Webhook fired</div>
+            <div class="text-xs text-gray-500">Sent to Zapier/HubSpot</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Feature 6: Heatmaps -->
+    <div id="feature-heatmaps" class="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center scroll-mt-24">
+      <!-- Heatmap mockup (left) -->
+      <div class="relative order-last lg:order-first">
+        <div class="bg-white rounded-2xl shadow-2xl border border-gray-200 overflow-hidden">
+          <div class="bg-gray-100 border-b border-gray-200 px-4 py-2.5 flex items-center gap-3">
+            <div class="flex gap-1.5">
+              <div class="w-2.5 h-2.5 rounded-full bg-red-400"></div>
+              <div class="w-2.5 h-2.5 rounded-full bg-yellow-400"></div>
+              <div class="w-2.5 h-2.5 rounded-full bg-green-400"></div>
+            </div>
+            <div class="flex-1 bg-white rounded border border-gray-200 px-3 py-1 text-xs text-gray-500 font-mono">yoursite.com/pricing — Heatmap</div>
+          </div>
+          <div class="p-5">
+            <!-- Simulated heatmap page -->
+            <div class="relative rounded-xl overflow-hidden border border-gray-200 bg-gray-50 p-4 mb-4" style="min-height: 180px;">
+              <!-- Page elements -->
+              <div class="text-sm font-bold text-gray-800 mb-2">Pricing</div>
+              <div class="grid grid-cols-3 gap-2 mb-3">
+                {['Free', 'Pro', 'Pro Plus'].map((p, i) => (
+                  <div class={`rounded-lg p-2 text-center text-xs font-semibold border ${i === 1 ? 'border-violet-300 bg-violet-50 text-violet-700' : 'border-gray-200 bg-white text-gray-600'}`}>{p}</div>
+                ))}
+              </div>
+              <!-- Heatmap overlay dots -->
+              <div class="absolute inset-0 pointer-events-none">
+                <div class="absolute" style="top:35%;left:48%;width:40px;height:40px;border-radius:50%;background:radial-gradient(circle,rgba(239,68,68,0.8),transparent 70%)"></div>
+                <div class="absolute" style="top:35%;left:44%;width:24px;height:24px;border-radius:50%;background:radial-gradient(circle,rgba(234,179,8,0.7),transparent 70%)"></div>
+                <div class="absolute" style="top:35%;left:56%;width:16px;height:16px;border-radius:50%;background:radial-gradient(circle,rgba(234,179,8,0.5),transparent 70%)"></div>
+                <div class="absolute" style="top:60%;left:45%;width:20px;height:20px;border-radius:50%;background:radial-gradient(circle,rgba(59,130,246,0.5),transparent 70%)"></div>
+              </div>
+              <!-- CTA row -->
+              <div class="flex gap-2 mt-2">
+                <div class="flex-1 bg-violet-500 text-white text-xs font-semibold rounded py-1.5 text-center">Start Pro Trial</div>
+                <div class="flex-1 border border-gray-300 text-gray-600 text-xs rounded py-1.5 text-center">Start Free</div>
+              </div>
+            </div>
+            <!-- Stats -->
+            <div class="grid grid-cols-3 gap-3">
+              {[
+                { label: 'Total clicks', value: '4,821' },
+                { label: 'Hottest element', value: 'Pro CTA' },
+                { label: 'Ignored area', value: 'Footer' },
+              ].map(s => (
+                <div class="bg-gray-50 rounded-xl p-2.5 text-center border border-gray-100">
+                  <div class="text-sm font-bold text-brand-navy">{s.value}</div>
+                  <div class="text-xs text-gray-500">{s.label}</div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+        <div class="hidden sm:flex absolute -bottom-4 -left-4 bg-white rounded-xl px-3 py-2 shadow-xl border border-gray-100 items-center gap-2">
+          <div class="text-lg">🔥</div>
+          <div>
+            <div class="text-xs font-bold text-brand-navy">Free on all plans</div>
+            <div class="text-xs text-gray-500">No upgrade needed</div>
+          </div>
+        </div>
+      </div>
+      <div class="fade-up">
+        <div class="inline-flex items-center gap-2 bg-orange-50 border border-orange-100 rounded-full px-3 py-1 mb-4">
+          <span class="text-xs font-semibold text-orange-600 uppercase tracking-wider">🔥 Heatmaps — Free</span>
+        </div>
+        <h3 class="text-2xl sm:text-3xl font-extrabold text-brand-navy mb-4">
+          See exactly where visitors<br/><span class="gradient-text">click, scroll, and leave.</span>
+        </h3>
+        <p class="text-gray-600 leading-relaxed mb-6">Run a heatmap on any page to record every click your visitors make. Instantly spot what's working, what's invisible, and where people drop off — without guessing.</p>
+        <ul class="space-y-3 mb-8">
+          {[
+            'Click heatmaps on any page — free on all plans',
+            'Heatmap overlay directly on your A/B test results (Pro)',
+            'Filter clicks by device: desktop, tablet, mobile',
+            'Compare heatmaps before and after a design change',
+            'Combine heatmap data with conversion analytics for full picture',
+          ].map(b => (
+            <li class="flex items-start gap-3">
+              <div class="w-5 h-5 rounded-full bg-orange-500 flex items-center justify-center flex-shrink-0 mt-0.5">
+                <svg aria-hidden="true" class="w-3 h-3 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+              </div>
+              <span class="text-sm text-gray-700">{b}</span>
+            </li>
+          ))}
+        </ul>
+        <a href="https://app.clickvariant.com/auth/sign-up" class="inline-flex items-center gap-2 px-5 py-3 text-sm font-semibold text-white rounded-xl bg-brand-gradient hover:opacity-90 transition-opacity shadow-md">
+          Start your first heatmap — free
           <svg aria-hidden="true" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/></svg>
         </a>
       </div>

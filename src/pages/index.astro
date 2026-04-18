@@ -16,18 +16,28 @@ const softwareSchema = {
   "applicationCategory": "BusinessApplication",
   "operatingSystem": "Web",
   "url": "https://www.clickvariant.com",
-  "description": "No-code A/B testing and experimentation platform. Run split tests, redirect tests, popups, and banners on any website without touching your code.",
+  "description": "No-code conversion rate optimization (CRO) platform. Run A/B tests, deploy exit-intent popups, capture leads with inline forms, and track clicks with heatmaps — all on any website without touching your code.",
   "screenshot": "https://www.clickvariant.com/og-image.svg",
   "featureList": [
     "Visual point-and-click editor",
     "A/B and multivariate testing",
     "Redirect URL tests",
-    "Exit-intent popups and banners",
-    "Real-time analytics dashboard",
-    "Heatmaps and click maps",
-    "Audience targeting",
+    "Exit-intent popups (free on all plans)",
+    "Inline lead capture forms with analytics",
+    "Multi-step forms with progress indicator",
+    "Form field completion analytics",
+    "GDPR consent fields",
+    "Webhooks and email notifications on form submit",
+    "Standalone heatmaps (free on all plans)",
+    "Heatmap overlay on A/B test results",
+    "Banner templates",
+    "Audience targeting rules",
+    "Scheduled experiments",
+    "Funnel analysis",
+    "Share and export reports",
     "AI experiment planner",
-    "AI variant generator",
+    "AI auto-optimization",
+    "AI variant generator (coming soon)",
     "Anti-flicker snippet"
   ],
   "offers": [
@@ -52,15 +62,15 @@ const softwareSchema = {
       "price": "99",
       "priceCurrency": "USD",
       "billingIncrement": "monthly",
-      "description": "Unlimited everything plus AI features: auto-optimization, experiment planner, variant generation"
+      "description": "Unlimited everything plus AI features: auto-optimization and experiment planner. AI variant generation coming soon."
     }
   ]
 };
 ---
 
 <Layout
-  title="A/B Testing for Any Website — No Code Required"
-  description="Run A/B tests on any website without touching your code. Change text, colors, layouts, and more — let data decide what works. Free plan available."
+  title="CRO Platform: A/B Testing, Popups, Forms & Heatmaps — No Code"
+  description="ClickVariant is the all-in-one CRO platform. Run A/B tests, deploy exit-intent popups, capture leads with inline forms, and track behavior with heatmaps — all without code. Free plan includes heatmaps and popups."
   canonicalPath="/"
   structuredData={softwareSchema}
 >
@@ -125,8 +135,8 @@ const softwareSchema = {
           <div class="relative">
             <div class="bg-white/5 border border-white/10 rounded-2xl p-6 h-full">
               <div class="w-10 h-10 rounded-xl bg-brand-gradient flex items-center justify-center text-white font-bold text-lg mb-5 shadow-lg">2</div>
-              <h3 class="text-lg font-bold mb-2">Build your variant visually</h3>
-              <p class="text-sm text-gray-400 leading-relaxed mb-5">Click on any element. Change text, colors, or layout. Add a popup or banner. No code required — everything updates live.</p>
+              <h3 class="text-lg font-bold mb-2">Build any experiment visually</h3>
+              <p class="text-sm text-gray-400 leading-relaxed mb-5">Click to edit any element for an A/B test, design a popup, build a lead form, or set up a heatmap. No code required — everything updates live.</p>
               <!-- Editor mockup -->
               <div class="bg-gray-800 rounded-xl overflow-hidden border border-white/10">
                 <div class="bg-gray-700 px-3 py-2 flex items-center gap-2 text-xs">
@@ -215,21 +225,28 @@ const softwareSchema = {
             <span class="text-xs font-semibold text-brand-navy uppercase tracking-wider">Experiment Types</span>
           </div>
           <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-navy mb-4">
-            Every kind of test, <span class="gradient-text">one platform</span>
+            Every CRO tool you need, <span class="gradient-text">one platform</span>
           </h2>
-          <p class="text-gray-600 max-w-xl mx-auto">Pick the experiment type that fits your goal — no switching tools.</p>
+          <p class="text-gray-600 max-w-xl mx-auto">A/B tests, popups, lead forms, heatmaps — pick whatever fits your goal. No switching tools, no extra subscriptions.</p>
         </div>
-        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
           {[
-            { icon: '🔀', name: 'A/B Test', desc: 'Split traffic between two or more variants of the same page and measure which converts better.' },
-            { icon: '↗️', name: 'Redirect URL Test', desc: 'Test entirely different page designs by redirecting traffic to separate URLs transparently.' },
-            { icon: '🎯', name: 'Banner Template', desc: 'Display announcement banners to a subset of visitors and track engagement.' },
-            { icon: '🚪', name: 'Exit-Intent Popup', desc: 'Trigger targeted messages the moment a visitor is about to leave your page.' },
-            { icon: '💬', name: 'Popup Template', desc: 'Test different popup designs, timing, and copy for lead capture and promotions.' },
-            { icon: '📌', name: 'Slide-In Widget', desc: 'Non-intrusive slide-in messages that appear based on scroll depth or time on page.' },
+            { icon: '🔀', name: 'A/B Test', desc: 'Split traffic between two or more page variants. Measure conversion lift with statistical confidence.', badge: null },
+            { icon: '↗️', name: 'Redirect URL Test', desc: 'Test entirely different page designs by redirecting traffic to separate URLs — zero flicker.', badge: 'Pro' },
+            { icon: '🎯', name: 'Banner Template', desc: 'Display announcement bars, sticky banners, side panels, and full-width overlays to targeted visitors.', badge: 'Pro' },
+            { icon: '🚪', name: 'Exit-Intent Popup', desc: 'Trigger a targeted popup the moment a visitor is about to leave your page. Recover bounces.', badge: 'Free' },
+            { icon: '💬', name: 'Popup Template', desc: 'Deploy popups on time delay, scroll depth, click, or exit. Test designs and copy for maximum conversions.', badge: null },
+            { icon: '📋', name: 'Inline Lead Form', desc: 'Embed lead capture forms anywhere on your site. Track submissions, field completion, and run A/B tests on form copy.', badge: 'Free' },
+            { icon: '🔥', name: 'Heatmap', desc: 'Record every click on any page. Visualise where visitors click, what they ignore, and where they drop off.', badge: 'Free' },
+            { icon: '🤖', name: 'AI Optimization', desc: 'Auto-shift traffic to winning variants and get AI-suggested experiments. Variant copy generation coming soon.', badge: 'Pro+' },
           ].map(t => (
             <div class="bg-gray-50 rounded-2xl p-6 border border-gray-100 hover:shadow-md transition-shadow">
-              <div class="text-3xl mb-3">{t.icon}</div>
+              <div class="flex items-start justify-between mb-3">
+                <div class="text-3xl">{t.icon}</div>
+                {t.badge && (
+                  <span class={`text-xs font-bold px-2 py-0.5 rounded-full ${t.badge === 'Free' ? 'bg-green-100 text-green-700' : t.badge === 'Pro+' ? 'bg-orange-100 text-orange-700' : 'bg-violet-100 text-violet-700'}`}>{t.badge}</span>
+                )}
+              </div>
               <h3 class="text-base font-bold text-brand-navy mb-2">{t.name}</h3>
               <p class="text-sm text-gray-600 leading-relaxed">{t.desc}</p>
             </div>
@@ -278,10 +295,10 @@ const softwareSchema = {
               <span class="text-xs font-bold uppercase tracking-wider" style="color: #bf82ff">✦ AI-Powered · Pro Plus</span>
             </div>
             <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white mb-6 leading-tight">
-              Let AI plan, build,<br/>and <span class="gradient-text">optimize your tests</span>
+              Let AI plan<br/>and <span class="gradient-text">optimize your tests</span>
             </h2>
             <p class="text-gray-400 leading-relaxed mb-8 text-lg">
-              Stop guessing what to test next. ClickVariant's AI reads your page, suggests high-impact experiments, generates copy variants, and automatically stops experiments when a winner is found.
+              Stop guessing what to test next. ClickVariant's AI reads your site, suggests high-impact experiments, and automatically shifts traffic to winning variants — no manual intervention needed.
             </p>
 
             <!-- AI features list -->
@@ -295,7 +312,7 @@ const softwareSchema = {
                 {
                   icon: '✍️',
                   title: 'AI Variant Generator',
-                  desc: 'Select any headline, CTA, or paragraph. AI writes 5 high-converting copy alternatives instantly.',
+                  desc: 'Coming soon — AI will write high-converting copy alternatives for headlines, CTAs, and descriptions instantly.',
                 },
                 {
                   icon: '⚡',
@@ -378,7 +395,7 @@ const softwareSchema = {
                 <!-- Variant generation -->
                 <div class="rounded-xl p-4 border" style="background: rgba(255,255,255,0.03); border-color: rgba(255,255,255,0.07)">
                   <div class="text-xs font-semibold mb-3 flex items-center gap-2" style="color: #bf82ff">
-                    <span>✦</span> AI-generated CTA variants
+                    <span>✦</span> AI-generated CTA variants <span class="text-xs font-normal opacity-60 ml-1">— coming soon</span>
                   </div>
                   <div class="space-y-2">
                     {[
