@@ -9,6 +9,17 @@ import TestimonialsSection from '../components/TestimonialsSection.astro';
 import CTASection from '../components/CTASection.astro';
 import Footer from '../components/Footer.astro';
 
+const speakableSchema = {
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "ClickVariant — No-code CRO Platform",
+  "url": "https://clickvariant.com/",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": ["h1", "h2", ".speakable"]
+  }
+};
+
 const softwareSchema = {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
@@ -72,7 +83,7 @@ const softwareSchema = {
   title="CRO Platform: A/B Testing, Popups, Forms & Heatmaps — No Code"
   description="ClickVariant is the all-in-one CRO platform. Run A/B tests, deploy exit-intent popups, capture leads with inline forms, and track behavior with heatmaps — all without code. Free plan includes heatmaps and popups."
   canonicalPath="/"
-  structuredData={softwareSchema}
+  structuredData={[softwareSchema, speakableSchema]}
 >
   <Navbar />
   <main id="main-content">
