@@ -4,6 +4,7 @@ pubDate: 2026-04-18
 author: "ClickVariant Team"
 description: "Exit-intent popups recover abandoning visitors — but most are wasted. Learn how to A/B test your exit-intent popup to find the version that actually converts, with examples and best practices."
 tags: ["exit intent popup a/b testing", "exit intent popup best practices", "exit intent popup examples", "exit popup conversion optimization", "exit intent popup tool free"]
+image: /blog/images/exit-intent-popup-ab-testing.png
 faqs:
   - q: "What is an exit-intent popup?"
     a: "An exit-intent popup detects when a visitor's mouse moves toward the browser's address bar or back button (the signal that they're about to leave) and shows a popup at that moment. The goal is to capture their attention one final time — with an offer, a content upgrade, or a CTA — before they leave permanently."

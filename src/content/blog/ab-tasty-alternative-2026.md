@@ -4,6 +4,7 @@ description: "AB Tasty merged with VWO in January 2026. If you're looking for a 
 pubDate: 2026-04-18
 author: "ClickVariant Team"
 tags: ["AB Tasty alternative", "AB Tasty alternative 2026", "VWO merger alternative", "cheap a/b testing tool", "AB Tasty replacement"]
+image: /blog/images/ab-tasty-alternative-2026.png
 faqs:
   - q: "Is AB Tasty still worth using after the VWO merger?"
     a: "The AB Tasty + VWO merger in January 2026 combined them into a single enterprise-focused entity backed by Everstone Capital. SMB and startup plans are being phased out or repriced upward. If you were on a startup-friendly plan, it is worth evaluating alternatives before your next renewal."

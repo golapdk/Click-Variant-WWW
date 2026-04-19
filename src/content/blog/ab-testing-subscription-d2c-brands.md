@@ -4,7 +4,6 @@ description: "How subscription D2C brands in India use A/B testing to improve tr
 pubDate: 2026-04-19
 author: "ClickVariant Team"
 tags: ["ab testing subscription d2c", "d2c subscription conversion", "subscription trial conversion", "a/b testing d2c india", "crm retention testing"]
-image: /blog/images/ab-testing-subscription-d2c-brands.png
 faqs:
   - q: "What should subscription D2C brands test first?"
     a: "Start with the subscription trial page — specifically the offer framing (e.g., '₹199 trial for 3 months' vs '3 months free, then ₹499/month'). Trial page conversion is the highest-leverage test for subscription D2C because every percentage point improvement compounds across the customer lifetime."

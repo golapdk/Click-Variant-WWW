@@ -4,6 +4,7 @@ pubDate: 2026-04-18
 author: "ClickVariant Team"
 description: "Indian D2C brands average 1–2% website conversion rates. A/B testing is the most reliable lever to push past that. Here's how Indian D2C brands can run their first experiments — and what to test first."
 tags: ["A/B testing Indian D2C brands", "D2C conversion rate India", "Shopify A/B testing India", "CRO for Indian brands", "increase D2C conversion rate"]
+image: /blog/images/ab-testing-indian-d2c-brands.png
 faqs:
   - q: "What is the average conversion rate for Indian D2C brands?"
     a: "Most Indian D2C Shopify stores convert at 0.8–2.5%. Top-performing stores (typically those with active CRO programmes) convert at 3–5%. The gap between average and top-performing is almost entirely explained by systematic testing."
