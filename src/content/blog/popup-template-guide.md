@@ -4,6 +4,7 @@ description: "A complete guide to the 9 popup template types in ClickVariant —
 pubDate: 2026-04-19
 author: "ClickVariant Team"
 tags: ["popup template", "exit popup design", "email capture popup", "coupon popup", "popup a/b testing", "website popup templates"]
+image: /blog/images/popup-template-guide.png
 faqs:
   - q: "Which popup template converts best for Indian D2C brands?"
     a: "For Indian D2C brands, the Coupon popup template converts highest — typically 4–8% of exit-intent triggers. The offer of a discount (₹100 off, 10% off, free shipping) removes the price barrier for first-time buyers. Email Capture popups with a content upgrade convert at 2–4% for content-driven brands."
