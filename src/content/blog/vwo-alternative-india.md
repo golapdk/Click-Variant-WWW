@@ -4,6 +4,7 @@ description: "VWO now costs ₹25,000+/month after the Everstone acquisition. Th
 pubDate: 2026-04-13
 author: "ClickVariant Team"
 tags: ["a/b testing", "vwo alternative", "india", "cro", "wingify"]
+image: /blog/images/vwo-alternative-india.png
 faqs:
   - q: "Why did VWO become unaffordable for Indian startups?"
     a: "In January 2026, Wingify (VWO's parent company, founded in Delhi) was acquired by Everstone Capital for ~$200M and merged with French enterprise tool AB Tasty. VWO India pricing now starts at ₹15,000/month and reaches ₹80,000/month. The free plan was discontinued. Most Indian startups cannot justify these costs."

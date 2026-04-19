@@ -4,6 +4,7 @@ description: "Your pricing page is your highest-leverage, least-tested asset. He
 pubDate: 2026-04-14
 author: "ClickVariant Team"
 tags: ["a/b testing", "cro", "saas", "pricing", "conversion"]
+image: /blog/images/saas-pricing-page-ab-test.png
 ---
 
 # Your SaaS Pricing Page Is Losing You Money — Here's How to A/B Test It (No Developer Required)

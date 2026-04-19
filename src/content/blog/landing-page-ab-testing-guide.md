@@ -4,6 +4,7 @@ description: "Everything you need to run landing page A/B tests that actually mo
 pubDate: 2026-04-17
 author: "ClickVariant Team"
 tags: ["landing page a/b testing", "a/b testing", "cro", "conversion optimisation", "landing pages"]
+image: /blog/images/landing-page-ab-testing-guide.jpg
 ---
 
 **Landing page A/B testing** is the highest-ROI activity available to most growth teams. The math is straightforward: a landing page with 10,000 monthly visitors converting at 3% generates 300 leads. The same page converting at 4% generates 400 leads — a 33% increase in leads from the same traffic, for the cost of one test.

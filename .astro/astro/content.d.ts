@@ -190,6 +190,13 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
+"ab-testing-edtech-india.md": {
+	id: "ab-testing-edtech-india.md";
+  slug: "ab-testing-edtech-india";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
 "ab-testing-for-startups-2026.md": {
 	id: "ab-testing-for-startups-2026.md";
   slug: "ab-testing-for-startups-2026";
@@ -232,6 +239,13 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
+"ab-testing-subscription-d2c-brands.md": {
+	id: "ab-testing-subscription-d2c-brands.md";
+  slug: "ab-testing-subscription-d2c-brands";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
 "ab-testing-without-developers-2026.md": {
 	id: "ab-testing-without-developers-2026.md";
   slug: "ab-testing-without-developers-2026";
@@ -242,6 +256,13 @@ declare module 'astro:content' {
 "affordable-ab-testing-2026.md": {
 	id: "affordable-ab-testing-2026.md";
   slug: "affordable-ab-testing-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"b2b-saas-landing-page-ab-testing.md": {
+	id: "b2b-saas-landing-page-ab-testing.md";
+  slug: "b2b-saas-landing-page-ab-testing";
   body: string;
   collection: "blog";
   data: InferEntrySchema<"blog">
@@ -295,6 +316,13 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
+"hotjar-alternative-india.md": {
+	id: "hotjar-alternative-india.md";
+  slug: "hotjar-alternative-india";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
 "landing-page-ab-testing-2026.md": {
 	id: "landing-page-ab-testing-2026.md";
   slug: "landing-page-ab-testing-2026";
@@ -333,6 +361,13 @@ declare module 'astro:content' {
 "optimizely-alternative-startups-2026.md": {
 	id: "optimizely-alternative-startups-2026.md";
   slug: "optimizely-alternative-startups-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"popup-template-guide.md": {
+	id: "popup-template-guide.md";
+  slug: "popup-template-guide";
   body: string;
   collection: "blog";
   data: InferEntrySchema<"blog">
