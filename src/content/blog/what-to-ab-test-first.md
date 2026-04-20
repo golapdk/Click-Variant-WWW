@@ -6,6 +6,15 @@ author: "ClickVariant Team"
 tags: ["a/b testing", "cro", "strategy"]
 draft: false
 image: /blog/images/what-to-ab-test-first.jpg
+faqs:
+  - q: "What should I A/B test first on my website?"
+    a: "Start with the page and element closest to your revenue conversion. For e-commerce: test your product page CTA first. For SaaS: test your trial signup button or pricing page. For lead gen: test the form headline or button copy. High-traffic + high-intent = highest ROI on your first test."
+  - q: "How do I prioritise A/B testing across multiple pages?"
+    a: "Use the PIE framework: Potential impact (how much can conversion improve?), Importance (how much traffic and revenue is at stake?), Ease (how difficult is the test to implement?). Score each potential test 1–10 on each dimension. Run the highest PIE score first."
+  - q: "Is it better to test copy or design first?"
+    a: "Test copy first. Copy changes are faster to implement (often no design involvement needed), produce statistically significant results faster (larger effect sizes), and clarify user intent. Once you know what message converts, then invest in design to amplify it. Never redesign a page before testing the current copy."
+  - q: "What is the minimum traffic needed to start A/B testing?"
+    a: "You need at least 100–200 conversions per variant to detect a meaningful lift (10%+ relative improvement) at 95% confidence. If your page gets fewer than 5,000 monthly visitors with a 2% conversion rate (100 conversions), focus first on increasing traffic or testing elements with larger expected effect sizes (30%+ MDE)."
 ---
 
 When teams get access to an A/B testing tool, the common instinct is to test everything. Button colours, headlines, images, form layouts, navigation—all at once.

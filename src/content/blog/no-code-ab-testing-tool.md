@@ -130,7 +130,7 @@ Look for tools with a JS SDK under 10KB that uses asynchronous loading (it loads
 | VWO | $199+/month | ✅ | Mid-market, enterprise |
 | Optimizely | $30,000+/year | ✅ | Enterprise |
 | Google Optimize | Discontinued | ✅ | N/A |
-| GrowthBook | Free (open source) | ❌ | Developer-led teams |
+| [GrowthBook](https://clickvariant.com/blog/growthbook-alternative/) | Free (open source) | ❌ | Developer-led teams |
 
 ---
 

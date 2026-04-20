@@ -27,7 +27,7 @@ This is the most common mistake, and it's insidious because it *feels* responsib
 
 No. If you check results every day and stop at first significance, your actual false positive rate is much higher than 5%. Research by Optimizely and others has shown that "peeking" at results daily can push your real false positive rate above 25%—meaning 1 in 4 of your "winners" are actually losers you happened to stop at the right moment.
 
-**Fix:** Calculate your required sample size before the test. Don't look at significance until you've hit that threshold. If you must check interim results, use sequential testing methods designed for it.
+**Fix:** Calculate your required sample size before the test. Don't look at significance until you've hit that threshold. If you must check interim results, use sequential testing methods designed for it. For a full breakdown of this problem, see our guide to [statistical significance in A/B testing](https://clickvariant.com/blog/statistical-significance-ab-testing/) and [how long to run an A/B test](https://clickvariant.com/blog/how-long-to-run-ab-test/).
 
 ## 2. Running Multiple Variants Without Adjusting for Multiple Comparisons
 

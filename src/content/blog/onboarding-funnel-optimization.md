@@ -5,6 +5,15 @@ pubDate: 2026-04-15
 author: "ClickVariant Team"
 tags: ["a/b testing", "onboarding", "saas", "activation rate", "cro", "plg"]
 image: /blog/images/onboarding-funnel-optimization.png
+faqs:
+  - q: "What is onboarding funnel optimization?"
+    a: "Onboarding funnel optimization is the process of improving each step of the user journey after signup — from first login to activated user who has completed the core action that predicts retention. The goal is to increase the percentage of new signups who reach activation, reducing churn before the product even has a chance to prove its value."
+  - q: "What A/B tests move activation rates the most?"
+    a: "The highest-leverage onboarding A/B tests are: (1) the welcome screen — what action you ask users to take first; (2) empty state design — what users see before they've added any data; (3) time-to-value reduction — removing steps between signup and first 'aha moment'; (4) onboarding email sequence timing and copy. Activation rate improvements of 20–40% are common from focused onboarding testing."
+  - q: "How do you measure activation rate?"
+    a: "Activation rate = (users who completed core action / total new signups) × 100. The core action varies by product: for a project management tool, it might be 'created first project with a teammate.' For an analytics tool, it might be 'viewed dashboard with real data.' Define your activation event based on which action best predicts 30-day retention."
+  - q: "Should I fix onboarding before spending on ads?"
+    a: "Yes. If your activation rate is below 40%, fixing onboarding has higher ROI than increasing ad spend. Doubling ad spend with a 20% activation rate gives you twice as many users dropping out. Fixing activation to 40% means every future marketing dollar works twice as hard — permanently."
 ---
 
 Most SaaS founders have the same problem: they keep spending more on acquisition while their activation rate quietly destroys the economics.

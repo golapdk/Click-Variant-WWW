@@ -5,6 +5,15 @@ pubDate: 2026-04-13
 author: "ClickVariant Team"
 tags: ["a/b testing", "shopify", "cro", "shopify rollouts"]
 image: /blog/images/2026-04-13-shopify-ab-testing-2026.jpg
+faqs:
+  - q: "Does Shopify have built-in A/B testing?"
+    a: "Yes, partially. Shopify launched Rollouts in Winter 2026 — a free native feature for theme-level A/B testing. It lets you test different theme variants against each other. However, it only works at the theme level, can't test individual elements (headlines, CTA copy, product descriptions), and has limited statistical reporting."
+  - q: "What can Shopify Rollouts do that third-party tools can't?"
+    a: "Rollouts is deeply integrated with Shopify's theme system — it handles Liquid template serving and variant assignment natively. For full theme redesign tests (comparing two entirely different store designs), Rollouts is the easiest option. It's free and requires no external snippet."
+  - q: "What can't Shopify Rollouts do?"
+    a: "Rollouts cannot: test individual page elements (headline copy, button text, image placement); run tests on product pages or the cart independently; target by audience segment (device, traffic source, location); run redirect tests to external URLs; or provide heatmaps and click tracking. For element-level and copy testing, you still need a third-party tool like ClickVariant."
+  - q: "How do I install ClickVariant on Shopify?"
+    a: "In Shopify: go to Online Store → Themes → Edit code → theme.liquid. Paste the ClickVariant snippet just before the closing </head> tag. Save. ClickVariant then loads on every page of your store and you can use the visual editor to create variants of any element — product page CTAs, collection page layout, cart page copy — without touching theme code again."
 ---
 
 Shopify just launched free A/B testing. Here's the catch.

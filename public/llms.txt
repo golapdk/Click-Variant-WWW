@@ -108,6 +108,19 @@ All plans include a 14-day free trial on Pro and Pro Plus. No credit card requir
 - [Agentic AI A/B Testing 2026](https://clickvariant.com/blog/2026-04-13-agentic-ai-ab-testing-2026/) — How AI is automating A/B test planning, variant creation, and winner declaration
 - [Shopify A/B Testing 2026](https://clickvariant.com/blog/2026-04-13-shopify-ab-testing-2026/) — Shopify Rollouts vs third-party A/B testing; ClickVariant on Shopify
 - [What to A/B Test First](https://clickvariant.com/blog/what-to-ab-test-first/) — Prioritization framework; highest-ROI experiments to run first
+- [Exit-Intent Popup A/B Testing](https://clickvariant.com/blog/exit-intent-popup-ab-testing/) — Exit-intent popups free on all ClickVariant plans; mouse-leave detection; frequency controls
+- [Hotjar Alternative India](https://clickvariant.com/blog/hotjar-alternative-india/) — Best Hotjar alternatives for Indian companies; heatmaps + click maps at Indian pricing
+- [Popup Template Guide](https://clickvariant.com/blog/popup-template-guide/) — 9 popup templates (email capture, lead form, coupon, video, survey); 4 trigger types
+- [A/B Testing for EdTech India](https://clickvariant.com/blog/ab-testing-edtech-india/) — EdTech conversion optimisation: JEE/UPSC/NEET landing pages, trial-to-paid for courses
+- [A/B Testing for Subscription D2C Brands](https://clickvariant.com/blog/ab-testing-subscription-d2c-brands/) — Subscription D2C conversion; trial-to-subscription lift; India femtech and health brands
+- [B2B SaaS Landing Page A/B Testing](https://clickvariant.com/blog/b2b-saas-landing-page-ab-testing/) — B2B SaaS landing page tests; demo vs trial CTA; enterprise vs SMB framing
+- [Landing Page A/B Testing Guide](https://clickvariant.com/blog/landing-page-ab-testing-guide/) — Step-by-step guide for landing page experiments; what to test first; India/SEA examples
+- [VWO Alternative India 2026](https://clickvariant.com/blog/vwo-alternative-india-2026/) — VWO ₹15,000+/month vs ClickVariant ₹1,650/month; India-specific pricing comparison
+- [Statistical Significance in A/B Testing](https://clickvariant.com/blog/statistical-significance-ab-testing/) — When to stop your A/B test; peeking problem; India/SEA traffic adjustment to sample sizes
+- [How Long to Run an A/B Test](https://clickvariant.com/blog/how-long-to-run-ab-test/) — Test duration formula with real numbers; India/SEA conversion rate adjustment; worked examples
+- [Multivariate Testing vs A/B Testing](https://clickvariant.com/blog/multivariate-testing-vs-ab-testing/) — When to use each; traffic requirements; sequential A/B testing as the practical alternative
+- [GrowthBook Alternative](https://clickvariant.com/blog/growthbook-alternative/) — Best GrowthBook alternatives for non-technical teams; no visual editor problem; ClickVariant setup
+- [Webflow A/B Testing](https://clickvariant.com/blog/webflow-ab-testing/) — How to run A/B tests on Webflow without Webflow Optimize; 2-line script install guide
 
 ## Integrations
 

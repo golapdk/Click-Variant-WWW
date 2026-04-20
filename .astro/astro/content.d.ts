@@ -316,9 +316,23 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
+"growthbook-alternative.md": {
+	id: "growthbook-alternative.md";
+  slug: "growthbook-alternative";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
 "hotjar-alternative-india.md": {
 	id: "hotjar-alternative-india.md";
   slug: "hotjar-alternative-india";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"how-long-to-run-ab-test.md": {
+	id: "how-long-to-run-ab-test.md";
+  slug: "how-long-to-run-ab-test";
   body: string;
   collection: "blog";
   data: InferEntrySchema<"blog">
@@ -340,6 +354,13 @@ declare module 'astro:content' {
 "mobile-ab-testing-india-2026.md": {
 	id: "mobile-ab-testing-india-2026.md";
   slug: "mobile-ab-testing-india-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"multivariate-testing-vs-ab-testing.md": {
+	id: "multivariate-testing-vs-ab-testing.md";
+  slug: "multivariate-testing-vs-ab-testing";
   body: string;
   collection: "blog";
   data: InferEntrySchema<"blog">
@@ -386,6 +407,13 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
+"statistical-significance-ab-testing.md": {
+	id: "statistical-significance-ab-testing.md";
+  slug: "statistical-significance-ab-testing";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
 "statsig-alternative-2026.md": {
 	id: "statsig-alternative-2026.md";
   slug: "statsig-alternative-2026";
@@ -410,6 +438,13 @@ declare module 'astro:content' {
 "vwo-alternative-india.md": {
 	id: "vwo-alternative-india.md";
   slug: "vwo-alternative-india";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"webflow-ab-testing.md": {
+	id: "webflow-ab-testing.md";
+  slug: "webflow-ab-testing";
   body: string;
   collection: "blog";
   data: InferEntrySchema<"blog">

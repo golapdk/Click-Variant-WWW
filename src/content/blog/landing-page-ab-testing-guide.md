@@ -5,6 +5,15 @@ pubDate: 2026-04-17
 author: "ClickVariant Team"
 tags: ["landing page a/b testing", "a/b testing", "cro", "conversion optimisation", "landing pages"]
 image: /blog/images/landing-page-ab-testing-guide.jpg
+faqs:
+  - q: "What should I test first on my landing page?"
+    a: "Test your headline first. It's seen by 100% of visitors, produces the largest effect sizes, and takes 30 minutes to implement. After a headline winner, test your primary CTA copy, then social proof placement. This order maximises learnings per test while minimising implementation effort."
+  - q: "How much traffic do I need to run a landing page A/B test?"
+    a: "To detect a 20% relative lift (e.g., 3% to 3.6% conversion) at 95% confidence, you need approximately 770 visitors total (385 per variant). At 100 daily visitors, that's about 8 days. To detect a smaller 10% lift, you need ~3,000 total visitors. Most landing pages with 50+ daily visitors can run meaningful tests."
+  - q: "How do I know when my landing page A/B test is done?"
+    a: "Stop when you have (1) reached 95% statistical confidence or higher, (2) completed at least one full week to account for day-of-week variation, and (3) met your minimum sample size target. Do not stop based on early results — peeking at results before sample size is reached is the #1 cause of false positives in A/B testing."
+  - q: "Can I A/B test a landing page without a developer?"
+    a: "Yes. ClickVariant's visual editor lets you test any landing page element — headline, CTA copy, images, form fields, layout — without writing code. Install one JavaScript snippet once (takes 5 minutes with developer help or via CMS custom code field), then run unlimited tests from the visual dashboard."
 ---
 
 **Landing page A/B testing** is the highest-ROI activity available to most growth teams. The math is straightforward: a landing page with 10,000 monthly visitors converting at 3% generates 300 leads. The same page converting at 4% generates 400 leads — a 33% increase in leads from the same traffic, for the cost of one test.

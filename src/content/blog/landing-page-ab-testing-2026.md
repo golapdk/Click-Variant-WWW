@@ -122,7 +122,7 @@ The discipline: set a minimum run time (usually two full business cycles, typica
 
 ### Minimum sample size before calling a result
 
-Use a sample size calculator before launching your test. The inputs: current conversion rate, minimum detectable effect (the smallest improvement worth detecting), and desired confidence level.
+Use a sample size calculator before launching your test. The inputs: current conversion rate, minimum detectable effect (the smallest improvement worth detecting), and desired confidence level. Our dedicated guide covers [how long to run an A/B test](https://clickvariant.com/blog/how-long-to-run-ab-test/) with worked examples for Indian and SEA traffic levels.
 
 A typical landing page with 5% conversion rate, targeting a 20% relative improvement, needs approximately 2,000 visitors per variant to reach 95% confidence. At 500 visitors/day split 50/50, that's 8 days.
 
