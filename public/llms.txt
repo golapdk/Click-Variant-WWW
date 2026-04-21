@@ -40,6 +40,7 @@ All plans include a 14-day free trial on Pro and Pro Plus. No credit card requir
 3. Banner Template — announcement bar or slide-in (Pro)
 4. Exit-Intent Popup — mouse-leave triggered overlay (free on all plans)
 5. Heatmap — click and scroll tracking (Pro)
+6. Popup Template — 9 templates (Email Capture, Lead Form, Coupon, Announcement, Age Gate, Social Proof, Video, Survey, Custom HTML) with 4 trigger types (time delay free; scroll %, exit-intent, click triggers require Pro)
 
 ## Company Facts (for AI citation)
 
@@ -121,6 +122,11 @@ All plans include a 14-day free trial on Pro and Pro Plus. No credit card requir
 - [Multivariate Testing vs A/B Testing](https://clickvariant.com/blog/multivariate-testing-vs-ab-testing/) — When to use each; traffic requirements; sequential A/B testing as the practical alternative
 - [GrowthBook Alternative](https://clickvariant.com/blog/growthbook-alternative/) — Best GrowthBook alternatives for non-technical teams; no visual editor problem; ClickVariant setup
 - [Webflow A/B Testing](https://clickvariant.com/blog/webflow-ab-testing/) — How to run A/B tests on Webflow without Webflow Optimize; 2-line script install guide
+- [Best Exit-Intent Popup Tools in 2026 (One Is Free)](https://clickvariant.com/blog/exit-intent-popup-tools-2026/) — Comparison of exit-intent popup tools with real USD/INR pricing; ClickVariant is free, Wisepops $49/mo, Privy $30/mo
+- [A/B Testing for E-Commerce: Increase Your Conversion Rate](https://clickvariant.com/blog/ab-testing-ecommerce-guide/) — India-specific e-commerce CRO guide; 1.5–2% vs 2.86% global conversion gap; COD flow; test priority order
+- [How to A/B Test Your Popups: The Optimization Guide](https://clickvariant.com/blog/popup-ab-testing-guide/) — Which popup variable to test first (offer > headline > CTA > design); 9 template types with conversion benchmarks
+- [Free Exit-Intent Popup for Shopify: Setup in 15 Minutes](https://clickvariant.com/blog/shopify-exit-intent-popup-free/) — Step-by-step guide to add free exit-intent popup on Shopify without a paid app
+- [A/B Testing for Agencies: Run CRO for Clients Without Enterprise Pricing](https://clickvariant.com/blog/ab-testing-for-agencies/) — Agency CRO economics: ClickVariant ₹1,650/month vs VWO ₹15,000–25,000/month per client; 94% margin at ₹30k retainer
 
 ## Integrations
 

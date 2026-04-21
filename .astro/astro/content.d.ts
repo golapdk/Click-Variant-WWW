@@ -190,9 +190,23 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
+"ab-testing-ecommerce-guide.md": {
+	id: "ab-testing-ecommerce-guide.md";
+  slug: "ab-testing-ecommerce-guide";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
 "ab-testing-edtech-india.md": {
 	id: "ab-testing-edtech-india.md";
   slug: "ab-testing-edtech-india";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"ab-testing-for-agencies.md": {
+	id: "ab-testing-for-agencies.md";
+  slug: "ab-testing-for-agencies";
   body: string;
   collection: "blog";
   data: InferEntrySchema<"blog">
@@ -302,6 +316,13 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
+"exit-intent-popup-tools-2026.md": {
+	id: "exit-intent-popup-tools-2026.md";
+  slug: "exit-intent-popup-tools-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
 "free-ab-testing-tool-2026.md": {
 	id: "free-ab-testing-tool-2026.md";
   slug: "free-ab-testing-tool-2026";
@@ -386,6 +407,13 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
+"popup-ab-testing-guide.md": {
+	id: "popup-ab-testing-guide.md";
+  slug: "popup-ab-testing-guide";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
 "popup-template-guide.md": {
 	id: "popup-template-guide.md";
   slug: "popup-template-guide";
@@ -403,6 +431,13 @@ declare module 'astro:content' {
 "saas-pricing-page-ab-test.md": {
 	id: "saas-pricing-page-ab-test.md";
   slug: "saas-pricing-page-ab-test";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"shopify-exit-intent-popup-free.md": {
+	id: "shopify-exit-intent-popup-free.md";
+  slug: "shopify-exit-intent-popup-free";
   body: string;
   collection: "blog";
   data: InferEntrySchema<"blog">
