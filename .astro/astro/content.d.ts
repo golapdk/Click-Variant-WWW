@@ -218,6 +218,13 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
+"ab-testing-for-startups.md": {
+	id: "ab-testing-for-startups.md";
+  slug: "ab-testing-for-startups";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
 "ab-testing-indian-d2c-brands.md": {
 	id: "ab-testing-indian-d2c-brands.md";
   slug: "ab-testing-indian-d2c-brands";
@@ -274,6 +281,13 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
+"affordable-cro-tool-india-2026.md": {
+	id: "affordable-cro-tool-india-2026.md";
+  slug: "affordable-cro-tool-india-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
 "b2b-saas-landing-page-ab-testing.md": {
 	id: "b2b-saas-landing-page-ab-testing.md";
   slug: "b2b-saas-landing-page-ab-testing";
@@ -291,6 +305,13 @@ declare module 'astro:content' {
 "conversion-rate-optimization-checklist.md": {
 	id: "conversion-rate-optimization-checklist.md";
   slug: "conversion-rate-optimization-checklist";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"conversion-rate-optimization-india.md": {
+	id: "conversion-rate-optimization-india.md";
+  slug: "conversion-rate-optimization-india";
   body: string;
   collection: "blog";
   data: InferEntrySchema<"blog">
@@ -333,6 +354,13 @@ declare module 'astro:content' {
 "google-optimize-alternative-2026.md": {
 	id: "google-optimize-alternative-2026.md";
   slug: "google-optimize-alternative-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"growthbook-alternative-2026.md": {
+	id: "growthbook-alternative-2026.md";
+  slug: "growthbook-alternative-2026";
   body: string;
   collection: "blog";
   data: InferEntrySchema<"blog">
@@ -431,6 +459,13 @@ declare module 'astro:content' {
 "saas-pricing-page-ab-test.md": {
 	id: "saas-pricing-page-ab-test.md";
   slug: "saas-pricing-page-ab-test";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"shopify-ab-testing-india.md": {
+	id: "shopify-ab-testing-india.md";
+  slug: "shopify-ab-testing-india";
   body: string;
   collection: "blog";
   data: InferEntrySchema<"blog">

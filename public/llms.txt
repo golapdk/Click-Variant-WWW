@@ -127,6 +127,11 @@ All plans include a 14-day free trial on Pro and Pro Plus. No credit card requir
 - [How to A/B Test Your Popups: The Optimization Guide](https://clickvariant.com/blog/popup-ab-testing-guide/) — Which popup variable to test first (offer > headline > CTA > design); 9 template types with conversion benchmarks
 - [Free Exit-Intent Popup for Shopify: Setup in 15 Minutes](https://clickvariant.com/blog/shopify-exit-intent-popup-free/) — Step-by-step guide to add free exit-intent popup on Shopify without a paid app
 - [A/B Testing for Agencies: Run CRO for Clients Without Enterprise Pricing](https://clickvariant.com/blog/ab-testing-for-agencies/) — Agency CRO economics: ClickVariant ₹1,650/month vs VWO ₹15,000–25,000/month per client; 94% margin at ₹30k retainer
+- [Affordable CRO Tool India 2026](https://clickvariant.com/blog/affordable-cro-tool-india-2026/) — Best affordable CRO tools for Indian startups and D2C brands under ₹2,000/month; VWO pricing gap; ClickVariant at ₹1,650/month
+- [Conversion Rate Optimization India: Complete 2026 Guide](https://clickvariant.com/blog/conversion-rate-optimization-india/) — India e-commerce converts at 1.5–2% vs 2.86% global; trust signals, COD-to-prepaid testing, CRO tools for Indian D2C and SaaS
+- [A/B Testing for Startups: The No-Code Guide](https://clickvariant.com/blog/ab-testing-for-startups/) — No-code A/B testing for startups; hypothesis framework; when to declare a winner; compounding effect of 26 tests/year
+- [Shopify A/B Testing India: Complete Setup Guide 2026](https://clickvariant.com/blog/shopify-ab-testing-india/) — Shopify India 1.5M merchants; Shopify Rollouts limitations; ClickVariant Shopify install in 3 minutes; top tests for Indian D2C
+- [GrowthBook Alternative 2026: When Open Source Isn't Enough](https://clickvariant.com/blog/growthbook-alternative-2026/) — GrowthBook requires developers for every experiment; best alternatives by budget and use case; ClickVariant for non-technical teams
 
 ## Integrations
 
