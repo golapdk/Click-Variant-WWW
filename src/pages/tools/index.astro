@@ -1,0 +1,115 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Navbar from '../../components/Navbar.astro';
+import CTASection from '../../components/CTASection.astro';
+import Footer from '../../components/Footer.astro';
+
+const SITE = 'https://clickvariant.com';
+
+const tools = [
+  {
+    icon: '📊',
+    title: 'A/B Test Significance Calculator',
+    description: 'Find out if your test results are statistically significant. Enter your visitor and conversion counts to get the p-value, confidence level, and a clear winner verdict.',
+    href: '/tools/ab-test-calculator/',
+    badge: 'Most popular',
+    badgeColor: 'bg-brand-coral',
+  },
+  {
+    icon: '🎯',
+    title: 'Sample Size Calculator',
+    description: 'Calculate exactly how many visitors you need per variant before starting a test. Set your baseline conversion rate and minimum detectable effect.',
+    href: '/tools/sample-size-calculator/',
+    badge: null,
+    badgeColor: '',
+  },
+  {
+    icon: '%',
+    title: 'Conversion Rate Calculator',
+    description: 'Convert raw visitors and conversions into a precise conversion rate with 95% confidence intervals and industry benchmark comparisons.',
+    href: '/tools/conversion-rate-calculator/',
+    badge: null,
+    badgeColor: '',
+  },
+  {
+    icon: '📅',
+    title: 'A/B Test Duration Calculator',
+    description: "Estimate how many days you need to run your test to reach statistical power. Avoid peeking — know the end date before you start.",
+    href: '/tools/ab-test-duration-calculator/',
+    badge: null,
+    badgeColor: '',
+  },
+  {
+    icon: '💰',
+    title: 'Revenue Uplift Calculator',
+    description: 'See the real monetary value of a conversion rate improvement. Calculate monthly and annual revenue lift from a winning A/B test.',
+    href: '/tools/revenue-uplift-calculator/',
+    badge: null,
+    badgeColor: '',
+  },
+];
+
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE}/` },
+    { '@type': 'ListItem', position: 2, name: 'Free CRO Tools', item: `${SITE}/tools/` },
+  ],
+};
+---
+
+<Layout
+  title="Free CRO & A/B Testing Tools"
+  description="Free calculators for A/B testing, sample size, conversion rate, test duration, and revenue uplift. No sign-up required."
+  canonicalPath="/tools/"
+  structuredData={[breadcrumbSchema]}
+>
+  <Navbar />
+  <main id="main-content">
+    <!-- Hero -->
+    <section class="bg-gradient-to-br from-brand-navy to-[#3d3d7a] text-white py-20 lg:py-28">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <span class="inline-block px-3 py-1 text-xs font-semibold bg-brand-coral text-white rounded-full uppercase tracking-widest mb-4">Free Tools</span>
+        <h1 class="text-4xl lg:text-5xl font-black mb-5 leading-tight">
+          Free CRO & A/B Testing<br class="hidden sm:block" /> Calculators
+        </h1>
+        <p class="text-lg text-gray-300 max-w-2xl mx-auto">
+          Every tool you need to plan, run, and analyse A/B tests. Accurate formulas, instant results, no sign-up required.
+        </p>
+      </div>
+    </section>
+
+    <!-- Tools grid -->
+    <section class="py-16 lg:py-24 bg-gray-50">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          {tools.map(tool => (
+            <a
+              href={tool.href}
+              class="group flex flex-col bg-white rounded-2xl border border-gray-100 shadow-sm hover:shadow-md hover:border-brand-purple transition-all p-6"
+            >
+              <div class="flex items-start justify-between mb-4">
+                <span class="text-3xl" aria-hidden="true">{tool.icon}</span>
+                {tool.badge && (
+                  <span class={`text-xs font-semibold text-white px-2 py-0.5 rounded-full ${tool.badgeColor}`}>{tool.badge}</span>
+                )}
+              </div>
+              <h2 class="text-base font-bold text-brand-navy mb-2 group-hover:text-brand-purple transition-colors leading-snug">{tool.title}</h2>
+              <p class="text-sm text-gray-600 leading-relaxed flex-1 mb-4">{tool.description}</p>
+              <span class="text-sm font-semibold text-brand-purple flex items-center gap-1 mt-auto">
+                Open tool
+                <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                </svg>
+              </span>
+            </a>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <CTASection />
+  </main>
+  <Footer />
+</Layout>

@@ -1,0 +1,359 @@
+---
+import ToolLayout from '../../layouts/ToolLayout.astro';
+
+const SITE = 'https://clickvariant.com';
+const TOOL_URL = `${SITE}/tools/ab-test-duration-calculator/`;
+
+const steps = [
+  { title: 'Check your daily traffic', desc: 'Look at the average daily unique visitors to the specific page you\'re testing, not your whole site.' },
+  { title: 'Enter your baseline CR', desc: 'Your current conversion rate on that page. Find this in your analytics for the last 30 days.' },
+  { title: 'Set your MDE', desc: 'The minimum relative improvement worth detecting. Lower = longer test. 15–20% is a practical starting point for most teams.' },
+  { title: 'Commit to the end date', desc: 'Write down the date before you start. Don\'t check results or stop early — peeking inflates false positives significantly.' },
+];
+
+const relatedTools = [
+  { slug: 'ab-test-calculator', icon: '📊', name: 'Significance Calculator' },
+  { slug: 'sample-size-calculator', icon: '🎯', name: 'Sample Size' },
+  { slug: 'conversion-rate-calculator', icon: '%', name: 'CR Calculator' },
+  { slug: 'revenue-uplift-calculator', icon: '💰', name: 'Revenue Uplift' },
+];
+
+const faqs = [
+  {
+    q: 'Why should I run a test for at least 7 days?',
+    a: 'A/B tests are affected by day-of-week patterns — Monday visitors often behave very differently from weekend visitors. Running for less than a full week produces biased results that may not hold when you roll out to all traffic.',
+  },
+  {
+    q: 'What happens if I stop my test early?',
+    a: "Stopping when you first see significance is called 'peeking' and inflates your false positive rate well above 5%. If you check significance daily and stop at the first 95% result, your true false positive rate can be 20–30%. Commit to your sample size before starting.",
+  },
+  {
+    q: 'My test would take 6 months — what should I do?',
+    a: 'If a test would take longer than 8 weeks, your options are: (1) increase MDE — only test changes you expect to have a large effect, (2) increase the % of traffic in the experiment, (3) add more variants to test multiple ideas in parallel, or (4) use qualitative research (user interviews, heatmaps) to make a confident decision without a test.',
+  },
+  {
+    q: 'Should I expose 100% of traffic to my A/B test?',
+    a: "For most tests, yes — 100% of page traffic split equally between variants is optimal for speed. Reduce this (e.g., 50% holdout) only for very high-risk changes like complete redesigns, accepting a longer test in exchange for a safety net.",
+  },
+];
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map(f => ({
+    '@type': 'Question',
+    name: f.q,
+    acceptedAnswer: { '@type': 'Answer', text: f.a },
+  })),
+};
+
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE}/` },
+    { '@type': 'ListItem', position: 2, name: 'Free Tools', item: `${SITE}/tools/` },
+    { '@type': 'ListItem', position: 3, name: 'A/B Test Duration Calculator', item: TOOL_URL },
+  ],
+};
+---
+
+<ToolLayout
+  title="A/B Test Duration Calculator — How Long Should You Run Your Test?"
+  description="Free A/B test duration calculator. Enter daily visitors, baseline CR, and MDE → get your test end date instantly. Avoid peeking — commit before you start."
+  canonicalPath="/tools/ab-test-duration-calculator/"
+  heading="A/B Test Duration Calculator — How Long Should You Run Your Test?"
+  subheading="Get your test end date before you start. Enter your traffic and MDE — never stop a test too early again."
+  structuredData={[faqSchema, breadcrumbSchema]}
+>
+  <section class="py-16 lg:py-20 bg-gray-50">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div id="shared-notice" class="hidden mb-6 p-3 bg-blue-50 border border-blue-200 rounded-xl text-sm text-blue-700 flex items-center gap-2">
+        <svg class="w-4 h-4 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1"/></svg>
+        Showing shared configuration — edit any field to recalculate
+        <button onclick="document.getElementById('shared-notice').classList.add('hidden')" class="ml-auto text-blue-400 hover:text-blue-600 text-lg leading-none">×</button>
+      </div>
+
+      <div class="grid lg:grid-cols-2 gap-8 items-start">
+        <!-- Inputs -->
+        <div class="bg-white rounded-2xl border border-gray-100 shadow-sm p-6 lg:p-8">
+          <h2 class="text-lg font-bold text-brand-navy mb-6">Test parameters</h2>
+          <div class="space-y-5">
+            <div>
+              <label for="daily-visitors" class="block text-sm font-semibold text-gray-700 mb-1.5">Daily unique visitors to this page</label>
+              <input id="daily-visitors" type="number" min="1" placeholder="e.g. 800"
+                class="w-full px-4 py-3 border border-gray-200 rounded-xl text-gray-900 focus:outline-none focus:ring-2 focus:ring-brand-purple focus:border-transparent text-base" />
+            </div>
+            <div>
+              <label for="baseline-cr" class="block text-sm font-semibold text-gray-700 mb-1.5">Baseline conversion rate (%)</label>
+              <input id="baseline-cr" type="number" min="0.01" max="99" step="0.01" placeholder="e.g. 4"
+                class="w-full px-4 py-3 border border-gray-200 rounded-xl text-gray-900 focus:outline-none focus:ring-2 focus:ring-brand-purple focus:border-transparent text-base" />
+            </div>
+            <div>
+              <label for="mde" class="block text-sm font-semibold text-gray-700 mb-1.5">Minimum detectable effect (%)</label>
+              <input id="mde" type="number" min="0.1" max="100" step="0.1" placeholder="e.g. 15"
+                class="w-full px-4 py-3 border border-gray-200 rounded-xl text-gray-900 focus:outline-none focus:ring-2 focus:ring-brand-purple focus:border-transparent text-base" />
+              <p class="text-xs text-gray-400 mt-1">Relative improvement to detect reliably</p>
+            </div>
+            <div class="grid grid-cols-2 gap-4">
+              <div>
+                <label for="variants" class="block text-sm font-semibold text-gray-700 mb-1.5">Variants (incl. control)</label>
+                <select id="variants" class="w-full px-4 py-3 border border-gray-200 rounded-xl text-gray-900 focus:outline-none focus:ring-2 focus:ring-brand-purple bg-white text-base">
+                  <option value="2" selected>2 (A/B)</option>
+                  <option value="3">3 (A/B/C)</option>
+                  <option value="4">4 (A/B/C/D)</option>
+                </select>
+              </div>
+              <div>
+                <label for="traffic-pct" class="block text-sm font-semibold text-gray-700 mb-1.5">Traffic in test (%)</label>
+                <input id="traffic-pct" type="number" min="1" max="100" value="100"
+                  class="w-full px-4 py-3 border border-gray-200 rounded-xl text-gray-900 focus:outline-none focus:ring-2 focus:ring-brand-purple focus:border-transparent text-base" />
+              </div>
+            </div>
+            <div class="grid grid-cols-2 gap-4">
+              <div>
+                <label for="confidence" class="block text-sm font-semibold text-gray-700 mb-1.5">Confidence level</label>
+                <select id="confidence" class="w-full px-4 py-3 border border-gray-200 rounded-xl text-gray-900 focus:outline-none focus:ring-2 focus:ring-brand-purple bg-white text-base">
+                  <option value="95" selected>95%</option>
+                  <option value="99">99%</option>
+                </select>
+              </div>
+              <div>
+                <label for="power" class="block text-sm font-semibold text-gray-700 mb-1.5">Statistical power</label>
+                <select id="power" class="w-full px-4 py-3 border border-gray-200 rounded-xl text-gray-900 focus:outline-none focus:ring-2 focus:ring-brand-purple bg-white text-base">
+                  <option value="80" selected>80%</option>
+                  <option value="90">90%</option>
+                </select>
+              </div>
+            </div>
+            <p id="input-error" class="text-sm text-red-500 hidden"></p>
+          </div>
+        </div>
+
+        <!-- Results -->
+        <div class="bg-white rounded-2xl border border-gray-100 shadow-sm p-6 lg:p-8">
+          <h2 class="text-lg font-bold text-brand-navy mb-6">Test duration</h2>
+
+          <div id="results-placeholder" class="flex items-center justify-center h-48 text-gray-400 text-sm">
+            Enter parameters on the left to calculate
+          </div>
+
+          <div id="results-content" class="hidden space-y-4">
+            <div class="p-6 bg-brand-navy rounded-2xl text-center">
+              <p class="text-sm text-gray-400 mb-1">Estimated duration</p>
+              <p class="text-5xl font-black text-white" id="duration-days">—</p>
+              <p class="text-sm text-gray-400 mt-1" id="end-date"></p>
+            </div>
+            <div id="warning" class="hidden p-4 rounded-xl text-sm"></div>
+            <div class="grid grid-cols-2 gap-4">
+              <div class="p-4 bg-gray-50 rounded-xl text-center">
+                <p class="text-xs text-gray-500 mb-1">Per-variant visitors</p>
+                <p class="text-xl font-black text-brand-navy" id="per-variant">—</p>
+              </div>
+              <div class="p-4 bg-gray-50 rounded-xl text-center">
+                <p class="text-xs text-gray-500 mb-1">Total visitors needed</p>
+                <p class="text-xl font-black text-brand-navy" id="total-needed">—</p>
+              </div>
+              <div class="p-4 bg-gray-50 rounded-xl text-center">
+                <p class="text-xs text-gray-500 mb-1">Daily visitors in test</p>
+                <p class="text-xl font-black text-brand-navy" id="daily-in-test">—</p>
+              </div>
+              <div class="p-4 bg-gray-50 rounded-xl text-center">
+                <p class="text-xs text-gray-500 mb-1">Detectable CR</p>
+                <p class="text-xl font-black text-brand-navy" id="detectable-cr">—</p>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Share & Embed — always visible -->
+          <div class="flex flex-wrap gap-2 pt-4 mt-4 border-t border-gray-100">
+            <button id="share-btn"
+              class="flex items-center gap-2 px-4 py-2 text-sm font-semibold text-brand-navy border border-gray-200 rounded-xl hover:border-brand-purple hover:text-brand-purple transition-colors">
+              <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z"/></svg>
+              Share
+            </button>
+            <button id="toggle-embed"
+              class="flex items-center gap-2 px-4 py-2 text-sm font-semibold text-gray-500 border border-gray-200 rounded-xl hover:border-gray-300 hover:text-gray-700 transition-colors">
+              <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/></svg>
+              Embed
+            </button>
+          </div>
+          <div id="embed-block" class="hidden rounded-xl overflow-hidden border border-gray-800">
+            <div class="flex items-center justify-between bg-gray-900 px-4 py-2">
+              <p class="text-xs text-gray-400">Embed with current settings</p>
+              <button id="copy-embed" class="text-xs font-semibold text-white bg-brand-purple px-3 py-1 rounded-lg hover:opacity-80">Copy</button>
+            </div>
+            <pre class="bg-gray-950 text-xs text-green-400 p-4 overflow-x-auto whitespace-pre-wrap leading-relaxed" id="embed-code"></pre>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How to use -->
+  <section class="py-16 bg-white">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-black text-brand-navy mb-2">How to use this calculator</h2>
+      <p class="text-gray-500 mb-10">Plan your test end date before running a single visitor through it.</p>
+      <div class="grid sm:grid-cols-2 gap-8">
+        {steps.map((step, i) => (
+          <div class="flex gap-4">
+            <div class="flex-shrink-0 w-9 h-9 rounded-full bg-brand-gradient flex items-center justify-center">
+              <span class="text-white text-sm font-black">{i + 1}</span>
+            </div>
+            <div>
+              <h3 class="font-bold text-brand-navy mb-1">{step.title}</h3>
+              <p class="text-sm text-gray-600 leading-relaxed">{step.desc}</p>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Related tools -->
+  <section class="py-12 bg-gray-50 border-t border-gray-100">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <p class="text-xs font-bold text-gray-400 uppercase tracking-widest mb-5">Related free tools</p>
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+        {relatedTools.map(t => (
+          <a href={`/tools/${t.slug}/`}
+            class="flex items-center gap-3 p-4 bg-white rounded-xl border border-gray-100 hover:border-brand-purple hover:shadow-sm transition-all group">
+            <span class="text-xl">{t.icon}</span>
+            <span class="text-xs font-semibold text-gray-700 group-hover:text-brand-purple transition-colors leading-snug">{t.name}</span>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="py-16 bg-white">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-black text-brand-navy mb-8">Frequently asked questions</h2>
+      <div class="space-y-6">
+        {faqs.map(faq => (
+          <div class="border-b border-gray-100 pb-6">
+            <h3 class="font-bold text-brand-navy mb-2">{faq.q}</h3>
+            <p class="text-gray-600 text-sm leading-relaxed">{faq.a}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+</ToolLayout>
+
+<script is:inline>
+  const Z_ALPHA = { 95: 1.96, 99: 2.576 };
+  const Z_BETA  = { 80: 0.8416, 90: 1.2816 };
+  const P = { daily: 'daily-visitors', cr: 'baseline-cr', mde: 'mde', variants: 'variants', traffic: 'traffic-pct', conf: 'confidence', power: 'power' };
+
+  function calcN(p1, mde, za, zb) {
+    const p2 = p1 * (1 + mde/100);
+    if (p2 >= 1) return null;
+    return Math.ceil(Math.pow(za+zb, 2) * (p1*(1-p1) + p2*(1-p2)) / Math.pow(p2-p1, 2));
+  }
+
+  function addDays(days) {
+    const d = new Date(); d.setDate(d.getDate() + days);
+    return d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
+  }
+
+  function syncURL() {
+    const sp = new URLSearchParams();
+    Object.entries(P).forEach(([key, id]) => { const v = document.getElementById(id).value; if (v) sp.set(key, v); });
+    if (new URLSearchParams(window.location.search).get('embed') === '1') sp.set('embed', '1');
+    history.replaceState(null, '', sp.toString() ? '?' + sp.toString() : location.pathname);
+  }
+
+  function buildIframe(src) {
+    return `<iframe\n  src="${src}"\n  width="100%"\n  height="720"\n  frameborder="0"\n  style="border-radius:16px;border:1px solid #e5e7eb;"\n  title="A/B Test Duration Calculator by ClickVariant"\n  loading="lazy"\n></iframe>`;
+  }
+
+  function flashBtn(id, temp, orig) {
+    const btn = document.getElementById(id); if (!btn) return;
+    btn.textContent = temp; setTimeout(() => btn.textContent = orig, 2000);
+  }
+
+  function calculate() {
+    syncURL();
+    const daily   = parseFloat(document.getElementById('daily-visitors').value);
+    const cr      = parseFloat(document.getElementById('baseline-cr').value);
+    const mde     = parseFloat(document.getElementById('mde').value);
+    const vars    = parseInt(document.getElementById('variants').value);
+    const traffic = parseFloat(document.getElementById('traffic-pct').value) || 100;
+    const conf    = parseInt(document.getElementById('confidence').value);
+    const pow     = parseInt(document.getElementById('power').value);
+    const err     = document.getElementById('input-error');
+    err.classList.add('hidden');
+
+    if (isNaN(daily)||isNaN(cr)||isNaN(mde)||daily<1||cr<=0||cr>=100||mde<=0) { showPlaceholder(); return; }
+
+    const n = calcN(cr/100, mde, Z_ALPHA[conf], Z_BETA[pow]);
+    if (!n) { err.textContent='MDE would push CR above 100%.'; err.classList.remove('hidden'); showPlaceholder(); return; }
+
+    const total = n * vars;
+    const dailyInTest = Math.floor(daily * (traffic/100));
+    const days = dailyInTest > 0 ? Math.ceil(total/dailyInTest) : null;
+
+    document.getElementById('duration-days').textContent = days ? days + ' days' : '∞';
+    document.getElementById('end-date').textContent = days ? 'End date: ' + addDays(days) : '';
+    document.getElementById('per-variant').textContent  = n.toLocaleString();
+    document.getElementById('total-needed').textContent = total.toLocaleString();
+    document.getElementById('daily-in-test').textContent = dailyInTest.toLocaleString();
+    document.getElementById('detectable-cr').textContent = ((cr/100)*(1+mde/100)*100).toFixed(2) + '%';
+
+    const warn = document.getElementById('warning');
+    if (days && days < 7) {
+      warn.className = 'p-4 rounded-xl text-sm bg-yellow-50 border border-yellow-200 text-yellow-700';
+      warn.classList.remove('hidden');
+      warn.textContent = '⚠️ ' + days + ' days is under a full week. Run at least 7 days to capture weekly traffic patterns.';
+    } else if (days && days > 90) {
+      warn.className = 'p-4 rounded-xl text-sm bg-orange-50 border border-orange-200 text-orange-700';
+      warn.classList.remove('hidden');
+      warn.textContent = '⚠️ ' + days + ' days is a long test. Consider raising MDE or exposing more traffic to shorten runtime.';
+    } else {
+      warn.classList.add('hidden');
+    }
+
+    document.getElementById('results-placeholder').classList.add('hidden');
+    document.getElementById('results-content').classList.remove('hidden');
+  }
+
+  function showPlaceholder() {
+    document.getElementById('results-placeholder').classList.remove('hidden');
+    document.getElementById('results-content').classList.add('hidden');
+  }
+
+  function initFromURL() {
+    const sp = new URLSearchParams(window.location.search);
+    let had = false;
+    Object.entries(P).forEach(([key, id]) => { const v = sp.get(key); if (v !== null) { document.getElementById(id).value = v; had = true; } });
+    if (had) { document.getElementById('shared-notice').classList.remove('hidden'); calculate(); }
+  }
+
+  document.getElementById('share-btn').addEventListener('click', () => {
+    syncURL();
+    navigator.clipboard?.writeText(window.location.href).then(() => flashBtn('share-btn', '✓ Copied!', 'Share'));
+  });
+  document.getElementById('toggle-embed').addEventListener('click', () => {
+    const block = document.getElementById('embed-block');
+    const hidden = block.classList.toggle('hidden');
+    if (!hidden) {
+      const url = new URL(window.location.href); url.searchParams.set('embed', '1');
+      document.getElementById('embed-code').textContent = buildIframe(url.toString());
+    }
+  });
+  document.getElementById('copy-embed').addEventListener('click', () => {
+    navigator.clipboard?.writeText(document.getElementById('embed-code').textContent).then(() => flashBtn('copy-embed', 'Copied!', 'Copy'));
+  });
+
+  Object.values(P).forEach(id => {
+    const el = document.getElementById(id);
+    el.addEventListener('input', calculate);
+    el.addEventListener('change', calculate);
+  });
+  initFromURL();
+</script>

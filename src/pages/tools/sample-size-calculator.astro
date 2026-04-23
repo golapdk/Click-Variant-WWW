@@ -1,0 +1,344 @@
+---
+import ToolLayout from '../../layouts/ToolLayout.astro';
+
+const SITE = 'https://clickvariant.com';
+const TOOL_URL = `${SITE}/tools/sample-size-calculator/`;
+
+const steps = [
+  { title: 'Find your baseline CR', desc: 'Go to your analytics and note the current conversion rate of the page you\'re testing. This is your starting point.' },
+  { title: 'Set your MDE', desc: 'Decide the smallest relative improvement worth detecting. 10–20% is typical. Smaller MDE = more traffic needed.' },
+  { title: 'Choose confidence & power', desc: '95% confidence and 80% power are industry defaults. Use 99%/90% for high-revenue pages where a false positive is costly.' },
+  { title: 'Commit before you start', desc: 'Note the per-variant sample size. Don\'t peek at results until you\'ve collected that many visitors in each variant.' },
+];
+
+const relatedTools = [
+  { slug: 'ab-test-calculator', icon: '📊', name: 'Significance Calculator' },
+  { slug: 'ab-test-duration-calculator', icon: '📅', name: 'Duration Calculator' },
+  { slug: 'conversion-rate-calculator', icon: '%', name: 'CR Calculator' },
+  { slug: 'revenue-uplift-calculator', icon: '💰', name: 'Revenue Uplift' },
+];
+
+const faqs = [
+  {
+    q: 'What is the Minimum Detectable Effect (MDE)?',
+    a: 'The MDE is the smallest relative improvement you care about detecting. If your baseline is 5% and you set MDE to 10%, the calculator sizes your test to reliably detect a variant converting at 5.5% or higher. Smaller MDE = larger sample needed. Most teams use 10–20% for iterative tests.',
+  },
+  {
+    q: 'Should I use 80% or 90% statistical power?',
+    a: '80% power (the default) means an 80% chance of detecting a real effect if it exists. 90% power requires about 25% more traffic. Use 90% for decisions with large revenue impact; 80% is fine for most iterative tests.',
+  },
+  {
+    q: 'Why does adding more variants increase sample size?',
+    a: 'Each variant needs its own independent sample. With 3 variants you need 3× the per-variant sample. For 3+ variants, also consider using 99% confidence to account for the increased chance of a false positive from multiple comparisons.',
+  },
+  {
+    q: 'What if I have very low traffic?',
+    a: 'Low traffic means you need to either run tests for longer, increase your MDE (only test for larger changes), or combine with qualitative research. If a test would take longer than 8 weeks, reconsider whether A/B testing is the right approach for that page right now.',
+  },
+];
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map(f => ({
+    '@type': 'Question',
+    name: f.q,
+    acceptedAnswer: { '@type': 'Answer', text: f.a },
+  })),
+};
+
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE}/` },
+    { '@type': 'ListItem', position: 2, name: 'Free Tools', item: `${SITE}/tools/` },
+    { '@type': 'ListItem', position: 3, name: 'Sample Size Calculator', item: TOOL_URL },
+  ],
+};
+---
+
+<ToolLayout
+  title="A/B Test Sample Size Calculator (Free + Formula Explained)"
+  description="Free A/B test sample size calculator. Enter your baseline conversion rate and MDE to find out exactly how many visitors you need per variant before starting."
+  canonicalPath="/tools/sample-size-calculator/"
+  heading="A/B Test Sample Size Calculator (Free + Formula Explained)"
+  subheading="Know exactly how many visitors you need per variant — before you start — so you never stop a test too early."
+  structuredData={[faqSchema, breadcrumbSchema]}
+>
+  <section class="py-16 lg:py-20 bg-gray-50">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div id="shared-notice" class="hidden mb-6 p-3 bg-blue-50 border border-blue-200 rounded-xl text-sm text-blue-700 flex items-center gap-2">
+        <svg class="w-4 h-4 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1"/></svg>
+        Showing shared configuration — edit any field to recalculate
+        <button onclick="document.getElementById('shared-notice').classList.add('hidden')" class="ml-auto text-blue-400 hover:text-blue-600 text-lg leading-none">×</button>
+      </div>
+
+      <div class="grid lg:grid-cols-2 gap-8 items-start">
+        <!-- Inputs -->
+        <div class="bg-white rounded-2xl border border-gray-100 shadow-sm p-6 lg:p-8">
+          <h2 class="text-lg font-bold text-brand-navy mb-6">Test parameters</h2>
+          <div class="space-y-5">
+            <div>
+              <label for="baseline-cr" class="block text-sm font-semibold text-gray-700 mb-1.5">Baseline conversion rate (%)</label>
+              <input id="baseline-cr" type="number" min="0.01" max="99.99" step="0.01" placeholder="e.g. 3.5"
+                class="w-full px-4 py-3 border border-gray-200 rounded-xl text-gray-900 focus:outline-none focus:ring-2 focus:ring-brand-purple focus:border-transparent text-base" />
+              <p class="text-xs text-gray-400 mt-1">Your current conversion rate on the page being tested</p>
+            </div>
+            <div>
+              <label for="mde" class="block text-sm font-semibold text-gray-700 mb-1.5">Minimum detectable effect (%)</label>
+              <input id="mde" type="number" min="0.1" max="100" step="0.1" placeholder="e.g. 10"
+                class="w-full px-4 py-3 border border-gray-200 rounded-xl text-gray-900 focus:outline-none focus:ring-2 focus:ring-brand-purple focus:border-transparent text-base" />
+              <p class="text-xs text-gray-400 mt-1">Relative improvement to detect — 10% MDE on 5% CR means detecting 5.5%+</p>
+            </div>
+            <div class="grid grid-cols-2 gap-4">
+              <div>
+                <label for="confidence" class="block text-sm font-semibold text-gray-700 mb-1.5">Confidence level</label>
+                <select id="confidence" class="w-full px-4 py-3 border border-gray-200 rounded-xl text-gray-900 focus:outline-none focus:ring-2 focus:ring-brand-purple bg-white text-base">
+                  <option value="95" selected>95% (standard)</option>
+                  <option value="99">99% (strict)</option>
+                </select>
+              </div>
+              <div>
+                <label for="power" class="block text-sm font-semibold text-gray-700 mb-1.5">Statistical power</label>
+                <select id="power" class="w-full px-4 py-3 border border-gray-200 rounded-xl text-gray-900 focus:outline-none focus:ring-2 focus:ring-brand-purple bg-white text-base">
+                  <option value="80" selected>80%</option>
+                  <option value="90">90%</option>
+                </select>
+              </div>
+            </div>
+            <div>
+              <label for="variants" class="block text-sm font-semibold text-gray-700 mb-1.5">Variants (including control)</label>
+              <select id="variants" class="w-full px-4 py-3 border border-gray-200 rounded-xl text-gray-900 focus:outline-none focus:ring-2 focus:ring-brand-purple bg-white text-base">
+                <option value="2" selected>2 (A/B test)</option>
+                <option value="3">3 (A/B/C test)</option>
+                <option value="4">4 (A/B/C/D test)</option>
+              </select>
+            </div>
+            <div>
+              <label for="daily-visitors" class="block text-sm font-semibold text-gray-700 mb-1.5">Daily visitors to this page <span class="font-normal text-gray-400">(optional)</span></label>
+              <input id="daily-visitors" type="number" min="1" placeholder="e.g. 500"
+                class="w-full px-4 py-3 border border-gray-200 rounded-xl text-gray-900 focus:outline-none focus:ring-2 focus:ring-brand-purple focus:border-transparent text-base" />
+              <p class="text-xs text-gray-400 mt-1">Used to estimate test duration in days</p>
+            </div>
+            <p id="input-error" class="text-sm text-red-500 hidden"></p>
+          </div>
+        </div>
+
+        <!-- Results -->
+        <div class="bg-white rounded-2xl border border-gray-100 shadow-sm p-6 lg:p-8">
+          <h2 class="text-lg font-bold text-brand-navy mb-6">Required sample</h2>
+
+          <div id="results-placeholder" class="flex items-center justify-center h-48 text-gray-400 text-sm">
+            Enter parameters on the left to calculate
+          </div>
+
+          <div id="results-content" class="hidden space-y-4">
+            <div class="p-6 bg-brand-navy rounded-2xl text-center">
+              <p class="text-sm text-gray-400 mb-1">Visitors needed per variant</p>
+              <p class="text-4xl font-black text-white" id="per-variant">—</p>
+            </div>
+            <div class="grid grid-cols-2 gap-4">
+              <div class="p-4 bg-gray-50 rounded-xl text-center">
+                <p class="text-xs text-gray-500 mb-1">Total visitors</p>
+                <p class="text-2xl font-black text-brand-navy" id="total-visitors">—</p>
+              </div>
+              <div class="p-4 bg-gray-50 rounded-xl text-center">
+                <p class="text-xs text-gray-500 mb-1">Estimated days</p>
+                <p class="text-2xl font-black text-brand-navy" id="est-days">—</p>
+              </div>
+            </div>
+            <div class="p-4 bg-purple-50 rounded-xl text-xs text-gray-600 space-y-1" id="params-summary"></div>
+
+          </div>
+
+          <!-- Share & Embed — always visible -->
+          <div class="flex flex-wrap gap-2 pt-4 mt-4 border-t border-gray-100">
+            <button id="share-btn"
+              class="flex items-center gap-2 px-4 py-2 text-sm font-semibold text-brand-navy border border-gray-200 rounded-xl hover:border-brand-purple hover:text-brand-purple transition-colors">
+              <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z"/></svg>
+              Share
+            </button>
+            <button id="toggle-embed"
+              class="flex items-center gap-2 px-4 py-2 text-sm font-semibold text-gray-500 border border-gray-200 rounded-xl hover:border-gray-300 hover:text-gray-700 transition-colors">
+              <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/></svg>
+              Embed
+            </button>
+          </div>
+          <div id="embed-block" class="hidden rounded-xl overflow-hidden border border-gray-800">
+            <div class="flex items-center justify-between bg-gray-900 px-4 py-2">
+              <p class="text-xs text-gray-400">Embed with current settings</p>
+              <button id="copy-embed" class="text-xs font-semibold text-white bg-brand-purple px-3 py-1 rounded-lg hover:opacity-80">Copy</button>
+            </div>
+            <pre class="bg-gray-950 text-xs text-green-400 p-4 overflow-x-auto whitespace-pre-wrap leading-relaxed" id="embed-code"></pre>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How to use -->
+  <section class="py-16 bg-white">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-black text-brand-navy mb-2">How to use this calculator</h2>
+      <p class="text-gray-500 mb-10">Plan your test properly before running a single visitor through it.</p>
+      <div class="grid sm:grid-cols-2 gap-8">
+        {steps.map((step, i) => (
+          <div class="flex gap-4">
+            <div class="flex-shrink-0 w-9 h-9 rounded-full bg-brand-gradient flex items-center justify-center">
+              <span class="text-white text-sm font-black">{i + 1}</span>
+            </div>
+            <div>
+              <h3 class="font-bold text-brand-navy mb-1">{step.title}</h3>
+              <p class="text-sm text-gray-600 leading-relaxed">{step.desc}</p>
+            </div>
+          </div>
+        ))}
+      </div>
+
+      <!-- Formula -->
+      <div class="mt-12 p-6 bg-gray-50 rounded-2xl border border-gray-100">
+        <h3 class="font-bold text-brand-navy mb-3">The formula (two-proportion z-test)</h3>
+        <p class="text-sm text-gray-600 leading-relaxed">
+          This calculator uses the standard two-proportion z-test sample size formula:
+          <strong class="text-brand-navy font-mono text-xs block mt-2 p-3 bg-white rounded-lg border border-gray-200">
+            n = (z_α/2 + z_β)² × (p₁(1−p₁) + p₂(1−p₂)) / (p₁ − p₂)²
+          </strong>
+        </p>
+        <p class="text-xs text-gray-500 mt-2">Where p₂ = p₁ × (1 + MDE/100). z_α/2 = 1.96 at 95% confidence. z_β = 0.84 at 80% power.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Related tools -->
+  <section class="py-12 bg-gray-50 border-t border-gray-100">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <p class="text-xs font-bold text-gray-400 uppercase tracking-widest mb-5">Related free tools</p>
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+        {relatedTools.map(t => (
+          <a href={`/tools/${t.slug}/`}
+            class="flex items-center gap-3 p-4 bg-white rounded-xl border border-gray-100 hover:border-brand-purple hover:shadow-sm transition-all group">
+            <span class="text-xl">{t.icon}</span>
+            <span class="text-xs font-semibold text-gray-700 group-hover:text-brand-purple transition-colors leading-snug">{t.name}</span>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="py-16 bg-white">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-black text-brand-navy mb-8">Frequently asked questions</h2>
+      <div class="space-y-6">
+        {faqs.map(faq => (
+          <div class="border-b border-gray-100 pb-6">
+            <h3 class="font-bold text-brand-navy mb-2">{faq.q}</h3>
+            <p class="text-gray-600 text-sm leading-relaxed">{faq.a}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+</ToolLayout>
+
+<script is:inline>
+  const Z_ALPHA = { 95: 1.96, 99: 2.576 };
+  const Z_BETA  = { 80: 0.8416, 90: 1.2816 };
+  const P = { cr: 'baseline-cr', mde: 'mde', conf: 'confidence', power: 'power', variants: 'variants', daily: 'daily-visitors' };
+
+  function calcN(p1, mde, za, zb) {
+    const p2 = p1 * (1 + mde / 100);
+    if (p2 >= 1) return null;
+    return Math.ceil(Math.pow(za + zb, 2) * (p1*(1-p1) + p2*(1-p2)) / Math.pow(p2-p1, 2));
+  }
+
+  function syncURL() {
+    const sp = new URLSearchParams();
+    Object.entries(P).forEach(([key, id]) => { const v = document.getElementById(id).value; if (v) sp.set(key, v); });
+    if (new URLSearchParams(window.location.search).get('embed') === '1') sp.set('embed', '1');
+    history.replaceState(null, '', sp.toString() ? '?' + sp.toString() : location.pathname);
+  }
+
+  function buildIframe(src) {
+    return `<iframe\n  src="${src}"\n  width="100%"\n  height="680"\n  frameborder="0"\n  style="border-radius:16px;border:1px solid #e5e7eb;"\n  title="A/B Test Sample Size Calculator by ClickVariant"\n  loading="lazy"\n></iframe>`;
+  }
+
+  function flashBtn(id, temp, orig) {
+    const btn = document.getElementById(id);
+    if (!btn) return;
+    btn.textContent = temp;
+    setTimeout(() => btn.textContent = orig, 2000);
+  }
+
+  function calculate() {
+    syncURL();
+    const cr   = parseFloat(document.getElementById('baseline-cr').value);
+    const mde  = parseFloat(document.getElementById('mde').value);
+    const conf = parseInt(document.getElementById('confidence').value);
+    const pow  = parseInt(document.getElementById('power').value);
+    const vars = parseInt(document.getElementById('variants').value);
+    const daily = parseFloat(document.getElementById('daily-visitors').value);
+    const err  = document.getElementById('input-error');
+    err.classList.add('hidden');
+
+    if (isNaN(cr) || isNaN(mde) || cr <= 0 || cr >= 100 || mde <= 0) { showPlaceholder(); return; }
+
+    const n = calcN(cr/100, mde, Z_ALPHA[conf], Z_BETA[pow]);
+    if (!n) {
+      err.textContent = 'MDE would push CR above 100%. Reduce MDE.';
+      err.classList.remove('hidden');
+      showPlaceholder(); return;
+    }
+
+    const total = n * vars;
+    document.getElementById('per-variant').textContent  = n.toLocaleString();
+    document.getElementById('total-visitors').textContent = total.toLocaleString();
+    document.getElementById('est-days').textContent = (!isNaN(daily) && daily > 0) ? Math.ceil(total / daily) + 'd' : '—';
+
+    const p2 = (cr/100) * (1 + mde/100);
+    document.getElementById('params-summary').innerHTML =
+      `<p>Baseline CR: <strong>${cr}%</strong> → Detectable CR: <strong>${(p2*100).toFixed(2)}%</strong></p>` +
+      `<p>Confidence: <strong>${conf}%</strong> · Power: <strong>${pow}%</strong> · Variants: <strong>${vars}</strong></p>`;
+
+    document.getElementById('results-placeholder').classList.add('hidden');
+    document.getElementById('results-content').classList.remove('hidden');
+  }
+
+  function showPlaceholder() {
+    document.getElementById('results-placeholder').classList.remove('hidden');
+    document.getElementById('results-content').classList.add('hidden');
+  }
+
+  function initFromURL() {
+    const sp = new URLSearchParams(window.location.search);
+    let had = false;
+    Object.entries(P).forEach(([key, id]) => { const v = sp.get(key); if (v !== null) { document.getElementById(id).value = v; had = true; } });
+    if (had) { document.getElementById('shared-notice').classList.remove('hidden'); calculate(); }
+  }
+
+  document.getElementById('share-btn').addEventListener('click', () => {
+    syncURL();
+    navigator.clipboard?.writeText(window.location.href).then(() => flashBtn('share-btn', '✓ Copied!', 'Share'));
+  });
+  document.getElementById('toggle-embed').addEventListener('click', () => {
+    const block = document.getElementById('embed-block');
+    const hidden = block.classList.toggle('hidden');
+    if (!hidden) {
+      const url = new URL(window.location.href); url.searchParams.set('embed', '1');
+      document.getElementById('embed-code').textContent = buildIframe(url.toString());
+    }
+  });
+  document.getElementById('copy-embed').addEventListener('click', () => {
+    navigator.clipboard?.writeText(document.getElementById('embed-code').textContent).then(() => flashBtn('copy-embed', 'Copied!', 'Copy'));
+  });
+
+  Object.values(P).forEach(id => {
+    const el = document.getElementById(id);
+    el.addEventListener('input', calculate);
+    el.addEventListener('change', calculate);
+  });
+
+  initFromURL();
+</script>

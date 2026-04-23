@@ -1,0 +1,387 @@
+---
+import ToolLayout from '../../layouts/ToolLayout.astro';
+
+const SITE = 'https://clickvariant.com';
+const TOOL_URL = `${SITE}/tools/ab-test-calculator/`;
+
+const steps = [
+  { title: 'Pull your data', desc: 'Open your analytics tool and note visitors and conversions for the test period — separately for control and variant.' },
+  { title: 'Enter control (A)', desc: 'Control is your original version. Enter the total visitors and how many completed your goal (purchase, signup, click, etc.).' },
+  { title: 'Enter variant (B)', desc: 'Variant is the version you changed. Same fields — visitors who saw it and conversions it produced.' },
+  { title: 'Read the verdict', desc: '95% confidence or above means you can safely declare a winner. Below 95%, collect more data before deciding.' },
+];
+
+const relatedTools = [
+  { slug: 'sample-size-calculator', icon: '🎯', name: 'Sample Size Calculator' },
+  { slug: 'ab-test-duration-calculator', icon: '📅', name: 'Duration Calculator' },
+  { slug: 'conversion-rate-calculator', icon: '%', name: 'CR Calculator' },
+  { slug: 'revenue-uplift-calculator', icon: '💰', name: 'Revenue Uplift' },
+];
+
+const faqs = [
+  {
+    q: 'What p-value means my A/B test is significant?',
+    a: 'A p-value below 0.05 means there is less than a 5% probability the result is due to chance — this is the 95% confidence threshold used as the industry standard. For higher-stakes decisions (large campaigns, pricing changes) use a 0.01 threshold (99% confidence).',
+  },
+  {
+    q: 'Should I use a one-tailed or two-tailed test?',
+    a: 'This calculator uses a two-tailed test, which checks for a difference in either direction. Two-tailed is the correct default for A/B testing because your variant could perform better or worse than control. Only use one-tailed if you have a strong, pre-registered hypothesis about direction.',
+  },
+  {
+    q: 'How many conversions do I need for a valid A/B test?',
+    a: 'As a rule of thumb, aim for at least 100 conversions per variant before reading results. For very low conversion rates (under 1%), target 200–300 per variant. Use the sample size calculator to plan exact numbers before you start.',
+  },
+  {
+    q: 'What does relative uplift mean?',
+    a: 'Relative uplift is how much better the variant performed compared to the control, expressed as a percentage of the control rate. If control converts at 5% and variant at 5.5%, the relative uplift is 10% — not 0.5%. Always report relative uplift, not absolute difference.',
+  },
+];
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map(f => ({
+    '@type': 'Question',
+    name: f.q,
+    acceptedAnswer: { '@type': 'Answer', text: f.a },
+  })),
+};
+
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE}/` },
+    { '@type': 'ListItem', position: 2, name: 'Free Tools', item: `${SITE}/tools/` },
+    { '@type': 'ListItem', position: 3, name: 'A/B Test Calculator', item: TOOL_URL },
+  ],
+};
+---
+
+<ToolLayout
+  title="A/B Test Significance Calculator — Free & Instant"
+  description="Free A/B test significance calculator. Enter visitor and conversion counts for control and variant → get p-value, confidence level, and a winner verdict instantly. No sign-up."
+  canonicalPath="/tools/ab-test-calculator/"
+  heading="A/B Test Significance Calculator (Free + How to Read Your Results)"
+  subheading="Paste in your numbers and know in seconds whether your test result is real — or just noise."
+  structuredData={[faqSchema, breadcrumbSchema]}
+>
+  <!-- Calculator -->
+  <section class="py-16 lg:py-20 bg-gray-50">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <!-- Shared-result notice -->
+      <div id="shared-notice" class="hidden mb-6 p-3 bg-blue-50 border border-blue-200 rounded-xl text-sm text-blue-700 flex items-center gap-2">
+        <svg class="w-4 h-4 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1"/></svg>
+        Showing shared results — edit any field to recalculate
+        <button onclick="document.getElementById('shared-notice').classList.add('hidden')" class="ml-auto text-blue-400 hover:text-blue-600 text-lg leading-none">×</button>
+      </div>
+
+      <div class="grid lg:grid-cols-2 gap-8 items-start">
+        <!-- Inputs -->
+        <div class="bg-white rounded-2xl border border-gray-100 shadow-sm p-6 lg:p-8">
+          <h2 class="text-lg font-bold text-brand-navy mb-6">Enter your test data</h2>
+          <div class="space-y-6">
+            <div>
+              <p class="text-xs font-bold text-gray-400 uppercase tracking-widest mb-3">Control (A) — Original</p>
+              <div class="grid grid-cols-2 gap-4">
+                <div>
+                  <label for="visitors-a" class="block text-sm font-semibold text-gray-700 mb-1.5">Visitors</label>
+                  <input id="visitors-a" type="number" min="1" placeholder="e.g. 5000"
+                    class="w-full px-4 py-3 border border-gray-200 rounded-xl text-gray-900 focus:outline-none focus:ring-2 focus:ring-brand-purple focus:border-transparent text-base" />
+                </div>
+                <div>
+                  <label for="conversions-a" class="block text-sm font-semibold text-gray-700 mb-1.5">Conversions</label>
+                  <input id="conversions-a" type="number" min="0" placeholder="e.g. 200"
+                    class="w-full px-4 py-3 border border-gray-200 rounded-xl text-gray-900 focus:outline-none focus:ring-2 focus:ring-brand-purple focus:border-transparent text-base" />
+                </div>
+              </div>
+            </div>
+            <div>
+              <p class="text-xs font-bold text-gray-400 uppercase tracking-widest mb-3">Variant (B) — Your change</p>
+              <div class="grid grid-cols-2 gap-4">
+                <div>
+                  <label for="visitors-b" class="block text-sm font-semibold text-gray-700 mb-1.5">Visitors</label>
+                  <input id="visitors-b" type="number" min="1" placeholder="e.g. 5000"
+                    class="w-full px-4 py-3 border border-gray-200 rounded-xl text-gray-900 focus:outline-none focus:ring-2 focus:ring-brand-purple focus:border-transparent text-base" />
+                </div>
+                <div>
+                  <label for="conversions-b" class="block text-sm font-semibold text-gray-700 mb-1.5">Conversions</label>
+                  <input id="conversions-b" type="number" min="0" placeholder="e.g. 240"
+                    class="w-full px-4 py-3 border border-gray-200 rounded-xl text-gray-900 focus:outline-none focus:ring-2 focus:ring-brand-purple focus:border-transparent text-base" />
+                </div>
+              </div>
+            </div>
+            <p id="input-error" class="text-sm text-red-500 hidden"></p>
+          </div>
+        </div>
+
+        <!-- Results -->
+        <div class="bg-white rounded-2xl border border-gray-100 shadow-sm p-6 lg:p-8">
+          <h2 class="text-lg font-bold text-brand-navy mb-6">Results</h2>
+
+          <div id="verdict" class="rounded-2xl p-5 mb-5 bg-gray-50 text-center">
+            <p class="text-sm text-gray-400">Enter data on the left to see results</p>
+          </div>
+
+          <div class="grid grid-cols-2 gap-4 mb-5">
+            <div class="p-4 bg-gray-50 rounded-xl">
+              <p class="text-xs text-gray-500 mb-1">Control CR</p>
+              <p class="text-2xl font-black text-brand-navy" id="cr-a">—</p>
+            </div>
+            <div class="p-4 bg-gray-50 rounded-xl">
+              <p class="text-xs text-gray-500 mb-1">Variant CR</p>
+              <p class="text-2xl font-black text-brand-navy" id="cr-b">—</p>
+            </div>
+            <div class="p-4 bg-gray-50 rounded-xl">
+              <p class="text-xs text-gray-500 mb-1">Relative Uplift</p>
+              <p class="text-2xl font-black text-brand-navy" id="uplift">—</p>
+            </div>
+            <div class="p-4 bg-gray-50 rounded-xl">
+              <p class="text-xs text-gray-500 mb-1">Confidence</p>
+              <p class="text-2xl font-black text-brand-navy" id="confidence">—</p>
+            </div>
+            <div class="p-4 bg-gray-50 rounded-xl">
+              <p class="text-xs text-gray-500 mb-1">Z-score</p>
+              <p class="text-xl font-bold text-brand-navy" id="zscore">—</p>
+            </div>
+            <div class="p-4 bg-gray-50 rounded-xl">
+              <p class="text-xs text-gray-500 mb-1">P-value</p>
+              <p class="text-xl font-bold text-brand-navy" id="pvalue">—</p>
+            </div>
+          </div>
+
+          <!-- Share & Embed -->
+          <div class="flex flex-wrap gap-2">
+            <button id="share-btn"
+              class="flex items-center gap-2 px-4 py-2 text-sm font-semibold text-brand-navy border border-gray-200 rounded-xl hover:border-brand-purple hover:text-brand-purple transition-colors">
+              <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z"/></svg>
+              Share results
+            </button>
+            <button id="toggle-embed"
+              class="flex items-center gap-2 px-4 py-2 text-sm font-semibold text-gray-500 border border-gray-200 rounded-xl hover:border-gray-300 hover:text-gray-700 transition-colors">
+              <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/></svg>
+              Embed
+            </button>
+          </div>
+
+          <!-- Embed code block -->
+          <div id="embed-block" class="hidden mt-4 rounded-xl overflow-hidden border border-gray-800">
+            <div class="flex items-center justify-between bg-gray-900 px-4 py-2">
+              <p class="text-xs text-gray-400">Paste into your site — pre-filled with current values</p>
+              <button id="copy-embed" class="text-xs font-semibold text-white bg-brand-purple px-3 py-1 rounded-lg hover:opacity-80 transition-opacity">Copy</button>
+            </div>
+            <pre class="bg-gray-950 text-xs text-green-400 p-4 overflow-x-auto whitespace-pre-wrap leading-relaxed" id="embed-code"></pre>
+          </div>
+        </div>
+      </div>
+
+      <!-- How to interpret -->
+      <div class="mt-8 bg-white rounded-2xl border border-gray-100 shadow-sm p-6 lg:p-8">
+        <h2 class="text-base font-bold text-brand-navy mb-4">How to read these results</h2>
+        <div class="grid sm:grid-cols-3 gap-6 text-sm text-gray-600">
+          <div>
+            <p class="font-semibold text-brand-navy mb-1">Confidence level</p>
+            <p>The probability the difference is real and not random. 95%+ is the minimum threshold; 99%+ for high-stakes decisions like pricing changes.</p>
+          </div>
+          <div>
+            <p class="font-semibold text-brand-navy mb-1">Relative uplift</p>
+            <p>How much better the variant performs vs. control, as a % of control. A 5% CR → 5.5% CR is a 10% relative uplift — not a 0.5% uplift.</p>
+          </div>
+          <div>
+            <p class="font-semibold text-brand-navy mb-1">P-value</p>
+            <p>Probability of seeing this result by chance if there were no real difference. Below 0.05 = significant. This tool uses a two-tailed test.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How to use -->
+  <section class="py-16 bg-white">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-black text-brand-navy mb-2">How to use this calculator</h2>
+      <p class="text-gray-500 mb-10">Four steps from your analytics dashboard to a confident decision.</p>
+      <div class="grid sm:grid-cols-2 gap-8">
+        {steps.map((step, i) => (
+          <div class="flex gap-4">
+            <div class="flex-shrink-0 w-9 h-9 rounded-full bg-brand-gradient flex items-center justify-center">
+              <span class="text-white text-sm font-black">{i + 1}</span>
+            </div>
+            <div>
+              <h3 class="font-bold text-brand-navy mb-1">{step.title}</h3>
+              <p class="text-sm text-gray-600 leading-relaxed">{step.desc}</p>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Related tools -->
+  <section class="py-12 bg-gray-50 border-t border-gray-100">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <p class="text-xs font-bold text-gray-400 uppercase tracking-widest mb-5">Related free tools</p>
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+        {relatedTools.map(t => (
+          <a href={`/tools/${t.slug}/`}
+            class="flex items-center gap-3 p-4 bg-white rounded-xl border border-gray-100 hover:border-brand-purple hover:shadow-sm transition-all group">
+            <span class="text-xl">{t.icon}</span>
+            <span class="text-xs font-semibold text-gray-700 group-hover:text-brand-purple transition-colors leading-snug">{t.name}</span>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="py-16 bg-white">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-black text-brand-navy mb-8">Frequently asked questions</h2>
+      <div class="space-y-6">
+        {faqs.map(faq => (
+          <div class="border-b border-gray-100 pb-6">
+            <h3 class="font-bold text-brand-navy mb-2">{faq.q}</h3>
+            <p class="text-gray-600 text-sm leading-relaxed">{faq.a}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+</ToolLayout>
+
+<script is:inline>
+  // Param map: URL key → element ID
+  const P = { va: 'visitors-a', ca: 'conversions-a', vb: 'visitors-b', cb: 'conversions-b' };
+
+  function normCDF(z) {
+    const a = 0.254829592, b = -0.284496736, c = 1.421413741, d = -1.453152027, e = 1.061405429, p = 0.3275911;
+    const sign = z < 0 ? -1 : 1;
+    const x = Math.abs(z) / Math.SQRT2;
+    const t = 1 / (1 + p * x);
+    const y = 1 - (((((e*t + d)*t) + c)*t + b)*t + a)*t * Math.exp(-x*x);
+    return 0.5 * (1 + sign * y);
+  }
+
+  function syncURL() {
+    const sp = new URLSearchParams();
+    Object.entries(P).forEach(([key, id]) => {
+      const v = document.getElementById(id).value;
+      if (v) sp.set(key, v);
+    });
+    if (new URLSearchParams(window.location.search).get('embed') === '1') sp.set('embed', '1');
+    history.replaceState(null, '', sp.toString() ? '?' + sp.toString() : location.pathname);
+  }
+
+  function buildIframe(src) {
+    return `<iframe\n  src="${src}"\n  width="100%"\n  height="650"\n  frameborder="0"\n  style="border-radius:16px;border:1px solid #e5e7eb;"\n  title="A/B Test Calculator by ClickVariant"\n  loading="lazy"\n></iframe>`;
+  }
+
+  function flashBtn(id, temp, orig) {
+    const btn = document.getElementById(id);
+    if (!btn) return;
+    btn.textContent = temp;
+    setTimeout(() => btn.textContent = orig, 2000);
+  }
+
+  function calculate() {
+    syncURL();
+    const na = parseFloat(document.getElementById('visitors-a').value);
+    const ca = parseFloat(document.getElementById('conversions-a').value);
+    const nb = parseFloat(document.getElementById('visitors-b').value);
+    const cb = parseFloat(document.getElementById('conversions-b').value);
+    const err = document.getElementById('input-error');
+    err.classList.add('hidden');
+
+    if (!na || !nb || isNaN(ca) || isNaN(cb)) return reset();
+    if (ca > na || cb > nb) {
+      err.textContent = 'Conversions cannot exceed visitors.';
+      err.classList.remove('hidden');
+      return reset();
+    }
+
+    const pa = ca / na, pb = cb / nb;
+    const pooled = (ca + cb) / (na + nb);
+    const se = Math.sqrt(pooled * (1 - pooled) * (1/na + 1/nb));
+    if (se === 0) return reset();
+
+    const z = (pb - pa) / se;
+    const pVal = 2 * (1 - normCDF(Math.abs(z)));
+    const conf = (1 - pVal) * 100;
+    const uplift = pa > 0 ? ((pb - pa) / pa) * 100 : 0;
+
+    document.getElementById('cr-a').textContent = (pa * 100).toFixed(2) + '%';
+    document.getElementById('cr-b').textContent = (pb * 100).toFixed(2) + '%';
+    document.getElementById('uplift').textContent = (uplift >= 0 ? '+' : '') + uplift.toFixed(1) + '%';
+    document.getElementById('confidence').textContent = Math.min(conf, 99.99).toFixed(1) + '%';
+    document.getElementById('zscore').textContent = z.toFixed(3);
+    document.getElementById('pvalue').textContent = pVal < 0.0001 ? '< 0.0001' : pVal.toFixed(4);
+
+    const verdict = document.getElementById('verdict');
+    if (conf >= 99) {
+      verdict.className = 'rounded-2xl p-5 mb-5 bg-green-50 border border-green-200 text-center';
+      verdict.innerHTML = `<p class="text-2xl mb-1">✅</p><p class="font-black text-green-700 text-lg">Significant at 99% confidence</p><p class="text-sm text-green-600 mt-1">${uplift >= 0 ? 'Variant wins' : 'Control wins'} — safe to roll out</p>`;
+    } else if (conf >= 95) {
+      verdict.className = 'rounded-2xl p-5 mb-5 bg-green-50 border border-green-200 text-center';
+      verdict.innerHTML = `<p class="text-2xl mb-1">✅</p><p class="font-black text-green-700 text-lg">Significant at 95% confidence</p><p class="text-sm text-green-600 mt-1">${uplift >= 0 ? 'Variant wins' : 'Control wins'} — standard threshold met</p>`;
+    } else if (conf >= 90) {
+      verdict.className = 'rounded-2xl p-5 mb-5 bg-yellow-50 border border-yellow-200 text-center';
+      verdict.innerHTML = `<p class="text-2xl mb-1">⚠️</p><p class="font-black text-yellow-700 text-lg">Not yet significant (${conf.toFixed(1)}%)</p><p class="text-sm text-yellow-600 mt-1">Keep running — approaching the 95% threshold</p>`;
+    } else {
+      verdict.className = 'rounded-2xl p-5 mb-5 bg-red-50 border border-red-200 text-center';
+      verdict.innerHTML = `<p class="text-2xl mb-1">❌</p><p class="font-black text-red-700 text-lg">Not significant (${conf.toFixed(1)}%)</p><p class="text-sm text-red-600 mt-1">Collect more data before drawing conclusions</p>`;
+    }
+  }
+
+  function reset() {
+    ['cr-a','cr-b','uplift','confidence','zscore','pvalue'].forEach(id => {
+      document.getElementById(id).textContent = '—';
+    });
+    const v = document.getElementById('verdict');
+    v.className = 'rounded-2xl p-5 mb-5 bg-gray-50 text-center';
+    v.innerHTML = '<p class="text-sm text-gray-400">Enter data on the left to see results</p>';
+  }
+
+  function initFromURL() {
+    const sp = new URLSearchParams(window.location.search);
+    let had = false;
+    Object.entries(P).forEach(([key, id]) => {
+      const v = sp.get(key);
+      if (v !== null) { document.getElementById(id).value = v; had = true; }
+    });
+    if (had) {
+      document.getElementById('shared-notice').classList.remove('hidden');
+      calculate();
+    }
+  }
+
+  // Share
+  document.getElementById('share-btn').addEventListener('click', () => {
+    syncURL();
+    navigator.clipboard?.writeText(window.location.href)
+      .then(() => flashBtn('share-btn', '✓ Link copied!', 'Share results'));
+  });
+
+  // Embed toggle
+  document.getElementById('toggle-embed').addEventListener('click', () => {
+    const block = document.getElementById('embed-block');
+    const hidden = block.classList.toggle('hidden');
+    if (!hidden) {
+      const url = new URL(window.location.href);
+      url.searchParams.set('embed', '1');
+      document.getElementById('embed-code').textContent = buildIframe(url.toString());
+    }
+  });
+
+  // Copy embed
+  document.getElementById('copy-embed').addEventListener('click', () => {
+    const code = document.getElementById('embed-code').textContent;
+    navigator.clipboard?.writeText(code).then(() => flashBtn('copy-embed', 'Copied!', 'Copy'));
+  });
+
+  Object.values(P).forEach(id => {
+    document.getElementById(id).addEventListener('input', calculate);
+  });
+
+  initFromURL();
+</script>

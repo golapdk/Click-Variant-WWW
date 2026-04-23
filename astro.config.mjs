@@ -17,6 +17,7 @@ export default defineConfig({
         if (url.endsWith('clickvariant.com/'))           { priority = 1.0;  changefreq = 'daily'; }
         else if (url.endsWith('/blog/'))                  { priority = 0.85; changefreq = 'daily'; }
         else if (url.includes('/plans-and-pricing/'))     { priority = 0.85; changefreq = 'weekly'; }
+        else if (url.includes('/tools/'))                              { priority = 0.8;  changefreq = 'monthly'; }
         else if (url.includes('/blog/') && !url.includes('/blog/tag/'))
                                                           { priority = 0.9;  changefreq = 'weekly'; } // individual posts
         else if (url.includes('/about-us/') || url.includes('/request-demo/'))

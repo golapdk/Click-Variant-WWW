@@ -1,0 +1,327 @@
+---
+import ToolLayout from '../../layouts/ToolLayout.astro';
+
+const SITE = 'https://clickvariant.com';
+const TOOL_URL = `${SITE}/tools/conversion-rate-calculator/`;
+
+const benchmarks = [
+  { type: 'E-commerce homepage', range: '1 – 3%' },
+  { type: 'Product detail page', range: '2 – 5%' },
+  { type: 'Pricing page (SaaS)', range: '3 – 7%' },
+  { type: 'Lead gen landing page', range: '5 – 15%' },
+  { type: 'Free trial signup', range: '8 – 20%' },
+  { type: 'Blog (email capture)', range: '0.5 – 2%' },
+];
+
+const steps = [
+  { title: 'Pick a time range', desc: 'Choose a consistent date range in your analytics — ideally 30 days or a full business cycle to avoid day-of-week bias.' },
+  { title: 'Get total visitors', desc: 'Pull sessions or unique visitors for the page or flow you\'re measuring. Don\'t mix sessions with pageviews.' },
+  { title: 'Get total conversions', desc: 'Count goal completions for that same period — purchases, signups, form submits, CTA clicks — whatever your conversion event is.' },
+  { title: 'Read the confidence interval', desc: 'The 95% CI shows the range your true rate likely falls in. Narrow CI = reliable number. Wide CI = you need more data.' },
+];
+
+const relatedTools = [
+  { slug: 'ab-test-calculator', icon: '📊', name: 'Significance Calculator' },
+  { slug: 'sample-size-calculator', icon: '🎯', name: 'Sample Size' },
+  { slug: 'ab-test-duration-calculator', icon: '📅', name: 'Duration Calculator' },
+  { slug: 'revenue-uplift-calculator', icon: '💰', name: 'Revenue Uplift' },
+];
+
+const faqs = [
+  {
+    q: 'What is a good conversion rate?',
+    a: 'It depends heavily on the page type and industry. E-commerce product pages typically convert at 2–5%, while SaaS free-trial pages can reach 8–20%. The most useful benchmark is your own historical data — the goal is to beat your baseline, not an industry average.',
+  },
+  {
+    q: 'What is a confidence interval for a conversion rate?',
+    a: 'A 95% CI tells you the range where your true conversion rate likely falls, given your sample. For example, 200 conversions from 5,000 visitors gives a 4.0% rate with a 95% CI of roughly ±0.5%. Larger samples = narrower intervals = more precision.',
+  },
+  {
+    q: 'Why use the Wilson score interval?',
+    a: 'The Wilson score interval is more accurate than the simple ±z×SE formula, especially for small samples or extreme conversion rates (near 0% or 100%). It\'s the same method used by most statistical software and is the recommended approach for conversion rate confidence intervals.',
+  },
+  {
+    q: 'How do I improve my conversion rate?',
+    a: 'The most reliable method is systematic A/B testing — changing one element at a time and measuring impact. High-ROI starting points: CTA button copy and colour, headline, social proof placement, pricing presentation, and form field reduction.',
+  },
+];
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map(f => ({
+    '@type': 'Question',
+    name: f.q,
+    acceptedAnswer: { '@type': 'Answer', text: f.a },
+  })),
+};
+
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE}/` },
+    { '@type': 'ListItem', position: 2, name: 'Free Tools', item: `${SITE}/tools/` },
+    { '@type': 'ListItem', position: 3, name: 'Conversion Rate Calculator', item: TOOL_URL },
+  ],
+};
+---
+
+<ToolLayout
+  title="Conversion Rate Calculator — Free with Confidence Interval"
+  description="Free conversion rate calculator with 95% confidence intervals. Enter visitors and conversions → get your exact CR, margin of error, and industry benchmark comparison instantly."
+  canonicalPath="/tools/conversion-rate-calculator/"
+  heading="Conversion Rate Calculator (Free + Confidence Interval Included)"
+  subheading="Turn raw visitors and conversions into a precise conversion rate with margin of error — in seconds."
+  structuredData={[faqSchema, breadcrumbSchema]}
+>
+  <section class="py-16 lg:py-20 bg-gray-50">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div id="shared-notice" class="hidden mb-6 p-3 bg-blue-50 border border-blue-200 rounded-xl text-sm text-blue-700 flex items-center gap-2">
+        <svg class="w-4 h-4 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1"/></svg>
+        Showing shared results — edit any field to recalculate
+        <button onclick="document.getElementById('shared-notice').classList.add('hidden')" class="ml-auto text-blue-400 hover:text-blue-600 text-lg leading-none">×</button>
+      </div>
+
+      <div class="grid lg:grid-cols-2 gap-8 items-start">
+        <!-- Inputs -->
+        <div class="bg-white rounded-2xl border border-gray-100 shadow-sm p-6 lg:p-8">
+          <h2 class="text-lg font-bold text-brand-navy mb-6">Enter your numbers</h2>
+          <div class="space-y-5">
+            <div>
+              <label for="visitors" class="block text-sm font-semibold text-gray-700 mb-1.5">Total visitors (sessions)</label>
+              <input id="visitors" type="number" min="1" placeholder="e.g. 10000"
+                class="w-full px-4 py-3 border border-gray-200 rounded-xl text-gray-900 focus:outline-none focus:ring-2 focus:ring-brand-purple focus:border-transparent text-base" />
+            </div>
+            <div>
+              <label for="conversions" class="block text-sm font-semibold text-gray-700 mb-1.5">Total conversions (goal completions)</label>
+              <input id="conversions" type="number" min="0" placeholder="e.g. 340"
+                class="w-full px-4 py-3 border border-gray-200 rounded-xl text-gray-900 focus:outline-none focus:ring-2 focus:ring-brand-purple focus:border-transparent text-base" />
+            </div>
+            <p id="input-error" class="text-sm text-red-500 hidden"></p>
+
+            <!-- Benchmarks -->
+            <div class="pt-4 border-t border-gray-100">
+              <p class="text-xs font-bold text-gray-400 uppercase tracking-widest mb-3">Industry benchmarks</p>
+              <table class="w-full text-xs text-gray-600">
+                <tbody class="divide-y divide-gray-50">
+                  {benchmarks.map(b => (
+                    <tr>
+                      <td class="py-2 pr-4">{b.type}</td>
+                      <td class="py-2 font-semibold text-brand-navy text-right">{b.range}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- Results -->
+        <div class="bg-white rounded-2xl border border-gray-100 shadow-sm p-6 lg:p-8">
+          <h2 class="text-lg font-bold text-brand-navy mb-6">Results</h2>
+
+          <div id="results-placeholder" class="flex items-center justify-center h-48 text-gray-400 text-sm">
+            Enter visitors and conversions to calculate
+          </div>
+
+          <div id="results-content" class="hidden space-y-4">
+            <div class="p-6 bg-brand-navy rounded-2xl text-center">
+              <p class="text-sm text-gray-400 mb-1">Conversion rate</p>
+              <p class="text-5xl font-black text-white" id="cr-result">—</p>
+            </div>
+            <div class="grid grid-cols-2 gap-4">
+              <div class="p-4 bg-gray-50 rounded-xl text-center">
+                <p class="text-xs text-gray-500 mb-1">95% CI lower</p>
+                <p class="text-xl font-black text-brand-navy" id="ci-lower">—</p>
+              </div>
+              <div class="p-4 bg-gray-50 rounded-xl text-center">
+                <p class="text-xs text-gray-500 mb-1">95% CI upper</p>
+                <p class="text-xl font-black text-brand-navy" id="ci-upper">—</p>
+              </div>
+              <div class="p-4 bg-gray-50 rounded-xl text-center">
+                <p class="text-xs text-gray-500 mb-1">Margin of error</p>
+                <p class="text-xl font-black text-brand-navy" id="moe">—</p>
+              </div>
+              <div class="p-4 bg-gray-50 rounded-xl text-center">
+                <p class="text-xs text-gray-500 mb-1">Non-converting</p>
+                <p class="text-xl font-black text-brand-navy" id="non-converting">—</p>
+              </div>
+            </div>
+            <div id="benchmark-verdict" class="p-4 rounded-xl text-sm"></div>
+
+          </div>
+
+          <!-- Share & Embed — always visible -->
+          <div class="flex flex-wrap gap-2 pt-4 mt-4 border-t border-gray-100">
+            <button id="share-btn"
+              class="flex items-center gap-2 px-4 py-2 text-sm font-semibold text-brand-navy border border-gray-200 rounded-xl hover:border-brand-purple hover:text-brand-purple transition-colors">
+              <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z"/></svg>
+              Share results
+            </button>
+            <button id="toggle-embed"
+              class="flex items-center gap-2 px-4 py-2 text-sm font-semibold text-gray-500 border border-gray-200 rounded-xl hover:border-gray-300 hover:text-gray-700 transition-colors">
+              <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/></svg>
+              Embed
+            </button>
+          </div>
+          <div id="embed-block" class="hidden rounded-xl overflow-hidden border border-gray-800">
+            <div class="flex items-center justify-between bg-gray-900 px-4 py-2">
+              <p class="text-xs text-gray-400">Embed with current values</p>
+              <button id="copy-embed" class="text-xs font-semibold text-white bg-brand-purple px-3 py-1 rounded-lg hover:opacity-80">Copy</button>
+            </div>
+            <pre class="bg-gray-950 text-xs text-green-400 p-4 overflow-x-auto whitespace-pre-wrap leading-relaxed" id="embed-code"></pre>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How to use -->
+  <section class="py-16 bg-white">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-black text-brand-navy mb-2">How to calculate your conversion rate</h2>
+      <p class="text-gray-500 mb-10">Four steps to get a number you can trust and act on.</p>
+      <div class="grid sm:grid-cols-2 gap-8">
+        {steps.map((step, i) => (
+          <div class="flex gap-4">
+            <div class="flex-shrink-0 w-9 h-9 rounded-full bg-brand-gradient flex items-center justify-center">
+              <span class="text-white text-sm font-black">{i + 1}</span>
+            </div>
+            <div>
+              <h3 class="font-bold text-brand-navy mb-1">{step.title}</h3>
+              <p class="text-sm text-gray-600 leading-relaxed">{step.desc}</p>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Related tools -->
+  <section class="py-12 bg-gray-50 border-t border-gray-100">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <p class="text-xs font-bold text-gray-400 uppercase tracking-widest mb-5">Related free tools</p>
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+        {relatedTools.map(t => (
+          <a href={`/tools/${t.slug}/`}
+            class="flex items-center gap-3 p-4 bg-white rounded-xl border border-gray-100 hover:border-brand-purple hover:shadow-sm transition-all group">
+            <span class="text-xl">{t.icon}</span>
+            <span class="text-xs font-semibold text-gray-700 group-hover:text-brand-purple transition-colors leading-snug">{t.name}</span>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="py-16 bg-white">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-black text-brand-navy mb-8">Frequently asked questions</h2>
+      <div class="space-y-6">
+        {faqs.map(faq => (
+          <div class="border-b border-gray-100 pb-6">
+            <h3 class="font-bold text-brand-navy mb-2">{faq.q}</h3>
+            <p class="text-gray-600 text-sm leading-relaxed">{faq.a}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+</ToolLayout>
+
+<script is:inline>
+  const P = { n: 'visitors', c: 'conversions' };
+
+  function wilsonCI(p, n, z) {
+    const z2 = z * z;
+    const ctr = (p + z2/(2*n)) / (1 + z2/n);
+    const spread = (z/(1+z2/n)) * Math.sqrt(p*(1-p)/n + z2/(4*n*n));
+    return { lower: Math.max(0, ctr-spread), upper: Math.min(1, ctr+spread) };
+  }
+
+  function syncURL() {
+    const sp = new URLSearchParams();
+    Object.entries(P).forEach(([key, id]) => { const v = document.getElementById(id).value; if (v) sp.set(key, v); });
+    if (new URLSearchParams(window.location.search).get('embed') === '1') sp.set('embed', '1');
+    history.replaceState(null, '', sp.toString() ? '?' + sp.toString() : location.pathname);
+  }
+
+  function buildIframe(src) {
+    return `<iframe\n  src="${src}"\n  width="100%"\n  height="620"\n  frameborder="0"\n  style="border-radius:16px;border:1px solid #e5e7eb;"\n  title="Conversion Rate Calculator by ClickVariant"\n  loading="lazy"\n></iframe>`;
+  }
+
+  function flashBtn(id, temp, orig) {
+    const btn = document.getElementById(id); if (!btn) return;
+    btn.textContent = temp; setTimeout(() => btn.textContent = orig, 2000);
+  }
+
+  function calculate() {
+    syncURL();
+    const n  = parseFloat(document.getElementById('visitors').value);
+    const c  = parseFloat(document.getElementById('conversions').value);
+    const err = document.getElementById('input-error');
+    err.classList.add('hidden');
+
+    if (isNaN(n) || isNaN(c) || n < 1) { showPlaceholder(); return; }
+    if (c > n) { err.textContent = 'Conversions cannot exceed visitors.'; err.classList.remove('hidden'); showPlaceholder(); return; }
+
+    const p = c / n;
+    const { lower, upper } = wilsonCI(p, n, 1.96);
+    const moe = (upper - lower) / 2;
+
+    document.getElementById('cr-result').textContent    = (p*100).toFixed(2) + '%';
+    document.getElementById('ci-lower').textContent     = (lower*100).toFixed(2) + '%';
+    document.getElementById('ci-upper').textContent     = (upper*100).toFixed(2) + '%';
+    document.getElementById('moe').textContent          = '±' + (moe*100).toFixed(2) + '%';
+    document.getElementById('non-converting').textContent = ((1-p)*100).toFixed(2) + '%';
+
+    const pct = p * 100;
+    const bv = document.getElementById('benchmark-verdict');
+    if (pct < 1) {
+      bv.className = 'p-4 rounded-xl text-sm bg-red-50 text-red-700';
+      bv.textContent = `${pct.toFixed(2)}% is below typical benchmarks for most page types. Test your headline and primary CTA first.`;
+    } else if (pct < 5) {
+      bv.className = 'p-4 rounded-xl text-sm bg-yellow-50 text-yellow-700';
+      bv.textContent = `${pct.toFixed(2)}% is within the common range for product and pricing pages. Systematic A/B testing can push this higher.`;
+    } else {
+      bv.className = 'p-4 rounded-xl text-sm bg-green-50 text-green-700';
+      bv.textContent = `${pct.toFixed(2)}% is strong — above average for most page types. Focus further testing on downstream funnel steps.`;
+    }
+
+    document.getElementById('results-placeholder').classList.add('hidden');
+    document.getElementById('results-content').classList.remove('hidden');
+  }
+
+  function showPlaceholder() {
+    document.getElementById('results-placeholder').classList.remove('hidden');
+    document.getElementById('results-content').classList.add('hidden');
+  }
+
+  function initFromURL() {
+    const sp = new URLSearchParams(window.location.search);
+    let had = false;
+    Object.entries(P).forEach(([key, id]) => { const v = sp.get(key); if (v !== null) { document.getElementById(id).value = v; had = true; } });
+    if (had) { document.getElementById('shared-notice').classList.remove('hidden'); calculate(); }
+  }
+
+  document.getElementById('share-btn').addEventListener('click', () => {
+    syncURL();
+    navigator.clipboard?.writeText(window.location.href).then(() => flashBtn('share-btn', '✓ Copied!', 'Share results'));
+  });
+  document.getElementById('toggle-embed').addEventListener('click', () => {
+    const block = document.getElementById('embed-block');
+    const hidden = block.classList.toggle('hidden');
+    if (!hidden) {
+      const url = new URL(window.location.href); url.searchParams.set('embed', '1');
+      document.getElementById('embed-code').textContent = buildIframe(url.toString());
+    }
+  });
+  document.getElementById('copy-embed').addEventListener('click', () => {
+    navigator.clipboard?.writeText(document.getElementById('embed-code').textContent).then(() => flashBtn('copy-embed', 'Copied!', 'Copy'));
+  });
+
+  ['visitors','conversions'].forEach(id => document.getElementById(id).addEventListener('input', calculate));
+  initFromURL();
+</script>

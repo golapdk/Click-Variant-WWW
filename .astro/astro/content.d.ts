@@ -183,6 +183,41 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
+"2026-04-23-ab-testing-low-traffic-startups.md": {
+	id: "2026-04-23-ab-testing-low-traffic-startups.md";
+  slug: "ab-testing-low-traffic-startups";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"2026-04-23-landing-page-optimization-india.md": {
+	id: "2026-04-23-landing-page-optimization-india.md";
+  slug: "landing-page-optimization-india";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"2026-04-23-minimum-detectable-effect-ab-testing.md": {
+	id: "2026-04-23-minimum-detectable-effect-ab-testing.md";
+  slug: "minimum-detectable-effect-ab-testing";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"2026-04-23-redirect-url-testing-guide.md": {
+	id: "2026-04-23-redirect-url-testing-guide.md";
+  slug: "redirect-url-testing-guide";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"2026-04-23-revenue-per-visitor-ab-testing.md": {
+	id: "2026-04-23-revenue-per-visitor-ab-testing.md";
+  slug: "revenue-per-visitor-ab-testing";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
 "ab-tasty-alternative-2026.md": {
 	id: "ab-tasty-alternative-2026.md";
   slug: "ab-tasty-alternative-2026";
