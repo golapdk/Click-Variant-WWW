@@ -218,6 +218,41 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
+"2026-04-24-ab-testing-for-startups-zero-engineering-budget.md": {
+	id: "2026-04-24-ab-testing-for-startups-zero-engineering-budget.md";
+  slug: "ab-testing-for-startups-zero-engineering-budget";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"2026-04-24-banner-testing-announcement-bars.md": {
+	id: "2026-04-24-banner-testing-announcement-bars.md";
+  slug: "banner-testing-announcement-bars";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"2026-04-24-best-cro-practices-indian-d2c.md": {
+	id: "2026-04-24-best-cro-practices-indian-d2c.md";
+  slug: "best-cro-practices-indian-d2c";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"2026-04-24-conversion-rate-optimization-checklist.md": {
+	id: "2026-04-24-conversion-rate-optimization-checklist.md";
+  slug: "conversion-optimization-test-checklist";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"2026-04-24-cro-agency-vs-cro-tool.md": {
+	id: "2026-04-24-cro-agency-vs-cro-tool.md";
+  slug: "cro-agency-vs-cro-tool";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
 "ab-tasty-alternative-2026.md": {
 	id: "ab-tasty-alternative-2026.md";
   slug: "ab-tasty-alternative-2026";
