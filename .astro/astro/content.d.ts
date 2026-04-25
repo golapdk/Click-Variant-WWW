@@ -253,6 +253,41 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
+"2026-04-25-ab-test-calculator-guide.md": {
+	id: "2026-04-25-ab-test-calculator-guide.md";
+  slug: "2026-04-25-ab-test-calculator-guide";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"2026-04-25-ab-testing-saas-onboarding.md": {
+	id: "2026-04-25-ab-testing-saas-onboarding.md";
+  slug: "2026-04-25-ab-testing-saas-onboarding";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"2026-04-25-cro-audit-checklist-2026.md": {
+	id: "2026-04-25-cro-audit-checklist-2026.md";
+  slug: "2026-04-25-cro-audit-checklist-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"2026-04-25-exit-intent-popup-examples.md": {
+	id: "2026-04-25-exit-intent-popup-examples.md";
+  slug: "2026-04-25-exit-intent-popup-examples";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"2026-04-25-heatmap-tool-india-2026.md": {
+	id: "2026-04-25-heatmap-tool-india-2026.md";
+  slug: "2026-04-25-heatmap-tool-india-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
 "ab-tasty-alternative-2026.md": {
 	id: "ab-tasty-alternative-2026.md";
   slug: "ab-tasty-alternative-2026";
