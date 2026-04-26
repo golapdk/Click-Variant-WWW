@@ -7,6 +7,11 @@ author: ClickVariant Team
 tags: [landing page optimization, India, saas, cro]
 image: /blog/images/landing-page-optimization-india.png
 keywords: [landing page optimization India, indian saas landing page]
+faqs:
+  - q: "What are the best trust signals for Indian buyers?"
+    a: "Customer logos, WhatsApp CTAs, and INR pricing are powerful trust builders for the Indian market."
+  - q: "Is mobile-first CRO important in India?"
+    a: "Yes, over 80% of Indian B2B and B2C traffic is mobile-first, so all variants must be optimized for small screens."
 ---
 
 # Landing Page Optimization India: The Highest-ROI Tests for SaaS Teams

@@ -7,6 +7,11 @@ author: ClickVariant Team
 tags: [redirect testing, split url test, landing pages, cro]
 image: /blog/images/redirect-url-testing-guide.png
 keywords: [redirect url testing, split url test, redirect test]
+faqs:
+  - q: "What is a redirect test?"
+    a: "A redirect test (or split URL test) sends traffic to two different URLs to compare entirely different page designs."
+  - q: "When should I use a redirect test instead of a visual test?"
+    a: "Use it for major layout overhauls, rebuilt pages, or testing different page structures that are too complex for a visual editor."
 ---
 
 # Redirect URL Testing: When a Split URL Test Beats a Visual A/B Test

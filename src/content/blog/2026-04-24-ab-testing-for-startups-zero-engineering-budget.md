@@ -7,6 +7,11 @@ author: ClickVariant Team
 tags: [a/b testing, startups, cro, no-code]
 keywords: [a/b testing for startups, no-code ab testing, startup cro]
 image: /blog/images/ab-testing-for-startups-zero-engineering-budget.png
+faqs:
+  - q: "Can I run A/B tests without a developer?"
+    a: "Yes, ClickVariant's visual editor allows you to make changes and launch tests without writing any code."
+  - q: "How much does A/B testing cost for startups?"
+    a: "ClickVariant offers a free plan, and the Pro plan starts at just $20/month, making it affordable for early-stage teams."
 ---
 
 # A/B Testing for Startups with Zero Engineering Budget

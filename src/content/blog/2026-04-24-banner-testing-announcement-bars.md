@@ -7,6 +7,11 @@ author: ClickVariant Team
 tags: [cro, ecommerce, announcement bar, banner testing]
 keywords: [banner a/b testing, announcement bar testing, website banner conversion]
 image: /blog/images/banner-testing-announcement-bars.png
+faqs:
+  - q: "Are announcement bars effective for CRO?"
+    a: "Yes, when used to address specific objections like shipping costs or trust, they can significantly improve conversion rates."
+  - q: "What should I test in an announcement bar?"
+    a: "Test different offers, sticky vs. static placement, and specific vs. generic messaging."
 ---
 
 # Banner Testing: How to Use Announcement Bars to Drive Conversions

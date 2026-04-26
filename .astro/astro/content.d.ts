@@ -295,6 +295,13 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
+"ab-test-pricing-page-best-practices.md": {
+	id: "ab-test-pricing-page-best-practices.md";
+  slug: "ab-test-pricing-page-best-practices";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
 "ab-testing-ecommerce-guide.md": {
 	id: "ab-testing-ecommerce-guide.md";
   slug: "ab-testing-ecommerce-guide";
@@ -312,6 +319,13 @@ declare module 'astro:content' {
 "ab-testing-for-agencies.md": {
 	id: "ab-testing-for-agencies.md";
   slug: "ab-testing-for-agencies";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"ab-testing-for-ai.md": {
+	id: "ab-testing-for-ai.md";
+  slug: "ab-testing-for-ai";
   body: string;
   collection: "blog";
   data: InferEntrySchema<"blog">
@@ -368,6 +382,13 @@ declare module 'astro:content' {
 "ab-testing-subscription-d2c-brands.md": {
 	id: "ab-testing-subscription-d2c-brands.md";
   slug: "ab-testing-subscription-d2c-brands";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"ab-testing-vs-session-recording.md": {
+	id: "ab-testing-vs-session-recording.md";
+  slug: "ab-testing-vs-session-recording";
   body: string;
   collection: "blog";
   data: InferEntrySchema<"blog">
@@ -568,6 +589,13 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
+"saas-validation-testing.md": {
+	id: "saas-validation-testing.md";
+  slug: "saas-validation-testing";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
 "shopify-ab-testing-india.md": {
 	id: "shopify-ab-testing-india.md";
   slug: "shopify-ab-testing-india";
@@ -627,6 +655,13 @@ declare module 'astro:content' {
 "what-to-ab-test-first.md": {
 	id: "what-to-ab-test-first.md";
   slug: "what-to-ab-test-first";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"whatsapp-vs-web-checkout-india.md": {
+	id: "whatsapp-vs-web-checkout-india.md";
+  slug: "whatsapp-vs-web-checkout-india";
   body: string;
   collection: "blog";
   data: InferEntrySchema<"blog">

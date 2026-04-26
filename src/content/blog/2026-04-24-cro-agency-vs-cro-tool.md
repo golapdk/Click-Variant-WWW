@@ -7,6 +7,11 @@ author: ClickVariant Team
 tags: [cro, agency, software, experimentation]
 keywords: [cro agency vs tool, conversion optimization agency or software]
 image: /blog/images/cro-agency-vs-cro-tool.png
+faqs:
+  - q: "Should I hire a CRO agency or use a tool?"
+    a: "Hire an agency if you need strategy and research; use a tool like ClickVariant if you have a hypothesis and just need a way to execute tests without developers."
+  - q: "Can a tool replace an agency?"
+    a: "A tool provides the infrastructure, but you still need a growth mindset and strategy to run successful experiments."
 ---
 
 # CRO Agency vs CRO Tool: When You Need Each

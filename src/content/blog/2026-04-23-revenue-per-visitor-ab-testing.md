@@ -7,6 +7,11 @@ author: ClickVariant Team
 tags: [a/b testing, conversion rate, revenue uplift, cro]
 image: /blog/images/revenue-per-visitor-ab-testing.png
 keywords: [revenue per visitor ab testing, conversion rate vs revenue]
+faqs:
+  - q: "Why is Revenue per Visitor (RPV) better than conversion rate?"
+    a: "RPV accounts for the value of each conversion, ensuring that higher conversion rates don't come at the cost of lower order values."
+  - q: "When should I prioritize RPV?"
+    a: "Focus on RPV for pricing tests, checkout optimizations, and any experiment where average order value might change."
 ---
 
 # Revenue per Visitor vs Conversion Rate: What A/B Tests Should Actually Optimize

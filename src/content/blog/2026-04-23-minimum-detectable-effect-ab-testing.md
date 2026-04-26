@@ -7,6 +7,11 @@ author: ClickVariant Team
 tags: [a/b testing, statistics, mde, sample size]
 image: /blog/images/minimum-detectable-effect-ab-testing.png
 keywords: [minimum detectable effect a/b testing, mde ab testing, sample size]
+faqs:
+  - q: "What is Minimum Detectable Effect (MDE)?"
+    a: "MDE is the smallest lift in conversion rate that you want to be able to detect with your A/B test."
+  - q: "Why is MDE important?"
+    a: "It helps you determine the required sample size and ensure your test is statistically sound before you start."
 ---
 
 # Minimum Detectable Effect in A/B Testing: The Metric Most Teams Skip

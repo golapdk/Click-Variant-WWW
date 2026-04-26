@@ -7,6 +7,11 @@ author: ClickVariant Team
 tags: [a/b testing, startups, low traffic, conversion optimization]
 image: /blog/images/ab-testing-low-traffic-startups.png
 keywords: [low traffic a/b testing, startup ab testing, sample size calculator]
+faqs:
+  - q: "How many visitors do I need for A/B testing?"
+    a: "Ideally, 500+ visitors per variant, but for low-traffic sites, focus on high-impact changes and proxy metrics."
+  - q: "What should I test first if I have low traffic?"
+    a: "Test big structural changes like headlines or entirely different offers rather than button colors."
 ---
 
 # A/B Testing with Low Traffic: What Startups Should Do Instead of Guessing
