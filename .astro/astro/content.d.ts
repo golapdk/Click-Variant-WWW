@@ -316,6 +316,13 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
+"2026-04-27-google-optimize-alternative-2026.md": {
+	id: "2026-04-27-google-optimize-alternative-2026.md";
+  slug: "2026-04-27-google-optimize-alternative-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
 "2026-04-27-website-testing-tool-india.md": {
 	id: "2026-04-27-website-testing-tool-india.md";
   slug: "2026-04-27-website-testing-tool-india";

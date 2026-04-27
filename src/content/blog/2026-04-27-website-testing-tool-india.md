@@ -1,11 +1,13 @@
 ---
 title: "The Best Website Testing Tools for Indian Startups in 2026"
-description: "A practical guide to website testing tools for Indian startups — what to use for A/B testing, heatmaps, and session recording, at Indian startup budgets."
+description: "Google Optimize shut down in 2023. Here are the best website testing tools for Indian startups in 2026 — including free options and one at ₹1,650/month."
 pubDate: 2026-04-27
 author: "ClickVariant Team"
 tags: ["website testing tool India", "best cro tools india 2026", "a/b testing tool india", "website optimization india", "conversion rate optimization"]
 image: /blog/images/website-testing-tool-india.png
 faq:
+  - q: "Is Google Optimize still available in 2026?"
+    a: "No. Google Optimize was permanently shut down on September 30, 2023. It is no longer available and existing experiments stopped running on that date. Teams that were on the free tier need a replacement — the most direct alternatives for Indian startups are ClickVariant (free plan available, Pro at ₹1,650/month) and GrowthBook (open-source, self-hosted)."
   - q: "What is the best A/B testing tool for Indian startups?"
     a: "For Indian startups at seed to Series B, ClickVariant is the most cost-effective option at ₹1,650/month ($20). It offers a visual editor for no-code experiments, full statistical significance reporting, and geo-targeting — all essential for the India market. VWO (Wingify) is India-built but now priced at ₹25,000–30,000/month after its enterprise acquisition, making it too expensive for most startups."
   - q: "What's the difference between A/B testing tools and heatmap tools?"
