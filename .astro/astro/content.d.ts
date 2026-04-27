@@ -288,6 +288,41 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
+"2026-04-27-ab-testing-fintech-india.md": {
+	id: "2026-04-27-ab-testing-fintech-india.md";
+  slug: "2026-04-27-ab-testing-fintech-india";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"2026-04-27-ab-testing-framework.md": {
+	id: "2026-04-27-ab-testing-framework.md";
+  slug: "2026-04-27-ab-testing-framework";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"2026-04-27-feature-flag-ab-testing.md": {
+	id: "2026-04-27-feature-flag-ab-testing.md";
+  slug: "2026-04-27-feature-flag-ab-testing";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"2026-04-27-framer-ab-testing.md": {
+	id: "2026-04-27-framer-ab-testing.md";
+  slug: "2026-04-27-framer-ab-testing";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"2026-04-27-website-testing-tool-india.md": {
+	id: "2026-04-27-website-testing-tool-india.md";
+  slug: "2026-04-27-website-testing-tool-india";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
 "ab-tasty-alternative-2026.md": {
 	id: "ab-tasty-alternative-2026.md";
   slug: "ab-tasty-alternative-2026";
