@@ -76,16 +76,8 @@ const socials = [
 
       <p class="text-xs text-gray-400 text-center">No-code CRO platform — convert more visitors, no code required</p>
 
-      <div class="flex items-center gap-3" aria-label="Social media links">
-        {socials.map(s => (
-          s.href
-            ? <a href={s.href} aria-label={s.label} class="w-8 h-8 flex items-center justify-center rounded-full bg-white/10 hover:bg-white/20 transition-colors">
-                <svg aria-hidden="true" class="w-4 h-4 fill-current text-gray-300" viewBox="0 0 24 24"><path d={s.d}/></svg>
-              </a>
-            : <span aria-label={`${s.label} — coming soon`} class="w-8 h-8 flex items-center justify-center rounded-full bg-white/5 opacity-40 cursor-default">
-                <svg aria-hidden="true" class="w-4 h-4 fill-current text-gray-400" viewBox="0 0 24 24"><path d={s.d}/></svg>
-              </span>
-        ))}
+      <div class="flex items-center gap-3">
+        <span class="text-xs text-gray-500 italic">Follow us — coming soon</span>
       </div>
     </div>
 

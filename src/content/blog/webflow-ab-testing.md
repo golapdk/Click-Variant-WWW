@@ -5,6 +5,7 @@ pubDate: 2026-04-20
 author: "ClickVariant Team"
 tags: ["a/b testing", "webflow", "cro", "no-code testing", "conversion optimization"]
 image: /blog/images/webflow-ab-testing.png
+imageAlt: "Webflow A/B Testing: Run Split Tests Without Webflow Optimize"
 faqs:
   - q: "Does Webflow have built-in A/B testing?"
     a: "Webflow has Webflow Optimize, a built-in personalisation and A/B testing feature — but it's only available on Business and Enterprise plans starting at $200+/month. For teams on Starter, Basic, CMS, or lower Business tiers, Webflow has no native A/B testing. You need a third-party tool."

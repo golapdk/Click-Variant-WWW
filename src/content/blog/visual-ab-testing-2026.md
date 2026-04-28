@@ -5,6 +5,7 @@ pubDate: 2026-04-16
 author: "ClickVariant Team"
 tags: ["a/b testing", "visual editor", "no-code", "cro", "experimentation"]
 image: /blog/images/visual-ab-testing-2026.png
+imageAlt: "Visual A/B Testing: Run Experiments Without Writing a Single Line of Code"
 faqs:
   - q: "What is visual A/B testing?"
     a: "Visual A/B testing lets you create experiment variants by clicking and editing page elements directly in your browser — no code required. A visual editor overlays your live page and lets you change text, colors, images, and layouts. The variant is then served to a portion of your visitors while the original runs as the control."

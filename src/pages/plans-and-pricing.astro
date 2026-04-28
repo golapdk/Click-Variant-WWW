@@ -262,7 +262,7 @@ const productSchema = {
   <main id="main-content">
 
     <!-- Hero -->
-    <section class="relative overflow-hidden py-20 lg:py-28" style="background: linear-gradient(135deg, #1e1e3f 0%, #29294c 60%, #3d3d7a 100%);">
+    <section class="relative overflow-hidden py-20 lg:py-28 bg-hero-gradient">
       <div class="absolute inset-0 pointer-events-none">
         <div class="absolute -top-32 -right-32 w-96 h-96 rounded-full" style="background: radial-gradient(circle, rgba(148,63,240,0.25) 0%, transparent 70%)"></div>
         <div class="absolute -bottom-32 -left-32 w-96 h-96 rounded-full" style="background: radial-gradient(circle, rgba(241,81,98,0.15) 0%, transparent 70%)"></div>
@@ -278,6 +278,9 @@ const productSchema = {
         <p class="text-lg text-gray-300 mb-4 max-w-xl mx-auto">
           Start free. Upgrade as you grow. Every plan includes a 14-day trial — no credit card needed.
         </p>
+        <p class="text-sm text-gray-600 max-w-sm mx-auto mb-4">
+          Not satisfied with a paid plan? We'll refund you within 30 days — no questions asked.
+        </p>
 
         <!-- Visual plan selector hint -->
         <div class="flex flex-wrap justify-center gap-4 mt-8">
@@ -289,7 +292,7 @@ const productSchema = {
             <div class="flex items-center gap-2 bg-white/10 border border-white/20 rounded-xl px-5 py-2.5">
               <div class="w-2.5 h-2.5 rounded-full flex-shrink-0" style={`background:${p.color}`}></div>
               <span class="text-sm font-semibold text-white">{p.name}</span>
-              <span class="text-sm text-gray-400">{p.price}</span>
+              <span class="text-sm text-gray-600">{p.price}</span>
             </div>
           ))}
         </div>
@@ -325,10 +328,10 @@ const productSchema = {
                   {plan.period === 'forever' && <span class="text-sm text-gray-500">/ forever</span>}
                 </div>
                 {plan.name !== 'Free' && (
-                  <p class="text-xs text-gray-400">Billed monthly · Cancel anytime · 14-day trial</p>
+                  <p class="text-xs text-gray-500">Billed monthly · Cancel anytime · 14-day trial</p>
                 )}
                 {plan.name === 'Free' && (
-                  <p class="text-xs text-gray-400">No credit card · No time limit</p>
+                  <p class="text-xs text-gray-500">No credit card · No time limit</p>
                 )}
 
                 <a href="https://app.clickvariant.com/auth/sign-up" class={`mt-5 block w-full text-center py-3 text-sm font-semibold rounded-xl transition-all ${plan.ctaStyle}`}>
@@ -337,7 +340,7 @@ const productSchema = {
               </div>
 
               <div class="p-7 flex-1">
-                <div class="text-xs font-semibold text-gray-400 uppercase tracking-wider mb-4">What's included</div>
+                <div class="text-xs font-semibold text-gray-500 uppercase tracking-wider mb-4">What's included</div>
                 <ul class="space-y-2.5">
                   {plan.includes.map(item => (
                     <li class={`flex items-center gap-2.5 text-sm ${item.ok ? 'text-gray-700' : 'text-gray-350'}`}>
@@ -373,7 +376,7 @@ const productSchema = {
         <div class="grid md:grid-cols-3 gap-8 mb-16">
           <!-- Free use case -->
           <div class="rounded-2xl bg-gray-50 border border-gray-100 p-7">
-            <div class="text-xs font-bold uppercase tracking-widest text-gray-400 mb-3">Free plan · Best for</div>
+            <div class="text-xs font-bold uppercase tracking-widest text-gray-600 mb-3">Free plan · Best for</div>
             <h3 class="text-lg font-extrabold text-[#29294c] mb-4">Solo founders & personal projects</h3>
             <ul class="space-y-3 text-sm text-gray-600">
               {['Test a landing page headline with A/B', 'Add an exit-intent popup to capture leads', 'Embed a lead form (up to 3 fields, 1K submissions)', 'Track click behaviour with a free heatmap'].map(u => (
@@ -393,7 +396,7 @@ const productSchema = {
                 <div class="h-2 bg-gray-200 rounded w-3/4"></div>
                 <div class="h-6 rounded bg-gray-100 mt-2 flex items-center px-2">
                   <div class="h-1.5 bg-green-300 rounded" style="width:38%"></div>
-                  <span class="text-xs text-gray-400 ml-auto">Basic</span>
+                  <span class="text-xs text-gray-600 ml-auto">Basic</span>
                 </div>
               </div>
             </div>
@@ -419,7 +422,7 @@ const productSchema = {
               <div class="space-y-1.5">
                 <div class="flex items-center gap-2">
                   <div class="h-2 bg-[#943ff0] rounded flex-1" style="width:68%"></div>
-                  <span class="text-xs text-gray-400">68% CR ↑</span>
+                  <span class="text-xs text-gray-600">68% CR ↑</span>
                 </div>
                 <div class="h-2 bg-purple-200 rounded w-full"></div>
                 <div class="h-6 rounded bg-purple-50 mt-2 flex items-center px-2 gap-1">
@@ -449,7 +452,7 @@ const productSchema = {
               <div class="space-y-1.5">
                 <div class="flex items-center gap-2">
                   <div class="h-2 rounded flex-1" style="background:linear-gradient(to right,#f15162,#f4705a);width:85%"></div>
-                  <span class="text-xs text-gray-400">Auto-optimized</span>
+                  <span class="text-xs text-gray-600">Auto-optimized</span>
                 </div>
                 <div class="h-2 bg-orange-200 rounded w-full"></div>
                 <div class="h-6 rounded bg-orange-50 mt-2 flex items-center px-2 gap-1">
@@ -466,7 +469,7 @@ const productSchema = {
             <h3 class="text-lg font-bold text-[#29294c]">Full feature comparison</h3>
             <div class="hidden md:grid grid-cols-3 gap-4 w-72 text-center">
               <span class="text-sm font-bold text-gray-500">Free</span>
-              <span class="text-sm font-bold text-[#943ff0]">Pro</span>
+              <span class="text-sm font-bold text-[#943ff0] bg-violet-100 px-3 py-1 rounded-lg">Pro ⭐</span>
               <span class="text-sm font-bold text-[#f15162]">Pro Plus</span>
             </div>
           </div>
@@ -476,7 +479,7 @@ const productSchema = {
                 <tr class="border-b border-gray-100 bg-gray-50">
                   <th class="text-left px-6 py-3 text-xs font-semibold text-gray-500">Feature</th>
                   <th class="text-center px-3 py-3 text-xs font-bold text-gray-500">Free</th>
-                  <th class="text-center px-3 py-3 text-xs font-bold text-[#943ff0]">Pro</th>
+                  <th class="text-center px-3 py-3 text-xs font-bold text-[#943ff0] bg-violet-50">Pro ⭐</th>
                   <th class="text-center px-3 py-3 text-xs font-bold text-[#f15162]">Pro+</th>
                 </tr>
               </thead>
@@ -485,7 +488,7 @@ const productSchema = {
                   <tr class={i % 2 === 0 ? 'bg-white' : 'bg-gray-50/40'}>
                     <td class="px-6 md:px-8 py-3.5 font-medium text-gray-700">{row.feature}</td>
                     <td class="text-center px-4 py-3.5 text-gray-500">{row.free}</td>
-                    <td class="text-center px-4 py-3.5 font-medium text-[#943ff0]">{row.pro}</td>
+                    <td class="text-center px-4 py-3.5 font-medium text-[#943ff0] bg-violet-50 border-x border-violet-100">{row.pro}</td>
                     <td class="text-center px-4 py-3.5 font-semibold text-[#29294c]">{row.plus}</td>
                   </tr>
                 ))}
@@ -535,7 +538,7 @@ const productSchema = {
                 <div class="space-y-2">
                   <div class="flex items-center justify-between text-xs">
                     <span class="text-gray-500">Control</span>
-                    <span class="text-gray-400">30% traffic</span>
+                    <span class="text-gray-600">30% traffic</span>
                   </div>
                   <div class="w-full bg-gray-100 rounded-full h-2"><div class="h-2 rounded-full bg-gray-300" style="width:30%"></div></div>
                   <div class="flex items-center justify-between text-xs">
@@ -579,7 +582,7 @@ const productSchema = {
             <details class="group bg-gray-50 border border-gray-100 rounded-xl overflow-hidden">
               <summary class="flex items-center justify-between px-6 py-4 cursor-pointer text-sm font-semibold text-[#29294c] list-none">
                 {item.q}
-                <svg aria-hidden="true" class="w-5 h-5 text-gray-400 group-open:rotate-180 transition-transform flex-shrink-0 ml-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <svg aria-hidden="true" class="w-5 h-5 text-gray-600 group-open:rotate-180 transition-transform flex-shrink-0 ml-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
                 </svg>
               </summary>

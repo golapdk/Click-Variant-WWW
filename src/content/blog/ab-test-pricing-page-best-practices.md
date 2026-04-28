@@ -5,6 +5,7 @@ pubDate: 2026-04-26
 author: "ClickVariant Team"
 tags: ["pricing optimization", "a/b testing", "saas"]
 image: /blog/images/ab-test-pricing-page-best-practices.png
+imageAlt: "A/B Testing Your Pricing Page: 5 Best Practices for 2026"
 faqs:
   - q: "What is the best thing to A/B test on a pricing page?"
     a: "Testing your pricing model (e.g., usage-based vs. flat-rate) or the default billing cycle (annual vs. monthly) usually yields higher impact than color or copy changes."

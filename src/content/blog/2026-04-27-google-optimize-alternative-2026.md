@@ -5,7 +5,8 @@ pubDate: 2026-04-27
 author: "ClickVariant Team"
 tags: ["google optimize alternative", "google optimize shut down", "a/b testing tool india", "website testing tool India", "conversion rate optimization"]
 image: /blog/images/google-optimize-alternative-2026.png
-faq:
+imageAlt: "Google Optimize Is Gone: The Best Alternatives in 2026"
+faqs:
   - q: "Is Google Optimize still available in 2026?"
     a: "No. Google Optimize was permanently shut down on September 30, 2023. All experiments stopped running on that date and the product is no longer accessible. There is no Google Optimize 360 or successor product — Google has not launched a replacement."
   - q: "What is the best free Google Optimize alternative?"

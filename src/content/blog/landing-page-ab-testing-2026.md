@@ -5,6 +5,7 @@ pubDate: 2026-04-14
 author: "ClickVariant Team"
 tags: ["Landing Page", "A/B Testing", "CRO", "Conversion Optimization"]
 image: /blog/images/landing-page-ab-testing-2026.png
+imageAlt: "Landing Page A/B Testing in 2026: What to Test, in What Order"
 faqs:
   - q: "What should I A/B test on a landing page first?"
     a: "Test in this order: (1) headline and value proposition, (2) CTA button copy and color, (3) hero image or video, (4) social proof placement, (5) form length. Headlines typically produce the largest lift — 10–30% improvement is common. CTA copy changes move conversion rates by 5–15%."

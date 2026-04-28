@@ -5,6 +5,7 @@ pubDate: 2026-04-21
 author: "ClickVariant Team"
 tags: ["popup a/b test", "popup optimization", "popup testing", "exit popup", "cro tools"]
 image: /blog/images/popup-ab-testing-guide.png
+imageAlt: "How to A/B Test Your Popups: The Optimization Guide"
 faqs:
   - q: "What is popup A/B testing?"
     a: "Popup A/B testing means running two different popup designs, offers, or trigger types against each other to see which converts more visitors. You split your traffic 50/50 between the two versions and let the data — impressions, CTR, dismissals — determine the winner."

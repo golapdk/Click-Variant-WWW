@@ -5,6 +5,7 @@ pubDate: 2026-04-21
 author: "ClickVariant Team"
 tags: ["exit intent popup tool", "exit intent popup", "popup tools", "cro tools", "shopify popup"]
 image: /blog/images/exit-intent-popup-tools-2026.png
+imageAlt: "Best Exit-Intent Popup Tools in 2026 (One Is Free)"
 faqs:
   - q: "Which exit-intent popup tool is free?"
     a: "ClickVariant offers exit-intent popups completely free on all plans — including the free plan. You can create, design, and run exit-intent popup experiments with no monthly fee, no credit card required. Competitors like VWO, AB Tasty, and Wisepops all charge for exit-intent as a premium feature."

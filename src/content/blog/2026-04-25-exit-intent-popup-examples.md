@@ -5,7 +5,8 @@ pubDate: 2026-04-25
 author: "ClickVariant Team"
 tags: ["exit intent popup", "exit intent popup examples", "popup examples", "conversion rate optimization", "d2c", "saas"]
 image: /blog/images/exit-intent-popup-examples.png
-faq:
+imageAlt: "7 Exit Intent Popup Examples That Actually Convert (2026)"
+faqs:
   - q: "What makes an exit intent popup convert well?"
     a: "The best-converting exit intent popups have one specific offer, a headline focused on what the user gains (not what they are losing), a single CTA with first-person copy ('Claim my discount' vs 'Get discount'), and no more than one required form field. Simplicity consistently outperforms complexity."
   - q: "What is a good exit intent popup conversion rate?"

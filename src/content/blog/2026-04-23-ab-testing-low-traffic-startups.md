@@ -6,6 +6,7 @@ pubDate: 2026-04-23
 author: ClickVariant Team
 tags: [a/b testing, startups, low traffic, conversion optimization]
 image: /blog/images/ab-testing-low-traffic-startups.png
+imageAlt: "A/B Testing with Low Traffic: What Startups Should Do Instead of Guessing"
 keywords: [low traffic a/b testing, startup ab testing, sample size calculator]
 faqs:
   - q: "How many visitors do I need for A/B testing?"

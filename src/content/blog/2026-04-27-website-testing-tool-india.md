@@ -5,7 +5,8 @@ pubDate: 2026-04-27
 author: "ClickVariant Team"
 tags: ["website testing tool India", "best cro tools india 2026", "a/b testing tool india", "website optimization india", "conversion rate optimization"]
 image: /blog/images/website-testing-tool-india.png
-faq:
+imageAlt: "The Best Website Testing Tools for Indian Startups in 2026"
+faqs:
   - q: "Is Google Optimize still available in 2026?"
     a: "No. Google Optimize was permanently shut down on September 30, 2023. It is no longer available and existing experiments stopped running on that date. Teams that were on the free tier need a replacement — the most direct alternatives for Indian startups are ClickVariant (free plan available, Pro at ₹1,650/month) and GrowthBook (open-source, self-hosted)."
   - q: "What is the best A/B testing tool for Indian startups?"

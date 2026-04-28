@@ -5,6 +5,7 @@ pubDate: 2026-04-21
 author: "ClickVariant Team"
 tags: ["a/b testing for agencies", "cro for agencies", "digital marketing agency india", "client a/b testing", "agency cro tool"]
 image: /blog/images/ab-testing-for-agencies.png
+imageAlt: "A/B Testing for Agencies: Run CRO for Clients Without Enterprise Pricing"
 faqs:
   - q: "Can I use ClickVariant for client A/B testing?"
     a: "Yes. ClickVariant supports multiple sites from one account, making it practical for agencies managing A/B tests across multiple client websites. Each client gets their own ClickVariant script and experiment dashboard. Pro plan at $20/month (₹1,650/month) covers unlimited experiments per site."

@@ -5,6 +5,7 @@ pubDate: 2026-04-21
 author: "ClickVariant Team"
 tags: ["shopify exit intent popup free", "shopify popup", "exit intent popup shopify", "shopify cro", "shopify conversion"]
 image: /blog/images/shopify-exit-intent-popup-free.png
+imageAlt: "Free Exit-Intent Popup for Shopify: Setup in 15 Minutes"
 faqs:
   - q: "Is there a free exit-intent popup for Shopify?"
     a: "Yes. ClickVariant offers exit-intent popups completely free on all plans, including the free plan. You install it on Shopify by adding one line of JavaScript to your theme's head section. No monthly fee, no credit card required."

@@ -5,6 +5,7 @@ pubDate: 2026-04-20
 author: "ClickVariant Team"
 tags: ["a/b testing", "statistical significance", "cro", "conversion optimization"]
 image: /blog/images/statistical-significance-ab-testing.png
+imageAlt: "Statistical Significance in A/B Testing: When to Stop"
 faqs:
   - q: "What is statistical significance in A/B testing?"
     a: "Statistical significance means the difference between your control and variant is unlikely to be due to random chance. At 95% confidence, there is only a 5% probability that the result you're seeing is a fluke. It does NOT mean your result is large or practically important — only that it's real."

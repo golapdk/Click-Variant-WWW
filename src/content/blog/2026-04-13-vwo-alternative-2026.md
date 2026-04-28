@@ -5,6 +5,7 @@ pubDate: 2026-04-13
 author: "ClickVariant Team"
 tags: ["a/b testing", "vwo alternative", "cro", "ab tasty alternative"]
 image: /blog/images/2026-04-13-vwo-alternative-2026.png
+imageAlt: "Best VWO Alternative in 2026: What SMBs Should Do After the AB Tasty Merger"
 faqs:
   - q: "What happened to VWO after the AB Tasty merger in 2026?"
     a: "In January 2026, VWO parent company Wingify was acquired by Everstone Capital and merged with AB Tasty, forming a $400–500M enterprise entity. VWO's free plan was discontinued and SMB pricing now starts at ~$199/month, pushing many smaller teams to look for alternatives."

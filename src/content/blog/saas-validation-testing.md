@@ -5,6 +5,7 @@ pubDate: 2026-04-26
 author: "ClickVariant Team"
 tags: ["saas", "validation", "startups"]
 image: /blog/images/saas-validation-testing.png
+imageAlt: "SaaS Validation Testing: How to Use A/B Tests to Find Your Market"
 faqs:
   - q: "What is a fake door test?"
     a: "A fake door test is a validation technique where you show a CTA for a feature or product that doesn't exist yet to measure how many people would actually click it."

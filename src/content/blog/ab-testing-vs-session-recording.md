@@ -5,6 +5,7 @@ pubDate: 2026-04-26
 author: "ClickVariant Team"
 tags: ["cro", "a/b testing", "session recording"]
 image: /blog/images/ab-testing-vs-session-recording.png
+imageAlt: "A/B Testing vs. Session Recording: Why You Need Both in 2026"
 faqs:
   - q: "What is the main difference between A/B testing and session recording?"
     a: "A/B testing is quantitative (it tells you which version performed better), while session recording is qualitative (it shows you how users interacted with the page and why they might have struggled)."

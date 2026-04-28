@@ -5,6 +5,7 @@ pubDate: 2026-04-14
 author: "ClickVariant Team"
 tags: ["A/B Testing", "Startups", "CRO", "Growth"]
 image: /blog/images/ab-testing-for-startups-2026.png
+imageAlt: "A/B Testing for Startups in 2026: The Practical Playbook"
 faqs:
   - q: "When should a startup start A/B testing?"
     a: "Start A/B testing when you have at least 500 unique visitors per month on the page you want to test, and when you have a clear conversion goal. Earlier than most startups think — testing with low traffic using a high minimum detectable effect (25–30%) can produce actionable results faster than waiting for scale."

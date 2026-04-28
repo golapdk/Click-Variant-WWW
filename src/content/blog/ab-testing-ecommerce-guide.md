@@ -5,6 +5,7 @@ pubDate: 2026-04-21
 author: "ClickVariant Team"
 tags: ["a/b testing for e-commerce", "ecommerce cro", "conversion rate optimization", "shopify a/b testing", "d2c conversion rate"]
 image: /blog/images/ab-testing-ecommerce-guide.png
+imageAlt: "A/B Testing for E-Commerce: Increase Your Conversion Rate"
 faqs:
   - q: "What should I A/B test first on my e-commerce site?"
     a: "Test your product page first — specifically the primary CTA button (text, colour, placement) and the hero image. Product pages have the highest traffic and direct conversion impact. Once you have a winner there, move to the cart page and checkout flow."

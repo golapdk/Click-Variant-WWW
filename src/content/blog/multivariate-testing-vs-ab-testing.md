@@ -5,6 +5,7 @@ pubDate: 2026-04-20
 author: "ClickVariant Team"
 tags: ["a/b testing", "multivariate testing", "cro", "conversion optimization"]
 image: /blog/images/multivariate-testing-vs-ab-testing.png
+imageAlt: "Multivariate Testing vs A/B Testing: Which One to Run"
 faqs:
   - q: "What is the difference between multivariate testing and A/B testing?"
     a: "An A/B test compares two versions of a page — one change, two variants, clear winner. A multivariate test changes multiple elements simultaneously and tests all combinations. If you change the headline AND the CTA AND the image, a multivariate test evaluates all 8 possible combinations (2×2×2). Multivariate tests require significantly more traffic — typically 5–10x more than an A/B test on the same page."

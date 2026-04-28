@@ -5,7 +5,8 @@ pubDate: 2026-04-25
 author: "ClickVariant Team"
 tags: ["cro audit checklist", "cro audit", "conversion rate optimization checklist", "cro", "landing page audit"]
 image: /blog/images/cro-audit-checklist-2026.png
-faq:
+imageAlt: "CRO Audit Checklist 2026: 40 Questions to Find Your Conversion Leaks"
+faqs:
   - q: "What is a CRO audit?"
     a: "A CRO audit is a systematic review of your website to identify conversion bottlenecks. It covers page structure, copywriting, user flow, technical performance, and analytics setup. The goal is to find where users are dropping off and form A/B test hypotheses to address each friction point."
   - q: "How often should I run a CRO audit?"

@@ -5,6 +5,7 @@ pubDate: 2026-04-22
 author: "ClickVariant Team"
 tags: ["affordable CRO tool India", "cheap CRO tool India", "VWO alternative India", "conversion rate optimization India", "CRO tool India"]
 image: /blog/images/affordable-cro-tool-india-2026.png
+imageAlt: "Affordable CRO Tool India 2026: Best Options Under ₹2,000/Month"
 faqs:
   - q: "What is the most affordable CRO tool in India?"
     a: "ClickVariant is the most affordable full-featured CRO tool for Indian businesses at ₹1,650/month (Pro plan). It includes a visual A/B testing editor, exit-intent popups (free on all plans including free), heatmaps, and statistical significance reporting — with INR billing. VWO, the closest Indian-built alternative, now starts at ₹25,000/month after the 2026 merger with AB Tasty."

@@ -5,6 +5,7 @@ pubDate: 2026-04-26
 author: "ClickVariant Team"
 tags: ["a/b testing", "ai agents", "cro"]
 image: /blog/images/ab-testing-for-ai.png
+imageAlt: "A/B Testing for AI Agents: How to Optimize Your \"Agentic\" Workflows"
 faqs:
   - q: "What is Agentic CRO?"
     a: "Agentic CRO is the process of optimizing AI agent workflows to improve success rates and business outcomes rather than just clicks."

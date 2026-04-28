@@ -5,7 +5,8 @@ pubDate: 2026-04-27
 author: "ClickVariant Team"
 tags: ["framer a/b testing", "framer conversion optimization", "no-code a/b testing", "framer experiments", "cro"]
 image: /blog/images/framer-ab-testing.png
-faq:
+imageAlt: "A/B Testing in Framer: How to Run Experiments on Your Framer Site"
+faqs:
   - q: "Does Framer have built-in A/B testing?"
     a: "No. As of 2026, Framer does not have native A/B testing or built-in experimentation features. Framer excels at design and animation, but conversion optimization requires an external tool connected via a JavaScript snippet in your Framer project's custom code section."
   - q: "How do I add a script to Framer?"

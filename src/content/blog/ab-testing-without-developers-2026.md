@@ -5,6 +5,7 @@ pubDate: 2026-04-16
 author: "ClickVariant Team"
 tags: ["a/b testing", "no-code", "growth", "cro", "no developer"]
 image: /blog/images/ab-testing-without-developers-2026.png
+imageAlt: "A/B Testing Without Developers: How to Run Experiments Without a Single Dev Ticket"
 faqs:
   - q: "Can you run A/B tests without a developer?"
     a: "Yes. No-code A/B testing tools use a visual element picker that lets you change text, images, and layouts directly in a browser interface — no code required. After a one-time script tag installation by a developer, your marketing team runs all experiments independently."

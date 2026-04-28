@@ -5,6 +5,7 @@ pubDate: 2026-04-19
 author: "ClickVariant Team"
 tags: ["ab testing edtech", "edtech conversion rate", "course enrolment conversion", "online learning conversion", "ab testing india edtech"]
 image: /blog/images/ab-testing-edtech-india.png
+imageAlt: "A/B Testing for EdTech: How Online Learning Platforms Improve Course Enrolment"
 faqs:
   - q: "What should EdTech brands test first?"
     a: "Start with the course landing page CTA — specifically the button copy and placement. 'Enrol now' vs 'Start learning today' vs 'Watch a free lesson' can produce 20–35% differences in click rate. The second highest-impact test is social proof type: employer logos vs student outcomes vs testimonials."

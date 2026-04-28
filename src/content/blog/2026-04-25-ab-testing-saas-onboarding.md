@@ -5,7 +5,8 @@ pubDate: 2026-04-25
 author: "ClickVariant Team"
 tags: ["a/b testing saas onboarding", "saas onboarding", "activation rate", "product-led growth", "cro saas"]
 image: /blog/images/ab-testing-saas-onboarding.png
-faq:
+imageAlt: "A/B Testing for SaaS Onboarding: How to Improve Activation Without a Full Redesign"
+faqs:
   - q: "What is a good SaaS activation rate?"
     a: "There is no universal benchmark, but for most SaaS products, an activation rate above 40% is considered healthy. Below 20% is a clear signal that the onboarding flow has friction that needs addressing. 'Activation' should be defined as the specific action that correlates with a user staying — not just completing account setup."
   - q: "What should I A/B test first in SaaS onboarding?"

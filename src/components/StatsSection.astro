@@ -1,10 +1,10 @@
 ---
 const stats = [
-  { value: '2 min', label: 'Average install time', emoji: '⚡' },
-  { value: '10K+', label: 'Experiments run', emoji: '🔬' },
-  { value: '99.9%', label: 'Uptime SLA', emoji: '🟢' },
-  { value: '4 tools', label: 'In one platform', emoji: '✨' },
-  { value: '$0', label: 'To get started', emoji: '🎁' },
+  { value: '2 min',   label: 'Average install time', sub: 'One snippet · any platform',            emoji: '⚡' },
+  { value: '10K+',   label: 'Experiments run',       sub: 'Since launch in 2022',                  emoji: '🔬' },
+  { value: '99.9%',  label: 'Uptime SLA',            sub: 'Guaranteed in writing',                 emoji: '🟢' },
+  { value: '4 tools', label: 'In one platform',      sub: 'Tests · Popups · Forms · Heatmaps',     emoji: '✨' },
+  { value: '$0',     label: 'Free plan, forever',    sub: 'No credit card required',               emoji: '🎁' },
 ];
 ---
 
@@ -19,7 +19,8 @@ const stats = [
         <div class="text-center">
           <div class="text-3xl mb-2">{s.emoji}</div>
           <div class="text-2xl sm:text-3xl lg:text-4xl font-extrabold gradient-text mb-1">{s.value}</div>
-          <div class="text-xs sm:text-sm text-gray-400">{s.label}</div>
+          <div class="text-xs sm:text-sm text-gray-300 font-medium mb-0.5">{s.label}</div>
+          <div class="text-xs text-gray-500">{s.sub}</div>
         </div>
       ))}
     </div>

@@ -5,7 +5,8 @@ pubDate: 2026-04-27
 author: "ClickVariant Team"
 tags: ["feature flag a/b testing", "feature flags", "a/b testing", "experimentation", "product engineering"]
 image: /blog/images/feature-flag-ab-testing.png
-faq:
+imageAlt: "Feature Flags vs. A/B Testing: What's the Difference and When to Use Each"
+faqs:
   - q: "What is the difference between feature flags and A/B tests?"
     a: "Feature flags are deployment controls — they let engineers turn features on or off for specific users or groups, usually for safe rollouts or gradual releases. A/B tests are conversion experiments — they expose different variants to random user segments to measure which version performs better on a business metric. Feature flags ask 'should this feature be on for this user?' A/B tests ask 'does this variant convert better than the original?'"
   - q: "Can feature flags replace A/B testing?"

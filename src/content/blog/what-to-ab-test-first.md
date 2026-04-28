@@ -6,6 +6,7 @@ author: "ClickVariant Team"
 tags: ["a/b testing", "cro", "strategy"]
 draft: false
 image: /blog/images/what-to-ab-test-first.jpg
+imageAlt: "What to A/B Test First: Prioritising Your Testing Roadmap"
 faqs:
   - q: "What should I A/B test first on my website?"
     a: "Start with the page and element closest to your revenue conversion. For e-commerce: test your product page CTA first. For SaaS: test your trial signup button or pricing page. For lead gen: test the form headline or button copy. High-traffic + high-intent = highest ROI on your first test."

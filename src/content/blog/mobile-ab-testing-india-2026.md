@@ -5,6 +5,7 @@ pubDate: 2026-04-15
 author: "ClickVariant Team"
 tags: ["a/b testing", "mobile", "india", "cro", "d2c", "saas", "conversion rate"]
 image: /blog/images/mobile-ab-testing-india-2026.png
+imageAlt: "Mobile A/B Testing in India: 5 Tests That Actually Move the Needle"
 faqs:
   - q: "What A/B tests work best for mobile traffic in India?"
     a: "For India's mobile-first market, the highest-impact tests are: (1) thumb-zone CTA placement — button in bottom third of screen vs. middle; (2) form field reduction — every field removed increases completion on mobile; (3) load speed variants — compressing images or lazy-loading sections; (4) sticky CTA bar vs. inline button; (5) COD (cash-on-delivery) prominence for D2C brands. These tests typically show 15–30% conversion lifts."

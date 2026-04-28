@@ -5,6 +5,7 @@ pubDate: 2026-04-13
 author: "ClickVariant Team"
 tags: ["a/b testing", "shopify", "cro", "shopify rollouts"]
 image: /blog/images/2026-04-13-shopify-ab-testing-2026.jpg
+imageAlt: "Shopify A/B Testing in 2026: What Rollouts Can and Can't Do"
 faqs:
   - q: "Does Shopify have built-in A/B testing?"
     a: "Yes, partially. Shopify launched Rollouts in Winter 2026 — a free native feature for theme-level A/B testing. It lets you test different theme variants against each other. However, it only works at the theme level, can't test individual elements (headlines, CTA copy, product descriptions), and has limited statistical reporting."

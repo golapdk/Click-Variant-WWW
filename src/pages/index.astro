@@ -105,194 +105,8 @@ const softwareSchema = {
 
     <ProductsSection />
 
-    <!-- How it works -->
-    <section class="py-20 lg:py-28 bg-brand-navy text-white">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="text-center mb-14">
-          <div class="inline-flex items-center gap-2 bg-white/10 border border-white/20 rounded-full px-4 py-1.5 mb-4">
-            <span class="text-xs font-semibold text-gray-300 uppercase tracking-wider">How it works</span>
-          </div>
-          <h2 class="text-3xl sm:text-4xl font-extrabold mb-4">
-            From install to <span class="gradient-text">first insight</span> in minutes
-          </h2>
-          <p class="text-gray-400 max-w-xl mx-auto">Three steps. No engineers. No waiting.</p>
-        </div>
-        <div class="grid lg:grid-cols-3 gap-8 lg:gap-6">
-          <!-- Step 1 -->
-          <div class="relative">
-            <div class="bg-white/5 border border-white/10 rounded-2xl p-6 h-full">
-              <div class="w-10 h-10 rounded-xl bg-brand-gradient flex items-center justify-center text-white font-bold text-lg mb-5 shadow-lg">1</div>
-              <h3 class="text-lg font-bold mb-2">Install one snippet</h3>
-              <p class="text-sm text-gray-400 leading-relaxed mb-5">Paste one line of JS into your site's &lt;head&gt; — or use our Google Tag Manager integration. Works on any site.</p>
-              <!-- Code mockup -->
-              <div class="bg-gray-900 rounded-xl p-4 border border-white/10 font-mono text-xs">
-                <div class="text-gray-500 mb-2">{'<!-- Add to <head> -->'}</div>
-                <div><span class="text-blue-400">&lt;script</span></div>
-                <div class="pl-4"><span class="text-green-400">src</span><span class="text-white">="</span><span class="text-yellow-300">https://cdn.clickvariant.com/cv.js</span><span class="text-white">"</span></div>
-                <div class="pl-4"><span class="text-green-400">data-id</span><span class="text-white">="</span><span class="text-yellow-300">cv-a1b2c3d4</span><span class="text-white">"</span></div>
-                <div><span class="text-blue-400">&gt;</span><span class="text-blue-400">&lt;/script&gt;</span></div>
-                <div class="mt-3 flex items-center gap-2">
-                  <div class="w-2 h-2 rounded-full bg-green-400 animate-pulse"></div>
-                  <span class="text-green-400 text-xs">Connected · Tracking active</span>
-                </div>
-              </div>
-            </div>
-            <!-- Arrow (hidden on mobile) -->
-            <div class="hidden lg:flex absolute -right-3 top-1/2 -translate-y-1/2 z-10 w-6 h-6 bg-white/10 rounded-full items-center justify-center">
-              <svg class="w-3 h-3 text-gray-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
-            </div>
-          </div>
-          <!-- Step 2 -->
-          <div class="relative">
-            <div class="bg-white/5 border border-white/10 rounded-2xl p-6 h-full">
-              <div class="w-10 h-10 rounded-xl bg-brand-gradient flex items-center justify-center text-white font-bold text-lg mb-5 shadow-lg">2</div>
-              <h3 class="text-lg font-bold mb-2">Build any experiment visually</h3>
-              <p class="text-sm text-gray-400 leading-relaxed mb-5">Click to edit any element for an A/B test, design a popup, build a lead form, or set up a heatmap. No code required — everything updates live.</p>
-              <!-- Editor mockup -->
-              <div class="bg-gray-800 rounded-xl overflow-hidden border border-white/10">
-                <div class="bg-gray-700 px-3 py-2 flex items-center gap-2 text-xs">
-                  <div class="flex gap-1">
-                    <div class="w-2 h-2 rounded-full bg-red-400"></div>
-                    <div class="w-2 h-2 rounded-full bg-yellow-400"></div>
-                    <div class="w-2 h-2 rounded-full bg-green-400"></div>
-                  </div>
-                  <span class="text-gray-400 font-mono text-xs flex-1">yoursite.com</span>
-                  <span class="text-brand-coral text-xs font-semibold">● Editing</span>
-                </div>
-                <div class="p-3">
-                  <div class="bg-white/10 rounded-lg px-2 py-1.5 mb-2 border-2 border-brand-coral/60">
-                    <span class="text-xs text-white font-medium">Get started — it's free!</span>
-                  </div>
-                  <div class="w-3/4 h-1.5 bg-white/10 rounded mb-1.5"></div>
-                  <div class="w-1/2 h-1.5 bg-white/10 rounded mb-3"></div>
-                  <div class="flex gap-2 text-xs">
-                    <div class="bg-brand-coral/80 text-white rounded px-2.5 py-1 text-xs font-medium">Start Free Trial</div>
-                    <div class="border border-white/20 text-gray-300 rounded px-2.5 py-1 text-xs">See Demo</div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="hidden lg:flex absolute -right-3 top-1/2 -translate-y-1/2 z-10 w-6 h-6 bg-white/10 rounded-full items-center justify-center">
-              <svg class="w-3 h-3 text-gray-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
-            </div>
-          </div>
-          <!-- Step 3 -->
-          <div>
-            <div class="bg-white/5 border border-white/10 rounded-2xl p-6 h-full">
-              <div class="w-10 h-10 rounded-xl bg-brand-gradient flex items-center justify-center text-white font-bold text-lg mb-5 shadow-lg">3</div>
-              <h3 class="text-lg font-bold mb-2">Watch results in real time</h3>
-              <p class="text-sm text-gray-400 leading-relaxed mb-5">As visitors arrive, your dashboard fills with conversion data. ClickVariant shows you which variant wins — and when to stop.</p>
-              <!-- Results mockup -->
-              <div class="bg-gray-800 rounded-xl p-3 border border-white/10 space-y-2">
-                <div class="flex items-center justify-between text-xs mb-1">
-                  <span class="text-gray-400">Live experiment</span>
-                  <span class="text-green-400 font-semibold">● 2,847 visitors</span>
-                </div>
-                <div class="bg-gray-700/50 rounded-lg p-2.5 flex items-center justify-between">
-                  <div class="flex items-center gap-2">
-                    <div class="w-1.5 h-1.5 rounded-full bg-gray-400"></div>
-                    <span class="text-xs text-gray-300">Control</span>
-                  </div>
-                  <div class="flex items-center gap-3">
-                    <div class="w-16 h-1.5 bg-gray-600 rounded-full"><div class="h-full w-1/3 bg-gray-400 rounded-full"></div></div>
-                    <span class="text-xs text-gray-300 w-8 text-right">3.2%</span>
-                  </div>
-                </div>
-                <div class="bg-green-500/10 border border-green-500/30 rounded-lg p-2.5 flex items-center justify-between">
-                  <div class="flex items-center gap-2">
-                    <div class="w-1.5 h-1.5 rounded-full bg-green-400"></div>
-                    <span class="text-xs text-green-300 font-semibold">Variant A 🏆</span>
-                  </div>
-                  <div class="flex items-center gap-3">
-                    <div class="w-16 h-1.5 bg-green-900 rounded-full"><div class="h-full w-3/5 bg-green-400 rounded-full"></div></div>
-                    <span class="text-xs text-green-300 font-bold w-8 text-right">5.8%</span>
-                  </div>
-                </div>
-                <div class="text-center pt-1">
-                  <span class="text-green-400 text-xs font-bold">+81.2% conversion lift · 96% confidence</span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="text-center mt-12">
-          <a href="https://app.clickvariant.com/auth/sign-up" class="inline-flex items-center gap-2 px-7 py-3.5 text-base font-semibold text-white rounded-xl bg-brand-gradient hover:opacity-90 transition-opacity shadow-lg shadow-brand-coral/30">
-            Start your first test free
-            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/></svg>
-          </a>
-          <p class="text-xs text-gray-500 mt-3">No credit card · Free plan available · Live in 2 minutes</p>
-        </div>
-      </div>
-    </section>
-
-    <StatsSection />
-    <IntegrationsSection />
-
-    <!-- Experiment types section -->
-    <section class="py-20 lg:py-28 bg-white">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="text-center mb-14">
-          <div class="inline-flex items-center gap-2 bg-brand-navy/5 rounded-full px-4 py-1.5 mb-4">
-            <span class="text-xs font-semibold text-brand-navy uppercase tracking-wider">Experiment Types</span>
-          </div>
-          <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-navy mb-4">
-            Every CRO tool you need, <span class="gradient-text">one platform</span>
-          </h2>
-          <p class="text-gray-600 max-w-xl mx-auto">A/B tests, popups, lead forms, heatmaps — pick whatever fits your goal. No switching tools, no extra subscriptions.</p>
-        </div>
-        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
-          {[
-            { icon: '🔀', name: 'A/B Test', desc: 'Split traffic between two or more page variants. Measure conversion lift with statistical confidence.', badge: null },
-            { icon: '↗️', name: 'Redirect URL Test', desc: 'Test entirely different page designs by redirecting traffic to separate URLs — zero flicker.', badge: 'Pro' },
-            { icon: '🎯', name: 'Banner Template', desc: 'Display announcement bars, sticky banners, side panels, and full-width overlays to targeted visitors.', badge: 'Pro' },
-            { icon: '🚪', name: 'Exit-Intent Popup', desc: 'Trigger a targeted popup the moment a visitor is about to leave your page. Recover bounces.', badge: 'Free' },
-            { icon: '💬', name: 'Popup Template', desc: 'Deploy popups on time delay, scroll depth, click, or exit. Test designs and copy for maximum conversions.', badge: null },
-            { icon: '📋', name: 'Inline Lead Form', desc: 'Embed lead capture forms anywhere on your site. Track submissions, field completion, and run A/B tests on form copy.', badge: 'Free' },
-            { icon: '🔥', name: 'Heatmap', desc: 'Record every click on any page. Visualise where visitors click, what they ignore, and where they drop off.', badge: 'Free' },
-            { icon: '🤖', name: 'AI Optimization', desc: 'Auto-shift traffic to winning variants and get AI-suggested experiments. Variant copy generation coming soon.', badge: 'Pro+' },
-          ].map(t => (
-            <div class="bg-gray-50 rounded-2xl p-6 border border-gray-100 hover:shadow-md transition-shadow">
-              <div class="flex items-start justify-between mb-3">
-                <div class="text-3xl">{t.icon}</div>
-                {t.badge && (
-                  <span class={`text-xs font-bold px-2 py-0.5 rounded-full ${t.badge === 'Free' ? 'bg-green-100 text-green-700' : t.badge === 'Pro+' ? 'bg-orange-100 text-orange-700' : 'bg-violet-100 text-violet-700'}`}>{t.badge}</span>
-                )}
-              </div>
-              <h3 class="text-base font-bold text-brand-navy mb-2">{t.name}</h3>
-              <p class="text-sm text-gray-600 leading-relaxed">{t.desc}</p>
-            </div>
-          ))}
-        </div>
-      </div>
-    </section>
-
-    <!-- Trust strip -->
-    <section class="py-12 bg-gray-50 border-y border-gray-100">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="flex flex-col md:flex-row items-center justify-between gap-6">
-          <div>
-            <h3 class="text-lg font-bold text-brand-navy mb-1">Built for speed, privacy, and reliability</h3>
-            <p class="text-sm text-gray-500">Your visitors experience zero lag. Your data stays yours.</p>
-          </div>
-          <div class="flex flex-wrap gap-4">
-            {[
-              { label: 'GDPR Compliant', icon: '🇪🇺' },
-              { label: 'No data selling', icon: '🔒' },
-              { label: '99.9% uptime', icon: '🟢' },
-              { label: 'Anti-flicker script', icon: '⚡' },
-            ].map(b => (
-              <div class="flex items-center gap-2 bg-white rounded-xl px-4 py-2.5 border border-gray-100 shadow-sm">
-                <span class="text-base">{b.icon}</span>
-                <span class="text-sm font-semibold text-gray-700">{b.label}</span>
-              </div>
-            ))}
-          </div>
-        </div>
-      </div>
-    </section>
-
     <!-- AI Section -->
-    <section class="py-20 lg:py-28 relative overflow-hidden" style="background: linear-gradient(135deg, #0f0f1a 0%, #1a0a2e 50%, #0f1a2e 100%);">
+    <section class="py-20 lg:py-28 relative overflow-hidden bg-hero-gradient">
       <!-- Glowing orbs -->
       <div class="absolute -top-32 -left-32 w-96 h-96 rounded-full pointer-events-none" style="background: radial-gradient(circle, rgba(148,63,240,0.3), transparent 70%)"></div>
       <div class="absolute -bottom-32 -right-32 w-96 h-96 rounded-full pointer-events-none" style="background: radial-gradient(circle, rgba(241,81,98,0.2), transparent 70%)"></div>
@@ -441,14 +255,14 @@ const softwareSchema = {
               <div class="text-xl">🧠</div>
               <div>
                 <div class="text-xs font-bold text-brand-navy">AI Planner</div>
-                <div class="text-xs text-gray-400">Tells you what to test</div>
+                <div class="text-xs text-gray-600">Tells you what to test</div>
               </div>
             </div>
             <div class="hidden sm:flex absolute -bottom-5 -left-5 bg-white rounded-2xl px-4 py-2.5 shadow-2xl items-center gap-2.5">
               <div class="text-xl">🏆</div>
               <div>
                 <div class="text-xs font-bold text-brand-navy">Auto-stop</div>
-                <div class="text-xs text-gray-400">Winner detected automatically</div>
+                <div class="text-xs text-gray-600">Winner detected automatically</div>
               </div>
             </div>
           </div>
@@ -456,6 +270,194 @@ const softwareSchema = {
         </div>
       </div>
     </section>
+
+    <!-- How it works -->
+    <section class="py-20 lg:py-28 bg-brand-navy text-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-14">
+          <div class="inline-flex items-center gap-2 bg-white/10 border border-white/20 rounded-full px-4 py-1.5 mb-4">
+            <span class="text-xs font-semibold text-gray-300 uppercase tracking-wider">How it works</span>
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-extrabold mb-4">
+            From install to <span class="gradient-text">first insight</span> in minutes
+          </h2>
+          <p class="text-gray-600 max-w-xl mx-auto">Three steps. No engineers. No waiting.</p>
+        </div>
+        <div class="grid lg:grid-cols-3 gap-8 lg:gap-6">
+          <!-- Step 1 -->
+          <div class="relative">
+            <div class="bg-white/5 border border-white/10 rounded-2xl p-6 h-full">
+              <div class="w-10 h-10 rounded-xl bg-brand-gradient flex items-center justify-center text-white font-bold text-lg mb-5 shadow-lg">1</div>
+              <h3 class="text-lg font-bold mb-2">Install one snippet</h3>
+              <p class="text-sm text-gray-600 leading-relaxed mb-5">Paste one line of JS into your site's &lt;head&gt; — or use our Google Tag Manager integration. Works on any site.</p>
+              <!-- Code mockup -->
+              <div class="bg-gray-900 rounded-xl p-4 border border-white/10 font-mono text-xs">
+                <div class="text-gray-500 mb-2">{'<!-- Add to <head> -->'}</div>
+                <div><span class="text-blue-400">&lt;script</span></div>
+                <div class="pl-4"><span class="text-green-400">src</span><span class="text-white">="</span><span class="text-yellow-300">https://cdn.clickvariant.com/cv.js</span><span class="text-white">"</span></div>
+                <div class="pl-4"><span class="text-green-400">data-id</span><span class="text-white">="</span><span class="text-yellow-300">cv-a1b2c3d4</span><span class="text-white">"</span></div>
+                <div><span class="text-blue-400">&gt;</span><span class="text-blue-400">&lt;/script&gt;</span></div>
+                <div class="mt-3 flex items-center gap-2">
+                  <div class="w-2 h-2 rounded-full bg-green-400 animate-pulse"></div>
+                  <span class="text-green-400 text-xs">Connected · Tracking active</span>
+                </div>
+              </div>
+            </div>
+            <!-- Arrow (hidden on mobile) -->
+            <div class="hidden lg:flex absolute -right-3 top-1/2 -translate-y-1/2 z-10 w-6 h-6 bg-white/10 rounded-full items-center justify-center">
+              <svg class="w-3 h-3 text-gray-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+            </div>
+          </div>
+          <!-- Step 2 -->
+          <div class="relative">
+            <div class="bg-white/5 border border-white/10 rounded-2xl p-6 h-full">
+              <div class="w-10 h-10 rounded-xl bg-brand-gradient flex items-center justify-center text-white font-bold text-lg mb-5 shadow-lg">2</div>
+              <h3 class="text-lg font-bold mb-2">Build any experiment visually</h3>
+              <p class="text-sm text-gray-600 leading-relaxed mb-5">Click to edit any element for an A/B test, design a popup, build a lead form, or set up a heatmap. No code required — everything updates live.</p>
+              <!-- Editor mockup -->
+              <div class="bg-gray-800 rounded-xl overflow-hidden border border-white/10">
+                <div class="bg-gray-700 px-3 py-2 flex items-center gap-2 text-xs">
+                  <div class="flex gap-1">
+                    <div class="w-2 h-2 rounded-full bg-red-400"></div>
+                    <div class="w-2 h-2 rounded-full bg-yellow-400"></div>
+                    <div class="w-2 h-2 rounded-full bg-green-400"></div>
+                  </div>
+                  <span class="text-gray-600 font-mono text-xs flex-1">yoursite.com</span>
+                  <span class="text-brand-coral text-xs font-semibold">● Editing</span>
+                </div>
+                <div class="p-3">
+                  <div class="bg-white/10 rounded-lg px-2 py-1.5 mb-2 border-2 border-brand-coral/60">
+                    <span class="text-xs text-white font-medium">Get started — it's free!</span>
+                  </div>
+                  <div class="w-3/4 h-1.5 bg-white/10 rounded mb-1.5"></div>
+                  <div class="w-1/2 h-1.5 bg-white/10 rounded mb-3"></div>
+                  <div class="flex gap-2 text-xs">
+                    <div class="bg-brand-coral/80 text-white rounded px-2.5 py-1 text-xs font-medium">Start Free Trial</div>
+                    <div class="border border-white/20 text-gray-300 rounded px-2.5 py-1 text-xs">See Demo</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="hidden lg:flex absolute -right-3 top-1/2 -translate-y-1/2 z-10 w-6 h-6 bg-white/10 rounded-full items-center justify-center">
+              <svg class="w-3 h-3 text-gray-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+            </div>
+          </div>
+          <!-- Step 3 -->
+          <div>
+            <div class="bg-white/5 border border-white/10 rounded-2xl p-6 h-full">
+              <div class="w-10 h-10 rounded-xl bg-brand-gradient flex items-center justify-center text-white font-bold text-lg mb-5 shadow-lg">3</div>
+              <h3 class="text-lg font-bold mb-2">Watch results in real time</h3>
+              <p class="text-sm text-gray-600 leading-relaxed mb-5">As visitors arrive, your dashboard fills with conversion data. ClickVariant shows you which variant wins — and when to stop.</p>
+              <!-- Results mockup -->
+              <div class="bg-gray-800 rounded-xl p-3 border border-white/10 space-y-2">
+                <div class="flex items-center justify-between text-xs mb-1">
+                  <span class="text-gray-600">Live experiment</span>
+                  <span class="text-green-400 font-semibold">● 2,847 visitors</span>
+                </div>
+                <div class="bg-gray-700/50 rounded-lg p-2.5 flex items-center justify-between">
+                  <div class="flex items-center gap-2">
+                    <div class="w-1.5 h-1.5 rounded-full bg-gray-400"></div>
+                    <span class="text-xs text-gray-300">Control</span>
+                  </div>
+                  <div class="flex items-center gap-3">
+                    <div class="w-16 h-1.5 bg-gray-600 rounded-full"><div class="h-full w-1/3 bg-gray-400 rounded-full"></div></div>
+                    <span class="text-xs text-gray-300 w-8 text-right">3.2%</span>
+                  </div>
+                </div>
+                <div class="bg-green-500/10 border border-green-500/30 rounded-lg p-2.5 flex items-center justify-between">
+                  <div class="flex items-center gap-2">
+                    <div class="w-1.5 h-1.5 rounded-full bg-green-400"></div>
+                    <span class="text-xs text-green-300 font-semibold">Variant A 🏆</span>
+                  </div>
+                  <div class="flex items-center gap-3">
+                    <div class="w-16 h-1.5 bg-green-900 rounded-full"><div class="h-full w-3/5 bg-green-400 rounded-full"></div></div>
+                    <span class="text-xs text-green-300 font-bold w-8 text-right">5.8%</span>
+                  </div>
+                </div>
+                <div class="text-center pt-1">
+                  <span class="text-green-400 text-xs font-bold">+81.2% conversion lift · 96% confidence</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="text-center mt-12">
+          <a href="https://app.clickvariant.com/auth/sign-up" class="inline-flex items-center gap-2 px-7 py-3.5 text-base font-semibold text-white rounded-xl bg-brand-gradient hover:opacity-90 transition-opacity shadow-lg shadow-brand-coral/30">
+            Start your first test free
+            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/></svg>
+          </a>
+          <p class="text-xs text-gray-500 mt-3">No credit card · Free plan available · Live in 2 minutes</p>
+        </div>
+      </div>
+    </section>
+
+    <StatsSection />
+    <IntegrationsSection />
+
+    <!-- Experiment types section -->
+    <section class="py-20 lg:py-28 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-14">
+          <div class="inline-flex items-center gap-2 bg-brand-navy/5 rounded-full px-4 py-1.5 mb-4">
+            <span class="text-xs font-semibold text-brand-navy uppercase tracking-wider">Experiment Types</span>
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-navy mb-4">
+            Every CRO tool you need, <span class="gradient-text">one platform</span>
+          </h2>
+          <p class="text-gray-600 max-w-xl mx-auto">A/B tests, popups, lead forms, heatmaps — pick whatever fits your goal. No switching tools, no extra subscriptions.</p>
+        </div>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          {[
+            { icon: '🔀', name: 'A/B Test', desc: 'Split traffic between two or more page variants. Measure conversion lift with statistical confidence.', badge: null },
+            { icon: '↗️', name: 'Redirect URL Test', desc: 'Test entirely different page designs by redirecting traffic to separate URLs — zero flicker.', badge: 'Pro' },
+            { icon: '🎯', name: 'Banner Template', desc: 'Display announcement bars, sticky banners, side panels, and full-width overlays to targeted visitors.', badge: 'Pro' },
+            { icon: '🚪', name: 'Exit-Intent Popup', desc: 'Trigger a targeted popup the moment a visitor is about to leave your page. Recover bounces.', badge: 'Free' },
+            { icon: '💬', name: 'Popup Template', desc: 'Deploy popups on time delay, scroll depth, click, or exit. Test designs and copy for maximum conversions.', badge: null },
+            { icon: '📋', name: 'Inline Lead Form', desc: 'Embed lead capture forms anywhere on your site. Track submissions, field completion, and run A/B tests on form copy.', badge: 'Free' },
+            { icon: '🔥', name: 'Heatmap', desc: 'Record every click on any page. Visualise where visitors click, what they ignore, and where they drop off.', badge: 'Free' },
+            { icon: '🤖', name: 'AI Optimization', desc: 'Auto-shift traffic to winning variants and get AI-suggested experiments. Variant copy generation coming soon.', badge: 'Pro+' },
+          ].map(t => (
+            <div class="bg-gray-50 rounded-2xl p-6 border border-gray-100 hover:shadow-md transition-shadow">
+              <div class="flex items-start justify-between mb-3">
+                <div class="text-3xl">{t.icon}</div>
+                {t.badge && (
+                  <span class={`text-xs font-bold px-2 py-0.5 rounded-full ${t.badge === 'Free' ? 'bg-green-100 text-green-700' : t.badge === 'Pro+' ? 'bg-orange-100 text-orange-700' : 'bg-violet-100 text-violet-700'}`}>{t.badge}</span>
+                )}
+              </div>
+              <h3 class="text-base font-bold text-brand-navy mb-2">{t.name}</h3>
+              <p class="text-sm text-gray-600 leading-relaxed">{t.desc}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust strip -->
+    <section class="py-12 bg-gray-50 border-y border-gray-100">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+          <div>
+            <h3 class="text-lg font-bold text-brand-navy mb-1">Built for speed, privacy, and reliability</h3>
+            <p class="text-sm text-gray-500">Your visitors experience zero lag. Your data stays yours.</p>
+          </div>
+          <div class="flex flex-wrap gap-4">
+            {[
+              { label: 'GDPR Compliant', icon: '🇪🇺' },
+              { label: 'No data selling', icon: '🔒' },
+              { label: '99.9% uptime', icon: '🟢' },
+              { label: 'Anti-flicker script', icon: '⚡' },
+            ].map(b => (
+              <div class="flex items-center gap-2 bg-white rounded-xl px-4 py-2.5 border border-gray-100 shadow-sm">
+                <span class="text-base">{b.icon}</span>
+                <span class="text-sm font-semibold text-gray-700">{b.label}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+    </section>
+
+
 
     <TestimonialsSection />
     <CTASection />

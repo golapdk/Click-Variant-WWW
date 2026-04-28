@@ -7,6 +7,7 @@ author: ClickVariant Team
 tags: [cro, checklist, experimentation, conversion optimization]
 keywords: [conversion rate optimization checklist, cro checklist, website testing checklist]
 image: /blog/images/conversion-optimization-test-checklist.png
+imageAlt: "Conversion Optimization Test Checklist: 25 Tests for Every Page Type"
 faqs:
   - q: "Where should I start with my CRO checklist?"
     a: "Start with high-intent pages like pricing, checkout, or demo request pages for the fastest impact."

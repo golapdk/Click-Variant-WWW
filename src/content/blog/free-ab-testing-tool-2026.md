@@ -5,6 +5,7 @@ pubDate: 2026-04-16
 author: "ClickVariant Team"
 tags: ["a/b testing", "free", "cro", "tools", "comparison"]
 image: /blog/images/free-ab-testing-tool-2026.png
+imageAlt: "Best Free A/B Testing Tools in 2026 (And What You Actually Get for Free)"
 faqs:
   - q: "Is there a truly free A/B testing tool in 2026?"
     a: "Yes. ClickVariant offers a permanent free plan with 1 active experiment, 10,000 monthly events, visual editor, and real-time analytics. No credit card required, no trial expiry. GrowthBook is also free but requires self-hosting and developer setup."

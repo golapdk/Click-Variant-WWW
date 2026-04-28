@@ -386,6 +386,13 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
+"ab-testing-healthcare-india.md": {
+	id: "ab-testing-healthcare-india.md";
+  slug: "ab-testing-healthcare-india";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
 "ab-testing-indian-d2c-brands.md": {
 	id: "ab-testing-indian-d2c-brands.md";
   slug: "ab-testing-indian-d2c-brands";
@@ -470,6 +477,13 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
+"checkout-ab-testing-d2c-india.md": {
+	id: "checkout-ab-testing-d2c-india.md";
+  slug: "checkout-ab-testing-d2c-india";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
 "conversion-rate-optimization-checklist.md": {
 	id: "conversion-rate-optimization-checklist.md";
   slug: "conversion-rate-optimization-checklist";
@@ -487,6 +501,13 @@ declare module 'astro:content' {
 "cookieless-ab-testing-2026.md": {
 	id: "cookieless-ab-testing-2026.md";
   slug: "cookieless-ab-testing-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"cro-indonesia-ecommerce-2026.md": {
+	id: "cro-indonesia-ecommerce-2026.md";
+  slug: "cro-indonesia-ecommerce-2026";
   body: string;
   collection: "blog";
   data: InferEntrySchema<"blog">
@@ -666,6 +687,13 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
+"upi-payment-ab-testing.md": {
+	id: "upi-payment-ab-testing.md";
+  slug: "upi-payment-ab-testing";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
 "visual-ab-testing-2026.md": {
 	id: "visual-ab-testing-2026.md";
   slug: "visual-ab-testing-2026";
@@ -683,6 +711,13 @@ declare module 'astro:content' {
 "vwo-alternative-india.md": {
 	id: "vwo-alternative-india.md";
   slug: "vwo-alternative-india";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"vwo-pricing-2026-mtu-cap.md": {
+	id: "vwo-pricing-2026-mtu-cap.md";
+  slug: "vwo-pricing-2026-mtu-cap";
   body: string;
   collection: "blog";
   data: InferEntrySchema<"blog">

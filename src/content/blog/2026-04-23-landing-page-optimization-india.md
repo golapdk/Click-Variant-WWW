@@ -6,6 +6,7 @@ pubDate: 2026-04-23
 author: ClickVariant Team
 tags: [landing page optimization, India, saas, cro]
 image: /blog/images/landing-page-optimization-india.png
+imageAlt: "Landing Page Optimization India: The Highest-ROI Tests for SaaS Teams"
 keywords: [landing page optimization India, indian saas landing page]
 faqs:
   - q: "What are the best trust signals for Indian buyers?"

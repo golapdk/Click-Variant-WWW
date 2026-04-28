@@ -5,6 +5,7 @@ pubDate: 2026-04-15
 author: "ClickVariant Team"
 tags: ["a/b testing", "onboarding", "saas", "activation rate", "cro", "plg"]
 image: /blog/images/onboarding-funnel-optimization.png
+imageAlt: "Fix Your Onboarding Funnel Before You Touch Your Ads"
 faqs:
   - q: "What is onboarding funnel optimization?"
     a: "Onboarding funnel optimization is the process of improving each step of the user journey after signup — from first login to activated user who has completed the core action that predicts retention. The goal is to increase the percentage of new signups who reach activation, reducing churn before the product even has a chance to prove its value."

@@ -74,7 +74,7 @@ const schemas = [
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonicalUrl} />
-    <meta name="robots" content={noIndex ? 'noindex, nofollow' : 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1'} />
+    <meta name="robots" content={noIndex ? 'noindex, follow' : 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1'} />
 
     <!-- Open Graph -->
     <meta property="og:type" content={ogType} />
@@ -136,9 +136,18 @@ const schemas = [
         border-radius: 4px;
       }
       :focus:not(:focus-visible) { outline: none; }
-      body { font-family: 'Inter Variable', 'Inter', system-ui, sans-serif; margin: 0; }
+      /* Metrics-adjusted fallback keeps line boxes identical to Inter before swap, eliminating CLS */
+      @font-face {
+        font-family: 'Inter Fallback';
+        src: local('Arial');
+        ascent-override: 90.49%;
+        descent-override: 22.56%;
+        line-gap-override: 0%;
+        size-adjust: 107.06%;
+      }
+      body { font-family: 'Inter Variable', 'Inter', 'Inter Fallback', system-ui, sans-serif; margin: 0; }
       .gradient-text {
-        background: linear-gradient(125deg, #f15162 5%, #f4705a 125%);
+        background: linear-gradient(125deg, #d61f39 5%, #d94527 125%);
         -webkit-background-clip: text;
         -webkit-text-fill-color: transparent;
         background-clip: text;

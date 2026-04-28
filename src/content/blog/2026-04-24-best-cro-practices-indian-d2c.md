@@ -7,6 +7,7 @@ author: ClickVariant Team
 tags: [cro, d2c, india, ecommerce]
 keywords: [best cro practices india d2c, indian d2c conversion optimization]
 image: /blog/images/best-cro-practices-indian-d2c.png
+imageAlt: "Best CRO Practices for Indian D2C Brands in 2026"
 faqs:
   - q: "What is the most important CRO practice for Indian D2C?"
     a: "Building trust early through reviews, COD clarity, and local proof is the highest-ROI practice in the Indian market."

@@ -7,6 +7,7 @@ author: ClickVariant Team
 tags: [a/b testing, startups, cro, no-code]
 keywords: [a/b testing for startups, no-code ab testing, startup cro]
 image: /blog/images/ab-testing-for-startups-zero-engineering-budget.png
+imageAlt: "A/B Testing for Startups with Zero Engineering Budget"
 faqs:
   - q: "Can I run A/B tests without a developer?"
     a: "Yes, ClickVariant's visual editor allows you to make changes and launch tests without writing any code."

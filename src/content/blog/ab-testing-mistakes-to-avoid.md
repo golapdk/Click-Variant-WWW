@@ -6,6 +6,7 @@ author: "ClickVariant Team"
 tags: ["a/b testing", "statistics", "cro"]
 draft: false
 image: /blog/images/ab-testing-mistakes-to-avoid.jpg
+imageAlt: "7 A/B Testing Mistakes That Invalidate Your Results"
 faqs:
   - q: "Why do most A/B tests fail to produce valid results?"
     a: "The most common reasons A/B tests fail: stopping too early (before reaching required sample size), testing multiple changes at once (making it impossible to isolate the cause of any lift), running tests during anomalous periods (sales, outages), and ignoring novelty effects in first 48 hours."

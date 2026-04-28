@@ -5,7 +5,8 @@ pubDate: 2026-04-25
 author: "ClickVariant Team"
 tags: ["heatmap tool", "heatmap", "ux analytics", "cro tools", "india", "microsoft clarity", "hotjar alternative"]
 image: /blog/images/heatmap-tool-india-2026.png
-faq:
+imageAlt: "Best Heatmap Tools in 2026: Free and Paid Options for India and SEA"
+faqs:
   - q: "What is the best free heatmap tool in 2026?"
     a: "Microsoft Clarity is the most widely used free heatmap tool, but it lacks A/B testing and experiment-level heatmaps. ClickVariant offers free heatmap experiments with full session-level click tracking alongside A/B testing in the same dashboard."
   - q: "Is Microsoft Clarity enough for a startup?"

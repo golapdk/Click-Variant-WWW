@@ -5,6 +5,7 @@ pubDate: 2026-04-19
 author: "ClickVariant Team"
 tags: ["b2b saas landing page ab testing", "saas demo conversion", "trial sign-up conversion", "hr tech ab testing", "b2b conversion rate optimization india"]
 image: /blog/images/b2b-saas-landing-page-ab-testing.png
+imageAlt: "CRM and B2B SaaS Landing Page A/B Testing: The Playbook for Indian SaaS Founders"
 faqs:
   - q: "What is a good conversion rate for a B2B SaaS demo request page?"
     a: "For Indian B2B SaaS targeting SMBs and mid-market companies, a 2–5% demo request conversion rate from paid or organic traffic is strong. Enterprise SaaS targeting large companies typically sees 1–3%. The biggest variable is traffic quality — branded search converts 5–15%, cold paid social converts 0.5–2%."

@@ -5,6 +5,7 @@ pubDate: 2026-04-22
 author: "ClickVariant Team"
 tags: ["conversion rate optimization India", "CRO India", "D2C conversion optimization", "India ecommerce CRO", "A/B testing India"]
 image: /blog/images/conversion-rate-optimization-india.png
+imageAlt: "Conversion Rate Optimization India: The Complete 2026 Guide"
 faqs:
   - q: "What is the average conversion rate for Indian e-commerce?"
     a: "Indian e-commerce converts at 1.5–2% on average, compared to the global average of 2.86%. This gap is largely a testing problem — most Indian brands are not running structured experiments on their product pages, checkout flows, or exit-intent capture. COD dominance (60%+ of orders), mobile-first traffic, and price sensitivity are the key contextual factors."

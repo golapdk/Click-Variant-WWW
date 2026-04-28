@@ -5,6 +5,7 @@ pubDate: 2026-04-13
 author: "ClickVariant Team"
 tags: ["a/b testing", "ai", "cro", "agentic ai", "growth"]
 image: /blog/images/2026-04-13-agentic-ai-ab-testing-2026.jpg
+imageAlt: "How Agentic AI Is Changing A/B Testing in 2026 (And What It Means for Your Team)"
 faqs:
   - q: "What is agentic AI A/B testing?"
     a: "Agentic AI A/B testing uses AI that doesn't just surface insights — it acts on them. Instead of showing you which variant is winning, it automatically shifts traffic to the winner, creates follow-up hypothesis variants, and plans the next experiment. The growth team reviews and approves rather than doing the mechanical work of running each test."

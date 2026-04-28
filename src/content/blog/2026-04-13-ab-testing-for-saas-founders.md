@@ -5,6 +5,7 @@ pubDate: 2026-04-13
 author: "ClickVariant Team"
 tags: ["a/b testing", "saas", "cro", "founders", "growth"]
 image: /blog/images/2026-04-13-ab-testing-for-saas-founders.jpg
+imageAlt: "A/B Testing for SaaS Founders: How to Run Your First Experiment"
 faqs:
   - q: "Where should a SaaS founder start with A/B testing?"
     a: "Start with your highest-traffic, highest-intent page — usually your pricing page or trial signup page. Test one element: the primary CTA button copy. 'Start free trial' vs 'Get started' vs 'Try [Product] free' frequently produces 15–25% lift and takes under a day to implement. Once you have one winner, build a monthly testing cadence from there."

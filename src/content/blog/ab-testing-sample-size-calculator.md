@@ -6,6 +6,7 @@ author: "ClickVariant Team"
 tags: ["a/b testing", "statistics", "cro"]
 draft: false
 image: /blog/images/ab-testing-sample-size-calculator.jpg
+imageAlt: "How to Calculate the Right Sample Size for Your A/B Test"
 faqs:
   - q: "How many visitors do I need for a valid A/B test?"
     a: "For a baseline conversion rate of 3% with a 20% relative improvement target (detecting a lift to 3.6%) at 95% confidence, you need approximately 2,400 visitors per variant (4,800 total). Higher baseline conversion rates or larger expected lifts require fewer visitors. ClickVariant's built-in sample size calculator computes this automatically."

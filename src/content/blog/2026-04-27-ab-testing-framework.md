@@ -5,7 +5,8 @@ pubDate: 2026-04-27
 author: "ClickVariant Team"
 tags: ["ab testing framework", "experimentation programme", "conversion rate optimization", "saas growth", "a/b testing"]
 image: /blog/images/ab-testing-framework.png
-faq:
+imageAlt: "How to Build an A/B Testing Framework for SaaS Teams in 2026"
+faqs:
   - q: "What is an A/B testing framework?"
     a: "An A/B testing framework is a repeatable system for running experiments — it covers how you generate hypotheses, prioritise which tests to run, decide your sample size, run the test, and act on results. Without a framework, teams run random tests and can't learn from them systematically."
   - q: "How many A/B tests should you run at once?"

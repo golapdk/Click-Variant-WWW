@@ -5,6 +5,7 @@ pubDate: 2026-04-26
 author: "ClickVariant Team"
 tags: ["d2c", "india", "whatsapp marketing"]
 image: /blog/images/whatsapp-vs-web-checkout-india.png
+imageAlt: "WhatsApp Checkout vs. Web Cart: Which Converts Better for Indian D2C?"
 faqs:
   - q: "Does WhatsApp checkout improve conversion rates in India?"
     a: "In many cases, yes. For Tier 2 and Tier 3 cities, WhatsApp checkout can increase conversion rates by 20-30% due to higher trust in the platform."

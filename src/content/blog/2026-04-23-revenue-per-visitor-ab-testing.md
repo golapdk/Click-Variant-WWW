@@ -6,6 +6,7 @@ pubDate: 2026-04-23
 author: ClickVariant Team
 tags: [a/b testing, conversion rate, revenue uplift, cro]
 image: /blog/images/revenue-per-visitor-ab-testing.png
+imageAlt: "Revenue per Visitor vs Conversion Rate: What A/B Tests Should Actually Optimize"
 keywords: [revenue per visitor ab testing, conversion rate vs revenue]
 faqs:
   - q: "Why is Revenue per Visitor (RPV) better than conversion rate?"

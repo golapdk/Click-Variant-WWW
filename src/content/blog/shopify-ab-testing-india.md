@@ -5,6 +5,7 @@ pubDate: 2026-04-22
 author: "ClickVariant Team"
 tags: ["Shopify A/B testing India", "Shopify India CRO", "D2C A/B testing India", "Shopify conversion optimization", "Indian D2C Shopify"]
 image: /blog/images/shopify-ab-testing-india.png
+imageAlt: "Shopify A/B Testing India: Complete Setup Guide for D2C Brands (2026)"
 faqs:
   - q: "Does Shopify have built-in A/B testing?"
     a: "Shopify has a feature called Rollouts (launched Winter 2025) that lets you test theme changes across traffic splits. However, Rollouts is limited to theme-level changes only — it has no conversion goal tracking, no statistical significance reporting, and no visual element-level editing. For serious CRO on Shopify, you need a third-party tool like ClickVariant."

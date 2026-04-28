@@ -5,7 +5,8 @@ pubDate: 2026-04-27
 author: "ClickVariant Team"
 tags: ["a/b testing for fintech India", "fintech cro", "upi conversion optimization", "india fintech", "trust signals"]
 image: /blog/images/ab-testing-fintech-india.png
-faq:
+imageAlt: "A/B Testing for Indian Fintech: Trust Signals That Convert UPI Users"
+faqs:
   - q: "What is the average conversion rate for Indian fintech landing pages?"
     a: "Indian fintech landing pages typically convert at 2–4% for account opening flows and 5–10% for top-of-funnel lead forms. Checkout completion rates for UPI-integrated flows range from 55–75%. These rates are significantly influenced by trust signal placement — prominently displaying RBI registration numbers, SEBI certification badges, and bank partnership logos can lift checkout completion by 10–20%."
   - q: "What trust signals work best for Indian fintech UPI flows?"

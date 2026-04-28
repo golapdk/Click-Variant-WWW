@@ -5,6 +5,7 @@ pubDate: 2026-04-17
 author: "ClickVariant Team"
 tags: ["posthog alternative", "posthog alternative for marketers", "a/b testing tool", "no-code testing", "cro"]
 image: /blog/images/posthog-alternative-marketers.png
+imageAlt: "PostHog Alternative for Marketers: Visual A/B Testing Without the Dev Dependency"
 faqs:
   - q: "Is PostHog good for marketers?"
     a: "PostHog is built for product engineers, not marketers. It requires writing code to set up experiments (feature flags, custom events), has no visual editor, and expects you to query data with SQL. For marketers who need to run A/B tests without engineering help, PostHog is the wrong tool."

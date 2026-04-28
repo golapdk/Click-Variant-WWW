@@ -5,6 +5,7 @@ pubDate: 2026-04-19
 author: "ClickVariant Team"
 tags: ["hotjar alternative india", "heatmap tool india", "best heatmap tool 2026", "session recording tool india", "CRO tool india"]
 image: /blog/images/hotjar-alternative-india.png
+imageAlt: "Hotjar Alternative India: Best Heatmap Tools for Indian Startups in 2026"
 faqs:
   - q: "Is Hotjar free for Indian startups?"
     a: "Hotjar has a free plan with limited sessions (35/day) and no heatmaps on the free tier since their 2023 pricing update. For meaningful heatmap data, most Indian startups need the Business plan at $99/month (₹8,200/month) — which is expensive for early-stage teams."

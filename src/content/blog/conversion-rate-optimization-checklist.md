@@ -6,6 +6,7 @@ author: "ClickVariant Team"
 tags: ["cro", "landing pages", "a/b testing"]
 draft: false
 image: /blog/images/conversion-rate-optimization-checklist.jpg
+imageAlt: "The 25-Point CRO Checklist Every Landing Page Needs"
 faqs:
   - q: "What is conversion rate optimization (CRO)?"
     a: "Conversion rate optimization is the process of improving a website or landing page to increase the percentage of visitors who complete a desired action (sign up, purchase, request demo). CRO combines analytics, user research, and A/B testing to systematically raise conversion rates."

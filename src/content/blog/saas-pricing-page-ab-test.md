@@ -5,6 +5,7 @@ pubDate: 2026-04-14
 author: "ClickVariant Team"
 tags: ["a/b testing", "cro", "saas", "pricing", "conversion"]
 image: /blog/images/saas-pricing-page-ab-test.png
+imageAlt: "SaaS Pricing Page A/B Test: The Founder's Playbook"
 faqs:
   - q: "What should I A/B test on my SaaS pricing page?"
     a: "Start with plan names (Starter/Pro vs Basic/Growth), pricing anchoring (show annual savings prominently vs not), feature list format (checkmarks vs icons vs comparison table), and which plan is highlighted. CTA button copy ('Start free trial' vs 'Get started') is the fastest test and often produces 10–20% lift."

@@ -5,7 +5,8 @@ pubDate: 2026-04-25
 author: "ClickVariant Team"
 tags: ["a/b test calculator", "sample size calculator", "statistical significance", "a/b testing", "cro"]
 image: /blog/images/ab-test-calculator-guide.png
-faq:
+imageAlt: "How to Use an A/B Test Calculator: A Complete Guide for Marketers"
+faqs:
   - q: "What does an A/B test calculator tell you?"
     a: "An A/B test calculator tells you how many visitors each variant needs before you can declare a winner with confidence. It takes your current conversion rate, your minimum detectable effect (the smallest improvement worth acting on), and your desired confidence level, then outputs a sample size and estimated test duration."
   - q: "How do you calculate sample size for an A/B test?"

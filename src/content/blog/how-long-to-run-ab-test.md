@@ -5,6 +5,7 @@ pubDate: 2026-04-20
 author: "ClickVariant Team"
 tags: ["a/b testing", "cro", "test duration", "statistical significance"]
 image: /blog/images/how-long-to-run-ab-test.png
+imageAlt: "How Long Should You Run an A/B Test? (With Real Numbers)"
 faqs:
   - q: "How long should you run an A/B test?"
     a: "Run every test for a minimum of 14 days (2 full business cycles). Beyond that, the duration depends on your traffic and the minimum lift you want to detect. Use a sample size calculator before launch — if you need 10,000 visitors per variant and get 500 per day, your test runs 20 days. Never stop early because one variant looks better."

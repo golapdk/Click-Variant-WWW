@@ -5,6 +5,7 @@ pubDate: 2026-04-15
 author: "ClickVariant Team"
 tags: ["a/b testing", "cookieless", "privacy", "cro", "dpdp", "gdpr"]
 image: /blog/images/cookieless-ab-testing-2026.png
+imageAlt: "Cookieless A/B Testing: How to Run Experiments Without Third-Party Cookies"
 faqs:
   - q: "Can I run A/B tests without third-party cookies?"
     a: "Yes. Modern A/B testing tools including ClickVariant use first-party JavaScript to assign and track experiment variants without relying on third-party cookies. Visitor assignment is stored in localStorage or a first-party cookie scoped to your domain — this is privacy-compliant under GDPR, India DPDP Act, and CCPA."

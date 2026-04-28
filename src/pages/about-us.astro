@@ -120,7 +120,7 @@ const timeline = [
                     { name: 'Hero headline copy', status: 'Running', lift: '+22%', color: 'text-green-600' },
                     { name: 'Pricing CTA button', status: 'Winner found', lift: '+81%', color: 'text-green-600' },
                     { name: 'Exit-intent popup', status: 'Running', lift: '+14%', color: 'text-green-600' },
-                    { name: 'Product page layout', status: 'Draft', lift: '—', color: 'text-gray-400' },
+                    { name: 'Product page layout', status: 'Draft', lift: '—', color: 'text-gray-600' },
                   ].map(e => (
                     <div class="flex items-center justify-between bg-white border border-gray-100 rounded-lg px-3 py-2">
                       <div class="flex items-center gap-2">
@@ -128,7 +128,7 @@ const timeline = [
                         <span class="text-xs text-gray-700 font-medium">{e.name}</span>
                       </div>
                       <div class="flex items-center gap-3">
-                        <span class="text-xs text-gray-400">{e.status}</span>
+                        <span class="text-xs text-gray-600">{e.status}</span>
                         <span class={`text-xs font-bold ${e.color}`}>{e.lift}</span>
                       </div>
                     </div>
