@@ -2,7 +2,7 @@
 title: "SaaS Validation Testing: How to Use A/B Tests to Find Your Market"
 description: "Don't build until you validate. Learn how to use landing-page A/B tests to prove demand for your SaaS idea before writing a line of code."
 pubDate: 2026-04-26
-author: "ClickVariant Team"
+author: "PulseCRO Team"
 tags: ["saas", "validation", "startups"]
 image: /blog/images/saas-validation-testing.png
 imageAlt: "SaaS Validation Testing: How to Use A/B Tests to Find Your Market"
@@ -39,7 +39,7 @@ The conversion rate that matters isn't how many people landed on the page—it's
 
 ## How to Set Up Your Validation Experiment in 30 Minutes
 
-Using a visual editor like ClickVariant, you can set up a validation test without a developer.
+Using a visual editor like PulseCRO, you can set up a validation test without a developer.
 
 ### Step 1: The Messaging Split
 Create two versions of your landing page. 
@@ -69,10 +69,10 @@ By tracking the clicks on each "Subscribe" button, he realized that the ₹999 p
 
 ## Validating Hyper-Niche Ideas in 48 Hours
 
-ClickVariant allows you to run these tests at lightspeed. You can swap headlines, change pricing tables, and track "Fake Door" clicks with a few drags and drops.
+PulseCRO allows you to run these tests at lightspeed. You can swap headlines, change pricing tables, and track "Fake Door" clicks with a few drags and drops.
 
 If your idea doesn't convert on the landing page, it won't convert in the app. Fail fast, pivot, and find the market that is actually willing to pay.
 
 Check out our guide on [Landing Page Optimization in India](/blog/landing-page-optimization-india).
 
-Validate your SaaS idea today with ClickVariant's free visual editor.
+Validate your SaaS idea today with PulseCRO's free visual editor.

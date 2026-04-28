@@ -3,7 +3,7 @@ title: "Conversion Optimization Test Checklist: 25 Tests for Every Page Type"
 slug: conversion-optimization-test-checklist
 description: "A practical CRO checklist with 25 high-value tests across landing pages, pricing pages, product pages, demo flows, and checkout."
 pubDate: 2026-04-24
-author: ClickVariant Team
+author: PulseCRO Team
 tags: [cro, checklist, experimentation, conversion optimization]
 keywords: [conversion rate optimization checklist, cro checklist, website testing checklist]
 image: /blog/images/conversion-optimization-test-checklist.png
@@ -41,7 +41,7 @@ These tests work because landing pages usually win or lose on clarity, trust, an
 9. **Feature bullets vs use-case framing**
 10. **CTA near price vs CTA after proof and FAQ**
 
-Pricing pages often deserve a stronger metric than simple conversion rate. If the test changes purchase intent or plan mix, check the result with a free [revenue uplift calculator](https://clickvariant.com/tools/revenue-uplift-calculator/).
+Pricing pages often deserve a stronger metric than simple conversion rate. If the test changes purchase intent or plan mix, check the result with a free [revenue uplift calculator](https://pulsecro.com/tools/revenue-uplift-calculator/).
 
 ## Product page tests
 
@@ -83,7 +83,7 @@ Use the checklist to choose the next one or two tests that matter most for the c
 - which objection is hurting this page right now?
 - which test can create a meaningful lift, not a cosmetic one?
 
-If you are unsure whether the page has enough traffic to run the experiment, start with a free [sample size calculator](https://clickvariant.com/tools/sample-size-calculator/). If the estimate looks unrealistic, choose a bigger change or a busier page.
+If you are unsure whether the page has enough traffic to run the experiment, start with a free [sample size calculator](https://pulsecro.com/tools/sample-size-calculator/). If the estimate looks unrealistic, choose a bigger change or a busier page.
 
 ## The priority order that usually works
 
@@ -115,4 +115,4 @@ Use this checklist as a queue, not a badge of completeness. Pick the page that m
 
 That is how conversion optimisation compounds.
 
-**Run your first test free at [clickvariant.com](https://clickvariant.com).**
+**Run your first test free at [pulsecro.com](https://pulsecro.com).**

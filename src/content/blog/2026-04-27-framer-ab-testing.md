@@ -2,7 +2,7 @@
 title: "A/B Testing in Framer: How to Run Experiments on Your Framer Site"
 description: "Framer has no native A/B testing. Here's how to run real conversion experiments on your Framer site using a lightweight external tool — no code required."
 pubDate: 2026-04-27
-author: "ClickVariant Team"
+author: "PulseCRO Team"
 tags: ["framer a/b testing", "framer conversion optimization", "no-code a/b testing", "framer experiments", "cro"]
 image: /blog/images/framer-ab-testing.png
 imageAlt: "A/B Testing in Framer: How to Run Experiments on Your Framer Site"
@@ -12,9 +12,9 @@ faqs:
   - q: "How do I add a script to Framer?"
     a: "In Framer, go to your project's Site Settings → General → Custom Code. Paste your script in the 'Start of <head> tag' section. Scripts added here load on every page of your site, which is exactly what A/B testing tools need."
   - q: "Can I run A/B tests on Framer without a developer?"
-    a: "Yes. Tools like ClickVariant use a visual element picker — you click on the element you want to test (a headline, a button, an image), make your change, and the test runs automatically. No code required after the initial script installation."
+    a: "Yes. Tools like PulseCRO use a visual element picker — you click on the element you want to test (a headline, a button, an image), make your change, and the test runs automatically. No code required after the initial script installation."
   - q: "What's the best A/B testing tool for Framer?"
-    a: "For Framer sites, you need a tool that installs via a script tag and uses a visual editor to modify page elements. ClickVariant, Optimizely, and VWO all work this way. ClickVariant is the most affordable option at $20/month (₹1,650/month) and offers a generous free plan — making it practical for Framer sites that aren't yet at enterprise scale."
+    a: "For Framer sites, you need a tool that installs via a script tag and uses a visual editor to modify page elements. PulseCRO, Optimizely, and VWO all work this way. PulseCRO is the most affordable option at $20/month (₹1,650/month) and offers a generous free plan — making it practical for Framer sites that aren't yet at enterprise scale."
 ---
 
 Framer has become the go-to design tool for ambitious landing pages and portfolio sites in 2026. Designers love it. Growth teams love the output. But there's a gap: Framer has no native A/B testing.
@@ -42,25 +42,25 @@ None of that is native to Framer — it all comes from the external tool.
 
 ## Step 1 — Add the A/B Testing Script to Framer
 
-The first step is adding the ClickVariant script to your Framer project. This loads the testing engine on every page of your site.
+The first step is adding the PulseCRO script to your Framer project. This loads the testing engine on every page of your site.
 
 **In Framer:**
 1. Open your project
 2. Click the Framer logo → **Site Settings**
 3. Go to **General → Custom Code**
 4. Find the **"Start of `<head>` tag"** field
-5. Paste your ClickVariant snippet:
+5. Paste your PulseCRO snippet:
 
 ```html
-<script src="https://cdn.clickvariant.com/v1/cv.js" data-site-id="YOUR_SITE_ID" async></script>
+<script src="https://cdn.pulsecro.com/v1/cv.js" data-site-id="YOUR_SITE_ID" async></script>
 ```
 
-Replace `YOUR_SITE_ID` with the ID from your ClickVariant dashboard (found in Settings → Installation).
+Replace `YOUR_SITE_ID` with the ID from your PulseCRO dashboard (found in Settings → Installation).
 
 **Why `<head>` and not `<body>`?** The script needs to execute before the page paints to prevent the "flicker" effect — where visitors briefly see the original page before the variant loads. Placing it in `<head>` as early as possible minimises this window.
 
 6. Publish your Framer site
-7. Go to ClickVariant → Settings → Installation → **Verify Installation**
+7. Go to PulseCRO → Settings → Installation → **Verify Installation**
 
 You should see a green confirmation. Your site is now ready for experiments.
 
@@ -68,18 +68,18 @@ You should see a green confirmation. Your site is now ready for experiments.
 
 ## Step 2 — Set Up Your First Experiment Using the Visual Editor
 
-Once the script is installed, you create experiments from the ClickVariant dashboard — not inside Framer.
+Once the script is installed, you create experiments from the PulseCRO dashboard — not inside Framer.
 
 1. Go to **Experiments → New Experiment**
 2. Enter your Framer site URL
-3. ClickVariant loads your site in a visual editor inside the browser
+3. PulseCRO loads your site in a visual editor inside the browser
 4. **Click on any element** you want to test — a headline, a CTA button, a hero image, a pricing row
 5. Make your change: edit the copy, swap the colour, change the layout
 6. Set your conversion goal: which element click (e.g., the "Start free trial" button) counts as a conversion
 7. Set your traffic split (default 50/50 is fine for most tests)
 8. Launch
 
-That's it. ClickVariant handles the variant assignment, traffic splitting, and results tracking automatically. Your Framer site doesn't need to change at all after the initial snippet.
+That's it. PulseCRO handles the variant assignment, traffic splitting, and results tracking automatically. Your Framer site doesn't need to change at all after the initial snippet.
 
 ---
 
@@ -123,9 +123,9 @@ Framer gives designers control over section ordering. Test:
 
 One thing to watch for with Framer: if your page uses Framer's animation and interaction library heavily (custom cursors, scroll-triggered animations, complex transitions), some visual editors can struggle to modify those elements.
 
-ClickVariant's selector-based approach handles this by targeting the underlying DOM element, not the Framer animation wrapper. However, if you find that a specific animated element isn't selectable in the visual editor, you have two options:
+PulseCRO's selector-based approach handles this by targeting the underlying DOM element, not the Framer animation wrapper. However, if you find that a specific animated element isn't selectable in the visual editor, you have two options:
 
-1. **Add a custom class** to the element in Framer's design panel (e.g., `cv-hero-headline`), then target it by class name in ClickVariant's code editor
+1. **Add a custom class** to the element in Framer's design panel (e.g., `cv-hero-headline`), then target it by class name in PulseCRO's code editor
 2. **Use redirect URL testing** — instead of modifying elements on the same page, create a second Framer page with the variant design and run a redirect A/B test between the two URLs
 
 Redirect tests are particularly well-suited for Framer because Framer's publishing workflow makes it easy to publish a second page variant with a different path.
@@ -146,9 +146,9 @@ For most Framer A/B tests (headline, CTA, social proof placement), the visual ed
 
 ---
 
-## What ClickVariant Shows You for Framer Tests
+## What PulseCRO Shows You for Framer Tests
 
-When your experiment is running, the ClickVariant dashboard shows:
+When your experiment is running, the PulseCRO dashboard shows:
 - **Visitors:** How many people have been assigned to each variant
 - **Conversions:** How many completed your goal event
 - **Conversion rate:** Per variant
@@ -171,9 +171,9 @@ That's a long time. The solution: test on higher-impact pages with more traffic 
 
 ## Getting Started
 
-1. Create a free ClickVariant account at [clickvariant.com](https://clickvariant.com)
+1. Create a free PulseCRO account at [pulsecro.com](https://pulsecro.com)
 2. Add the snippet to Framer's `<head>` custom code (10 minutes)
-3. Run the verification in your ClickVariant dashboard
+3. Run the verification in your PulseCRO dashboard
 4. Build your first experiment using the visual editor
 
 If your Framer site is live and getting traffic today, you can have your first A/B test running by this afternoon — without touching your Framer project's design.

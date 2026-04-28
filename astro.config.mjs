@@ -3,7 +3,7 @@ import tailwind from '@astrojs/tailwind';
 import sitemap from '@astrojs/sitemap';
 
 export default defineConfig({
-  site: 'https://clickvariant.com',
+  site: 'https://pulsecro.com',
   integrations: [
     tailwind(),
     sitemap({
@@ -14,7 +14,7 @@ export default defineConfig({
         let priority = 0.7;
         let changefreq = 'weekly';
 
-        if (url.endsWith('clickvariant.com/'))           { priority = 1.0;  changefreq = 'daily'; }
+        if (url.endsWith('pulsecro.com/'))           { priority = 1.0;  changefreq = 'daily'; }
         else if (url.endsWith('/blog/'))                  { priority = 0.85; changefreq = 'daily'; }
         else if (url.includes('/plans-and-pricing/'))     { priority = 0.85; changefreq = 'weekly'; }
         else if (url.includes('/tools/'))                              { priority = 0.8;  changefreq = 'monthly'; }

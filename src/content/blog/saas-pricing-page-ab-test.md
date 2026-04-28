@@ -2,7 +2,7 @@
 title: "SaaS Pricing Page A/B Test: The Founder's Playbook"
 description: "Your pricing page is your highest-leverage, least-tested asset. Here's the exact framework to run a SaaS pricing page A/B test — no developer needed."
 pubDate: 2026-04-14
-author: "ClickVariant Team"
+author: "PulseCRO Team"
 tags: ["a/b testing", "cro", "saas", "pricing", "conversion"]
 image: /blog/images/saas-pricing-page-ab-test.png
 imageAlt: "SaaS Pricing Page A/B Test: The Founder's Playbook"
@@ -14,7 +14,7 @@ faqs:
   - q: "What is the highest-ROI pricing page A/B test for a SaaS startup?"
     a: "For most SaaS startups, the highest-ROI test is plan positioning: which plan is highlighted as 'most popular' and whether the annual plan is shown by default vs monthly. Annual-default pricing pages consistently show 20–35% higher revenue per visitor."
   - q: "Does A/B testing my pricing page affect SEO?"
-    a: "No. ClickVariant's JavaScript-based variant injection only affects the rendered page for test participants, not the source HTML that search engines crawl. Your pricing page URL and content remain unchanged for Google."
+    a: "No. PulseCRO's JavaScript-based variant injection only affects the rendered page for test participants, not the source HTML that search engines crawl. Your pricing page URL and content remain unchanged for Google."
 ---
 
 # Your SaaS Pricing Page Is Losing You Money — Here's How to A/B Test It (No Developer Required)
@@ -43,7 +43,7 @@ There's a psychological reason the pricing page gets ignored: it feels risky. Th
 
 That fear is understandable. It's also not grounded in reality.
 
-The myth is that pricing page tests require developer time, complex holdout groups, and a statistician on retainer. The reality is that modern A/B testing tools — including ClickVariant — let you run visual, no-code experiments on your pricing page the same way you'd test any other page.
+The myth is that pricing page tests require developer time, complex holdout groups, and a statistician on retainer. The reality is that modern A/B testing tools — including PulseCRO — let you run visual, no-code experiments on your pricing page the same way you'd test any other page.
 
 The second myth is that you need massive traffic. You don't — more on the exact numbers shortly.
 
@@ -137,22 +137,22 @@ What unites these: none required a developer. All were simple, isolated changes,
 
 ## Running Pricing Page Tests Without a Developer
 
-Here's how it works in ClickVariant:
+Here's how it works in PulseCRO:
 
 **Step 1: Install the snippet**
 Add a single JavaScript snippet to your site — the only time you need to touch code.
 
 **Step 2: Build your variant visually**
-Use ClickVariant's visual editor to make changes directly. Click on the CTA button and change the text. Drag the social proof block. Toggle which plan gets the recommended badge. No HTML required.
+Use PulseCRO's visual editor to make changes directly. Click on the CTA button and change the text. Drag the social proof block. Toggle which plan gets the recommended badge. No HTML required.
 
 **Step 3: Set your goal**
-Tell ClickVariant what you're measuring: button clicks, form submissions, or paid conversions.
+Tell PulseCRO what you're measuring: button clicks, form submissions, or paid conversions.
 
 **Step 4: Set traffic split and launch**
 Choose a 50/50 split or a cautious 80/20 if you're nervous about a significant change.
 
 **Step 5: Read results when ready**
-ClickVariant surfaces confidence levels and a plain-English recommendation. Declare a winner, roll it out permanently, and start the next test.
+PulseCRO surfaces confidence levels and a plain-English recommendation. Declare a winner, roll it out permanently, and start the next test.
 
 Setup to first test live: under 20 minutes. Each subsequent test: 10–15 minutes.
 
@@ -183,6 +183,6 @@ Most of your competitors have never run a single controlled experiment on theirs
 
 You don't need a developer. You don't need a data science team. You need a clear hypothesis, a single test, and the right tool.
 
-[Start your first pricing page A/B test free — no developer needed. Try ClickVariant →](https://app.clickvariant.com/signup)
+[Start your first pricing page A/B test free — no developer needed. Try PulseCRO →](https://app.pulsecro.com/signup)
 
 Pick one element from the framework above. Score it with ICE. Build the variant. Launch it today.

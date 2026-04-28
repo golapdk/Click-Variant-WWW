@@ -2,20 +2,20 @@
 title: "How to Calculate the Right Sample Size for Your A/B Test"
 description: "Running an A/B test with too few visitors leads to false positives. Learn how to calculate the minimum sample size you need before launching any experiment."
 pubDate: 2026-04-10
-author: "ClickVariant Team"
+author: "PulseCRO Team"
 tags: ["a/b testing", "statistics", "cro"]
 draft: false
 image: /blog/images/ab-testing-sample-size-calculator.jpg
 imageAlt: "How to Calculate the Right Sample Size for Your A/B Test"
 faqs:
   - q: "How many visitors do I need for a valid A/B test?"
-    a: "For a baseline conversion rate of 3% with a 20% relative improvement target (detecting a lift to 3.6%) at 95% confidence, you need approximately 2,400 visitors per variant (4,800 total). Higher baseline conversion rates or larger expected lifts require fewer visitors. ClickVariant's built-in sample size calculator computes this automatically."
+    a: "For a baseline conversion rate of 3% with a 20% relative improvement target (detecting a lift to 3.6%) at 95% confidence, you need approximately 2,400 visitors per variant (4,800 total). Higher baseline conversion rates or larger expected lifts require fewer visitors. PulseCRO's built-in sample size calculator computes this automatically."
   - q: "What is the minimum detectable effect (MDE) in A/B testing?"
     a: "The minimum detectable effect is the smallest conversion rate lift your test is statistically powered to find. A 20% relative MDE on a 3% baseline means detecting a change from 3% to 3.6%. Setting MDE lower requires more traffic. For most SMBs, 15–25% relative MDE is practical."
   - q: "How long should I run an A/B test?"
     a: "Run an A/B test for at least 2 full weeks (to capture weekly traffic cycles) and until you reach your pre-calculated sample size. Never stop a test early because you see significance — research shows that 'peeking' daily can push real false positive rates above 25%."
   - q: "What is statistical significance in A/B testing?"
-    a: "Statistical significance at 95% means there is only a 5% probability the observed difference is due to random chance. It does not guarantee production success. Both Bayesian (probability of being best) and frequentist (p-value) significance methods are available free in ClickVariant."
+    a: "Statistical significance at 95% means there is only a 5% probability the observed difference is due to random chance. It does not guarantee production success. Both Bayesian (probability of being best) and frequentist (p-value) significance methods are available free in PulseCRO."
 ---
 
 One of the most common mistakes teams make when running A/B tests is calling a winner too early. You see variant B at 8% conversion vs variant A at 6% and think you have a winner—but you only have 200 visitors. That's not a winner. That's noise.
@@ -78,7 +78,7 @@ So you need about 14,830 total visitors before you can call this test.
 
 ## Practical Rules
 
-**1. Use a calculator first.** Before building any variant, plug your numbers into a sample size calculator. ClickVariant shows you estimated run time when you set up a test.
+**1. Use a calculator first.** Before building any variant, plug your numbers into a sample size calculator. PulseCRO shows you estimated run time when you set up a test.
 
 **2. Set your MDE based on business impact.** Don't pick MDE based on what sounds achievable. Ask: "What's the minimum improvement that would change a business decision?"
 
@@ -103,11 +103,11 @@ If your site gets fewer than 1,000 visitors per week, you may need to:
 
 Low-traffic sites aren't a reason to skip testing—they're a reason to be more selective about *what* you test.
 
-## Setting Up Sample Size Targets in ClickVariant
+## Setting Up Sample Size Targets in PulseCRO
 
-When creating a new experiment in ClickVariant, you can set a minimum visitor threshold before any results are shown. This prevents your team from making premature decisions.
+When creating a new experiment in PulseCRO, you can set a minimum visitor threshold before any results are shown. This prevents your team from making premature decisions.
 
-Go to **Experiment Settings → Statistical Settings** and enter your required sample size. ClickVariant will mark the test as "Collecting data" until that threshold is reached, keeping results hidden to avoid peeking bias.
+Go to **Experiment Settings → Statistical Settings** and enter your required sample size. PulseCRO will mark the test as "Collecting data" until that threshold is reached, keeping results hidden to avoid peeking bias.
 
 ---
 

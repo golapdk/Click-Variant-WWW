@@ -3,7 +3,7 @@ title: "Banner Testing: How to Use Announcement Bars to Drive Conversions"
 slug: banner-testing-announcement-bars
 description: "Announcement bars can help conversions, but only when the message, placement, and offer match the page. Here is how to test them properly."
 pubDate: 2026-04-24
-author: ClickVariant Team
+author: PulseCRO Team
 tags: [cro, ecommerce, announcement bar, banner testing]
 keywords: [banner a/b testing, announcement bar testing, website banner conversion]
 image: /blog/images/banner-testing-announcement-bars.png
@@ -120,7 +120,7 @@ The better way to measure:
 - secondary metric: banner interaction
 - guardrails: bounce rate, scroll depth, or page engagement
 
-If the banner is tied to revenue, run the result through a free [revenue uplift calculator](https://clickvariant.com/tools/revenue-uplift-calculator/) before rolling it out sitewide.
+If the banner is tied to revenue, run the result through a free [revenue uplift calculator](https://pulsecro.com/tools/revenue-uplift-calculator/) before rolling it out sitewide.
 
 ## Where announcement bars work best
 
@@ -154,4 +154,4 @@ Announcement bars work when they clarify a buying decision. They fail when they 
 
 So test the message that removes friction, not the message that sounds most promotional.
 
-**Start your first banner test free at [clickvariant.com](https://clickvariant.com).**
+**Start your first banner test free at [pulsecro.com](https://pulsecro.com).**

@@ -1,7 +1,7 @@
 ---
 title: "Exit-Intent Popup A/B Testing: Best Practices + 7 Examples That Convert"
 pubDate: 2026-04-18
-author: "ClickVariant Team"
+author: "PulseCRO Team"
 description: "Exit-intent popups recover abandoning visitors — but most are wasted. Learn how to A/B test your exit-intent popup to find the version that actually converts, with examples and best practices."
 tags: ["exit intent popup a/b testing", "exit intent popup best practices", "exit intent popup examples", "exit popup conversion optimization", "exit intent popup tool free"]
 image: /blog/images/exit-intent-popup-ab-testing.png
@@ -12,7 +12,7 @@ faqs:
   - q: "Do exit-intent popups actually work?"
     a: "Yes. Well-designed exit-intent popups typically convert at 2–5% of triggered impressions. That means for every 100 visitors who trigger the popup, 2–5 take the intended action. For a site with 10,000 monthly visitors and a 70% bounce rate, a 3% exit popup conversion rate recovers 210 visitors per month who would otherwise leave with no further action."
   - q: "Is there a free exit-intent popup tool?"
-    a: "ClickVariant offers exit-intent popups free on all plans, including the free plan. You can create, design, and run exit-intent popup experiments at no cost. Competitors like VWO and AB Tasty charge for exit-intent popups as a premium feature."
+    a: "PulseCRO offers exit-intent popups free on all plans, including the free plan. You can create, design, and run exit-intent popup experiments at no cost. Competitors like VWO and AB Tasty charge for exit-intent popups as a premium feature."
   - q: "Should I A/B test my exit-intent popup?"
     a: "Yes. The difference between a well-designed and poorly-designed exit popup can be 5x or more in conversion rate. Testing the offer (discount vs. free resource), the headline, the CTA copy, and the design (full-screen vs. modal) will show you which version actually converts your specific audience."
 ---
@@ -34,7 +34,7 @@ The answer is A/B testing. Here's how to test your exit-intent popup to find the
 Exit-intent technology tracks mouse movement. When a visitor's cursor moves toward the top of the browser window — toward the address bar, back button, or close button — the popup fires. This happens in a fraction of a second, before the visitor actually leaves.
 
 On desktop: mouse movement detection works reliably across all browsers.  
-On mobile: exit-intent uses a different trigger (time delay, scroll depth, or back button) since there's no mouse to track. ClickVariant supports this automatically.
+On mobile: exit-intent uses a different trigger (time delay, scroll depth, or back button) since there's no mouse to track. PulseCRO supports this automatically.
 
 ---
 
@@ -89,7 +89,7 @@ The right approach depends on your audience. D2C visitors typically convert bett
 **Test:**
 - "Get my 15% off" vs "Claim discount"
 - "Download the checklist" vs "Send it to me"
-- "Start for free" vs "Try ClickVariant free"
+- "Start for free" vs "Try PulseCRO free"
 - "Show me the offer" vs "Yes, I want this"
 
 First-person CTA language ("Get my discount") typically outperforms third-person ("Get the discount") by 10–25%. Test this.
@@ -172,7 +172,7 @@ Not a conversion test, but critical for user experience. Test these frequency se
 ### Example 3 — The Social Proof Popup
 
 **Offer:** Free trial or demo  
-**Headline:** "12,000 growth teams use ClickVariant to test smarter."  
+**Headline:** "12,000 growth teams use PulseCRO to test smarter."  
 **Subtext:** "Start free — no credit card required. First test takes 30 minutes to set up."  
 **CTA:** "Start for free"  
 **Why it works:** Social proof anchors the offer. Frictionless CTA (no demo request, no form beyond email).
@@ -193,7 +193,7 @@ Not a conversion test, but critical for user experience. Test these frequency se
 
 **Offer:** Demo or free trial — no discount  
 **Headline:** "Not ready yet? Completely fine."  
-**Subtext:** "If you're still evaluating, we put together an honest comparison of ClickVariant vs. VWO and Optimizely. No sales pitch."  
+**Subtext:** "If you're still evaluating, we put together an honest comparison of PulseCRO vs. VWO and Optimizely. No sales pitch."  
 **CTA:** "Send me the comparison"  
 **Why it works:** Removes sales pressure. Catches visitors who were leaving because they felt pushed. Converts well for mid-funnel SaaS visitors.
 
@@ -219,7 +219,7 @@ Not a conversion test, but critical for user experience. Test these frequency se
 
 ---
 
-## How to Run an Exit-Intent Popup A/B Test in ClickVariant
+## How to Run an Exit-Intent Popup A/B Test in PulseCRO
 
 1. **Create a new experiment**: Select "Exit-Intent Popup" as the experiment type.
 
@@ -229,7 +229,7 @@ Not a conversion test, but critical for user experience. Test these frequency se
 
 4. **Set frequency controls**: Once per session is the standard starting point.
 
-5. **Launch**: ClickVariant routes 50% of exit-intent triggers to control, 50% to variant.
+5. **Launch**: PulseCRO routes 50% of exit-intent triggers to control, 50% to variant.
 
 6. **Read results**: The experiment dashboard shows impressions, clicks, and conversion rate per variant, with statistical significance.
 
@@ -239,8 +239,8 @@ Exit-intent popup experiments typically reach statistical significance in 1–2 
 
 ## The Bottom Line
 
-Exit-intent popups are free on ClickVariant — all plans, including the free plan. Most competitors charge ₹5,000–15,000/month for this feature.
+Exit-intent popups are free on PulseCRO — all plans, including the free plan. Most competitors charge ₹5,000–15,000/month for this feature.
 
 If you're already running an exit-intent popup, A/B test it. If you're not running one, start today — you're leaving 2–5% of your abandoning traffic on the table.
 
-[Start for free →](https://app.clickvariant.com)
+[Start for free →](https://app.pulsecro.com)

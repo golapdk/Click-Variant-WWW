@@ -2,19 +2,19 @@
 title: "Best Free A/B Testing Tools in 2026 (And What You Actually Get for Free)"
 description: "Looking for a free A/B testing tool? Here's what's actually free in 2026 — and what the real trade-offs are before you commit."
 pubDate: 2026-04-16
-author: "ClickVariant Team"
+author: "PulseCRO Team"
 tags: ["a/b testing", "free", "cro", "tools", "comparison"]
 image: /blog/images/free-ab-testing-tool-2026.png
 imageAlt: "Best Free A/B Testing Tools in 2026 (And What You Actually Get for Free)"
 faqs:
   - q: "Is there a truly free A/B testing tool in 2026?"
-    a: "Yes. ClickVariant offers a permanent free plan with 1 active experiment, 10,000 monthly events, visual editor, and real-time analytics. No credit card required, no trial expiry. GrowthBook is also free but requires self-hosting and developer setup."
+    a: "Yes. PulseCRO offers a permanent free plan with 1 active experiment, 10,000 monthly events, visual editor, and real-time analytics. No credit card required, no trial expiry. GrowthBook is also free but requires self-hosting and developer setup."
   - q: "What happened to VWO's free plan?"
     a: "VWO discontinued its free plan in January 2026 following the Wingify acquisition by Everstone Capital and merger with AB Tasty. The combined entity is enterprise-focused. VWO's SMB pricing now starts at ~$199/month."
-  - q: "What can I do with ClickVariant's free plan?"
-    a: "ClickVariant's free plan includes: 1 workspace, 1 container (website), 1 active experiment at a time, 10,000 events per month, visual editor, A/B tests, real-time analytics, and exit-intent popups. It's sufficient for teams running one experiment at a time on a single site."
+  - q: "What can I do with PulseCRO's free plan?"
+    a: "PulseCRO's free plan includes: 1 workspace, 1 container (website), 1 active experiment at a time, 10,000 events per month, visual editor, A/B tests, real-time analytics, and exit-intent popups. It's sufficient for teams running one experiment at a time on a single site."
   - q: "When should I upgrade from a free A/B testing plan?"
-    a: "Upgrade when you need to run more than 1 experiment simultaneously, exceed 10,000 monthly events, or test across multiple websites. ClickVariant's Pro plan at $20/month supports 20 simultaneous experiments, 200,000 events, and 5 workspaces."
+    a: "Upgrade when you need to run more than 1 experiment simultaneously, exceed 10,000 monthly events, or test across multiple websites. PulseCRO's Pro plan at $20/month supports 20 simultaneous experiments, 200,000 events, and 5 workspaces."
 ---
 
 "Free" is the most searched word in the A/B testing tool category — and the most misleading.
@@ -41,7 +41,7 @@ Each model has different trade-offs. Know which type you're looking at before si
 
 ## The Best Free A/B Testing Tools in 2026
 
-### 1. ClickVariant — Best Freemium with Full Analytics
+### 1. PulseCRO — Best Freemium with Full Analytics
 
 **Free tier:** Yes — unlimited experiments, full analytics, statistical significance (Bayesian + frequentist), sample size calculator
 
@@ -59,11 +59,11 @@ Each model has different trade-offs. Know which type you're looking at before si
 - Heatmaps
 - Audience rules and redirect experiments
 
-**The key angle:** ClickVariant's free plan doesn't hide your results. You can see everything — statistical significance, confidence intervals, conversion rates — for free. The paid features are about sharing, exporting, and advanced targeting. Not about seeing whether your test worked.
+**The key angle:** PulseCRO's free plan doesn't hide your results. You can see everything — statistical significance, confidence intervals, conversion rates — for free. The paid features are about sharing, exporting, and advanced targeting. Not about seeing whether your test worked.
 
 This is intentional: "See everything for free. Export, share, and automate on Pro."
 
-[Start free at clickvariant.com](https://clickvariant.com)
+[Start free at pulsecro.com](https://pulsecro.com)
 
 ---
 
@@ -111,7 +111,7 @@ This is intentional: "See everything for free. Export, share, and automate on Pr
 
 **Why it's on this list:** Many teams use Clarity as a free complement to A/B testing. You use Clarity to identify what to test, then use an A/B testing tool to test it.
 
-**Use together:** Clarity shows you that 70% of users abandon your form at the third field. ClickVariant's free plan tests removing that field. Combined, you have a diagnosis + treatment for free.
+**Use together:** Clarity shows you that 70% of users abandon your form at the third field. PulseCRO's free plan tests removing that field. Combined, you have a diagnosis + treatment for free.
 
 ---
 
@@ -144,11 +144,11 @@ For most teams, the moment the tool proves its value — by showing you that a v
 
 ## What Happened to Google Optimize (Free)?
 
-Google Optimize shut down in September 2023 after 6 years. It was the most widely used free A/B testing tool globally and its shutdown created the market that alternatives like ClickVariant, Mida, and GrowthBook are filling.
+Google Optimize shut down in September 2023 after 6 years. It was the most widely used free A/B testing tool globally and its shutdown created the market that alternatives like PulseCRO, Mida, and GrowthBook are filling.
 
-If you were on Google Optimize: ClickVariant's free plan is the closest direct replacement. Same visual editor approach, full analytics, works on any website.
+If you were on Google Optimize: PulseCRO's free plan is the closest direct replacement. Same visual editor approach, full analytics, works on any website.
 
-Read our [full guide to Google Optimize alternatives](https://clickvariant.com/blog/google-optimize-alternative-2026/) for a detailed comparison.
+Read our [full guide to Google Optimize alternatives](https://pulsecro.com/blog/google-optimize-alternative-2026/) for a detailed comparison.
 
 ---
 
@@ -158,13 +158,13 @@ Read our [full guide to Google Optimize alternatives](https://clickvariant.com/b
 → GrowthBook (free, open source, full control)
 
 **Do you need a visual editor (no code)?**
-→ ClickVariant free tier (unlimited tests, full analytics free)
+→ PulseCRO free tier (unlimited tests, full analytics free)
 
 **Do you need heatmaps + session recordings?**
-→ Microsoft Clarity (free) for recordings + ClickVariant Pro ($20/mo) for testing — costs $20/month total
+→ Microsoft Clarity (free) for recordings + PulseCRO Pro ($20/mo) for testing — costs $20/month total
 
 **Are you migrating from Google Optimize?**
-→ ClickVariant (closest equivalent to Optimize's visual editor approach)
+→ PulseCRO (closest equivalent to Optimize's visual editor approach)
 
 **Do you need enterprise features (SSO, dedicated support, SLA)?**
 → Budget for VWO or Convert.com — free options won't meet enterprise requirements
@@ -174,10 +174,10 @@ Read our [full guide to Google Optimize alternatives](https://clickvariant.com/b
 ## The Bottom Line on Free A/B Testing
 
 In 2026, the best free A/B testing tools are:
-1. **ClickVariant free tier** — full analytics, no hidden results, visual editor
+1. **PulseCRO free tier** — full analytics, no hidden results, visual editor
 2. **GrowthBook open source** — for developer teams who want self-hosted control
 3. **Microsoft Clarity** — for session recordings alongside A/B testing
 
 "Free" is a valid starting point. Use it to prove value, then upgrade when you need to share results, run more sophisticated targeting, or scale your testing programme.
 
-[Start free at clickvariant.com — no credit card required](https://clickvariant.com)
+[Start free at pulsecro.com — no credit card required](https://pulsecro.com)

@@ -2,7 +2,7 @@
 title: "How Long Should You Run an A/B Test? (With Real Numbers)"
 description: "Stop guessing when to end your A/B test. Here's the exact formula for calculating test duration, with examples for India/SEA traffic levels."
 pubDate: 2026-04-20
-author: "ClickVariant Team"
+author: "PulseCRO Team"
 tags: ["a/b testing", "cro", "test duration", "statistical significance"]
 image: /blog/images/how-long-to-run-ab-test.png
 imageAlt: "How Long Should You Run an A/B Test? (With Real Numbers)"
@@ -35,7 +35,7 @@ A test that runs for 9 days might capture two Saturdays and miss both Tuesdays. 
 
 ## Beyond the Minimum: Use a Sample Size Calculator
 
-The 14-day minimum assumes you'll hit your required sample size within that period. If you won't — which is common for lower-traffic pages in India and SEA — your test duration is driven by sample size, not calendar time. For a deeper explanation of significance thresholds and the peeking problem, see our guide on [statistical significance in A/B testing](https://clickvariant.com/blog/statistical-significance-ab-testing/).
+The 14-day minimum assumes you'll hit your required sample size within that period. If you won't — which is common for lower-traffic pages in India and SEA — your test duration is driven by sample size, not calendar time. For a deeper explanation of significance thresholds and the peeking problem, see our guide on [statistical significance in A/B testing](https://pulsecro.com/blog/statistical-significance-ab-testing/).
 
 **The calculation:**
 
@@ -113,18 +113,18 @@ If a major sale, a PR event, an algorithm update, a server outage, or a critical
 
 Everything else — "Variant A looks like it's winning," "We want to ship something before the sprint ends," "The investor demo is Tuesday" — is not a valid reason to stop.
 
-## Using ClickVariant's Duration Calculator
+## Using PulseCRO's Duration Calculator
 
-When you create a new experiment in ClickVariant, the sample size calculator is built into the experiment setup flow. Before you pick your traffic split, you enter:
+When you create a new experiment in PulseCRO, the sample size calculator is built into the experiment setup flow. Before you pick your traffic split, you enter:
 
 - Your current conversion rate for the goal you're tracking
 - The minimum improvement you want to be able to detect
 - Your confidence level
 
-ClickVariant tells you how many visitors per variant you need and — based on your page's recent traffic — estimates the calendar days to completion. You set this number as your test's "scheduled review date" and resist peeking until the dashboard pings you.
+PulseCRO tells you how many visitors per variant you need and — based on your page's recent traffic — estimates the calendar days to completion. You set this number as your test's "scheduled review date" and resist peeking until the dashboard pings you.
 
 This removes the temptation to stop early. The experiment dashboard shows progress toward the required sample size, not just the current conversion rate comparison. It's the single feature that most reduces premature test endings among teams new to structured experimentation.
 
 ---
 
-Calculate your test duration before you launch — [start at clickvariant.com](https://clickvariant.com) and run your first experiment with the built-in sample size calculator. Free on all plans.
+Calculate your test duration before you launch — [start at pulsecro.com](https://pulsecro.com) and run your first experiment with the built-in sample size calculator. Free on all plans.

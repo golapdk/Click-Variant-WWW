@@ -2,17 +2,17 @@
 title: "A/B Testing for Agencies: Run CRO for Clients Without Enterprise Pricing"
 description: "Indian digital marketing agencies can't build CRO practices on ₹15,000/month tools. Here's how to run A/B testing for clients at a price that actually works."
 pubDate: 2026-04-21
-author: "ClickVariant Team"
+author: "PulseCRO Team"
 tags: ["a/b testing for agencies", "cro for agencies", "digital marketing agency india", "client a/b testing", "agency cro tool"]
 image: /blog/images/ab-testing-for-agencies.png
 imageAlt: "A/B Testing for Agencies: Run CRO for Clients Without Enterprise Pricing"
 faqs:
-  - q: "Can I use ClickVariant for client A/B testing?"
-    a: "Yes. ClickVariant supports multiple sites from one account, making it practical for agencies managing A/B tests across multiple client websites. Each client gets their own ClickVariant script and experiment dashboard. Pro plan at $20/month (₹1,650/month) covers unlimited experiments per site."
+  - q: "Can I use PulseCRO for client A/B testing?"
+    a: "Yes. PulseCRO supports multiple sites from one account, making it practical for agencies managing A/B tests across multiple client websites. Each client gets their own PulseCRO script and experiment dashboard. Pro plan at $20/month (₹1,650/month) covers unlimited experiments per site."
   - q: "How should agencies price CRO services?"
-    a: "Indian digital agencies typically price CRO as a monthly retainer: ₹20,000–50,000/month for 2–3 running experiments plus monthly reporting. Tool cost (ClickVariant at ₹1,650/month per client) is a pass-through or wrapped into the retainer. At that margin, a 5-client CRO practice generates ₹1–2.5 lakh/month in retainer revenue."
+    a: "Indian digital agencies typically price CRO as a monthly retainer: ₹20,000–50,000/month for 2–3 running experiments plus monthly reporting. Tool cost (PulseCRO at ₹1,650/month per client) is a pass-through or wrapped into the retainer. At that margin, a 5-client CRO practice generates ₹1–2.5 lakh/month in retainer revenue."
   - q: "What's the difference between A/B testing agencies and A/B testing tools?"
-    a: "An A/B testing agency provides the strategy, execution, and analysis. An A/B testing tool (like ClickVariant) provides the technology to run tests. Agencies use tools. The question is not 'agency vs tool' — it's 'which tool does my agency use?' The best agencies use tools that are affordable enough to be profitable at the retainer rates their clients will pay."
+    a: "An A/B testing agency provides the strategy, execution, and analysis. An A/B testing tool (like PulseCRO) provides the technology to run tests. Agencies use tools. The question is not 'agency vs tool' — it's 'which tool does my agency use?' The best agencies use tools that are affordable enough to be profitable at the retainer rates their clients will pay."
   - q: "How many A/B tests should an agency run per client per month?"
     a: "For most clients, 2–3 running experiments at any time is the practical ceiling — it takes time to analyse results and action learnings. Prioritise test velocity (new tests per quarter) over concurrent test volume. 3 tests running simultaneously across 3 pages is better than 1 test running on 1 page for 3 months."
 ---
@@ -38,11 +38,11 @@ Most CRO tool pricing is designed for brands, not agencies. Here's what the typi
 | VWO (SMB plan) | ₹15,000–25,000/month | 17–50% before time cost |
 | AB Tasty | Contact sales (typically ₹25,000+) | < 17% |
 | Optimizely | Enterprise only (₹50,000+) | Negative at this retainer |
-| **ClickVariant** | **₹1,650/month** | **94% before time cost** |
+| **PulseCRO** | **₹1,650/month** | **94% before time cost** |
 
-At ₹1,650/month, ClickVariant costs less than 6% of a ₹30,000 retainer. That changes the unit economics of a CRO practice from "maybe viable" to "clearly profitable."
+At ₹1,650/month, PulseCRO costs less than 6% of a ₹30,000 retainer. That changes the unit economics of a CRO practice from "maybe viable" to "clearly profitable."
 
-A 10-client agency CRO practice on ClickVariant:
+A 10-client agency CRO practice on PulseCRO:
 - Tool cost: 10 × ₹1,650 = ₹16,500/month
 - Retainer revenue: 10 × ₹30,000 = ₹3 lakh/month
 - Tool cost as % of revenue: 5.5%
@@ -64,7 +64,7 @@ This is a good entry point — no ongoing commitment, low risk for the client.
 - Run 2–3 live experiments at any time
 - Monthly test results report with statistical significance
 - New test hypotheses each month based on previous results
-- ClickVariant setup, management, and analysis included
+- PulseCRO setup, management, and analysis included
 
 This is the recurring revenue model that makes a CRO practice valuable.
 
@@ -79,12 +79,12 @@ This is the recurring revenue model that makes a CRO practice valuable.
 
 ### Set up client workspaces
 
-In ClickVariant, you can manage multiple sites from one account. Each client gets:
+In PulseCRO, you can manage multiple sites from one account. Each client gets:
 - Their own site configuration with their domain
-- A separate ClickVariant script (unique site ID)
+- A separate PulseCRO script (unique site ID)
 - Their own experiment dashboard
 
-You don't need separate ClickVariant accounts per client. One account manages all clients.
+You don't need separate PulseCRO accounts per client. One account manages all clients.
 
 ### The test prioritisation framework
 
@@ -129,7 +129,7 @@ Change the button text, colour, or both on the highest-traffic page. This is the
 Headlines are high-impact and fast to test. Test "benefit-focused" vs "problem-focused" positioning.
 
 **Test 3: Exit-intent popup**
-Add ClickVariant's free exit-intent popup if the client doesn't have one. Measure the incremental conversions. This is a quick win that demonstrates CRO value within 30 days.
+Add PulseCRO's free exit-intent popup if the client doesn't have one. Measure the incremental conversions. This is a quick win that demonstrates CRO value within 30 days.
 
 **Test 4: Pricing page (for SaaS clients)**
 Pricing pages are the highest-ROI page to test for SaaS. Monthly vs annual toggle, plan names, feature list ordering, price anchoring.
@@ -164,7 +164,7 @@ But for an agency running CRO on behalf of a ₹50 lakh/month D2C brand or a Ser
 - Heatmaps to inform test hypotheses
 - Exit-intent popups to add as quick wins
 
-ClickVariant covers all of these at ₹1,650/month per client. You're not buying a feature gap — you're buying the right-sized tool for the job.
+PulseCRO covers all of these at ₹1,650/month per client. You're not buying a feature gap — you're buying the right-sized tool for the job.
 
 ---
 
@@ -178,4 +178,4 @@ Start with one client. Run three tests. Show the results. Then use the case stud
 
 For a complete A/B testing primer to share with clients, see [what to A/B test first](/blog/what-to-ab-test-first/) and the [conversion rate optimisation checklist](/blog/conversion-rate-optimization-checklist/).
 
-Start your agency CRO practice at clickvariant.com — one account, multiple client sites, ₹1,650/month per site.
+Start your agency CRO practice at pulsecro.com — one account, multiple client sites, ₹1,650/month per site.

@@ -2,7 +2,7 @@
 title: "Mobile A/B Testing in India: 5 Tests That Actually Move the Needle"
 description: "India is 70% mobile traffic but most A/B tests are designed for desktop. Here's how to run mobile-specific experiments that improve conversion in the Indian market."
 pubDate: 2026-04-15
-author: "ClickVariant Team"
+author: "PulseCRO Team"
 tags: ["a/b testing", "mobile", "india", "cro", "d2c", "saas", "conversion rate"]
 image: /blog/images/mobile-ab-testing-india-2026.png
 imageAlt: "Mobile A/B Testing in India: 5 Tests That Actually Move the Needle"
@@ -12,12 +12,12 @@ faqs:
   - q: "How is mobile A/B testing different from desktop testing?"
     a: "Mobile testing differs in three key ways: (1) thumb zones — interactive elements must be reachable with a thumb, not a mouse; (2) attention span — mobile users scroll faster and bounce more, so above-the-fold content is disproportionately important; (3) connection speed — page speed variants have higher impact on mobile in India where 4G speeds vary. Always segment results by mobile vs. desktop — a winner on mobile may be a loser on desktop."
   - q: "Do I need a separate mobile A/B testing tool for India?"
-    a: "No. ClickVariant supports mobile-specific audience targeting — you can run tests that only show to mobile visitors (or only desktop). The visual editor lets you adjust element positioning and sizes for mobile viewport. No separate tool needed."
+    a: "No. PulseCRO supports mobile-specific audience targeting — you can run tests that only show to mobile visitors (or only desktop). The visual editor lets you adjust element positioning and sizes for mobile viewport. No separate tool needed."
   - q: "What is the average mobile conversion rate in India?"
     a: "India's mobile conversion rates average 1–1.5% for e-commerce and 2–3% for SaaS trials — lower than desktop (2–3% and 4–6% respectively) due to thumb-zone friction, connection variability, and COD preference. A/B testing mobile-specific friction points typically lifts mobile conversion to 1.8–2.5% for e-commerce."
 ---
 
-India's internet is mobile. More than 70% of all website traffic in India comes from smartphones. Yet most A/B testing frameworks, case studies, and best practices were built for desktop-first markets in the US and Europe. (If you're also targeting Singapore and Southeast Asia, read our [Singapore A/B testing guide](https://clickvariant.com/blog/ab-testing-singapore-2026/) for SEA-specific benchmarks.)
+India's internet is mobile. More than 70% of all website traffic in India comes from smartphones. Yet most A/B testing frameworks, case studies, and best practices were built for desktop-first markets in the US and Europe. (If you're also targeting Singapore and Southeast Asia, read our [Singapore A/B testing guide](https://pulsecro.com/blog/ab-testing-singapore-2026/) for SEA-specific benchmarks.)
 
 The result: Indian brands are running desktop A/B tests on pages that 70% of their audience views on a phone — and wondering why the results don't move.
 
@@ -55,9 +55,9 @@ Hindi, Tamil, Telugu, Kannada, Marathi — India has 22 official languages. Even
 
 **Expected impact:** 15–30% improvement in CTA click-through rate on mobile
 
-**What to test in the variant:** The copy on the sticky bar ("Start Free" vs. "Try ClickVariant Free" vs. "Get Started — Free Forever"), the color, and whether showing the price point helps or hurts.
+**What to test in the variant:** The copy on the sticky bar ("Start Free" vs. "Try PulseCRO Free" vs. "Get Started — Free Forever"), the color, and whether showing the price point helps or hurts.
 
-**Implementation:** ClickVariant's visual editor lets you add a CSS-based sticky bar without any developer involvement. Target the variant specifically to mobile visitors (screen width < 768px).
+**Implementation:** PulseCRO's visual editor lets you add a CSS-based sticky bar without any developer involvement. Target the variant specifically to mobile visitors (screen width < 768px).
 
 ---
 
@@ -72,7 +72,7 @@ Hindi, Tamil, Telugu, Kannada, Marathi — India has 22 official languages. Even
 
 **Expected impact:** 8–15% improvement in checkout initiation rate (more users starting checkout), though UPI completion may vary.
 
-**India-specific insight (upgrowth.in, 2026):** 60%+ of Indian ecommerce orders are COD. For a comprehensive guide to D2C conversion testing, see our [A/B testing guide for Indian D2C brands](https://clickvariant.com/blog/ab-testing-indian-d2c-brands/). Even brands trying to shift to prepaid should test whether showing COD prominently as a reassurance signal — even if you're trying to steer users toward UPI — improves overall checkout starts.
+**India-specific insight (upgrowth.in, 2026):** 60%+ of Indian ecommerce orders are COD. For a comprehensive guide to D2C conversion testing, see our [A/B testing guide for Indian D2C brands](https://pulsecro.com/blog/ab-testing-indian-d2c-brands/). Even brands trying to shift to prepaid should test whether showing COD prominently as a reassurance signal — even if you're trying to steer users toward UPI — improves overall checkout starts.
 
 ---
 
@@ -83,7 +83,7 @@ Hindi, Tamil, Telugu, Kannada, Marathi — India has 22 official languages. Even
 **The test:**
 - **Control:** English-language hero section
 - **Variant:** Hindi or regional language hero — same offer, same value proposition, different language
-- **Targeting:** Show the variant to users whose browser language is set to Hindi/regional (use audience targeting in ClickVariant)
+- **Targeting:** Show the variant to users whose browser language is set to Hindi/regional (use audience targeting in PulseCRO)
 
 **Expected impact:** 20–40% improvement in engagement metrics (scroll depth, time on page) for regional-language users; conversion lift varies
 
@@ -122,7 +122,7 @@ Hindi, Tamil, Telugu, Kannada, Marathi — India has 22 official languages. Even
 
 **India-specific context (upgrowth.in, 2026):** WhatsApp-driven traffic converts 3–5x higher than organic search for high-consideration purchases in India. For SaaS demos, the WhatsApp initial touchpoint often shortens the sales cycle by allowing real-time Q&A.
 
-**Implementation:** WhatsApp Business API with a pre-filled message ("Hi, I want to learn more about ClickVariant for [my startup]"). ClickVariant's redirect experiment feature can test form vs. WhatsApp as the primary CTA without code changes.
+**Implementation:** WhatsApp Business API with a pre-filled message ("Hi, I want to learn more about PulseCRO for [my startup]"). PulseCRO's redirect experiment feature can test form vs. WhatsApp as the primary CTA without code changes.
 
 ---
 
@@ -140,7 +140,7 @@ Use GA4 with device segment filter. Usually it's the homepage, a top landing pag
 
 **Step 3: Run a heatmap on the mobile version**
 
-Where do users tap? Where do they stop scrolling? What elements get missed entirely on mobile? ClickVariant's heatmap feature shows this for mobile and desktop separately.
+Where do users tap? Where do they stop scrolling? What elements get missed entirely on mobile? PulseCRO's heatmap feature shows this for mobile and desktop separately.
 
 **Step 4: Form your hypothesis**
 
@@ -148,11 +148,11 @@ Where do users tap? Where do they stop scrolling? What elements get missed entir
 
 **Step 5: Build the variant targeting mobile only**
 
-In ClickVariant, use screen width targeting to show variants only to mobile visitors (width ≤ 768px). This way your desktop experience is unaffected.
+In PulseCRO, use screen width targeting to show variants only to mobile visitors (width ≤ 768px). This way your desktop experience is unaffected.
 
 **Step 6: Run until significance**
 
-Mobile traffic in India can be high-volume, which means tests can reach significance faster. ClickVariant's sample size calculator will tell you how many visitors you need.
+Mobile traffic in India can be high-volume, which means tests can reach significance faster. PulseCRO's sample size calculator will tell you how many visitors you need.
 
 ---
 
@@ -181,8 +181,8 @@ If you're at median, you're leaving 2–4x conversion improvement on the table �
 
 ## Start Mobile A/B Testing Today
 
-ClickVariant lets you target experiments specifically to mobile visitors, run device-specific heatmaps, and reach statistical significance faster on high-traffic Indian mobile pages.
+PulseCRO lets you target experiments specifically to mobile visitors, run device-specific heatmaps, and reach statistical significance faster on high-traffic Indian mobile pages.
 
 $20/month. No developer required for most tests. First mobile experiment live in under an hour.
 
-[Start testing at clickvariant.com](https://clickvariant.com)
+[Start testing at pulsecro.com](https://pulsecro.com)

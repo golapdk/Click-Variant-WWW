@@ -2,7 +2,7 @@
 title: "A/B Testing for Indian Healthtech: How MedTech Startups Improve Patient Acquisition"
 description: "Indian healthtech is growing 39% annually but most brands leave conversion rate gains on the table. Here's how to A/B test doctor acquisition, patient onboarding, and telehealth flows."
 pubDate: 2026-04-28
-author: "ClickVariant Team"
+author: "PulseCRO Team"
 tags: ["healthtech", "india", "patient acquisition", "medtech"]
 image: /blog/images/ab-testing-healthcare-india.png
 faqs:
@@ -11,7 +11,7 @@ faqs:
   - q: "What are the best A/B tests for Indian healthtech startups?"
     a: "Doctor acquisition pages (for platforms recruiting practitioners), patient onboarding flows, telehealth appointment booking CTAs, and subscription plan presentation are the highest-ROI tests for Indian healthtech companies."
   - q: "How do healthtech brands measure A/B test success?"
-    a: "Typical conversion goals include: appointment booked, subscription started, doctor profile completed, prescription issued, or app download. ClickVariant tracks any of these as click goals or page visit goals."
+    a: "Typical conversion goals include: appointment booked, subscription started, doctor profile completed, prescription issued, or app download. PulseCRO tracks any of these as click goals or page visit goals."
 ---
 
 # A/B Testing for Indian Healthtech: How MedTech Startups Improve Patient Acquisition
@@ -120,7 +120,7 @@ Expected result: Showing annual as recommended with monthly strike-through consi
 The Telemedicine Practice Guidelines (2020) and DPDP Act have specific requirements for healthcare platforms. When designing A/B tests:
 
 - **Never test changes to clinical advice content** — what symptoms require immediate care, medication dosages, or treatment recommendations. These are regulated.
-- **Patient data privacy**: Consent for A/B test tracking should be included in your overall DPDP consent framework. ClickVariant's tracking is first-party cookie-based and does not share patient data with third parties.
+- **Patient data privacy**: Consent for A/B test tracking should be included in your overall DPDP consent framework. PulseCRO's tracking is first-party cookie-based and does not share patient data with third parties.
 - **ABDM compliance**: If you're storing or processing Ayushman Bharat Health Account data, A/B tests that affect ABDM-linked flows require additional compliance review.
 
 ### The Appointment Timing Problem
@@ -139,7 +139,7 @@ Many Indian healthtech startups — especially in Tier 2 and Tier 3 city markets
 - **Run tests on high-traffic channels**: If you drive significant traffic through Google Ads, use the ad landing page (not the full site) as your test surface — it's easier to get statistical significance on a single high-traffic page.
 - **Accept longer test windows**: At 100 daily visitors and a 3% conversion rate, a meaningful A/B test needs ~5,000 visitors per variant — that's 7 weeks. That's fine. A 7-week test that produces a 15% conversion improvement is worth running.
 
-Use ClickVariant's [sample size calculator](/tools/sample-size-calculator/) and [A/B test duration calculator](/tools/ab-test-duration-calculator/) to plan your test windows accurately.
+Use PulseCRO's [sample size calculator](/tools/sample-size-calculator/) and [A/B test duration calculator](/tools/ab-test-duration-calculator/) to plan your test windows accurately.
 
 ## Measuring What Matters
 
@@ -153,7 +153,7 @@ Standard ecommerce metrics (add-to-cart, purchase) don't map cleanly to healthte
 | Corporate health | HR lead form submitted | Brochure downloaded |
 | Chronic care programme | Subscription started | Assessment completed |
 
-Set your ClickVariant conversion goal to match your primary metric. Track secondary goals as supporting data but make decisions based on the primary metric.
+Set your PulseCRO conversion goal to match your primary metric. Track secondary goals as supporting data but make decisions based on the primary metric.
 
 ## Getting Started: Your First Healthtech A/B Test
 
@@ -168,4 +168,4 @@ This test is easy to set up (one element change in the visual editor), requires 
 
 After this, move to the form length tests in Category 1 — they typically produce the biggest conversion improvements for doctor acquisition platforms.
 
-[Set up your first healthtech A/B test in ClickVariant — free, no credit card required.](https://clickvariant.com)
+[Set up your first healthtech A/B test in PulseCRO — free, no credit card required.](https://pulsecro.com)

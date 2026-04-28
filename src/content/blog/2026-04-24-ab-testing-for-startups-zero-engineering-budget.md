@@ -3,16 +3,16 @@ title: "A/B Testing for Startups with Zero Engineering Budget"
 slug: ab-testing-for-startups-zero-engineering-budget
 description: "How startups can run meaningful A/B tests without waiting on developers, buying enterprise tooling, or wasting weeks on low-impact experiments."
 pubDate: 2026-04-24
-author: ClickVariant Team
+author: PulseCRO Team
 tags: [a/b testing, startups, cro, no-code]
 keywords: [a/b testing for startups, no-code ab testing, startup cro]
 image: /blog/images/ab-testing-for-startups-zero-engineering-budget.png
 imageAlt: "A/B Testing for Startups with Zero Engineering Budget"
 faqs:
   - q: "Can I run A/B tests without a developer?"
-    a: "Yes, ClickVariant's visual editor allows you to make changes and launch tests without writing any code."
+    a: "Yes, PulseCRO's visual editor allows you to make changes and launch tests without writing any code."
   - q: "How much does A/B testing cost for startups?"
-    a: "ClickVariant offers a free plan, and the Pro plan starts at just $20/month, making it affordable for early-stage teams."
+    a: "PulseCRO offers a free plan, and the Pro plan starts at just $20/month, making it affordable for early-stage teams."
 ---
 
 # A/B Testing for Startups with Zero Engineering Budget
@@ -63,7 +63,7 @@ Bigger changes create bigger signal. That matters even more when traffic is limi
 
 This is where most startup teams waste time. They launch first, then discover four weeks later that the page never had enough traffic to resolve.
 
-Before you publish a variant, use a free [sample size calculator](https://clickvariant.com/tools/sample-size-calculator/) and answer three questions:
+Before you publish a variant, use a free [sample size calculator](https://pulsecro.com/tools/sample-size-calculator/) and answer three questions:
 
 1. What is the baseline conversion rate?
 2. What is the minimum lift worth detecting?
@@ -82,9 +82,9 @@ The highest-ROI workflow for an early-stage startup is usually:
 
 That is why no-code visual editors matter. They remove the hidden coordination tax that kills most startup experimentation programs.
 
-In ClickVariant, the team edits the live page visually, launches the test, and reads significance reporting without shipping custom code for every variant. That matters when engineering is already tied up with product delivery.
+In PulseCRO, the team edits the live page visually, launches the test, and reads significance reporting without shipping custom code for every variant. That matters when engineering is already tied up with product delivery.
 
-For statistically sensitive pages, it also helps to pair the launch plan with a free [A/B test significance calculator](https://clickvariant.com/tools/ab-test-calculator/) so the decision rule is clear before the result arrives.
+For statistically sensitive pages, it also helps to pair the launch plan with a free [A/B test significance calculator](https://pulsecro.com/tools/ab-test-calculator/) so the decision rule is clear before the result arrives.
 
 ## Prioritise clarity over sophistication
 
@@ -143,4 +143,4 @@ The real risk for early-stage teams is not "starting too simple." It is waiting 
 
 Run one meaningful test. Learn from it. Use the result to pick the next page. That is how startup experimentation becomes a system instead of a someday project.
 
-**Run your first experiment free at [clickvariant.com](https://clickvariant.com).**
+**Run your first experiment free at [pulsecro.com](https://pulsecro.com).**

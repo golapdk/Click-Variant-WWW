@@ -1,27 +1,27 @@
 ---
 title: "Popup Template Guide: 9 Designs for Every Use Case (With Conversion Tips)"
-description: "A complete guide to the 9 popup template types in ClickVariant — including when to use each, what to test, and real conversion benchmarks."
+description: "A complete guide to the 9 popup template types in PulseCRO — including when to use each, what to test, and real conversion benchmarks."
 pubDate: 2026-04-19
-author: "ClickVariant Team"
+author: "PulseCRO Team"
 tags: ["popup template", "exit popup design", "email capture popup", "coupon popup", "popup a/b testing", "website popup templates"]
 image: /blog/images/popup-template-guide.png
 imageAlt: "Popup Template Guide: 9 Designs for Every Use Case (With Conversion Tips)"
 faqs:
   - q: "Which popup template converts best for Indian D2C brands?"
     a: "For Indian D2C brands, the Coupon popup template converts highest — typically 4–8% of exit-intent triggers. The offer of a discount (₹100 off, 10% off, free shipping) removes the price barrier for first-time buyers. Email Capture popups with a content upgrade convert at 2–4% for content-driven brands."
-  - q: "Is the popup template feature free on ClickVariant?"
+  - q: "Is the popup template feature free on PulseCRO?"
     a: "Yes — the Popup Template feature is available on all plans including the free plan. The Time Delay trigger (fires after N seconds on page) is free. Scroll %, Exit-Intent, and Click triggers require Pro ($20/month / ₹1,650/month)."
   - q: "Can I A/B test my popup template?"
-    a: "Yes. You can create multiple popup experiments with different templates and split traffic between them. ClickVariant tracks Impressions, CTR (clicks), and Dismissals for every popup experiment — giving you the data to pick the winner."
+    a: "Yes. You can create multiple popup experiments with different templates and split traffic between them. PulseCRO tracks Impressions, CTR (clicks), and Dismissals for every popup experiment — giving you the data to pick the winner."
   - q: "Does the popup template work on Shopify?"
-    a: "Yes. Add the ClickVariant script tag to your Shopify theme.liquid file. Popup Template experiments work on all Shopify pages — product pages, collection pages, cart, and checkout (note: Shopify checkout has script restrictions on non-Plus plans)."
+    a: "Yes. Add the PulseCRO script tag to your Shopify theme.liquid file. Popup Template experiments work on all Shopify pages — product pages, collection pages, cart, and checkout (note: Shopify checkout has script restrictions on non-Plus plans)."
 ---
 
 # Popup Template Guide: 9 Designs for Every Use Case
 
 A well-timed popup converts 2–5% of your visitors who would otherwise leave without converting. The key is matching the popup template to the use case.
 
-ClickVariant includes 9 built-in popup templates — here's when to use each and what to test.
+PulseCRO includes 9 built-in popup templates — here's when to use each and what to test.
 
 ---
 
@@ -112,7 +112,7 @@ ClickVariant includes 9 built-in popup templates — here's when to use each and
 **How it works:** A large number (stat), label, subtext, and CTA button.
 
 **Examples of high-converting social proof popup copy:**
-- "50,000+ experiments run on ClickVariant. ₹1,650/month to start yours."
+- "50,000+ experiments run on PulseCRO. ₹1,650/month to start yours."
 - "₹15 lakh in additional revenue from one A/B test. [read the case study]"
 - "4.8/5 from 200 reviews on G2. Try free."
 
@@ -146,7 +146,7 @@ ClickVariant includes 9 built-in popup templates — here's when to use each and
 **How it works:** Single or multi-select options with submit action and success message.
 
 **Example survey use cases:**
-- "What brings you to ClickVariant today?" (intent qualification)
+- "What brings you to PulseCRO today?" (intent qualification)
 - "What's your biggest challenge with A/B testing?" (ICP research)
 - "Which feature would you use first?" (product prioritisation)
 
@@ -162,7 +162,7 @@ ClickVariant includes 9 built-in popup templates — here's when to use each and
 
 **Best for:** Advanced use cases, branded popups, custom components, anything the 8 templates above don't cover
 
-**How it works:** Fully custom HTML/CSS/JS. Use `data-abt-cta` attribute on any element to track as a CTA click. Use `data-abt-dismiss` on any element to track as a dismiss. ClickVariant records both events for analytics.
+**How it works:** Fully custom HTML/CSS/JS. Use `data-abt-cta` attribute on any element to track as a CTA click. Use `data-abt-dismiss` on any element to track as a dismiss. PulseCRO records both events for analytics.
 
 **Use cases:**
 - Shopify product recommendation popup (custom HTML with Shopify Liquid snippets)
@@ -187,7 +187,7 @@ ClickVariant includes 9 built-in popup templates — here's when to use each and
 
 ---
 
-## Popup Analytics in ClickVariant
+## Popup Analytics in PulseCRO
 
 Every popup experiment tracks three metrics:
 
@@ -197,4 +197,4 @@ Every popup experiment tracks three metrics:
 
 Watch the **dismissal rate** alongside CTR. A popup with a 10% CTR but 80% dismissal rate is annoying more than it's converting. Target dismissal rates under 50%.
 
-[Build your first popup experiment →](https://clickvariant.com)
+[Build your first popup experiment →](https://pulsecro.com)

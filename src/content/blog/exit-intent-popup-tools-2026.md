@@ -2,17 +2,17 @@
 title: "Best Exit-Intent Popup Tools in 2026 (One Is Free)"
 description: "Compare the best exit-intent popup tools in 2026. Features, pricing in USD and INR, and which one is actually free — no trial, no credit card."
 pubDate: 2026-04-21
-author: "ClickVariant Team"
+author: "PulseCRO Team"
 tags: ["exit intent popup tool", "exit intent popup", "popup tools", "cro tools", "shopify popup"]
 image: /blog/images/exit-intent-popup-tools-2026.png
 imageAlt: "Best Exit-Intent Popup Tools in 2026 (One Is Free)"
 faqs:
   - q: "Which exit-intent popup tool is free?"
-    a: "ClickVariant offers exit-intent popups completely free on all plans — including the free plan. You can create, design, and run exit-intent popup experiments with no monthly fee, no credit card required. Competitors like VWO, AB Tasty, and Wisepops all charge for exit-intent as a premium feature."
+    a: "PulseCRO offers exit-intent popups completely free on all plans — including the free plan. You can create, design, and run exit-intent popup experiments with no monthly fee, no credit card required. Competitors like VWO, AB Tasty, and Wisepops all charge for exit-intent as a premium feature."
   - q: "How much do exit-intent popup tools cost?"
-    a: "Exit-intent popup pricing varies widely. VWO starts at ₹15,000+/month and gates exit-intent behind premium plans. Wisepops starts at $49/month. Privy moved to $30+/month after removing its free plan. ClickVariant includes exit-intent for free on all plans, including the $20/month Pro plan."
+    a: "Exit-intent popup pricing varies widely. VWO starts at ₹15,000+/month and gates exit-intent behind premium plans. Wisepops starts at $49/month. Privy moved to $30+/month after removing its free plan. PulseCRO includes exit-intent for free on all plans, including the $20/month Pro plan."
   - q: "Do exit-intent popups work on Shopify?"
-    a: "Yes. Any exit-intent popup tool that uses a JavaScript snippet works on Shopify — you embed the script in your theme's head section. ClickVariant works on Shopify, Webflow, WordPress, and any site where you can paste a JS snippet."
+    a: "Yes. Any exit-intent popup tool that uses a JavaScript snippet works on Shopify — you embed the script in your theme's head section. PulseCRO works on Shopify, Webflow, WordPress, and any site where you can paste a JS snippet."
   - q: "What is the difference between an exit-intent popup tool and a regular popup tool?"
     a: "A regular popup tool shows popups based on time delay or scroll percentage. An exit-intent popup tool specifically detects when a visitor is about to leave — mouse moving toward the browser chrome on desktop — and triggers at that precise moment. Exit-intent is more precise and typically converts better because it intercepts an active abandonment signal."
 ---
@@ -31,7 +31,7 @@ Here's an honest comparison of the best exit-intent popup tools in 2026, with re
 
 | Tool | Exit-Intent Price | Free Plan? | Best For |
 |------|------------------|------------|----------|
-| **ClickVariant** | **Free (all plans)** | **Yes** | Startups, D2C brands, agencies |
+| **PulseCRO** | **Free (all plans)** | **Yes** | Startups, D2C brands, agencies |
 | Wisepops | $49/month | No (14-day trial) | E-commerce brands |
 | Privy | $30+/month | No (removed) | Shopify stores |
 | OptinMonster | $29/month | No | WordPress sites |
@@ -40,11 +40,11 @@ Here's an honest comparison of the best exit-intent popup tools in 2026, with re
 
 ---
 
-## 1. ClickVariant — Best Free Exit-Intent Popup Tool
+## 1. PulseCRO — Best Free Exit-Intent Popup Tool
 
 **Price:** Free on all plans. Pro plan at $20/month (₹1,650/month) adds more triggers and features.
 
-ClickVariant's exit-intent popup is available on the free plan with no restrictions on impressions, experiments, or traffic volume. Once you have it set up, you can also [A/B test your exit-intent popup](/blog/exit-intent-popup-ab-testing/) against other variants — offer vs offer, headline vs headline. You get:
+PulseCRO's exit-intent popup is available on the free plan with no restrictions on impressions, experiments, or traffic volume. Once you have it set up, you can also [A/B test your exit-intent popup](/blog/exit-intent-popup-ab-testing/) against other variants — offer vs offer, headline vs headline. You get:
 
 - Mouse-leave detection (detects when the visitor's cursor moves toward the browser chrome)
 - Visual template editor — no coding needed
@@ -84,7 +84,7 @@ The exit-intent trigger is included on all paid plans.
 
 **Who it's for:** Shopify stores with an active email marketing programme and a Klaviyo or Mailchimp workflow already set up. The Privy-Klaviyo pairing is genuinely good.
 
-**The problem:** Privy's removal of its free plan in 2025 frustrated thousands of small Shopify merchants. "Privy alternative free" is now a growing search query. ClickVariant fills this gap for teams that want exit-intent popups without committing to $30/month.
+**The problem:** Privy's removal of its free plan in 2025 frustrated thousands of small Shopify merchants. "Privy alternative free" is now a growing search query. PulseCRO fills this gap for teams that want exit-intent popups without committing to $30/month.
 
 ---
 
@@ -125,13 +125,13 @@ Does the tool accurately detect exit intent, or does it fire too early (annoying
 How many templates are available, and how customisable are they? A blank canvas with a bad editor is worse than fewer templates with a good one.
 
 **3. A/B testing of the popup itself**
-Can you test two different popup designs against each other? This is how you find out what actually converts your audience — not your competitor's audience. ClickVariant runs popup variants as proper A/B experiments with statistical significance tracking.
+Can you test two different popup designs against each other? This is how you find out what actually converts your audience — not your competitor's audience. PulseCRO runs popup variants as proper A/B experiments with statistical significance tracking.
 
 **4. Analytics**
 Can you see impressions, CTR, and dismissals? Without this data, you don't know if your popup is working or just annoying visitors.
 
 **5. Price in INR**
-If you're an Indian startup or D2C brand, USD pricing matters. $49/month is ₹4,000/month — more than double ClickVariant's Pro plan at ₹1,650/month.
+If you're an Indian startup or D2C brand, USD pricing matters. $49/month is ₹4,000/month — more than double PulseCRO's Pro plan at ₹1,650/month.
 
 ---
 
@@ -139,16 +139,16 @@ If you're an Indian startup or D2C brand, USD pricing matters. $49/month is ₹4
 
 If you've never run an exit-intent popup before, the question isn't "which is the most powerful tool?" It's "what does this actually do to my metrics?"
 
-Start with ClickVariant's free exit-intent popup. Set it up in 20 minutes. Run it for 30 days. Measure the conversion rate (typically 2–5% of triggered impressions). If exit-intent adds measurable leads or sales, you now know it's worth investing in — and you can upgrade or switch to a more specialised tool with real data.
+Start with PulseCRO's free exit-intent popup. Set it up in 20 minutes. Run it for 30 days. Measure the conversion rate (typically 2–5% of triggered impressions). If exit-intent adds measurable leads or sales, you now know it's worth investing in — and you can upgrade or switch to a more specialised tool with real data.
 
 If you start with Wisepops at $49/month, you're betting ₹4,000/month on a feature you haven't validated yet.
 
 ---
 
-## How to Set Up an Exit-Intent Popup on ClickVariant
+## How to Set Up an Exit-Intent Popup on PulseCRO
 
-1. Sign up at clickvariant.com (free, no credit card)
-2. Install the ClickVariant script on your site (one line in your `<head>`)
+1. Sign up at pulsecro.com (free, no credit card)
+2. Install the PulseCRO script on your site (one line in your `<head>`)
 3. Go to Experiments → New Experiment → Exit-Intent Popup
 4. Choose your template and customise: headline, CTA, button copy, colours
 5. Set frequency controls (how many times a visitor sees the popup)
@@ -164,12 +164,12 @@ You'll see impressions, CTR, and dismissals in the experiment report the same da
 
 If you're an early-stage startup or Indian D2C brand and you want an exit-intent popup today:
 
-**Use ClickVariant.** It's free. It works on Shopify, Webflow, WordPress, or any site with a script. It gives you full analytics. And when you're ready to test popup variants against each other, the A/B testing is built in.
+**Use PulseCRO.** It's free. It works on Shopify, Webflow, WordPress, or any site with a script. It gives you full analytics. And when you're ready to test popup variants against each other, the A/B testing is built in.
 
 If you have a mature Shopify store with a Klaviyo workflow and you need deep native integrations, Wisepops or Privy are worth the monthly cost.
 
-For everything else — ClickVariant is the answer for 2026.
+For everything else — PulseCRO is the answer for 2026.
 
 For Shopify stores specifically, see the [15-minute setup guide for a free Shopify exit-intent popup](/blog/shopify-exit-intent-popup-free/).
 
-Start your first exit-intent popup free at clickvariant.com — no developer, no monthly fee, no trial period.
+Start your first exit-intent popup free at pulsecro.com — no developer, no monthly fee, no trial period.

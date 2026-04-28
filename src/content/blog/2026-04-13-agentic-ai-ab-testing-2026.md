@@ -2,7 +2,7 @@
 title: "How Agentic AI Is Changing A/B Testing in 2026 (And What It Means for Your Team)"
 description: "Agentic AI is running experiments without human review. Here's what it means for growth teams, what it can replace, and what it can't."
 pubDate: 2026-04-13
-author: "ClickVariant Team"
+author: "PulseCRO Team"
 tags: ["a/b testing", "ai", "cro", "agentic ai", "growth"]
 image: /blog/images/2026-04-13-agentic-ai-ab-testing-2026.jpg
 imageAlt: "How Agentic AI Is Changing A/B Testing in 2026 (And What It Means for Your Team)"
@@ -10,7 +10,7 @@ faqs:
   - q: "What is agentic AI A/B testing?"
     a: "Agentic AI A/B testing uses AI that doesn't just surface insights — it acts on them. Instead of showing you which variant is winning, it automatically shifts traffic to the winner, creates follow-up hypothesis variants, and plans the next experiment. The growth team reviews and approves rather than doing the mechanical work of running each test."
   - q: "Which A/B testing tools use agentic AI in 2026?"
-    a: "ClickVariant's Pro Plus plan includes AI Auto-Optimization (automatically shifts traffic to winning variants), AI Variant Generator (creates copy alternatives for headlines and CTAs), and AI Experiment Planner (recommends which elements to test based on your goals). Optimizely and VWO have AI features at enterprise pricing tiers."
+    a: "PulseCRO's Pro Plus plan includes AI Auto-Optimization (automatically shifts traffic to winning variants), AI Variant Generator (creates copy alternatives for headlines and CTAs), and AI Experiment Planner (recommends which elements to test based on your goals). Optimizely and VWO have AI features at enterprise pricing tiers."
   - q: "Will AI replace growth teams doing A/B testing?"
     a: "Not entirely. Agentic AI handles the mechanical layer — variant creation, traffic allocation, significance monitoring, winner declaration. It doesn't replace the strategic layer: understanding your customer, forming high-quality hypotheses, and deciding which problems are worth testing. Teams that use AI to eliminate mechanical work run 3–5x more tests without adding headcount."
   - q: "What is multi-armed bandit testing and how is it related to agentic AI?"
@@ -110,7 +110,7 @@ Agentic systems need a goal. Before you introduce any automation, be clear: are 
 
 **Use lightweight, no-code testing infrastructure**
 
-The barrier to A/B testing has dropped significantly. Platforms like ClickVariant give you a visual element picker that lets you create variants without touching code. A lightweight JS snippet handles the test logic. This is the foundation — you need to be able to deploy variants fast if you want to run tests at volume.
+The barrier to A/B testing has dropped significantly. Platforms like PulseCRO give you a visual element picker that lets you create variants without touching code. A lightweight JS snippet handles the test logic. This is the foundation — you need to be able to deploy variants fast if you want to run tests at volume.
 
 **Layer AI-powered variant generation on top**
 
@@ -126,14 +126,14 @@ As you scale test volume, your institutional knowledge becomes a competitive ass
 
 ---
 
-## The Future Is Already Here — Here's Where ClickVariant Fits
+## The Future Is Already Here — Here's Where PulseCRO Fits
 
 Agentic AI experimentation isn't a future trend you can afford to watch from the sidelines. It's the operating model of growth teams that are compounding their learnings faster than everyone else. And the gap between teams using it and teams still running one-test-at-a-time workflows is going to widen quickly.
 
 The good news: you don't need enterprise resources to play at this level.
 
-ClickVariant is built for exactly this moment — a lightweight A/B testing platform with a visual element picker (no developer required) and a JS SDK that keeps your site fast. At $20/month for Pro and $99/month for Pro Plus, it's the infrastructure layer your agentic testing workflow needs without the complexity or cost of legacy tools.
+PulseCRO is built for exactly this moment — a lightweight A/B testing platform with a visual element picker (no developer required) and a JS SDK that keeps your site fast. At $20/month for Pro and $99/month for Pro Plus, it's the infrastructure layer your agentic testing workflow needs without the complexity or cost of legacy tools.
 
 If you're a growth team of one, two, or three — ready to run more tests, learn faster, and stop leaving conversion wins on the table — this is where you start.
 
-**Start your free trial at [clickvariant.com](https://clickvariant.com)**
+**Start your free trial at [pulsecro.com](https://pulsecro.com)**

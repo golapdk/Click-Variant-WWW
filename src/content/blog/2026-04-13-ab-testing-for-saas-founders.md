@@ -2,7 +2,7 @@
 title: "A/B Testing for SaaS Founders: How to Run Your First Experiment"
 description: "Most SaaS founders make product decisions based on gut feel. Here's a practical guide to A/B testing for SaaS founders — no developer needed."
 pubDate: 2026-04-13
-author: "ClickVariant Team"
+author: "PulseCRO Team"
 tags: ["a/b testing", "saas", "cro", "founders", "growth"]
 image: /blog/images/2026-04-13-ab-testing-for-saas-founders.jpg
 imageAlt: "A/B Testing for SaaS Founders: How to Run Your First Experiment"
@@ -14,7 +14,7 @@ faqs:
   - q: "What pages should SaaS founders test first?"
     a: "Priority order: (1) pricing page — highest intent, directly tied to revenue; (2) trial signup/landing page — high intent, high conversion impact; (3) homepage hero — highest traffic but lower intent. Most SaaS founders test their homepage first (instinctive) but should test their pricing page first (highest ROI)."
   - q: "Can a non-technical SaaS founder run A/B tests alone?"
-    a: "Yes. ClickVariant's visual editor requires no developer after initial snippet installation. A non-technical founder can independently build variants, set conversion goals, split traffic, and read results with statistical significance built in. Most tests take 15–30 minutes to set up."
+    a: "Yes. PulseCRO's visual editor requires no developer after initial snippet installation. A non-technical founder can independently build variants, set conversion goals, split traffic, and read results with statistical significance built in. Most tests take 15–30 minutes to set up."
 ---
 
 Most SaaS founders are making product decisions based on vibes. The headline felt right. The button colour seemed good. The pricing tiers made intuitive sense. But intuition isn't a growth strategy — and in a competitive market, it's a slow way to leave money on the table.
@@ -147,4 +147,4 @@ A/B testing for SaaS founders isn't a nice-to-have once you hit Series A. It's h
 
 You now know what to test, how much traffic you need, how to run it without a developer, and how to read the results. The only thing left is starting.
 
-**Start your free trial at [clickvariant.com](https://clickvariant.com) — your first A/B test takes 10 minutes to set up.**
+**Start your free trial at [pulsecro.com](https://pulsecro.com) — your first A/B test takes 10 minutes to set up.**

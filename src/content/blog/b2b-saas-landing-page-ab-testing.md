@@ -2,7 +2,7 @@
 title: "CRM and B2B SaaS Landing Page A/B Testing: The Playbook for Indian SaaS Founders"
 description: "How Indian B2B SaaS companies — HR tech, sales tools, compliance SaaS — use A/B testing to improve demo request and trial sign-up conversion. Includes the highest-impact tests."
 pubDate: 2026-04-19
-author: "ClickVariant Team"
+author: "PulseCRO Team"
 tags: ["b2b saas landing page ab testing", "saas demo conversion", "trial sign-up conversion", "hr tech ab testing", "b2b conversion rate optimization india"]
 image: /blog/images/b2b-saas-landing-page-ab-testing.png
 imageAlt: "CRM and B2B SaaS Landing Page A/B Testing: The Playbook for Indian SaaS Founders"
@@ -12,7 +12,7 @@ faqs:
   - q: "Should B2B SaaS companies A/B test their pricing page or their homepage first?"
     a: "Test your demo/trial page first — it has the clearest conversion goal and is the highest-revenue-impact page. Pricing page tests are second priority. Homepage tests are the lowest-priority because homepage visitors have the most varied intent and smallest conversion surface."
   - q: "How do HR tech companies A/B test without involving the product team?"
-    a: "ClickVariant's visual editor lets the marketing team test any element on the website — demo request CTA, headline, social proof, pricing display — without involving developers or the product team. One-time script installation, then marketing runs all experiments independently."
+    a: "PulseCRO's visual editor lets the marketing team test any element on the website — demo request CTA, headline, social proof, pricing display — without involving developers or the product team. One-time script installation, then marketing runs all experiments independently."
 ---
 
 # CRM and B2B SaaS Landing Page A/B Testing: The Playbook for Indian SaaS Founders
@@ -156,10 +156,10 @@ If you have an established competitor (VWO, Hotjar, Salesforce, Zoho), a dedicat
 
 ## Tools
 
-**Page-level tests:** ClickVariant. Visual editor — your marketing team runs all experiments without developer involvement after one-time setup. ₹1,650/month.
+**Page-level tests:** PulseCRO. Visual editor — your marketing team runs all experiments without developer involvement after one-time setup. ₹1,650/month.
 
-**WhatsApp CTA:** Use ClickVariant's Custom HTML popup template to add a WhatsApp button. Track clicks with the `data-abt-cta` attribute.
+**WhatsApp CTA:** Use PulseCRO's Custom HTML popup template to add a WhatsApp button. Track clicks with the `data-abt-cta` attribute.
 
 **Email sequence tests:** Your ESP.
 
-[Start A/B testing your B2B SaaS →](https://clickvariant.com)
+[Start A/B testing your B2B SaaS →](https://pulsecro.com)

@@ -2,7 +2,7 @@
 title: "Multivariate Testing vs A/B Testing: Which One to Run"
 description: "Multivariate testing sounds more powerful than A/B testing — but for most India/SEA teams, it's the wrong tool. Here's how to choose correctly."
 pubDate: 2026-04-20
-author: "ClickVariant Team"
+author: "PulseCRO Team"
 tags: ["a/b testing", "multivariate testing", "cro", "conversion optimization"]
 image: /blog/images/multivariate-testing-vs-ab-testing.png
 imageAlt: "Multivariate Testing vs A/B Testing: Which One to Run"
@@ -13,8 +13,8 @@ faqs:
     a: "Use multivariate testing when: you have very high traffic (50,000+ monthly visitors to the page), you have already identified through A/B tests which elements affect conversion, and you need to optimise the interaction between multiple elements simultaneously. For most early and mid-stage startups, A/B testing is the right starting point."
   - q: "What traffic do I need to run a multivariate test?"
     a: "A good rule: multiply your A/B test sample size requirement by the number of variants you're testing. If an A/B test needs 10,000 visitors, a multivariate test with 3 elements (2 options each = 8 combinations) needs approximately 80,000 visitors to the same page. For Indian e-commerce with 1.5–2% conversion rates, this is rarely achievable at early and mid-stage."
-  - q: "Can I run multivariate tests in ClickVariant?"
-    a: "ClickVariant supports A/B testing and multi-variant testing (testing more than two variants of the same change). Full multivariate testing across multiple page elements simultaneously is available on Pro Plus. For most teams, running sequential A/B tests on individual elements is more efficient than a full multivariate test."
+  - q: "Can I run multivariate tests in PulseCRO?"
+    a: "PulseCRO supports A/B testing and multi-variant testing (testing more than two variants of the same change). Full multivariate testing across multiple page elements simultaneously is available on Pro Plus. For most teams, running sequential A/B tests on individual elements is more efficient than a full multivariate test."
 ---
 
 Your product team wants to test a new homepage. Marketing wants to test the headline. The designer wants to try a new hero image. Engineering wants to rewrite the CTA. Someone suggests running a multivariate test so you can test everything at once.
@@ -64,7 +64,7 @@ Let's put real numbers on it:
 
 A Mumbai D2C brand with 60,000 monthly visitors might reach significance on a standard A/B test in 3–4 weeks. The same brand running a 3-element multivariate test would need the same amount of traffic for 4x as long — a 12–16 week test on a single page element combination. By then, your product has changed, the season has shifted, and the test results are arguably stale.
 
-Most Indian SaaS startups and D2C brands do not have the traffic to run meaningful multivariate tests on most of their pages. This isn't a limitation to work around — it's the correct reason to use sequential A/B testing instead. Not sure which element to test first? See our [prioritisation framework for what to A/B test first](https://clickvariant.com/blog/what-to-ab-test-first/).
+Most Indian SaaS startups and D2C brands do not have the traffic to run meaningful multivariate tests on most of their pages. This isn't a limitation to work around — it's the correct reason to use sequential A/B testing instead. Not sure which element to test first? See our [prioritisation framework for what to A/B test first](https://pulsecro.com/blog/what-to-ab-test-first/).
 
 ## Sequential A/B Testing: The Practical Alternative
 
@@ -111,13 +111,13 @@ Sequential A/B testing will give you clear, reliable answers faster. Multivariat
 
 **Between 100,000 and 500,000:** Case by case. Consider the number of elements, the number of combinations, and how quickly you need results. A 2-element (4-combination) multivariate test on a high-value page at 200,000 monthly visitors might be appropriate. A 3-element (8-combination) test at the same traffic level probably isn't.
 
-## How ClickVariant Handles Both
+## How PulseCRO Handles Both
 
-ClickVariant supports both approaches:
+PulseCRO supports both approaches:
 
 For **sequential A/B testing** — the standard and recommended approach — you create a new experiment, define your variants, and run each test to significance before moving to the next element. The built-in sample size calculator tells you how long each test should run before you launch.
 
-For **multi-variant testing** (A/B/C/D) — testing multiple options for a single change simultaneously — ClickVariant scales the traffic calculation automatically. Testing 3 headline variants instead of 2 means each variant needs proportionally less traffic per variant, and the experiment dashboard surfaces the winner clearly once significance is reached.
+For **multi-variant testing** (A/B/C/D) — testing multiple options for a single change simultaneously — PulseCRO scales the traffic calculation automatically. Testing 3 headline variants instead of 2 means each variant needs proportionally less traffic per variant, and the experiment dashboard surfaces the winner clearly once significance is reached.
 
 For teams on Pro Plus, advanced multi-variant experiments can test more combinations with AI-assisted winner selection that accounts for interaction effects.
 
@@ -125,4 +125,4 @@ The starting point for any team — whether you have 10,000 monthly visitors or 
 
 ---
 
-[Start your first A/B test free at clickvariant.com](https://clickvariant.com) — the sample size calculator tells you exactly how many visitors you need before you launch.
+[Start your first A/B test free at pulsecro.com](https://pulsecro.com) — the sample size calculator tells you exactly how many visitors you need before you launch.

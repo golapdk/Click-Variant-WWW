@@ -93,7 +93,7 @@
   <text x="950" y="295" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#22c55e">+81.2% conversion lift · 96% confidence</text>
 
   <!-- URL bar text -->
-  <text x="860" y="352" font-family="monospace" font-size="10" fill="rgba(255,255,255,0.3)">app.clickvariant.com/experiments</text>
+  <text x="860" y="352" font-family="monospace" font-size="10" fill="rgba(255,255,255,0.3)">app.pulsecro.com/experiments</text>
 
   <!-- CTA text -->
   <text x="80" y="500"
@@ -105,5 +105,5 @@
   <text x="80" y="570"
     font-family="'Helvetica Neue', Helvetica, Arial, sans-serif"
     font-size="16" font-weight="400"
-    fill="rgba(255,255,255,0.3)">www.clickvariant.com</text>
+    fill="rgba(255,255,255,0.3)">www.pulsecro.com</text>
 </svg>

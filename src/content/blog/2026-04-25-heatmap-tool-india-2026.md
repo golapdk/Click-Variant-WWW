@@ -2,19 +2,19 @@
 title: "Best Heatmap Tools in 2026: Free and Paid Options for India and SEA"
 description: "Microsoft Clarity is free but limited. Hotjar just raised prices again. Here are the best heatmap tools in 2026 for Indian and SEA startups — including a free option with A/B testing built in."
 pubDate: 2026-04-25
-author: "ClickVariant Team"
+author: "PulseCRO Team"
 tags: ["heatmap tool", "heatmap", "ux analytics", "cro tools", "india", "microsoft clarity", "hotjar alternative"]
 image: /blog/images/heatmap-tool-india-2026.png
 imageAlt: "Best Heatmap Tools in 2026: Free and Paid Options for India and SEA"
 faqs:
   - q: "What is the best free heatmap tool in 2026?"
-    a: "Microsoft Clarity is the most widely used free heatmap tool, but it lacks A/B testing and experiment-level heatmaps. ClickVariant offers free heatmap experiments with full session-level click tracking alongside A/B testing in the same dashboard."
+    a: "Microsoft Clarity is the most widely used free heatmap tool, but it lacks A/B testing and experiment-level heatmaps. PulseCRO offers free heatmap experiments with full session-level click tracking alongside A/B testing in the same dashboard."
   - q: "Is Microsoft Clarity enough for a startup?"
     a: "For basic click and scroll pattern research, yes. But Clarity has no A/B testing, no variant-level heatmaps, and no conversion goal tracking. If you want to act on what you find in the heatmap — by running a test — you will need a separate tool."
   - q: "Are heatmap tools useful for Indian D2C brands?"
     a: "Extremely. Indian e-commerce converts at 1.5–2% vs a global average of 2.86%. Heatmaps reveal where users hesitate, ignore, and abandon — which is where the conversion gap lives. Brands using heatmaps alongside A/B tests typically see 20–40% faster optimisation cycles."
-  - q: "Does ClickVariant have a heatmap feature?"
-    a: "Yes. ClickVariant's Heatmap experiment type captures all clicks across a page — no variants, no traffic splitting. It runs as a standalone experiment alongside your A/B tests. Available on the Pro plan."
+  - q: "Does PulseCRO have a heatmap feature?"
+    a: "Yes. PulseCRO's Heatmap experiment type captures all clicks across a page — no variants, no traffic splitting. It runs as a standalone experiment alongside your A/B tests. Available on the Pro plan."
 ---
 
 Heatmaps were supposed to get simpler. Instead, they got more confusing.
@@ -78,19 +78,19 @@ Here is why they still matter:
 
 ---
 
-### 3. Microsoft Clarity + ClickVariant — Best Combined Free Option
+### 3. Microsoft Clarity + PulseCRO — Best Combined Free Option
 
-**Price:** Clarity (free) + ClickVariant free plan (free) or ClickVariant Pro ($20/month / ₹1,650/month).
+**Price:** Clarity (free) + PulseCRO free plan (free) or PulseCRO Pro ($20/month / ₹1,650/month).
 
-**What it does:** This pairing gives you click heatmaps and session recordings (Clarity) alongside A/B testing, experiment-level analytics, and ClickVariant's native heatmap experiment type (Pro plan).
+**What it does:** This pairing gives you click heatmaps and session recordings (Clarity) alongside A/B testing, experiment-level analytics, and PulseCRO's native heatmap experiment type (Pro plan).
 
-**ClickVariant's heatmap experiment** captures all click activity across a page without splitting traffic or setting up variants. It runs as a standalone observation tool. You can use it to validate a Clarity finding before committing to a full A/B test, or to understand post-test click patterns once a winner is declared.
+**PulseCRO's heatmap experiment** captures all click activity across a page without splitting traffic or setting up variants. It runs as a standalone observation tool. You can use it to validate a Clarity finding before committing to a full A/B test, or to understand post-test click patterns once a winner is declared.
 
 **Why this combination works for India/SEA:**
 - Clarity handles passive observation at zero cost
-- ClickVariant handles experimentation and converts findings into testable hypotheses
+- PulseCRO handles experimentation and converts findings into testable hypotheses
 - Both install via a single `<head>` snippet — no complex integration required
-- ClickVariant is priced in INR (₹1,650/month for Pro) — no USD exposure for Indian teams
+- PulseCRO is priced in INR (₹1,650/month for Pro) — no USD exposure for Indian teams
 
 **Best for:** Lean Indian and SEA growth teams who want the full research-to-experiment cycle without paying for multiple enterprise tools.
 
@@ -143,7 +143,7 @@ The cleaner workflow runs everything in one place:
 3. **Test**: Launch an A/B test targeting the identified friction point
 4. **Validate**: Re-run the heatmap post-test to confirm the change produced the expected behaviour shift
 
-ClickVariant supports this workflow within a single dashboard. Heatmap experiments and A/B tests share the same project, the same URL targeting, and the same reporting interface.
+PulseCRO supports this workflow within a single dashboard. Heatmap experiments and A/B tests share the same project, the same URL targeting, and the same reporting interface.
 
 ---
 
@@ -159,9 +159,9 @@ If you are running a D2C brand on Shopify India with 10,000–100,000 monthly vi
 - Where is the scroll depth dropping off on your product page?
 - What percentage of users are rage-clicking on something?
 
-**After two weeks**, you will have clear hypotheses. That is when you bring in ClickVariant to run structured A/B tests against those hypotheses — with statistical significance, variant reporting, and goal tracking that Clarity cannot provide.
+**After two weeks**, you will have clear hypotheses. That is when you bring in PulseCRO to run structured A/B tests against those hypotheses — with statistical significance, variant reporting, and goal tracking that Clarity cannot provide.
 
-The combination costs nothing (Clarity free) or ₹1,650/month (ClickVariant Pro for full experiment tracking). That is roughly what a single Facebook ad click costs in some Indian D2C categories.
+The combination costs nothing (Clarity free) or ₹1,650/month (PulseCRO Pro for full experiment tracking). That is roughly what a single Facebook ad click costs in some Indian D2C categories.
 
 ---
 
@@ -171,11 +171,11 @@ The combination costs nothing (Clarity free) or ₹1,650/month (ClickVariant Pro
 |------|-------|---------|-------------|---------------|---------|
 | Microsoft Clarity | Free | ✅ | ❌ | N/A | Zero-budget observation |
 | Hotjar | $39/mo+ | ✅ | ❌ | USD only | Surveys + heatmaps combined |
-| ClickVariant (Pro) | ₹1,650/mo | ✅ | ✅ | ✅ INR | Heatmap + A/B testing together |
+| PulseCRO (Pro) | ₹1,650/mo | ✅ | ✅ | ✅ INR | Heatmap + A/B testing together |
 | Crazy Egg | $29/mo+ | ✅ | Basic | USD only | Visual simplicity |
 | Contentsquare | $40k+/yr | ✅ | ✅ | USD only | Enterprise |
 | VWO Insights | ₹25,000+/mo | ✅ | ✅ | ✅ INR | VWO enterprise users |
 
 ---
 
-Before spending on any heatmap tool, use ClickVariant's free [sample size calculator](https://clickvariant.com/tools/sample-size-calculator/) to understand how much traffic your tests will need. The calculator works for both A/B tests and heatmap observation periods — it will tell you whether your page has enough volume to produce actionable heatmap data in a reasonable timeframe.
+Before spending on any heatmap tool, use PulseCRO's free [sample size calculator](https://pulsecro.com/tools/sample-size-calculator/) to understand how much traffic your tests will need. The calculator works for both A/B tests and heatmap observation periods — it will tell you whether your page has enough volume to produce actionable heatmap data in a reasonable timeframe.

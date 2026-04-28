@@ -2,7 +2,7 @@
 title: "7 Exit Intent Popup Examples That Actually Convert (2026)"
 description: "Real exit intent popup examples that convert — for D2C brands, SaaS teams, and lead generation. Plus the design and copy principles behind each one."
 pubDate: 2026-04-25
-author: "ClickVariant Team"
+author: "PulseCRO Team"
 tags: ["exit intent popup", "exit intent popup examples", "popup examples", "conversion rate optimization", "d2c", "saas"]
 image: /blog/images/exit-intent-popup-examples.png
 imageAlt: "7 Exit Intent Popup Examples That Actually Convert (2026)"
@@ -12,9 +12,9 @@ faqs:
   - q: "What is a good exit intent popup conversion rate?"
     a: "Industry benchmarks range from 2–10% of triggered exit intent events. Well-optimised popups for D2C coupon offers typically convert at 4–8%. B2B lead gen popups average 2–4%. Below 1% usually means the offer, timing, or copy is mismatched to the audience."
   - q: "Should an exit intent popup show on mobile?"
-    a: "Standard exit intent detection (mouse tracking toward browser chrome) does not work on mobile — there is no cursor. For mobile, use scroll-depth or time-on-page triggers instead. ClickVariant's popup targeting lets you separate desktop and mobile trigger logic."
+    a: "Standard exit intent detection (mouse tracking toward browser chrome) does not work on mobile — there is no cursor. For mobile, use scroll-depth or time-on-page triggers instead. PulseCRO's popup targeting lets you separate desktop and mobile trigger logic."
   - q: "How do I A/B test my exit intent popup?"
-    a: "Create two popup variants with different headlines or offers. Split traffic 50/50. Run for at least two weeks. ClickVariant tracks impressions, clicks, and dismissals per variant so you can declare a winner when statistical significance is reached."
+    a: "Create two popup variants with different headlines or offers. Split traffic 50/50. Run for at least two weeks. PulseCRO tracks impressions, clicks, and dismissals per variant so you can declare a winner when statistical significance is reached."
 ---
 
 Most exit intent popups are annoying. The ones that convert well are not — they appear at the right moment, offer something genuinely useful, and ask for only what they need.
@@ -192,7 +192,7 @@ Before the examples, the core principles:
 
 ## How to Set Up Exit Intent Popups Without a Developer
 
-ClickVariant's exit intent popup experiment type runs via the same JavaScript snippet you install for A/B testing. No separate app, no developer for each popup change.
+PulseCRO's exit intent popup experiment type runs via the same JavaScript snippet you install for A/B testing. No separate app, no developer for each popup change.
 
 Setup takes about 10 minutes:
 
@@ -205,6 +205,6 @@ Setup takes about 10 minutes:
 
 Analytics show impressions, clicks (CTR), and dismissals in real-time. You can add a second variant and split-test the popup design the same way you would split-test any other experiment.
 
-**The exit-intent popup experiment type is free on all ClickVariant plans**, including the free plan. Competitors (Privy, Wisepops, Sleeknote) charge $30–60/month just for the popup feature. ClickVariant includes it in the free tier because getting people to test something is more important than charging for the entry point.
+**The exit-intent popup experiment type is free on all PulseCRO plans**, including the free plan. Competitors (Privy, Wisepops, Sleeknote) charge $30–60/month just for the popup feature. PulseCRO includes it in the free tier because getting people to test something is more important than charging for the entry point.
 
-To run A/B tests on popup variants with statistical significance tracking, you will need the ClickVariant free plan with the popup A/B test experiment type — same free plan, no upgrade required for popup experimentation.
+To run A/B tests on popup variants with statistical significance tracking, you will need the PulseCRO free plan with the popup A/B test experiment type — same free plan, no upgrade required for popup experimentation.

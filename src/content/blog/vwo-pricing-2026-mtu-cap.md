@@ -2,7 +2,7 @@
 title: "VWO Pricing 2026: What the MTU Cap Actually Costs Indian Startups"
 description: "VWO raised prices 14% in Q1 2026 and introduced MTU caps. Here's the real cost for Indian SaaS and D2C startups — and what to do about it."
 pubDate: 2026-04-28
-author: "ClickVariant Team"
+author: "PulseCRO Team"
 tags: ["vwo alternative", "pricing", "india"]
 image: /blog/images/vwo-pricing-2026-mtu-cap.png
 faqs:
@@ -11,7 +11,7 @@ faqs:
   - q: "How much did VWO raise its prices in 2026?"
     a: "VWO increased prices approximately 14% across its plans in Q1 2026, following its merger with AB Tasty. The new pricing also introduced stricter MTU caps and moved many features to higher tiers."
   - q: "What is the cheapest VWO alternative for Indian startups?"
-    a: "ClickVariant offers A/B testing starting at ₹1,650/month ($20/month) with no MTU caps — you pay for the plan, not for how many visitors your site gets."
+    a: "PulseCRO offers A/B testing starting at ₹1,650/month ($20/month) with no MTU caps — you pay for the plan, not for how many visitors your site gets."
 ---
 
 # VWO Pricing 2026: What the MTU Cap Actually Costs Indian Startups
@@ -81,7 +81,7 @@ The right pricing model for a CRO tool is: pay for capability, not for traffic. 
 
 ## What Your Alternatives Look Like
 
-**ClickVariant ($20/month / ₹1,650/month)**
+**PulseCRO ($20/month / ₹1,650/month)**
 - No MTU caps. No traffic-based billing. One flat price.
 - Visual editor, A/B testing, redirect tests, heatmaps, exit-intent popups, popup templates
 - Free tier includes full analytics, statistical significance, and unlimited impressions
@@ -104,23 +104,23 @@ Use our [A/B test significance calculator](/tools/ab-test-calculator/) and [samp
 - Enterprise-grade, similar price point to VWO post-2026 pricing
 - Better suited for large agencies and enterprise brands
 
-For Indian SaaS startups and D2C brands that need professional A/B testing without enterprise pricing, ClickVariant sits in the gap VWO vacated.
+For Indian SaaS startups and D2C brands that need professional A/B testing without enterprise pricing, PulseCRO sits in the gap VWO vacated.
 
-## How to Switch from VWO to ClickVariant
+## How to Switch from VWO to PulseCRO
 
 The migration is simpler than most teams expect.
 
-**Step 1 — Install the ClickVariant snippet**
-Remove the VWO snippet from your `<head>` tag. Add the ClickVariant snippet in the same position. One script in, one script out. Build time: 10 minutes.
+**Step 1 — Install the PulseCRO snippet**
+Remove the VWO snippet from your `<head>` tag. Add the PulseCRO snippet in the same position. One script in, one script out. Build time: 10 minutes.
 
 **Step 2 — Recreate your active experiments**
-For any running VWO experiments, screenshot your variant setups. Recreate them in ClickVariant's visual editor. The interface is similar to VWO's visual editor — most teams do this in under 30 minutes per experiment.
+For any running VWO experiments, screenshot your variant setups. Recreate them in PulseCRO's visual editor. The interface is similar to VWO's visual editor — most teams do this in under 30 minutes per experiment.
 
 **Step 3 — Set up goals**
-ClickVariant tracks conversions via CSS selectors (click goals) or page views (page visit goals). Map your VWO conversion goals to ClickVariant format. Same logic, different interface.
+PulseCRO tracks conversions via CSS selectors (click goals) or page views (page visit goals). Map your VWO conversion goals to PulseCRO format. Same logic, different interface.
 
 **Step 4 — Verify statistical significance settings**
-ClickVariant uses both Bayesian and frequentist significance methods (selectable per experiment). If you were using VWO's Bayesian engine, you can match that setup.
+PulseCRO uses both Bayesian and frequentist significance methods (selectable per experiment). If you were using VWO's Bayesian engine, you can match that setup.
 
 Most teams complete the switch in under half a day.
 
@@ -138,4 +138,4 @@ VWO's Q1 2026 price increase and MTU cap introduction created a real opportunity
 
 If your A/B testing tool's cost scales with your traffic growth, it's penalising you for success. That's not how a growth tool should work.
 
-[Switch to ClickVariant — no MTU caps, no traffic-based billing. Start at ₹1,650/month.](https://clickvariant.com)
+[Switch to PulseCRO — no MTU caps, no traffic-based billing. Start at ₹1,650/month.](https://pulsecro.com)

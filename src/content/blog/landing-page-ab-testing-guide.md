@@ -2,7 +2,7 @@
 title: "Landing Page A/B Testing: The Complete Guide for Growth Teams in 2026"
 description: "Everything you need to run landing page A/B tests that actually move conversion rates. Framework, prioritisation, and what to test first."
 pubDate: 2026-04-17
-author: "ClickVariant Team"
+author: "PulseCRO Team"
 tags: ["landing page a/b testing", "a/b testing", "cro", "conversion optimisation", "landing pages"]
 image: /blog/images/landing-page-ab-testing-guide.jpg
 imageAlt: "Landing Page A/B Testing: The Complete Guide for Growth Teams in 2026"
@@ -14,7 +14,7 @@ faqs:
   - q: "How do I know when my landing page A/B test is done?"
     a: "Stop when you have (1) reached 95% statistical confidence or higher, (2) completed at least one full week to account for day-of-week variation, and (3) met your minimum sample size target. Do not stop based on early results — peeking at results before sample size is reached is the #1 cause of false positives in A/B testing."
   - q: "Can I A/B test a landing page without a developer?"
-    a: "Yes. ClickVariant's visual editor lets you test any landing page element — headline, CTA copy, images, form fields, layout — without writing code. Install one JavaScript snippet once (takes 5 minutes with developer help or via CMS custom code field), then run unlimited tests from the visual dashboard."
+    a: "Yes. PulseCRO's visual editor lets you test any landing page element — headline, CTA copy, images, form fields, layout — without writing code. Install one JavaScript snippet once (takes 5 minutes with developer help or via CMS custom code field), then run unlimited tests from the visual dashboard."
 ---
 
 **Landing page A/B testing** is the highest-ROI activity available to most growth teams. The math is straightforward: a landing page with 10,000 monthly visitors converting at 3% generates 300 leads. The same page converting at 4% generates 400 leads — a 33% increase in leads from the same traffic, for the cost of one test.
@@ -153,7 +153,7 @@ The most common A/B testing mistake is stopping a test early because it "looks l
 Before starting, calculate:
 - **Baseline conversion rate** (your current rate)
 - **Minimum detectable effect** (the smallest improvement that would be worth implementing — usually 10–20%)
-- **Required sample size** (use ClickVariant's built-in calculator)
+- **Required sample size** (use PulseCRO's built-in calculator)
 - **Expected test duration** (sample size / daily visitors)
 
 If your landing page gets 200 visitors per day and your test requires 3,000 visitors per variant, you need 30 days. If you stop at day 7, your result is not meaningful.
@@ -164,7 +164,7 @@ Two simultaneous tests on the same page create interaction effects. The headline
 
 ### Step 4 — Wait for Statistical Significance
 
-ClickVariant shows both Bayesian and frequentist significance. The standard threshold is 95% confidence. Don't declare a winner before hitting it.
+PulseCRO shows both Bayesian and frequentist significance. The standard threshold is 95% confidence. Don't declare a winner before hitting it.
 
 **Exception:** If a variant is dramatically outperforming (50%+ lift) with high confidence after adequate sample size, you can call it early. But "it looks good" at day 5 is not adequate.
 
@@ -200,10 +200,10 @@ If 60%+ of your traffic is mobile (common for D2C brands and most Indian startup
 
 ## Tools for Landing Page A/B Testing
 
-**ClickVariant** — ₹1,650/month
+**PulseCRO** — ₹1,650/month
 Visual editor, no-code implementation, full statistical significance on all plans, geo-targeting, exit-intent popups. Best for growth teams without dedicated developers.
 
-→ [Start free at clickvariant.com](https://clickvariant.com)
+→ [Start free at pulsecro.com](https://pulsecro.com)
 
 **Optimizely** — $50,000+/year
 Enterprise-grade multivariate testing with advanced targeting. Not suitable for most startups or SMBs.
@@ -224,4 +224,4 @@ Most growth teams spend their time driving more traffic. The teams that win are 
 
 Start with your headline. Run the test properly. Document the result. Repeat.
 
-→ [Run your first landing page A/B test with ClickVariant](https://clickvariant.com)
+→ [Run your first landing page A/B test with PulseCRO](https://pulsecro.com)

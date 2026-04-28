@@ -2,7 +2,7 @@
 title: "The 25-Point CRO Checklist Every Landing Page Needs"
 description: "Before you run a single A/B test, audit your landing page against these 25 conversion rate optimisation fundamentals. Most sites are leaving 20–40% of conversions on the table."
 pubDate: 2026-04-09
-author: "ClickVariant Team"
+author: "PulseCRO Team"
 tags: ["cro", "landing pages", "a/b testing"]
 draft: false
 image: /blog/images/conversion-rate-optimization-checklist.jpg
@@ -15,7 +15,7 @@ faqs:
   - q: "What should I fix before running A/B tests?"
     a: "Fix these first: (1) page load time over 3 seconds — every 1-second delay reduces conversion by 7%, (2) unclear headline — visitors need to understand your value proposition in 5 seconds, (3) broken or missing CTA, (4) no social proof. Tests on broken pages produce misleading results."
   - q: "How do I start conversion rate optimization for my website?"
-    a: "Start with ClickVariant's free plan: install the snippet, audit your page against the 25-point CRO checklist, identify the highest-impact change, create a variant in the visual editor, and run your first A/B test. You need no developer and can start in under 30 minutes."
+    a: "Start with PulseCRO's free plan: install the snippet, audit your page against the 25-point CRO checklist, identify the highest-impact change, create a variant in the visual editor, and run your first A/B test. You need no developer and can start in under 30 minutes."
 ---
 
 Most CRO advice skips the basics and jumps straight to "test your headline." But if your page has a 12-second load time, a confusing value proposition, or a form with 11 required fields, no amount of headline testing will move the needle.
@@ -113,7 +113,7 @@ Rate each item as ✓ (done), ~ (partially done), or ✗ (not done). Any ✗ is 
 
 The items above the fold and in the trust section typically have the highest impact. Start there.
 
-Once your baseline is solid, move to structured A/B testing for incremental gains. ClickVariant lets you run tests on any element of your page without touching code—so you can validate changes from this checklist against real traffic before committing.
+Once your baseline is solid, move to structured A/B testing for incremental gains. PulseCRO lets you run tests on any element of your page without touching code—so you can validate changes from this checklist against real traffic before committing.
 
 Fix the obvious first. Then test the rest.
 

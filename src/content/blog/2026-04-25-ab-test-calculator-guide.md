@@ -2,7 +2,7 @@
 title: "How to Use an A/B Test Calculator: A Complete Guide for Marketers"
 description: "An A/B test calculator tells you how long to run your test and how many visitors you need. Here's how to use one correctly — and the mistakes most teams make."
 pubDate: 2026-04-25
-author: "ClickVariant Team"
+author: "PulseCRO Team"
 tags: ["a/b test calculator", "sample size calculator", "statistical significance", "a/b testing", "cro"]
 image: /blog/images/ab-test-calculator-guide.png
 imageAlt: "How to Use an A/B Test Calculator: A Complete Guide for Marketers"
@@ -43,7 +43,7 @@ From these three inputs, the calculator produces:
 - **Total sample size** — multiply by number of variants (2 for a simple A/B test)
 - **Estimated duration** — divide total sample by your daily page traffic
 
-ClickVariant's free [A/B test calculator](https://clickvariant.com/tools/ab-test-calculator/) and [sample size calculator](https://clickvariant.com/tools/sample-size-calculator/) both produce this output and are available to use without creating an account.
+PulseCRO's free [A/B test calculator](https://pulsecro.com/tools/ab-test-calculator/) and [sample size calculator](https://pulsecro.com/tools/sample-size-calculator/) both produce this output and are available to use without creating an account.
 
 ---
 
@@ -126,7 +126,7 @@ The correct workflow:
 3. Run the test without checking results for significance until you reach that sample size
 4. Only then evaluate the result
 
-ClickVariant's experiment dashboard shows a progress bar toward your planned sample size. The significance percentage is also displayed, but the system will notify you via email when both conditions (sample size + significance) are met. That notification is the correct trigger to evaluate.
+PulseCRO's experiment dashboard shows a progress bar toward your planned sample size. The significance percentage is also displayed, but the system will notify you via email when both conditions (sample size + significance) are met. That notification is the correct trigger to evaluate.
 
 ---
 
@@ -146,13 +146,13 @@ The calculator gives you a minimum duration, not a maximum. A few things affect 
 
 ## Free A/B Test Calculators Worth Using
 
-**ClickVariant Sample Size Calculator** — [clickvariant.com/tools/sample-size-calculator/](https://clickvariant.com/tools/sample-size-calculator/)
+**PulseCRO Sample Size Calculator** — [pulsecro.com/tools/sample-size-calculator/](https://pulsecro.com/tools/sample-size-calculator/)
 Takes conversion rate, MDE, and confidence level. Outputs per-variant sample size and total. Shareable link for team review. Free, no account required.
 
-**ClickVariant A/B Test Duration Calculator** — [clickvariant.com/tools/ab-test-duration-calculator/](https://clickvariant.com/tools/ab-test-duration-calculator/)
+**PulseCRO A/B Test Duration Calculator** — [pulsecro.com/tools/ab-test-duration-calculator/](https://pulsecro.com/tools/ab-test-duration-calculator/)
 Takes sample size output and your daily traffic to estimate calendar days. Useful for scheduling when to review results.
 
-**ClickVariant Statistical Significance Calculator** — [clickvariant.com/tools/ab-test-calculator/](https://clickvariant.com/tools/ab-test-calculator/)
+**PulseCRO Statistical Significance Calculator** — [pulsecro.com/tools/ab-test-calculator/](https://pulsecro.com/tools/ab-test-calculator/)
 For evaluating results after a test completes. Takes visitors and conversions per variant, outputs confidence level and p-value.
 
 ---
@@ -169,4 +169,4 @@ If the calculator tells you a test needs 90 days to complete, you have three opt
 
 ---
 
-The [sample size calculator](https://clickvariant.com/tools/sample-size-calculator/) and [A/B test duration calculator](https://clickvariant.com/tools/ab-test-duration-calculator/) are free to use from ClickVariant's tools hub. They work for any A/B testing platform and do not require a ClickVariant account.
+The [sample size calculator](https://pulsecro.com/tools/sample-size-calculator/) and [A/B test duration calculator](https://pulsecro.com/tools/ab-test-duration-calculator/) are free to use from PulseCRO's tools hub. They work for any A/B testing platform and do not require a PulseCRO account.

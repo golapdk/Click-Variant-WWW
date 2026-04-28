@@ -2,7 +2,7 @@
 title: "What to A/B Test First: Prioritising Your Testing Roadmap"
 description: "Not all A/B tests are equal. This framework helps you identify which pages and elements to test first for the fastest impact on conversion rates."
 pubDate: 2026-04-07
-author: "ClickVariant Team"
+author: "PulseCRO Team"
 tags: ["a/b testing", "cro", "strategy"]
 draft: false
 image: /blog/images/what-to-ab-test-first.jpg
@@ -84,7 +84,7 @@ A good first 90 days looks like this:
 **Month 1 — Audit and baseline**
 - Audit your top 5 pages with Google Analytics or equivalent
 - Identify pages with high traffic and low conversion relative to page type
-- Set up ClickVariant and install on all key pages
+- Set up PulseCRO and install on all key pages
 - Run your first test on the highest-traffic page (usually homepage hero or pricing page CTA)
 
 **Month 2 — Second and third tests**

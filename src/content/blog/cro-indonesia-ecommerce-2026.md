@@ -2,14 +2,14 @@
 title: "CRO for Indonesian eCommerce: A/B Testing in Southeast Asia's Biggest Market"
 description: "Indonesia has 270 million people, a 42% ecommerce growth rate, and almost no dedicated CRO tooling. Here's how Indonesian brands can start A/B testing today."
 pubDate: 2026-04-28
-author: "ClickVariant Team"
+author: "PulseCRO Team"
 tags: ["indonesia", "southeast asia", "ecommerce", "cro"]
 image: /blog/images/cro-indonesia-ecommerce-2026.png
 faqs:
   - q: "Do Indonesian ecommerce brands use A/B testing?"
     a: "Adoption is growing rapidly. Large Indonesian platforms like Tokopedia and Bukalapak run sophisticated internal A/B testing. Smaller D2C brands and SaaS startups are increasingly looking for affordable CRO tools as digital marketing matures."
   - q: "What are the best A/B testing tools for Indonesian ecommerce?"
-    a: "Most enterprise tools (Optimizely, AB Tasty) are priced for US/EU markets and are inaccessible for Indonesian SMBs. ClickVariant at $20/month is built for exactly this gap — English-language support, no MTU caps, works on any platform."
+    a: "Most enterprise tools (Optimizely, AB Tasty) are priced for US/EU markets and are inaccessible for Indonesian SMBs. PulseCRO at $20/month is built for exactly this gap — English-language support, no MTU caps, works on any platform."
   - q: "What is the average conversion rate for Indonesian ecommerce?"
     a: "Indonesian ecommerce conversion rates average 1.8–2.5% depending on the category. Mobile commerce dominates at over 70% of transactions. This combination makes mobile-first A/B testing especially high-ROI."
 ---
@@ -99,8 +99,8 @@ Indonesian consumers frequently prefer to message a brand on WhatsApp before pur
 
 ## Setting Up A/B Tests for an Indonesian eCommerce Site
 
-**Step 1 — Install ClickVariant**
-Add the ClickVariant snippet to your site's `<head>` tag. Works on Shopify, WooCommerce, custom PHP, and any platform that lets you edit the HTML. Takes 10 minutes.
+**Step 1 — Install PulseCRO**
+Add the PulseCRO snippet to your site's `<head>` tag. Works on Shopify, WooCommerce, custom PHP, and any platform that lets you edit the HTML. Takes 10 minutes.
 
 **Step 2 — Define mobile-first variants**
 When building your test variants in the visual editor, preview and edit them in mobile viewport first. Indonesian traffic is 70%+ mobile — a variant that looks good on desktop but breaks on mobile will produce skewed results.
@@ -128,12 +128,12 @@ If you're new to A/B testing and want fast results, start here:
 
 4. **Test your shipping promise placement**: Move the estimated delivery date above the fold on product pages. This single change consistently improves add-to-cart rates for Indonesian D2C brands.
 
-These four tests can be set up in ClickVariant in under an hour and typically reach statistical significance in 2–3 weeks at moderate traffic volumes.
+These four tests can be set up in PulseCRO in under an hour and typically reach statistical significance in 2–3 weeks at moderate traffic volumes.
 
 ## The CRO Opportunity in Indonesia
 
 Indonesian ecommerce is at the same stage Indian ecommerce was in 2019–2020 — high growth, improving infrastructure, and a consumer base that's rapidly maturing in its digital purchasing behaviour. The brands that invest in systematic CRO now will have a compounding advantage as the market grows.
 
-Enterprise CRO tools are priced out of reach for most Indonesian brands. ClickVariant at $20/month fills that gap — no sales call, no MTU caps, no minimum commitment. You can run your first A/B test on an Indonesian ecommerce site today.
+Enterprise CRO tools are priced out of reach for most Indonesian brands. PulseCRO at $20/month fills that gap — no sales call, no MTU caps, no minimum commitment. You can run your first A/B test on an Indonesian ecommerce site today.
 
-[Start optimising your Indonesian ecommerce conversion rate — free to start at clickvariant.com](https://clickvariant.com)
+[Start optimising your Indonesian ecommerce conversion rate — free to start at pulsecro.com](https://pulsecro.com)

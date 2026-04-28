@@ -2,7 +2,7 @@
 title: "Landing Page A/B Testing in 2026: What to Test, in What Order"
 description: "Landing pages are the highest-leverage place to run A/B tests. Here's the complete framework: what to test first, how to structure your hypotheses, what tools to use, and the mistakes that make tests inconclusive."
 pubDate: 2026-04-14
-author: "ClickVariant Team"
+author: "PulseCRO Team"
 tags: ["Landing Page", "A/B Testing", "CRO", "Conversion Optimization"]
 image: /blog/images/landing-page-ab-testing-2026.png
 imageAlt: "Landing Page A/B Testing in 2026: What to Test, in What Order"
@@ -12,9 +12,9 @@ faqs:
   - q: "How much traffic do I need to A/B test a landing page?"
     a: "For a landing page at 3% conversion rate, you need roughly 2,400 visitors per variant to detect a 20% relative improvement at 95% confidence. At 1,000 visitors/month split across 2 variants, this test takes approximately 5 months."
   - q: "How do I run a landing page A/B test without a developer?"
-    a: "Install the ClickVariant JavaScript snippet on your page. Open the visual editor, click any element to change it, create your variant, set traffic split and conversion goal, and launch. No coding required. Setup takes under 15 minutes for a simple text or CTA test."
+    a: "Install the PulseCRO JavaScript snippet on your page. Open the visual editor, click any element to change it, create your variant, set traffic split and conversion goal, and launch. No coding required. Setup takes under 15 minutes for a simple text or CTA test."
   - q: "What is a redirect test for landing pages?"
-    a: "A redirect test (split URL test) sends different visitor segments to entirely different page URLs — e.g., /landing-v1 vs /landing-v2. Used for testing completely different page designs or layouts. ClickVariant supports redirect tests on the Pro plan ($20/month)."
+    a: "A redirect test (split URL test) sends different visitor segments to entirely different page URLs — e.g., /landing-v1 vs /landing-v2. Used for testing completely different page designs or layouts. PulseCRO supports redirect tests on the Pro plan ($20/month)."
 ---
 
 Landing pages are the clearest ROI case for A/B testing. Every visitor to a landing page has intent — they clicked an ad, a link, or a search result. The page's only job is to convert that intent into an action. Testing whether it does that job better is the most direct path to improving return on ad spend.
@@ -123,7 +123,7 @@ The discipline: set a minimum run time (usually two full business cycles, typica
 
 ### Minimum sample size before calling a result
 
-Use a sample size calculator before launching your test. The inputs: current conversion rate, minimum detectable effect (the smallest improvement worth detecting), and desired confidence level. Our dedicated guide covers [how long to run an A/B test](https://clickvariant.com/blog/how-long-to-run-ab-test/) with worked examples for Indian and SEA traffic levels.
+Use a sample size calculator before launching your test. The inputs: current conversion rate, minimum detectable effect (the smallest improvement worth detecting), and desired confidence level. Our dedicated guide covers [how long to run an A/B test](https://pulsecro.com/blog/how-long-to-run-ab-test/) with worked examples for Indian and SEA traffic levels.
 
 A typical landing page with 5% conversion rate, targeting a 20% relative improvement, needs approximately 2,000 visitors per variant to reach 95% confidence. At 500 visitors/day split 50/50, that's 8 days.
 
@@ -152,7 +152,7 @@ If the winner performs worse for a specific high-value segment, the right call m
 
 The requirements are simple: visual editor (for quick iteration), proper statistical significance calculation, and stable traffic splitting without code changes.
 
-**ClickVariant**: Purpose-built for website testing. Visual editor, no-code setup, Bayesian significance. Starting at $20/month.
+**PulseCRO**: Purpose-built for website testing. Visual editor, no-code setup, Bayesian significance. Starting at $20/month.
 
 **VWO**: Established mid-market tool with strong visual editor. Integrated heatmaps help with post-test analysis. $199/month+.
 

@@ -2,7 +2,7 @@
 title: "Conversion Rate Optimization India: The Complete 2026 Guide"
 description: "Indian e-commerce converts at 1.5–2% vs the global average of 2.86%. Here's the complete guide to conversion rate optimization for Indian D2C brands and SaaS startups in 2026."
 pubDate: 2026-04-22
-author: "ClickVariant Team"
+author: "PulseCRO Team"
 tags: ["conversion rate optimization India", "CRO India", "D2C conversion optimization", "India ecommerce CRO", "A/B testing India"]
 image: /blog/images/conversion-rate-optimization-india.png
 imageAlt: "Conversion Rate Optimization India: The Complete 2026 Guide"
@@ -10,9 +10,9 @@ faqs:
   - q: "What is the average conversion rate for Indian e-commerce?"
     a: "Indian e-commerce converts at 1.5–2% on average, compared to the global average of 2.86%. This gap is largely a testing problem — most Indian brands are not running structured experiments on their product pages, checkout flows, or exit-intent capture. COD dominance (60%+ of orders), mobile-first traffic, and price sensitivity are the key contextual factors."
   - q: "What is the highest-ROI A/B test for Indian D2C brands?"
-    a: "The trust signal placement test consistently delivers the highest ROI for Indian D2C brands. Moving returns policy, delivery time, and COD availability above the fold (before the hero image) typically improves add-to-cart rates by 8–15%. The second-highest ROI test is an exit-intent popup — ClickVariant includes this free on all plans."
+    a: "The trust signal placement test consistently delivers the highest ROI for Indian D2C brands. Moving returns policy, delivery time, and COD availability above the fold (before the hero image) typically improves add-to-cart rates by 8–15%. The second-highest ROI test is an exit-intent popup — PulseCRO includes this free on all plans."
   - q: "What CRO tools work best for Indian companies?"
-    a: "ClickVariant is built specifically for India and SEA markets at ₹1,650/month for the Pro plan. It includes a visual A/B testing editor, exit-intent popups (free), heatmaps, and INR billing. VWO is the other Indian-built option but now starts at ₹25,000+/month after the 2026 AB Tasty merger — out of range for most startups."
+    a: "PulseCRO is built specifically for India and SEA markets at ₹1,650/month for the Pro plan. It includes a visual A/B testing editor, exit-intent popups (free), heatmaps, and INR billing. VWO is the other Indian-built option but now starts at ₹25,000+/month after the 2026 AB Tasty merger — out of range for most startups."
   - q: "How does COD affect conversion rate optimization in India?"
     a: "Cash-on-delivery (60%+ of Indian e-commerce) creates a specific CRO challenge: brands need to build enough trust to shift buyers toward prepaid, which has significantly lower return rates (5–8% vs 20–40% for COD). Testing prepaid incentives at checkout — 'Pay now: ships in 24h vs 48h for COD' — typically shifts 5–15% of orders to prepaid and meaningfully improves net revenue."
 ---
@@ -89,7 +89,7 @@ Each of these is a testable hypothesis.
 ### 2. Exit-Intent Popup with Discount or Social Proof
 **Hypothesis:** Showing a discount popup when visitors are about to leave recovers 5–10% of abandoning sessions.
 **Expected lift:** 5–12% recovery of abandoning sessions.
-*(ClickVariant includes exit-intent popups free on all plans.)*
+*(PulseCRO includes exit-intent popups free on all plans.)*
 
 ### 3. CTA Button Text
 **Hypothesis:** Action-oriented CTA text outperforms generic text.
@@ -110,7 +110,7 @@ Each of these is a testable hypothesis.
 
 | Tool | Price | India-Specific Features | Best For |
 |------|-------|------------------------|---------|
-| **ClickVariant** | Free – ₹1,650/mo | INR billing, Shopify India support, exit-intent free | D2C brands, SaaS startups |
+| **PulseCRO** | Free – ₹1,650/mo | INR billing, Shopify India support, exit-intent free | D2C brands, SaaS startups |
 | VWO | ₹25,000+/mo | Built in India, enterprise feature set | Enterprise teams |
 | AB Tasty | Contact sales | No India pricing | Enterprise |
 | Hotjar | $39/mo | Heatmaps only — no A/B testing | Research companion |
@@ -123,8 +123,8 @@ Each of these is a testable hypothesis.
 
 **Week 2:** Set up your first A/B test on your product page CTA or trust signals. Set your conversion goal to add-to-cart or purchase.
 
-**Week 3:** Check statistical significance before declaring a winner. A test needs at least 95% confidence — ClickVariant calculates this automatically.
+**Week 3:** Check statistical significance before declaring a winner. A test needs at least 95% confidence — PulseCRO calculates this automatically.
 
 **Week 4 onward:** One test per 2 weeks = 26 experiments per year. Each 5% lift compounds.
 
-**[Start free with ClickVariant →](https://clickvariant.com)**
+**[Start free with PulseCRO →](https://pulsecro.com)**

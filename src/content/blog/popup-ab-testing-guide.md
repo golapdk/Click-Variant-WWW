@@ -2,7 +2,7 @@
 title: "How to A/B Test Your Popups: The Optimization Guide"
 description: "Most popups convert at 1–2%. The best ones hit 8–12%. The difference is testing. A practical guide to popup A/B testing for e-commerce and SaaS."
 pubDate: 2026-04-21
-author: "ClickVariant Team"
+author: "PulseCRO Team"
 tags: ["popup a/b test", "popup optimization", "popup testing", "exit popup", "cro tools"]
 image: /blog/images/popup-ab-testing-guide.png
 imageAlt: "How to A/B Test Your Popups: The Optimization Guide"
@@ -13,8 +13,8 @@ faqs:
     a: "Test in this order: (1) the offer — discount vs free shipping vs content upgrade; (2) the headline — direct vs curiosity-driven; (3) the CTA button text — 'Get my 10% off' vs 'Claim discount'; (4) the trigger timing — exit-intent vs 30-second delay vs 50% scroll. The offer has the biggest impact; button colour has the smallest."
   - q: "What is a good popup conversion rate?"
     a: "A well-designed exit-intent popup converts at 2–5% of triggered impressions. Generic popups ('Subscribe to our newsletter!') convert at 0.5–1%. Popups with a strong, specific offer ('Get 10% off your first order — expires when you leave') hit 5–8%. The range is wide because the offer and timing matter more than the design."
-  - q: "Can I run A/B tests on popups in ClickVariant?"
-    a: "Yes. ClickVariant lets you create multiple popup experiments with different templates, headlines, offers, and trigger types. Each experiment tracks Impressions, CTR, and Dismissals. You can run side-by-side variants and declare a winner when you reach statistical significance."
+  - q: "Can I run A/B tests on popups in PulseCRO?"
+    a: "Yes. PulseCRO lets you create multiple popup experiments with different templates, headlines, offers, and trigger types. Each experiment tracks Impressions, CTR, and Dismissals. You can run side-by-side variants and declare a winner when you reach statistical significance."
 ---
 
 # How to A/B Test Your Popups: The Optimization Guide
@@ -101,16 +101,16 @@ Two-step popups — where the visitor clicks a button before seeing the form —
 
 ---
 
-## How to Set Up a Popup A/B Test in ClickVariant
+## How to Set Up a Popup A/B Test in PulseCRO
 
 **Step 1: Create your control popup**
-In ClickVariant → Experiments → New Experiment, select your popup type. Choose one of the 9 built-in templates (Email Capture, Coupon, Announcement, Lead Form, Social Proof, Video, Survey, Age Gate, or Custom HTML). Configure your current version — this is your control.
+In PulseCRO → Experiments → New Experiment, select your popup type. Choose one of the 9 built-in templates (Email Capture, Coupon, Announcement, Lead Form, Social Proof, Video, Survey, Age Gate, or Custom HTML). Configure your current version — this is your control.
 
 **Step 2: Create your variant**
 Duplicate the control and change one thing: the headline, the offer, the CTA text, or the trigger type. Keep everything else identical. Only change one variable per test — otherwise you can't know which change drove the result.
 
 **Step 3: Set your traffic split**
-Split traffic 50/50 between control and variant. ClickVariant handles this automatically.
+Split traffic 50/50 between control and variant. PulseCRO handles this automatically.
 
 **Step 4: Define your success metric**
 For most popups, the primary metric is CTR (click-through rate on the CTA button). For exit-intent popups, also track dismissal rate — a high dismissal rate means the popup is firing at the wrong moment or for the wrong offer.
@@ -122,7 +122,7 @@ For a popup converting at 2%, you need approximately 5,000 triggered impressions
 
 ## The 9 Popup Template Types — Which to Test First
 
-ClickVariant has 9 built-in popup templates. For a deep dive into each template type and when to use it, see the [full popup template guide](/blog/popup-template-guide/). Here's when to use each:
+PulseCRO has 9 built-in popup templates. For a deep dive into each template type and when to use it, see the [full popup template guide](/blog/popup-template-guide/). Here's when to use each:
 
 | Template | Best for | Typical Conversion |
 |----------|---------|-------------------|
@@ -148,7 +148,7 @@ For Indian D2C brands starting out: test the Coupon template vs the Email Captur
 
 **Dismissal Rate**: Percentage of impressions that were dismissed (the visitor clicked X or pressed Escape). A high dismissal rate (>80%) signals that the offer or timing is wrong — the popup is firing at the wrong moment or the offer isn't compelling enough.
 
-**Statistical Significance**: ClickVariant shows this in real time. Don't declare a winner below 95% significance. Below 95%, you could be looking at noise.
+**Statistical Significance**: PulseCRO shows this in real time. Don't declare a winner below 95% significance. Below 95%, you could be looking at noise.
 
 ---
 
@@ -172,4 +172,4 @@ Most teams find a 2–3x improvement in their popup within 3 tests. That's the d
 
 For the exit-intent popup specifically — the highest-converting popup trigger — see [how to A/B test your exit-intent popup](/blog/exit-intent-popup-ab-testing/).
 
-Start your popup A/B test free at clickvariant.com — 9 templates, 4 trigger types, full analytics included.
+Start your popup A/B test free at pulsecro.com — 9 templates, 4 trigger types, full analytics included.

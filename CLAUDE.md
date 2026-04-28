@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this project is
 
-Marketing website for **ClickVariant** (`https://clickvariant.com`) — a no-code CRO platform offering A/B testing, exit-intent popups, lead forms, and click heatmaps. The site is a static Astro build with a content-heavy blog targeting SEO.
+Marketing website for **PulseCRO** (`https://pulsecro.com`) — a no-code CRO platform offering A/B testing, exit-intent popups, lead forms, and click heatmaps. The site is a static Astro build with a content-heavy blog targeting SEO.
 
 ## Commands
 
@@ -46,7 +46,7 @@ public/
 ### Layout.astro props
 
 Every page passes these to `<Layout>`:
-- `title` — appended with `" | ClickVariant"` automatically
+- `title` — appended with `" | PulseCRO"` automatically
 - `description` — used for meta description and OG
 - `canonicalPath` — e.g. `"/blog/my-post/"` (always trailing slash)
 - `ogImage` — path or full URL; defaults to `/og-image.svg`
@@ -60,7 +60,7 @@ title: string          # required
 description: string    # required
 pubDate: date          # required (YYYY-MM-DD)
 updatedDate: date      # optional
-author: string         # default "ClickVariant Team"
+author: string         # default "PulseCRO Team"
 tags: string[]         # default []
 image: string          # optional, e.g. /blog/images/filename.jpg
 imageAlt: string       # optional
@@ -82,4 +82,4 @@ Posts with `draft: true` are excluded from all collection queries via `({ data }
 - Tag slugs are derived via `tagToSlug()` from `src/utils/tags.ts` — strip slashes, lowercase, non-alphanumeric → hyphen. Always use this helper when linking to tag pages.
 - Sitemap priority and `changefreq` are configured per URL pattern in `astro.config.mjs`. Update there when adding new page types.
 - GTM container ID: `GTM-KC47NSHQ` — embedded inline in `Layout.astro`.
-- App signup link: `https://app.clickvariant.com/auth/sign-up` — used consistently in CTA sections across the site.
+- App signup link: `https://app.pulsecro.com/auth/sign-up` — used consistently in CTA sections across the site.

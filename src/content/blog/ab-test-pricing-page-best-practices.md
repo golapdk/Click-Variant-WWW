@@ -2,7 +2,7 @@
 title: "A/B Testing Your Pricing Page: 5 Best Practices for 2026"
 description: "Stop testing button colors. Learn the pricing page A/B test best practices that actually drive expansion revenue and reduce churn."
 pubDate: 2026-04-26
-author: "ClickVariant Team"
+author: "PulseCRO Team"
 tags: ["pricing optimization", "a/b testing", "saas"]
 image: /blog/images/ab-test-pricing-page-best-practices.png
 imageAlt: "A/B Testing Your Pricing Page: 5 Best Practices for 2026"
@@ -59,4 +59,4 @@ The biggest fear of testing pricing is upsetting existing customers. Here is how
 
 Learn more about [Revenue per Visitor vs Conversion Rate](/blog/revenue-per-visitor-ab-testing).
 
-Run your first pricing test in 30 minutes with ClickVariant. Our visual editor lets you swap prices and plan features without touching a line of code.
+Run your first pricing test in 30 minutes with PulseCRO. Our visual editor lets you swap prices and plan features without touching a line of code.

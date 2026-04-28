@@ -2,7 +2,7 @@
 title: "A/B Testing for SaaS Onboarding: How to Improve Activation Without a Full Redesign"
 description: "SaaS onboarding is the highest-leverage funnel to test. Here's how to A/B test your onboarding flow to improve activation rates without rebuilding from scratch."
 pubDate: 2026-04-25
-author: "ClickVariant Team"
+author: "PulseCRO Team"
 tags: ["a/b testing saas onboarding", "saas onboarding", "activation rate", "product-led growth", "cro saas"]
 image: /blog/images/ab-testing-saas-onboarding.png
 imageAlt: "A/B Testing for SaaS Onboarding: How to Improve Activation Without a Full Redesign"
@@ -39,7 +39,7 @@ For different SaaS products, activation looks different:
 
 The way to find your activation event is correlation analysis: take your retained users (those who are still active after 30 and 60 days) and identify what they all did within their first week. The action with the strongest correlation to retention is your activation event.
 
-If you do not have this data yet, start with the common proxy: "User completed the first core action the product was built to enable." For ClickVariant, that is launching a live experiment. For a Shopify inventory app, it might be completing the first stock sync.
+If you do not have this data yet, start with the common proxy: "User completed the first core action the product was built to enable." For PulseCRO, that is launching a live experiment. For a Shopify inventory app, it might be completing the first stock sync.
 
 ---
 
@@ -137,10 +137,10 @@ Check your analytics for where the steepest drops occur. Most SaaS products lose
 
 ## Connecting Page-Level Tests to Onboarding
 
-Most SaaS onboarding A/B tests live inside the product (app.yourproduct.com) rather than on the marketing site. ClickVariant's visual editor works on any URL where you install the snippet — including your product's web UI.
+Most SaaS onboarding A/B tests live inside the product (app.yourproduct.com) rather than on the marketing site. PulseCRO's visual editor works on any URL where you install the snippet — including your product's web UI.
 
-If your onboarding flow runs at `app.clickvariant.com/onboarding` or similar, install the ClickVariant snippet in your app's head, and run experiments on those pages the same way you would on your marketing site. The same A/B test engine, same statistical significance calculation, same variant reporting.
+If your onboarding flow runs at `app.pulsecro.com/onboarding` or similar, install the PulseCRO snippet in your app's head, and run experiments on those pages the same way you would on your marketing site. The same A/B test engine, same statistical significance calculation, same variant reporting.
 
 **For SaaS teams in India and SEA**, the highest-priority onboarding experiment is usually the installation step. Most Indian SaaS products target non-technical buyers but have installation flows written by engineers. That gap is where activation rates collapse — and where a well-framed A/B test can produce a 20–40% improvement without any product rearchitecture.
 
-Use ClickVariant's [A/B test duration calculator](https://clickvariant.com/tools/ab-test-duration-calculator/) to estimate how long your onboarding tests will take based on your daily active user numbers. Low daily signups mean longer tests — set your MDE accordingly and focus on big structural changes first.
+Use PulseCRO's [A/B test duration calculator](https://pulsecro.com/tools/ab-test-duration-calculator/) to estimate how long your onboarding tests will take based on your daily active user numbers. Low daily signups mean longer tests — set your MDE accordingly and focus on big structural changes first.

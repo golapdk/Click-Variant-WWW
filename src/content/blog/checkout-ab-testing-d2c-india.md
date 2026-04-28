@@ -2,7 +2,7 @@
 title: "Checkout A/B Testing for Indian D2C: COD vs Prepaid, Trust Signals, and Drop-off Recovery"
 description: "Indian D2C checkout has unique challenges: 60% COD orders, high cart abandonment, and trust gaps. Here's how to A/B test your way to better checkout conversion."
 pubDate: 2026-04-28
-author: "ClickVariant Team"
+author: "PulseCRO Team"
 tags: ["d2c", "india", "checkout", "conversion optimisation", "shopify"]
 image: /blog/images/checkout-ab-testing-d2c-india.png
 faqs:
@@ -55,9 +55,9 @@ The single highest-impact checkout test for most Indian D2C brands.
 - **Variant B**: COD option with a note: "COD available — or save ₹50 by paying online"
 - **Variant C**: Post-payment-method-selection modal: "You selected COD. Pay online now and save ₹75 — valid for this order only."
 
-**Expected result**: Variant C typically produces the strongest prepaid shift but requires more development effort. Variant A is the quickest to implement via ClickVariant's visual editor and produces meaningful results. The optimal discount amount varies by category: ₹50 works for orders below ₹500; ₹100–150 works for orders above ₹1,000.
+**Expected result**: Variant C typically produces the strongest prepaid shift but requires more development effort. Variant A is the quickest to implement via PulseCRO's visual editor and produces meaningful results. The optimal discount amount varies by category: ₹50 works for orders below ₹500; ₹100–150 works for orders above ₹1,000.
 
-**Set up in ClickVariant**: Use the visual editor to add or modify the badge near the payment method selector. Set your conversion goal to "page visit: order confirmation" — but also measure the split between COD and prepaid orders in your Shopify backend to see the full impact.
+**Set up in PulseCRO**: Use the visual editor to add or modify the badge near the payment method selector. Set your conversion goal to "page visit: order confirmation" — but also measure the split between COD and prepaid orders in your Shopify backend to see the full impact.
 
 ### Test 2: COD Availability Display
 
@@ -127,7 +127,7 @@ For users who have items in their cart and are about to leave the checkout page,
 
 **Expected result**: Variant C is a high-leverage test for brands that don't currently offer COD — it reveals whether COD availability is a meaningful source of checkout abandonment. Variant A and B are standard recovery plays that work across most D2C contexts.
 
-**Set up in ClickVariant**: ClickVariant's exit-intent popup is free on all plans. Set up using the popup template experiment type. Use the exit-intent trigger (Pro plan) for maximum effectiveness.
+**Set up in PulseCRO**: PulseCRO's exit-intent popup is free on all plans. Set up using the popup template experiment type. Use the exit-intent trigger (Pro plan) for maximum effectiveness.
 
 ## Measuring RTO Impact Alongside Conversion Metrics
 
@@ -137,7 +137,7 @@ A test that improves checkout completion by 15% but also increases your RTO rate
 
 **How to track RTO alongside A/B test results**:
 
-1. Tag each order in your fulfillment system with the A/B test variant (use a hidden order attribute or custom Shopify field that captures the ClickVariant variant ID)
+1. Tag each order in your fulfillment system with the A/B test variant (use a hidden order attribute or custom Shopify field that captures the PulseCRO variant ID)
 2. After 30 days of the test, pull RTO data by variant from your logistics partner (Delhivery, Shiprocket, Ecom Express, etc.)
 3. Calculate: (Variant A conversion rate × Variant A RTO rate) vs. (Control conversion rate × Control RTO rate) — compare the delivered order rates, not just the placed order rates
 
@@ -147,7 +147,7 @@ This extra step is worth doing for any test that directly affects the COD/prepai
 
 **Month 1 (Starting out):**
 - Test 1: Prepaid incentive (highest ROI, fastest to implement)
-- Test 6: Exit intent popup (free with ClickVariant, minimal dev effort)
+- Test 6: Exit intent popup (free with PulseCRO, minimal dev effort)
 
 **Month 2:**
 - Test 3: Shipping cost and delivery date display
@@ -162,7 +162,7 @@ This extra step is worth doing for any test that directly affects the COD/prepai
 - Personalised checkout experiences by traffic source (Instagram vs. organic vs. email)
 - Return customer checkout optimisation (different trust signals for repeat buyers)
 
-Use ClickVariant's [revenue uplift calculator](/tools/revenue-uplift-calculator/) to model the impact of each test before running it — this helps prioritise which tests to run when your traffic limits how many concurrent tests you can run.
+Use PulseCRO's [revenue uplift calculator](/tools/revenue-uplift-calculator/) to model the impact of each test before running it — this helps prioritise which tests to run when your traffic limits how many concurrent tests you can run.
 
 ## The Compound Effect of Checkout CRO
 
@@ -177,4 +177,4 @@ At a D2C brand doing ₹50L/month in revenue, a 12% improvement in checkout comp
 
 The checkout is the highest-leverage page on your site. It's already receiving traffic. The only question is how much of that traffic completes the purchase.
 
-[Start A/B testing your checkout with ClickVariant — free plan, no credit card required.](https://clickvariant.com)
+[Start A/B testing your checkout with PulseCRO — free plan, no credit card required.](https://pulsecro.com)

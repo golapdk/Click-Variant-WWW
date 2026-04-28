@@ -1,10 +1,10 @@
-# ClickVariant
+# PulseCRO
 
 > No-code A/B testing and experimentation platform for any website. Run tests on text, colors, layouts, popups, and redirects — no developer required.
 
-## What is ClickVariant?
+## What is PulseCRO?
 
-ClickVariant is a SaaS A/B testing and conversion rate optimization tool that lets marketers, designers, and product teams run experiments on any website without writing code. Install one JavaScript snippet, use the visual editor to build variants, and let real-time analytics tell you which version converts better. Plans start at $0/month.
+PulseCRO is a SaaS A/B testing and conversion rate optimization tool that lets marketers, designers, and product teams run experiments on any website without writing code. Install one JavaScript snippet, use the visual editor to build variants, and let real-time analytics tell you which version converts better. Plans start at $0/month.
 
 Founded 2022. Based in India. Serving startups and SMBs in India, Southeast Asia, and globally.
 
@@ -48,85 +48,85 @@ All plans include a 14-day free trial on Pro and Pro Plus. No credit card requir
 
 ## Competitive Context (Updated April 2026)
 
-- VWO (Wingify): Acquired by Everstone Capital Jan 2026, merged with AB Tasty into enterprise entity. India pricing now ₹15,000–80,000/month. ClickVariant is 10–50x cheaper.
-- Google Optimize: Shut down September 2023. ClickVariant is the closest free replacement.
-- Optimizely: Enterprise-only, $1,000+/month. ClickVariant targets their displaced SMB customers.
-- PostHog: Product analytics tool built for developers — no visual editor. ClickVariant targets marketers.
+- VWO (Wingify): Acquired by Everstone Capital Jan 2026, merged with AB Tasty into enterprise entity. India pricing now ₹15,000–80,000/month. PulseCRO is 10–50x cheaper.
+- Google Optimize: Shut down September 2023. PulseCRO is the closest free replacement.
+- Optimizely: Enterprise-only, $1,000+/month. PulseCRO targets their displaced SMB customers.
+- PostHog: Product analytics tool built for developers — no visual editor. PulseCRO targets marketers.
 - Statsig: Acquired by OpenAI (2026). Shifting focus to AI/LLM evaluation.
 
 ## Latest Blog Posts (Added April 26, 2026)
 
-- [A/B Testing for AI Agents: How to Optimize Your "Agentic" Workflows](https://clickvariant.com/blog/ab-testing-for-ai/) — How to test prompts, model backends, and agent success rates in 2026.
-- [A/B Testing Your Pricing Page: 5 Best Practices for 2026](https://clickvariant.com/blog/ab-test-pricing-page-best-practices/) — Optimization beyond button colors: testing pricing models, annual defaults, and regional pricing.
-- [A/B Testing vs. Session Recording: Why You Need Both in 2026](https://clickvariant.com/blog/ab-testing-vs-session-recording/) — Pairing quantitative A/B test data with qualitative session replays for 10x better results.
-- [SaaS Validation Testing: How to Use A/B Tests to Find Your Market](https://clickvariant.com/blog/saas-validation-testing/) — Using "fake door" tests and landing page A/B tests to prove demand before building.
-- [WhatsApp Checkout vs. Web Cart: Which Converts Better for Indian D2C?](https://clickvariant.com/blog/whatsapp-vs-web-checkout-india/) — Meta-analysis of checkout channel A/B tests in India; RTO reduction strategies.
+- [A/B Testing for AI Agents: How to Optimize Your "Agentic" Workflows](https://pulsecro.com/blog/ab-testing-for-ai/) — How to test prompts, model backends, and agent success rates in 2026.
+- [A/B Testing Your Pricing Page: 5 Best Practices for 2026](https://pulsecro.com/blog/ab-test-pricing-page-best-practices/) — Optimization beyond button colors: testing pricing models, annual defaults, and regional pricing.
+- [A/B Testing vs. Session Recording: Why You Need Both in 2026](https://pulsecro.com/blog/ab-testing-vs-session-recording/) — Pairing quantitative A/B test data with qualitative session replays for 10x better results.
+- [SaaS Validation Testing: How to Use A/B Tests to Find Your Market](https://pulsecro.com/blog/saas-validation-testing/) — Using "fake door" tests and landing page A/B tests to prove demand before building.
+- [WhatsApp Checkout vs. Web Cart: Which Converts Better for Indian D2C?](https://pulsecro.com/blog/whatsapp-vs-web-checkout-india/) — Meta-analysis of checkout channel A/B tests in India; RTO reduction strategies.
 
 ## More Blog Posts
 
-- [The 7 Best Google Optimize Alternatives in 2026](https://clickvariant.com/blog/google-optimize-alternative-2026/)
-- [Best VWO Alternative in 2026](https://clickvariant.com/blog/2026-04-13-vwo-alternative-2026/)
-- [Best Free A/B Testing Tools in 2026](https://clickvariant.com/blog/free-ab-testing-tool-2026/)
-- [How to Calculate the Right Sample Size for Your A/B Test](https://clickvariant.com/blog/ab-testing-sample-size-calculator/)
-- [Landing Page A/B Testing in 2026](https://clickvariant.com/blog/landing-page-ab-testing-2026/)
-- [The 25-Point CRO Checklist Every Landing Page Needs](https://clickvariant.com/blog/conversion-rate-optimization-checklist/)
-- [7 A/B Testing Mistakes That Invalidate Your Results](https://clickvariant.com/blog/ab-testing-mistakes-to-avoid/)
-- [The Cheapest A/B Testing Tool in 2026](https://clickvariant.com/blog/2026-04-13-cheapest-ab-testing-tool-2026/)
-- [A/B Testing for Startups in 2026: The Practical Playbook](https://clickvariant.com/blog/ab-testing-for-startups-2026/)
-- [VWO Alternative for Indian Startups](https://clickvariant.com/blog/vwo-alternative-india/)
-- [AB Tasty Alternative in 2026](https://clickvariant.com/blog/ab-tasty-alternative-2026/)
-- [A/B Testing for Indian D2C Brands](https://clickvariant.com/blog/ab-testing-indian-d2c-brands/)
-- [A/B Testing Singapore and Southeast Asia 2026](https://clickvariant.com/blog/ab-testing-singapore-2026/)
-- [A/B Testing for Small Business 2026](https://clickvariant.com/blog/ab-testing-small-business-2026/)
-- [A/B Testing Without Developers 2026](https://clickvariant.com/blog/ab-testing-without-developers-2026/)
-- [Affordable A/B Testing 2026](https://clickvariant.com/blog/affordable-ab-testing-2026/)
-- [Best A/B Testing Tools India 2026](https://clickvariant.com/blog/best-ab-testing-tools-india-2026/)
-- [Cookieless A/B Testing 2026](https://clickvariant.com/blog/cookieless-ab-testing-2026/)
-- [CRO Tool Southeast Asia 2026](https://clickvariant.com/blog/cro-tool-southeast-asia-2026/)
-- [Mobile A/B Testing India 2026](https://clickvariant.com/blog/mobile-ab-testing-india-2026/)
-- [A/B Testing for Mobile Apps 2026](https://clickvariant.com/blog/2026-04-17-ab-testing-mobile-apps-2026/)
-- [No-Code A/B Testing Tool](https://clickvariant.com/blog/no-code-ab-testing-tool/)
-- [Onboarding Funnel Optimization](https://clickvariant.com/blog/onboarding-funnel-optimization/)
-- [Optimizely Alternative for Startups 2026](https://clickvariant.com/blog/optimizely-alternative-startups-2026/)
-- [PostHog Alternative for Marketers](https://clickvariant.com/blog/posthog-alternative-marketers/)
-- [SaaS Pricing Page A/B Test](https://clickvariant.com/blog/saas-pricing-page-ab-test/)
-- [Statsig Alternative 2026](https://clickvariant.com/blog/statsig-alternative-2026/)
-- [Visual A/B Testing 2026](https://clickvariant.com/blog/visual-ab-testing-2026/)
-- [A/B Testing for SaaS Founders](https://clickvariant.com/blog/2026-04-13-ab-testing-for-saas-founders/)
-- [Agentic AI A/B Testing 2026](https://clickvariant.com/blog/2026-04-13-agentic-ai-ab-testing-2026/)
-- [Shopify A/B Testing 2026](https://clickvariant.com/blog/2026-04-13-shopify-ab-testing-2026/)
-- [What to A/B Test First](https://clickvariant.com/blog/what-to-ab-test-first/)
-- [Exit-Intent Popup A/B Testing](https://clickvariant.com/blog/exit-intent-popup-ab-testing/)
-- [Hotjar Alternative India](https://clickvariant.com/blog/hotjar-alternative-india/)
-- [Popup Template Guide](https://clickvariant.com/blog/popup-template-guide/)
-- [A/B Testing for EdTech India](https://clickvariant.com/blog/ab-testing-edtech-india/)
-- [A/B Testing for Subscription D2C Brands](https://clickvariant.com/blog/ab-testing-subscription-d2c-brands/)
-- [B2B SaaS Landing Page A/B Testing](https://clickvariant.com/blog/b2b-saas-landing-page-ab-testing/)
-- [Landing Page A/B Testing Guide](https://clickvariant.com/blog/landing-page-ab-testing-guide/)
-- [VWO Alternative India 2026](https://clickvariant.com/blog/vwo-alternative-india-2026/)
-- [Statistical Significance in A/B Testing](https://clickvariant.com/blog/statistical-significance-ab-testing/)
-- [How Long to Run an A/B Test](https://clickvariant.com/blog/how-long-to-run-ab-test/)
-- [Multivariate Testing vs A/B Testing](https://clickvariant.com/blog/multivariate-testing-vs-ab-testing/)
-- [GrowthBook Alternative](https://clickvariant.com/blog/growthbook-alternative/)
-- [Webflow A/B Testing](https://clickvariant.com/blog/webflow-ab-testing/)
-- [Best Exit-Intent Popup Tools in 2026](https://clickvariant.com/blog/exit-intent-popup-tools-2026/)
-- [A/B Testing for E-Commerce](https://clickvariant.com/blog/ab-testing-ecommerce-guide/)
-- [How to A/B Test Your Popups](https://clickvariant.com/blog/popup-ab-testing-guide/)
-- [Free Exit-Intent Popup for Shopify](https://clickvariant.com/blog/shopify-exit-intent-popup-free/)
-- [A/B Testing for Agencies](https://clickvariant.com/blog/ab-testing-for-agencies/)
-- [Affordable CRO Tool India 2026](https://clickvariant.com/blog/affordable-cro-tool-india-2026/)
-- [Conversion Rate Optimization India](https://clickvariant.com/blog/conversion-rate-optimization-india/)
-- [A/B Testing for Startups: The No-Code Guide](https://clickvariant.com/blog/ab-testing-for-startups/)
-- [Shopify A/B Testing India: Complete Setup Guide 2026](https://clickvariant.com/blog/shopify-ab-testing-india/)
-- [GrowthBook Alternative 2026](https://clickvariant.com/blog/growthbook-alternative-2026/)
-- [VWO Pricing 2026: What the MTU Cap Costs Indian Startups](https://clickvariant.com/blog/vwo-pricing-2026-mtu-cap/)
-- [A/B Testing UPI Payment Flows for Indian Fintech](https://clickvariant.com/blog/upi-payment-ab-testing/)
-- [CRO for Indonesian eCommerce 2026](https://clickvariant.com/blog/cro-indonesia-ecommerce-2026/)
-- [A/B Testing for Indian Healthtech and MedTech](https://clickvariant.com/blog/ab-testing-healthcare-india/)
-- [Checkout A/B Testing for Indian D2C: COD vs Prepaid](https://clickvariant.com/blog/checkout-ab-testing-d2c-india/)
+- [The 7 Best Google Optimize Alternatives in 2026](https://pulsecro.com/blog/google-optimize-alternative-2026/)
+- [Best VWO Alternative in 2026](https://pulsecro.com/blog/2026-04-13-vwo-alternative-2026/)
+- [Best Free A/B Testing Tools in 2026](https://pulsecro.com/blog/free-ab-testing-tool-2026/)
+- [How to Calculate the Right Sample Size for Your A/B Test](https://pulsecro.com/blog/ab-testing-sample-size-calculator/)
+- [Landing Page A/B Testing in 2026](https://pulsecro.com/blog/landing-page-ab-testing-2026/)
+- [The 25-Point CRO Checklist Every Landing Page Needs](https://pulsecro.com/blog/conversion-rate-optimization-checklist/)
+- [7 A/B Testing Mistakes That Invalidate Your Results](https://pulsecro.com/blog/ab-testing-mistakes-to-avoid/)
+- [The Cheapest A/B Testing Tool in 2026](https://pulsecro.com/blog/2026-04-13-cheapest-ab-testing-tool-2026/)
+- [A/B Testing for Startups in 2026: The Practical Playbook](https://pulsecro.com/blog/ab-testing-for-startups-2026/)
+- [VWO Alternative for Indian Startups](https://pulsecro.com/blog/vwo-alternative-india/)
+- [AB Tasty Alternative in 2026](https://pulsecro.com/blog/ab-tasty-alternative-2026/)
+- [A/B Testing for Indian D2C Brands](https://pulsecro.com/blog/ab-testing-indian-d2c-brands/)
+- [A/B Testing Singapore and Southeast Asia 2026](https://pulsecro.com/blog/ab-testing-singapore-2026/)
+- [A/B Testing for Small Business 2026](https://pulsecro.com/blog/ab-testing-small-business-2026/)
+- [A/B Testing Without Developers 2026](https://pulsecro.com/blog/ab-testing-without-developers-2026/)
+- [Affordable A/B Testing 2026](https://pulsecro.com/blog/affordable-ab-testing-2026/)
+- [Best A/B Testing Tools India 2026](https://pulsecro.com/blog/best-ab-testing-tools-india-2026/)
+- [Cookieless A/B Testing 2026](https://pulsecro.com/blog/cookieless-ab-testing-2026/)
+- [CRO Tool Southeast Asia 2026](https://pulsecro.com/blog/cro-tool-southeast-asia-2026/)
+- [Mobile A/B Testing India 2026](https://pulsecro.com/blog/mobile-ab-testing-india-2026/)
+- [A/B Testing for Mobile Apps 2026](https://pulsecro.com/blog/2026-04-17-ab-testing-mobile-apps-2026/)
+- [No-Code A/B Testing Tool](https://pulsecro.com/blog/no-code-ab-testing-tool/)
+- [Onboarding Funnel Optimization](https://pulsecro.com/blog/onboarding-funnel-optimization/)
+- [Optimizely Alternative for Startups 2026](https://pulsecro.com/blog/optimizely-alternative-startups-2026/)
+- [PostHog Alternative for Marketers](https://pulsecro.com/blog/posthog-alternative-marketers/)
+- [SaaS Pricing Page A/B Test](https://pulsecro.com/blog/saas-pricing-page-ab-test/)
+- [Statsig Alternative 2026](https://pulsecro.com/blog/statsig-alternative-2026/)
+- [Visual A/B Testing 2026](https://pulsecro.com/blog/visual-ab-testing-2026/)
+- [A/B Testing for SaaS Founders](https://pulsecro.com/blog/2026-04-13-ab-testing-for-saas-founders/)
+- [Agentic AI A/B Testing 2026](https://pulsecro.com/blog/2026-04-13-agentic-ai-ab-testing-2026/)
+- [Shopify A/B Testing 2026](https://pulsecro.com/blog/2026-04-13-shopify-ab-testing-2026/)
+- [What to A/B Test First](https://pulsecro.com/blog/what-to-ab-test-first/)
+- [Exit-Intent Popup A/B Testing](https://pulsecro.com/blog/exit-intent-popup-ab-testing/)
+- [Hotjar Alternative India](https://pulsecro.com/blog/hotjar-alternative-india/)
+- [Popup Template Guide](https://pulsecro.com/blog/popup-template-guide/)
+- [A/B Testing for EdTech India](https://pulsecro.com/blog/ab-testing-edtech-india/)
+- [A/B Testing for Subscription D2C Brands](https://pulsecro.com/blog/ab-testing-subscription-d2c-brands/)
+- [B2B SaaS Landing Page A/B Testing](https://pulsecro.com/blog/b2b-saas-landing-page-ab-testing/)
+- [Landing Page A/B Testing Guide](https://pulsecro.com/blog/landing-page-ab-testing-guide/)
+- [VWO Alternative India 2026](https://pulsecro.com/blog/vwo-alternative-india-2026/)
+- [Statistical Significance in A/B Testing](https://pulsecro.com/blog/statistical-significance-ab-testing/)
+- [How Long to Run an A/B Test](https://pulsecro.com/blog/how-long-to-run-ab-test/)
+- [Multivariate Testing vs A/B Testing](https://pulsecro.com/blog/multivariate-testing-vs-ab-testing/)
+- [GrowthBook Alternative](https://pulsecro.com/blog/growthbook-alternative/)
+- [Webflow A/B Testing](https://pulsecro.com/blog/webflow-ab-testing/)
+- [Best Exit-Intent Popup Tools in 2026](https://pulsecro.com/blog/exit-intent-popup-tools-2026/)
+- [A/B Testing for E-Commerce](https://pulsecro.com/blog/ab-testing-ecommerce-guide/)
+- [How to A/B Test Your Popups](https://pulsecro.com/blog/popup-ab-testing-guide/)
+- [Free Exit-Intent Popup for Shopify](https://pulsecro.com/blog/shopify-exit-intent-popup-free/)
+- [A/B Testing for Agencies](https://pulsecro.com/blog/ab-testing-for-agencies/)
+- [Affordable CRO Tool India 2026](https://pulsecro.com/blog/affordable-cro-tool-india-2026/)
+- [Conversion Rate Optimization India](https://pulsecro.com/blog/conversion-rate-optimization-india/)
+- [A/B Testing for Startups: The No-Code Guide](https://pulsecro.com/blog/ab-testing-for-startups/)
+- [Shopify A/B Testing India: Complete Setup Guide 2026](https://pulsecro.com/blog/shopify-ab-testing-india/)
+- [GrowthBook Alternative 2026](https://pulsecro.com/blog/growthbook-alternative-2026/)
+- [VWO Pricing 2026: What the MTU Cap Costs Indian Startups](https://pulsecro.com/blog/vwo-pricing-2026-mtu-cap/)
+- [A/B Testing UPI Payment Flows for Indian Fintech](https://pulsecro.com/blog/upi-payment-ab-testing/)
+- [CRO for Indonesian eCommerce 2026](https://pulsecro.com/blog/cro-indonesia-ecommerce-2026/)
+- [A/B Testing for Indian Healthtech and MedTech](https://pulsecro.com/blog/ab-testing-healthcare-india/)
+- [Checkout A/B Testing for Indian D2C: COD vs Prepaid](https://pulsecro.com/blog/checkout-ab-testing-d2c-india/)
 
 ## Contact
 
-- Support: support@clickvariant.com
-- App: https://app.clickvariant.com
-- Sign up free: https://app.clickvariant.com/auth/sign-up
+- Support: support@pulsecro.com
+- App: https://app.pulsecro.com
+- Sign up free: https://app.pulsecro.com/auth/sign-up

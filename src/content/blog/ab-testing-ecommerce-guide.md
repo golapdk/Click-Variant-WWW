@@ -2,7 +2,7 @@
 title: "A/B Testing for E-Commerce: Increase Your Conversion Rate"
 description: "A practical A/B testing guide for e-commerce teams. What to test, in what order, and how Indian D2C brands can close the 1.5–2% conversion gap."
 pubDate: 2026-04-21
-author: "ClickVariant Team"
+author: "PulseCRO Team"
 tags: ["a/b testing for e-commerce", "ecommerce cro", "conversion rate optimization", "shopify a/b testing", "d2c conversion rate"]
 image: /blog/images/ab-testing-ecommerce-guide.png
 imageAlt: "A/B Testing for E-Commerce: Increase Your Conversion Rate"
@@ -12,9 +12,9 @@ faqs:
   - q: "What is a good e-commerce conversion rate in India?"
     a: "The average Indian e-commerce conversion rate is 1.5–2%, compared to the global average of 2.86%. Indian D2C brands typically sit between 1.5–3%, with top-performers reaching 4–6%. COD (cash on delivery) orders complicate conversion measurement — track 'placed order' not just 'payment completed' for accuracy."
   - q: "How long should I run an A/B test on my e-commerce site?"
-    a: "You need enough visitors to reach statistical significance — typically 500 conversions per variant minimum. For an Indian D2C store converting at 2%, you need at least 25,000 visitors per variant. At 50,000 monthly visitors split equally, that's about 4 weeks. Use ClickVariant's sample size calculator to get the exact number for your site."
+    a: "You need enough visitors to reach statistical significance — typically 500 conversions per variant minimum. For an Indian D2C store converting at 2%, you need at least 25,000 visitors per variant. At 50,000 monthly visitors split equally, that's about 4 weeks. Use PulseCRO's sample size calculator to get the exact number for your site."
   - q: "Can I run A/B tests on Shopify without a developer?"
-    a: "Yes. ClickVariant installs on Shopify with one line of JavaScript in your theme's head section — no developer needed. You can then create visual experiments on any page using the point-and-click editor. Changes deploy instantly without modifying your theme code."
+    a: "Yes. PulseCRO installs on Shopify with one line of JavaScript in your theme's head section — no developer needed. You can then create visual experiments on any page using the point-and-click editor. Changes deploy instantly without modifying your theme code."
 ---
 
 # A/B Testing for E-Commerce: Increase Your Conversion Rate
@@ -89,11 +89,11 @@ Test the homepage after you've optimised the higher-impact pages.
 
 ## How to Set Up Your First E-Commerce A/B Test
 
-**Step 1: Install ClickVariant**
+**Step 1: Install PulseCRO**
 Add one line of JavaScript to your Shopify theme's `<head>` section. No developer needed — it's in the theme settings under "Edit Code" → `theme.liquid`.
 
 **Step 2: Calculate your sample size**
-Use ClickVariant's built-in [sample size calculator](/blog/ab-testing-sample-size-calculator/). Input:
+Use PulseCRO's built-in [sample size calculator](/blog/ab-testing-sample-size-calculator/). Input:
 - Your current conversion rate (e.g. 1.8%)
 - The minimum effect size you want to detect (e.g. 15% relative lift = 2.07% target conversion rate)
 - Your desired confidence level (95% standard)
@@ -101,7 +101,7 @@ Use ClickVariant's built-in [sample size calculator](/blog/ab-testing-sample-siz
 For a 1.8% base conversion rate detecting a 15% lift with 95% confidence, you need approximately 24,000 visitors per variant.
 
 **Step 3: Create your experiment**
-In ClickVariant, go to Experiments → New Experiment → A/B Test. Use the visual editor to point and click on the element you want to change — the CTA button, the hero image, the price display. No code.
+In PulseCRO, go to Experiments → New Experiment → A/B Test. Use the visual editor to point and click on the element you want to change — the CTA button, the hero image, the price display. No code.
 
 **Step 4: Set up your goal**
 Define what counts as a conversion. For a product page test, it's typically "Add to Cart" click. For a cart page test, it's "Checkout Initiated". For the full funnel, it's "Order Placed".
@@ -120,7 +120,7 @@ For Indian D2C brands, the most effective exit-intent offers are:
 - **Free shipping offer**: Works especially well on the cart page for COD customers who are abandoning due to shipping cost
 - **"Continue from where you left off"** for returning visitors who browsed but didn't purchase
 
-ClickVariant's exit-intent popup is free on all plans. You can create the popup, set the offer, and track impressions + conversions in under 20 minutes.
+PulseCRO's exit-intent popup is free on all plans. You can create the popup, set the offer, and track impressions + conversions in under 20 minutes.
 
 ---
 
@@ -128,9 +128,9 @@ ClickVariant's exit-intent popup is free on all plans. You can create the popup,
 
 A few things to watch for in e-commerce A/B tests:
 
-**Don't declare a winner until you hit 95% significance.** A variant that's "winning" after 3 days with 200 visitors per variant has a 20%+ false positive rate. ClickVariant shows you the statistical significance score in real time — wait until it reaches 95%.
+**Don't declare a winner until you hit 95% significance.** A variant that's "winning" after 3 days with 200 visitors per variant has a 20%+ false positive rate. PulseCRO shows you the statistical significance score in real time — wait until it reaches 95%.
 
-**Watch for segment differences.** Your winning variant for desktop visitors may not be the winner for mobile. If ClickVariant shows a large split between device types, run a separate test targeting mobile only.
+**Watch for segment differences.** Your winning variant for desktop visitors may not be the winner for mobile. If PulseCRO shows a large split between device types, run a separate test targeting mobile only.
 
 **Track downstream metrics.** A higher "Add to Cart" rate doesn't mean higher revenue if the winning variant attracts lower-intent visitors who don't check out. Track the full funnel: view → add to cart → checkout → order placed.
 
@@ -146,7 +146,7 @@ For a Shopify India store doing ₹50 lakh/month in GMV at 1.8% conversion:
 
 That's ₹2.7 lakh/month in incremental revenue from the same ad spend and same traffic — by improving what happens on your site.
 
-ClickVariant costs ₹1,650/month on Pro. The payback period on a successful CRO programme is typically less than one week.
+PulseCRO costs ₹1,650/month on Pro. The payback period on a successful CRO programme is typically less than one week.
 
 ---
 
@@ -158,4 +158,4 @@ The order is: fix the product page → fix the cart → fix the checkout. Then s
 
 To add a free exit-intent popup to your Shopify store, see the [Shopify exit-intent popup setup guide](/blog/shopify-exit-intent-popup-free/).
 
-Start your first e-commerce A/B test free at clickvariant.com — one-line setup on Shopify, no developer needed.
+Start your first e-commerce A/B test free at pulsecro.com — one-line setup on Shopify, no developer needed.

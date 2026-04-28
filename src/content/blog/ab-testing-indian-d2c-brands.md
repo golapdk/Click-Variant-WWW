@@ -1,7 +1,7 @@
 ---
 title: "A/B Testing for Indian D2C Brands: How to Break the 2% Conversion Barrier"
 pubDate: 2026-04-18
-author: "ClickVariant Team"
+author: "PulseCRO Team"
 description: "Indian D2C brands average 1–2% website conversion rates. A/B testing is the most reliable lever to push past that. Here's how Indian D2C brands can run their first experiments — and what to test first."
 tags: ["A/B testing Indian D2C brands", "D2C conversion rate India", "Shopify A/B testing India", "CRO for Indian brands", "increase D2C conversion rate"]
 image: /blog/images/ab-testing-indian-d2c-brands.png
@@ -10,11 +10,11 @@ faqs:
   - q: "What is the average conversion rate for Indian D2C brands?"
     a: "Most Indian D2C Shopify stores convert at 0.8–2.5%. Top-performing stores (typically those with active CRO programmes) convert at 3–5%. The gap between average and top-performing is almost entirely explained by systematic testing."
   - q: "Do I need a developer to run A/B tests on a Shopify store?"
-    a: "No. Tools like ClickVariant use a visual element picker that lets you change text, images, layouts, and CTAs directly in a browser interface — no code required. A non-technical founder or marketing team member can run experiments independently."
+    a: "No. Tools like PulseCRO use a visual element picker that lets you change text, images, layouts, and CTAs directly in a browser interface — no code required. A non-technical founder or marketing team member can run experiments independently."
   - q: "What should Indian D2C brands test first?"
     a: "Start with your most-visited page and highest-exit-intent element. For most D2C brands, that's the product detail page CTA ('Add to Cart' copy and placement) or the homepage hero section. These are high-traffic, high-impact, and easy to test visually."
   - q: "How long should I run an A/B test for a D2C brand?"
-    a: "Use a sample size calculator (ClickVariant includes one). As a rough rule: if your page gets fewer than 500 visitors per day, plan to run tests for 2–4 weeks minimum. Stopping early leads to false results — one of the most common D2C A/B testing mistakes."
+    a: "Use a sample size calculator (PulseCRO includes one). As a rough rule: if your page gets fewer than 500 visitors per day, plan to run tests for 2–4 weeks minimum. Stopping early leads to false results — one of the most common D2C A/B testing mistakes."
 ---
 
 # A/B Testing for Indian D2C Brands: How to Break the 2% Conversion Barrier
@@ -35,7 +35,7 @@ Most Indian D2C founders think about acquisition first and conversion second. Th
 
 The other reason: traditional CRO tools were enterprise-priced. VWO and Optimizely charge ₹15,000–₹50,000+ per month — out of reach for a brand doing ₹5–50 lakh/month in revenue.
 
-That's changed. Tools like ClickVariant start at ₹1,650/month (Pro plan) and let a non-technical team member run experiments without touching code.
+That's changed. Tools like PulseCRO start at ₹1,650/month (Pro plan) and let a non-technical team member run experiments without touching code.
 
 ---
 
@@ -106,19 +106,19 @@ The gap between "Add to Cart" and "Payment Complete" is where Indian D2C brands 
 
 ## How to Run Your First Test (Step-by-Step)
 
-1. **Install ClickVariant**: Add one script tag to your Shopify theme (takes 5 minutes).
+1. **Install PulseCRO**: Add one script tag to your Shopify theme (takes 5 minutes).
 
 2. **Pick your highest-traffic page**: For most D2C brands, this is either the homepage or the top-selling product page.
 
 3. **Define your goal**: What action are you measuring? Add to Cart clicks? Purchases? Time to conversion? Pick one.
 
-4. **Create your variant**: Use ClickVariant's visual editor to change the element you're testing — no code required. Change the CTA copy, move a trust badge, swap an image.
+4. **Create your variant**: Use PulseCRO's visual editor to change the element you're testing — no code required. Change the CTA copy, move a trust badge, swap an image.
 
-5. **Set your sample size**: Use ClickVariant's built-in calculator. Input your current conversion rate and desired minimum detectable effect. It tells you how many visitors each variant needs before you can trust the result.
+5. **Set your sample size**: Use PulseCRO's built-in calculator. Input your current conversion rate and desired minimum detectable effect. It tells you how many visitors each variant needs before you can trust the result.
 
-6. **Run the test**: Set it live. ClickVariant splits your traffic automatically (50/50 by default, or any custom split).
+6. **Run the test**: Set it live. PulseCRO splits your traffic automatically (50/50 by default, or any custom split).
 
-7. **Read the result**: When statistical significance is reached (ClickVariant shows both Bayesian probability and frequentist p-value), declare a winner and implement the winning variant permanently.
+7. **Read the result**: When statistical significance is reached (PulseCRO shows both Bayesian probability and frequentist p-value), declare a winner and implement the winning variant permanently.
 
 ---
 
@@ -130,7 +130,7 @@ The gap between "Add to Cart" and "Payment Complete" is where Indian D2C brands 
 
 **Testing on low-traffic pages**: If a page gets 50 visitors/day, a test will take months to produce reliable results. Start with your highest-traffic pages.
 
-**Ignoring mobile**: Indian D2C traffic is 70–90% mobile. If you only test the desktop layout, you're ignoring most of your buyers. ClickVariant lets you target mobile-only variants.
+**Ignoring mobile**: Indian D2C traffic is 70–90% mobile. If you only test the desktop layout, you're ignoring most of your buyers. PulseCRO lets you target mobile-only variants.
 
 ---
 
@@ -149,8 +149,8 @@ A 1% CVR improvement at 10,000 monthly visitors and ₹1,500 AOV = ₹15 lakh/mo
 
 ## Getting Started
 
-ClickVariant is free to start. No credit card required. The Pro plan (₹1,650/month) unlocks redirect experiments, audience targeting, export, and all four popup trigger types.
+PulseCRO is free to start. No credit card required. The Pro plan (₹1,650/month) unlocks redirect experiments, audience targeting, export, and all four popup trigger types.
 
-For Indian D2C brands on Shopify: install the ClickVariant script, pick your highest-traffic product page, and run your first test this week.
+For Indian D2C brands on Shopify: install the PulseCRO script, pick your highest-traffic product page, and run your first test this week.
 
-[Start for free →](https://app.clickvariant.com)
+[Start for free →](https://app.pulsecro.com)

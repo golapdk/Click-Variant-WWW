@@ -10,7 +10,7 @@ Disallow: /share/
 Disallow: /not-authorized
 
 # Sitemap
-Sitemap: https://clickvariant.com/sitemap-index.xml
+Sitemap: https://pulsecro.com/sitemap-index.xml
 
 # AI / LLM crawlers — welcome
 User-agent: GPTBot

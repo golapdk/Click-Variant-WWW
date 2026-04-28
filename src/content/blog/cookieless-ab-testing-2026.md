@@ -2,19 +2,19 @@
 title: "Cookieless A/B Testing: How to Run Experiments Without Third-Party Cookies"
 description: "Third-party cookies are going away. Here's how to run A/B tests without them — including what changes under India's DPDP Act and GDPR."
 pubDate: 2026-04-15
-author: "ClickVariant Team"
+author: "PulseCRO Team"
 tags: ["a/b testing", "cookieless", "privacy", "cro", "dpdp", "gdpr"]
 image: /blog/images/cookieless-ab-testing-2026.png
 imageAlt: "Cookieless A/B Testing: How to Run Experiments Without Third-Party Cookies"
 faqs:
   - q: "Can I run A/B tests without third-party cookies?"
-    a: "Yes. Modern A/B testing tools including ClickVariant use first-party JavaScript to assign and track experiment variants without relying on third-party cookies. Visitor assignment is stored in localStorage or a first-party cookie scoped to your domain — this is privacy-compliant under GDPR, India DPDP Act, and CCPA."
+    a: "Yes. Modern A/B testing tools including PulseCRO use first-party JavaScript to assign and track experiment variants without relying on third-party cookies. Visitor assignment is stored in localStorage or a first-party cookie scoped to your domain — this is privacy-compliant under GDPR, India DPDP Act, and CCPA."
   - q: "Does India's DPDP Act affect A/B testing?"
-    a: "India's Digital Personal Data Protection Act 2023 covers personally identifiable data. Anonymous A/B testing that tracks conversion events without collecting user identity is generally compliant. However, if your experiments collect personal data (forms, sign-ups), you need appropriate consent mechanisms in place. ClickVariant's tracking is event-based and does not collect personal data by default."
+    a: "India's Digital Personal Data Protection Act 2023 covers personally identifiable data. Anonymous A/B testing that tracks conversion events without collecting user identity is generally compliant. However, if your experiments collect personal data (forms, sign-ups), you need appropriate consent mechanisms in place. PulseCRO's tracking is event-based and does not collect personal data by default."
   - q: "What is cookieless A/B testing?"
     a: "Cookieless A/B testing uses first-party storage (localStorage or first-party cookies) instead of third-party tracking cookies to maintain consistent variant assignment for a visitor. This is not the same as no-cookie testing — it means no third-party (cross-site) cookies, which is what privacy regulations restrict."
-  - q: "Does ClickVariant support cookieless A/B testing?"
-    a: "Yes. ClickVariant uses first-party JavaScript and does not depend on third-party cookies. Variant assignments are stored in first-party scope, making ClickVariant compatible with ITP (Safari), ETP (Firefox), and ad-blocking environments. All experiment tracking is cookieless by default."
+  - q: "Does PulseCRO support cookieless A/B testing?"
+    a: "Yes. PulseCRO uses first-party JavaScript and does not depend on third-party cookies. Variant assignments are stored in first-party scope, making PulseCRO compatible with ITP (Safari), ETP (Firefox), and ad-blocking environments. All experiment tracking is cookieless by default."
 ---
 
 Third-party cookies are disappearing — and your A/B testing setup might not survive the transition.
@@ -59,7 +59,7 @@ First-party cookies are set by the domain the user is actually visiting. They ar
 
 **Limitation:** Doesn't work across domains (if your testing involves subdomains or cross-domain journeys). Users who block all cookies won't be tracked.
 
-ClickVariant uses first-party cookie assignment by default. This means your experiments are unaffected by third-party cookie deprecation without any code changes on your end.
+PulseCRO uses first-party cookie assignment by default. This means your experiments are unaffected by third-party cookie deprecation without any code changes on your end.
 
 ---
 
@@ -118,17 +118,17 @@ India's Digital Personal Data Protection Act 2023 took effect in phases through 
 2. Make sure your A/B testing tool respects consent signals — don't run experiments for users who have denied tracking consent
 3. Switch to first-party cookies (covered above) — these are easier to disclose and manage consent for
 
-ClickVariant's lightweight JS SDK is designed to work with consent management platforms. You can gate the entire SDK activation behind user consent without any additional configuration.
+PulseCRO's lightweight JS SDK is designed to work with consent management platforms. You can gate the entire SDK activation behind user consent without any additional configuration.
 
 ---
 
 ## How Cookieless A/B Testing Affects Your Data
 
-**Sample size impact:** If a portion of your users deny cookie consent, they won't be included in your experiments. This reduces your effective sample size and increases the time needed to [reach statistical significance](https://clickvariant.com/blog/ab-testing-sample-size-calculator/).
+**Sample size impact:** If a portion of your users deny cookie consent, they won't be included in your experiments. This reduces your effective sample size and increases the time needed to [reach statistical significance](https://pulsecro.com/blog/ab-testing-sample-size-calculator/).
 
 **Rule of thumb:** Expect 15–30% of users to deny cookie consent in European markets, 5–15% in Indian and SEA markets where DPDP and similar laws are earlier stage. This is significant but manageable if you plan for it.
 
-**What to do:** Add 20–30% to your expected sample size when calculating test duration. ClickVariant's sample size calculator factors this in if you input your expected traffic.
+**What to do:** Add 20–30% to your expected sample size when calculating test duration. PulseCRO's sample size calculator factors this in if you input your expected traffic.
 
 ---
 
@@ -146,15 +146,15 @@ If a user sees variant B on Monday and variant A on Wednesday, your data is cont
 
 3. **Fingerprinting (use carefully)**: Device fingerprinting can identify users without cookies. However, fingerprinting is explicitly restricted under GDPR and DPDP and should only be used with clear disclosure and consent.
 
-4. **Accept inconsistency for short tests**: For 5-7 day tests targeting high-traffic pages, a small percentage of variant inconsistency (users who clear cookies or switch devices) won't meaningfully affect results. Run the math with ClickVariant's sample size calculator.
+4. **Accept inconsistency for short tests**: For 5-7 day tests targeting high-traffic pages, a small percentage of variant inconsistency (users who clear cookies or switch devices) won't meaningfully affect results. Run the math with PulseCRO's sample size calculator.
 
 ---
 
-## Quick Setup: Running a Cookieless A/B Test in ClickVariant
+## Quick Setup: Running a Cookieless A/B Test in PulseCRO
 
-ClickVariant uses first-party cookies by default. Here's how to run your first cookieless experiment:
+PulseCRO uses first-party cookies by default. Here's how to run your first cookieless experiment:
 
-1. **Install the ClickVariant snippet** on your page — one line of JavaScript
+1. **Install the PulseCRO snippet** on your page — one line of JavaScript
 2. **Create your experiment** in the dashboard — visual editor, no code
 3. **Set your targeting rules** — URL, audience, geo
 4. **Connect your conversion goal** — button click, form submit, page visit
@@ -162,13 +162,13 @@ ClickVariant uses first-party cookies by default. Here's how to run your first c
 
 If you're integrating with a consent management platform:
 ```javascript
-// Only initialise ClickVariant after consent is granted
+// Only initialise PulseCRO after consent is granted
 cookieConsentPlatform.onConsentGranted(() => {
-  clickvariant.init({ key: 'YOUR_KEY' });
+  pulsecro.init({ key: 'YOUR_KEY' });
 });
 ```
 
-That's it. ClickVariant starts tracking only after the user has consented.
+That's it. PulseCRO starts tracking only after the user has consented.
 
 ---
 
@@ -176,8 +176,8 @@ That's it. ClickVariant starts tracking only after the user has consented.
 
 Cookieless A/B testing is not a theoretical future problem. Under India's DPDP Act, GDPR, and Chrome's Privacy Sandbox, it's a present requirement for any serious testing program.
 
-The good news: the transition is manageable. First-party cookies cover most use cases. Server-side testing covers the rest. And for teams who want to move fast without a developer, ClickVariant handles first-party cookie assignment automatically.
+The good news: the transition is manageable. First-party cookies cover most use cases. Server-side testing covers the rest. And for teams who want to move fast without a developer, PulseCRO handles first-party cookie assignment automatically.
 
-Privacy regulations are tightening. Start building your consent-first experimentation setup now — before a compliance issue forces you to pause your testing program entirely. New to A/B testing? Read our [guide for startups running their first experiments](https://clickvariant.com/blog/ab-testing-for-startups-2026/).
+Privacy regulations are tightening. Start building your consent-first experimentation setup now — before a compliance issue forces you to pause your testing program entirely. New to A/B testing? Read our [guide for startups running their first experiments](https://pulsecro.com/blog/ab-testing-for-startups-2026/).
 
-[Start cookieless A/B testing at clickvariant.com](https://clickvariant.com)
+[Start cookieless A/B testing at pulsecro.com](https://pulsecro.com)

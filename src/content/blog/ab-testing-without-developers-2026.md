@@ -2,7 +2,7 @@
 title: "A/B Testing Without Developers: How to Run Experiments Without a Single Dev Ticket"
 description: "Stop waiting for developer bandwidth to run A/B tests. Here's how growth teams and marketers run experiments independently — no code, no tickets, no waiting."
 pubDate: 2026-04-16
-author: "ClickVariant Team"
+author: "PulseCRO Team"
 tags: ["a/b testing", "no-code", "growth", "cro", "no developer"]
 image: /blog/images/ab-testing-without-developers-2026.png
 imageAlt: "A/B Testing Without Developers: How to Run Experiments Without a Single Dev Ticket"
@@ -10,7 +10,7 @@ faqs:
   - q: "Can you run A/B tests without a developer?"
     a: "Yes. No-code A/B testing tools use a visual element picker that lets you change text, images, and layouts directly in a browser interface — no code required. After a one-time script tag installation by a developer, your marketing team runs all experiments independently."
   - q: "What is a visual element picker in A/B testing?"
-    a: "A visual element picker is a browser overlay that lets you click any element on your page and edit it without writing code. You see the variant visually before launching the test. ClickVariant uses a visual element picker for all A/B test creation."
+    a: "A visual element picker is a browser overlay that lets you click any element on your page and edit it without writing code. You see the variant visually before launching the test. PulseCRO uses a visual element picker for all A/B test creation."
   - q: "How do I install a no-code A/B testing tool?"
     a: "Most tools require a one-time script tag in your website header. On Shopify, paste it in theme.liquid. On Webflow, add it as a custom code embed. After that single setup step, all experiments are created through the visual editor with no further code changes."
   - q: "Is no-code A/B testing statistically reliable?"
@@ -66,7 +66,7 @@ All of this happens through a visual editor that works in your browser. No devel
 
 Being honest: some things still need code.
 
-**Initial script installation**: Your developer needs to add ClickVariant's snippet to your website's `<head>` tag once. This takes 5–10 minutes and never needs to happen again. After that, your entire team runs experiments without touching code.
+**Initial script installation**: Your developer needs to add PulseCRO's snippet to your website's `<head>` tag once. This takes 5–10 minutes and never needs to happen again. After that, your entire team runs experiments without touching code.
 
 **Server-side experiments**: If you want to test content that's rendered on the server before the page loads (like dynamic pricing, personalised product recommendations, or database-driven content), you need server-side testing, which requires developer implementation.
 
@@ -85,11 +85,11 @@ For 80% of the tests that actually matter — headline, CTA, layout, trust signa
 Ask your developer once to paste one line of JavaScript into your website's `<head>` tag. This is the only time you'll need their help.
 
 ```html
-<!-- ClickVariant snippet — add to <head> -->
+<!-- PulseCRO snippet — add to <head> -->
 <script>
   (function(c,v){c.__cv=c.__cv||{};c.__cv.apiKey='YOUR_KEY';
   var s=v.createElement('script');s.async=1;
-  s.src='https://cdn.clickvariant.com/cv.js';
+  s.src='https://cdn.pulsecro.com/cv.js';
   v.head.appendChild(s);})(window,document);
 </script>
 ```
@@ -109,7 +109,7 @@ Examples:
 
 ### Step 3: Launch Tests Independently
 
-In ClickVariant:
+In PulseCRO:
 1. Create new experiment → enter page URL
 2. Visual editor opens your live page
 3. Click any element → make your change
@@ -140,7 +140,7 @@ Change your homepage or primary landing page headline. Test benefit-first ("Get 
 Time to set up: 5 minutes. Expected timeline to significance: 2–3 weeks on medium-traffic pages.
 
 **2. CTA button copy**
-"Start Free Trial" vs. "Try It Free" vs. "See ClickVariant in Action" vs. "Start Testing Today." The words on your primary CTA button affect more conversions than almost anything else.
+"Start Free Trial" vs. "Try It Free" vs. "See PulseCRO in Action" vs. "Start Testing Today." The words on your primary CTA button affect more conversions than almost anything else.
 
 **3. Form field count**
 Remove optional fields. Test 3 fields vs. 5 fields vs. 7 fields. Each additional required field reduces completion rates — the question is by how much for your specific audience.
@@ -159,13 +159,13 @@ The most common reason growth teams don't try visual testing: "Our site is custo
 
 Address each:
 
-**"Our site is custom-built"**: ClickVariant works on any site that can load JavaScript in the head. That's every website. React, Vue, Next.js, custom — all work.
+**"Our site is custom-built"**: PulseCRO works on any site that can load JavaScript in the head. That's every website. React, Vue, Next.js, custom — all work.
 
 **"Our site is SSR / Next.js"**: Visual testing still works for most changes. The snippet runs client-side and applies changes after hydration. For anything that needs server-side rendering, that's a developer task — but that's a small fraction of total experiments.
 
-**"Engineering won't approve a third-party script"**: The ClickVariant snippet is a single, lightweight (4KB) script loaded asynchronously. It doesn't block page rendering. Many engineering teams approve it when shown the spec.
+**"Engineering won't approve a third-party script"**: The PulseCRO snippet is a single, lightweight (4KB) script loaded asynchronously. It doesn't block page rendering. Many engineering teams approve it when shown the spec.
 
-**"We're worried about performance"**: ClickVariant's script is async — it loads after your critical page content. Variant changes are applied before the browser paints, minimising flicker.
+**"We're worried about performance"**: PulseCRO's script is async — it loads after your critical page content. Variant changes are applied before the browser paints, minimising flicker.
 
 ---
 
@@ -189,4 +189,4 @@ That's 3x more growth from A/B testing — from removing one bottleneck.
 
 The developer's time didn't disappear. It got redirected to the things that actually need code: new features, performance, security, infrastructure.
 
-[Remove the bottleneck. Start developer-free testing at clickvariant.com](https://clickvariant.com)
+[Remove the bottleneck. Start developer-free testing at pulsecro.com](https://pulsecro.com)

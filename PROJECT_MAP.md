@@ -1,6 +1,6 @@
-# ClickVariant Marketing — Project Map
+# PulseCRO Marketing — Project Map
 
-> Static Astro 4 site for [clickvariant.com](https://clickvariant.com) — a no-code CRO platform (A/B testing, exit-intent popups, lead forms, heatmaps).
+> Static Astro 4 site for [pulsecro.com](https://pulsecro.com) — a no-code CRO platform (A/B testing, exit-intent popups, lead forms, heatmaps).
 
 ---
 
@@ -8,7 +8,7 @@
 
 | File | What it does |
 |------|-------------|
-| `astro.config.mjs` | Astro entrypoint — registers Tailwind & Sitemap integrations; sets `site: "https://clickvariant.com"`; defines per-URL sitemap priority & `changefreq` rules |
+| `astro.config.mjs` | Astro entrypoint — registers Tailwind & Sitemap integrations; sets `site: "https://pulsecro.com"`; defines per-URL sitemap priority & `changefreq` rules |
 | `tailwind.config.mjs` | Custom Tailwind theme — brand colors, gradient utilities (`brand-gradient`, `hero-gradient`), Inter font |
 | `package.json` | Scripts (`dev`, `build`, `preview`); deps: astro 4.15, tailwind 3.4, @astrojs/sitemap, @fontsource-variable/inter |
 | `tsconfig.json` | Extends `astro/tsconfigs/base` |
@@ -22,7 +22,7 @@
 | File | What it does |
 |------|-------------|
 | `Layout.astro` | **Master layout** used by every page. Handles: `<head>` SEO meta (title, description, canonical, robots), OG/Twitter Card tags, Schema.org JSON-LD (Organization, WebSite, SoftwareApplication + per-page extras), GTM (`GTM-KC47NSHQ`), Inter font preload, global CSS (animations, `gradient-text`, `fade-up*`, focus ring, skip-to-main). Props: `title`, `description`, `canonicalPath`, `ogImage`, `structuredData`, `ogType`, `ogArticle`. |
-| `ToolLayout.astro` | Layout for free tool pages. Adds tool header with back-link to `/tools/`, supports `?embed=1` query param (hides nav/footer, shows "Powered by ClickVariant" watermark for iframe embeds). |
+| `ToolLayout.astro` | Layout for free tool pages. Adds tool header with back-link to `/tools/`, supports `?embed=1` query param (hides nav/footer, shows "Powered by PulseCRO" watermark for iframe embeds). |
 
 ---
 
@@ -33,7 +33,7 @@
 | `index.astro` | `/` | Homepage — assembles Hero, ProductsSection, StatsSection, IntegrationsSection, TestimonialsSection, CTASection |
 | `plans-and-pricing.astro` | `/plans-and-pricing/` | 3-tier pricing (Free / Pro $20 / Pro Plus $99), 25+ feature comparison matrix, FAQ accordion, plan CTAs |
 | `about-us.astro` | `/about-us/` | Company mission, 6 core values, 5-year timeline (2022–2026) |
-| `request-demo.astro` | `/request-demo/` | Redirects to `https://app.clickvariant.com/auth/sign-up` |
+| `request-demo.astro` | `/request-demo/` | Redirects to `https://app.pulsecro.com/auth/sign-up` |
 | `privacy.astro` | `/privacy/` | Privacy Policy (last updated Jan 2025) |
 | `terms.astro` | `/terms/` | Terms of Service (last updated Jan 2025) |
 | `blog/index.astro` | `/blog/` | Blog listing — featured post highlight, sticky tag filter bar, 3-column card grid of all 81 posts |
@@ -69,7 +69,7 @@
 
 | File/Dir | What it does |
 |----------|-------------|
-| `config.ts` | Zod schema for the `blog` collection. Fields: `title` (req), `description` (req), `pubDate` (req date), `updatedDate` (opt), `author` (default "ClickVariant Team"), `tags` (default []), `image` (opt path), `imageAlt` (opt), `draft` (default false — excluded from all queries), `faqs` (opt `[{q,a}]` array → FAQPage JSON-LD) |
+| `config.ts` | Zod schema for the `blog` collection. Fields: `title` (req), `description` (req), `pubDate` (req date), `updatedDate` (opt), `author` (default "PulseCRO Team"), `tags` (default []), `image` (opt path), `imageAlt` (opt), `draft` (default false — excluded from all queries), `faqs` (opt `[{q,a}]` array → FAQPage JSON-LD) |
 | `blog/*.md` | **81 blog posts** (17 dated April 2026 + 64 undated). Topics: A/B testing guides, alternatives (VWO, Optimizely, GrowthBook, AB Tasty, PostHog), regional SEO (India, Singapore, SEA), verticals (SaaS, e-commerce, fintech, EdTech), feature deep-dives (exit-intent, heatmaps, forms), strategy & best practices |
 
 ---
@@ -128,10 +128,10 @@
 
 | Constant | Value |
 |----------|-------|
-| App signup URL | `https://app.clickvariant.com/auth/sign-up` |
+| App signup URL | `https://app.pulsecro.com/auth/sign-up` |
 | GTM container | `GTM-KC47NSHQ` |
-| Support email | `support@clickvariant.com` |
-| Base URL | `https://clickvariant.com` |
+| Support email | `support@pulsecro.com` |
+| Base URL | `https://pulsecro.com` |
 | Service areas | IN, SG, MY, PH, ID, US, GB |
 
 ---
@@ -154,7 +154,7 @@
 
 ## Structured Data (Schema.org) — always injected by `Layout.astro`
 
-- **Organization** — name, URL, logo, contact (support@clickvariant.com), service areas
+- **Organization** — name, URL, logo, contact (support@pulsecro.com), service areas
 - **WebSite** — name, URL, description
 - **SoftwareApplication** — category, features, offer pricing
 

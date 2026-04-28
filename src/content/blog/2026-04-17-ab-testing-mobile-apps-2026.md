@@ -2,7 +2,7 @@
 title: "A/B Testing for Mobile Apps and Mobile-First Sites in 2026"
 description: "How to run A/B tests designed for mobile users — thumb zones, load speed, and the key differences from desktop testing. Tools and tactics."
 pubDate: 2026-04-17
-author: "ClickVariant Team"
+author: "PulseCRO Team"
 tags: ["a/b testing mobile apps", "mobile a/b testing", "mobile cro", "mobile conversion optimisation", "a/b testing"]
 image: /blog/images/2026-04-17-ab-testing-mobile-apps-2026.png
 imageAlt: "A/B Testing for Mobile Apps and Mobile-First Sites in 2026"
@@ -11,8 +11,8 @@ faqs:
     a: "Mobile app A/B testing requires SDK integration in the app binary and a release cycle — you can't push changes instantly like you can on the web. Web-based mobile testing (mobile browsers and PWAs) uses the same JavaScript approach as desktop but requires mobile-specific design considerations: thumb zones, viewport sizing, and touch interaction patterns."
   - q: "What are thumb zones in A/B testing?"
     a: "Thumb zones are the areas of a mobile screen that users can comfortably reach with one thumb. The bottom third of the screen is the most reachable zone; the top corners are the hardest. A/B testing CTA placement using thumb zone theory — moving primary buttons from top-center to bottom-center — frequently produces 10–20% lift on mobile conversion rates."
-  - q: "Does ClickVariant work for mobile A/B testing?"
-    a: "Yes. ClickVariant works on mobile browsers and mobile-first websites. You can target tests to mobile-only visitors using the audience targeting feature (device type: mobile). The visual editor lets you reposition, resize, and modify elements specifically for mobile viewports. Native app A/B testing (iOS/Android binaries) requires a mobile SDK, which ClickVariant doesn't provide."
+  - q: "Does PulseCRO work for mobile A/B testing?"
+    a: "Yes. PulseCRO works on mobile browsers and mobile-first websites. You can target tests to mobile-only visitors using the audience targeting feature (device type: mobile). The visual editor lets you reposition, resize, and modify elements specifically for mobile viewports. Native app A/B testing (iOS/Android binaries) requires a mobile SDK, which PulseCRO doesn't provide."
   - q: "What is the minimum traffic needed to run A/B tests on a mobile-first site in India?"
     a: "With India's average mobile conversion rate of 1–1.5%, you need more traffic to reach significance than a Western site at 3–4%. To detect a 20% relative lift (1.2% → 1.44%): approximately 10,000 visitors total across variants. At 500 daily mobile visitors, that's a 20-day test. Focus on higher-effect-size tests (30%+ expected lift) if you have under 200 daily mobile visitors."
 ---
@@ -114,7 +114,7 @@ Desktop headlines are read with 2–3 seconds of focused attention. Mobile headl
 **Test:** Your current headline vs. a mobile-first version following these principles.
 
 **Example:**
-- Current: "ClickVariant — Visual A/B Testing Platform for Growth Teams"
+- Current: "PulseCRO — Visual A/B Testing Platform for Growth Teams"
 - Mobile variant: "Run A/B tests in 10 minutes"
 
 ### Test 6: Exit-Intent vs. Timed Scroll Popup
@@ -128,7 +128,7 @@ On mobile, traditional exit-intent popups (which detect mouse movement toward th
 
 **Test:** Which trigger timing produces the best completion rate for your popup goal (email capture, offer redemption, demo booking).
 
-ClickVariant's exit-intent popup experiment type (free on all plans) supports these triggers. Test different frequencies (once per session, once per user, always) to find the right cadence for your audience.
+PulseCRO's exit-intent popup experiment type (free on all plans) supports these triggers. Test different frequencies (once per session, once per user, always) to find the right cadence for your audience.
 
 ---
 
@@ -136,7 +136,7 @@ ClickVariant's exit-intent popup experiment type (free on all plans) supports th
 
 This distinction matters because the tools and implementation are different:
 
-**Mobile web (mobile-optimised websites):** Tested using standard A/B testing tools via JavaScript. ClickVariant, VWO, Optimizely — all work via a script tag in your site's `<head>`. No app release cycle required.
+**Mobile web (mobile-optimised websites):** Tested using standard A/B testing tools via JavaScript. PulseCRO, VWO, Optimizely — all work via a script tag in your site's `<head>`. No app release cycle required.
 
 **Native mobile apps (iOS/Android):** Requires SDK integration or Firebase A/B Testing, Amplitude Experiment, or similar. App-based tests require an app release to change variants (unless using server-side flags). This guide focuses on mobile web.
 
@@ -160,13 +160,13 @@ If your mobile traffic is 500 visitors/day, this test needs 30 days. If it's 5,0
 
 Don't run a test on 500 total visitors and declare a winner. You will make the wrong decision.
 
-ClickVariant's built-in sample size calculator (free on all plans) tells you exactly how long to run your specific test before calling it.
+PulseCRO's built-in sample size calculator (free on all plans) tells you exactly how long to run your specific test before calling it.
 
 ---
 
-## Setting Up a Mobile-Specific A/B Test in ClickVariant
+## Setting Up a Mobile-Specific A/B Test in PulseCRO
 
-ClickVariant's audience targeting lets you run tests on mobile visitors only — without affecting your desktop experience:
+PulseCRO's audience targeting lets you run tests on mobile visitors only — without affecting your desktop experience:
 
 1. Create a new A/B test
 2. Under Audience Rules, add a device filter: "Mobile" or "Tablet"
@@ -202,4 +202,4 @@ The highest-impact first step for any mobile testing programme is identifying wh
 
 Most companies find that their homepage converts mobile traffic at half the rate of desktop. That gap is your first test opportunity.
 
-→ [Start testing mobile variants with ClickVariant — free plan available](https://clickvariant.com)
+→ [Start testing mobile variants with PulseCRO — free plan available](https://pulsecro.com)

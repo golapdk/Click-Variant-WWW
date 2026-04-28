@@ -23,16 +23,16 @@ const {
   ogArticle,
 } = Astro.props;
 
-const SITE = 'https://clickvariant.com';
+const SITE = 'https://pulsecro.com';
 const canonicalUrl = `${SITE}${canonicalPath}`;
 const ogImageUrl = ogImage.startsWith('http') ? ogImage : `${SITE}${ogImage}`;
-const fullTitle = `${title} | ClickVariant`;
+const fullTitle = `${title} | PulseCRO`;
 
 // Base structured data always present on every page
 const orgSchema = {
   "@context": "https://schema.org",
   "@type": "Organization",
-  "name": "ClickVariant",
+  "name": "PulseCRO",
   "url": SITE,
   "logo": {
     "@type": "ImageObject",
@@ -42,7 +42,7 @@ const orgSchema = {
   },
   "contactPoint": {
     "@type": "ContactPoint",
-    "email": "support@clickvariant.com",
+    "email": "support@pulsecro.com",
     "contactType": "customer support",
     "areaServed": ["IN", "SG", "MY", "PH", "ID", "US", "GB"],
     "availableLanguage": "English"
@@ -53,7 +53,7 @@ const orgSchema = {
 const websiteSchema = {
   "@context": "https://schema.org",
   "@type": "WebSite",
-  "name": "ClickVariant",
+  "name": "PulseCRO",
   "url": SITE,
   "description": "No-code CRO platform — A/B testing, exit-intent popups, inline lead forms, and click heatmaps for any website.",
 };
@@ -82,26 +82,26 @@ const schemas = [
     {ogType === 'article' && ogArticle?.modifiedTime && <meta property="article:modified_time" content={ogArticle.modifiedTime} />}
     {ogType === 'article' && ogArticle?.author && <meta property="article:author" content={ogArticle.author} />}
     {ogType === 'article' && ogArticle?.tags?.map(tag => <meta property="article:tag" content={tag} />)}
-    <meta property="og:site_name" content="ClickVariant" />
+    <meta property="og:site_name" content="PulseCRO" />
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonicalUrl} />
     <meta property="og:image" content={ogImageUrl} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="ClickVariant — No-code CRO platform: A/B testing, popups, forms & heatmaps" />
+    <meta property="og:image:alt" content="PulseCRO — No-code CRO platform: A/B testing, popups, forms & heatmaps" />
     <meta property="og:locale" content="en_US" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:site" content="@clickvariant" />
+    <meta name="twitter:site" content="@pulsecro" />
     <meta name="twitter:title" content={fullTitle} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={ogImageUrl} />
-    <meta name="twitter:image:alt" content="ClickVariant — No-code CRO platform: A/B testing, popups, forms & heatmaps" />
+    <meta name="twitter:image:alt" content="PulseCRO — No-code CRO platform: A/B testing, popups, forms & heatmaps" />
 
     <!-- Additional SEO signals -->
-    <meta name="author" content="ClickVariant" />
+    <meta name="author" content="PulseCRO" />
     <meta name="keywords" content="A/B testing, split testing, conversion rate optimization, CRO, no-code CRO platform, visual editor, exit-intent popup, lead capture form, click heatmap, website optimization, landing page testing" />
     <meta name="theme-color" content="#943ff0" />
 

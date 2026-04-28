@@ -3,7 +3,7 @@ title: "Redirect URL Testing: When a Split URL Test Beats a Visual A/B Test"
 slug: redirect-url-testing-guide
 description: "Redirect URL testing is the right choice when you're comparing full-page concepts, not small element edits. Here's when to use it and how to run it."
 pubDate: 2026-04-23
-author: ClickVariant Team
+author: PulseCRO Team
 tags: [redirect testing, split url test, landing pages, cro]
 image: /blog/images/redirect-url-testing-guide.png
 imageAlt: "Redirect URL Testing: When a Split URL Test Beats a Visual A/B Test"
@@ -39,7 +39,7 @@ Use a redirect test when the change is so large that element-by-element editing 
 
 ## The common mistake
 
-Teams often use redirect tests for pages that do not get enough traffic. Full-page comparisons usually need more visitors because the variance is higher. Before launching, estimate the required sample using a [free sample size calculator](https://clickvariant.com/tools/sample-size-calculator/) and check the timeline with a [free A/B test duration calculator](https://clickvariant.com/tools/ab-test-duration-calculator/).
+Teams often use redirect tests for pages that do not get enough traffic. Full-page comparisons usually need more visitors because the variance is higher. Before launching, estimate the required sample using a [free sample size calculator](https://pulsecro.com/tools/sample-size-calculator/) and check the timeline with a [free A/B test duration calculator](https://pulsecro.com/tools/ab-test-duration-calculator/).
 
 If the result says you need eight weeks of traffic, you may be better off simplifying the test.
 
@@ -60,4 +60,4 @@ If you describe it as "different page, different structure, different message hi
 
 The best experimentation teams do not use the same test type for every situation. They choose the method that matches the size of the decision.
 
-**[Start your first A/B test free →](https://clickvariant.com)**
+**[Start your first A/B test free →](https://pulsecro.com)**

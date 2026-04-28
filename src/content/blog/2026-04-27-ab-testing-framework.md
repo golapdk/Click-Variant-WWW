@@ -2,7 +2,7 @@
 title: "How to Build an A/B Testing Framework for SaaS Teams in 2026"
 description: "A practical A/B testing framework for SaaS teams — how to prioritise tests, structure hypotheses, and build a repeatable experimentation programme from scratch."
 pubDate: 2026-04-27
-author: "ClickVariant Team"
+author: "PulseCRO Team"
 tags: ["ab testing framework", "experimentation programme", "conversion rate optimization", "saas growth", "a/b testing"]
 image: /blog/images/ab-testing-framework.png
 imageAlt: "How to Build an A/B Testing Framework for SaaS Teams in 2026"
@@ -95,7 +95,7 @@ Every A/B test requires a minimum number of conversions (not visitors) in each v
 
 **The rule of thumb:** If a test requires more than 4 weeks to reach sample size at your current traffic, either raise your MDE (look for bigger wins) or move the test to a higher-traffic page.
 
-Use ClickVariant's free [sample size calculator](/tools/sample-size-calculator/) to run these numbers before every test. Knowing your runtime upfront prevents the habit of peeking at results and calling tests early.
+Use PulseCRO's free [sample size calculator](/tools/sample-size-calculator/) to run these numbers before every test. Knowing your runtime upfront prevents the habit of peeking at results and calling tests early.
 
 ---
 
@@ -121,7 +121,7 @@ Every test needs one owner. Not a team, not "growth" — one named person who is
 - Monitoring the runtime
 - Writing the post-test summary
 
-In an early-stage Indian SaaS team of 3–8 people, this is often the founder or a single growth hire. ClickVariant is designed for this context — the visual editor means the owner doesn't need to file a developer ticket to implement a copy change or a layout test.
+In an early-stage Indian SaaS team of 3–8 people, this is often the founder or a single growth hire. PulseCRO is designed for this context — the visual editor means the owner doesn't need to file a developer ticket to implement a copy change or a layout test.
 
 ---
 
@@ -137,7 +137,7 @@ The standard protocol:
 3. Add 20% buffer
 4. Set a calendar reminder for that date. Do not look at the results until then.
 
-If you're running on ClickVariant, the platform shows you a confidence meter. The rule: **don't declare a winner until the test hits 95% confidence AND has run for at least 2 full business weeks.** The 2-week minimum catches weekly traffic variations (Monday vs. Friday behavior is often dramatically different for SaaS).
+If you're running on PulseCRO, the platform shows you a confidence meter. The rule: **don't declare a winner until the test hits 95% confidence AND has run for at least 2 full business weeks.** The 2-week minimum catches weekly traffic variations (Monday vs. Friday behavior is often dramatically different for SaaS).
 
 ---
 
@@ -163,7 +163,7 @@ Most Indian SaaS teams at seed to Series B can realistically run **2–3 new tes
 
 **Tuesday:** New test hypothesis from the backlog goes through PIE scoring. The top-scored test gets assigned to an owner.
 
-**Wednesday/Thursday:** Implementation. For copy and layout tests, the owner sets this up in ClickVariant using the visual editor — typically 20–30 minutes per variant.
+**Wednesday/Thursday:** Implementation. For copy and layout tests, the owner sets this up in PulseCRO using the visual editor — typically 20–30 minutes per variant.
 
 **Friday:** Review tests currently running. Is the sample size on track? Any technical issues? Nothing else — no peeking at results.
 
@@ -190,7 +190,7 @@ If you want to launch your first structured test today:
 1. Open a spreadsheet. Write down 5 pages where users are leaving your funnel.
 2. For each page, write one hypothesis in the format above.
 3. Score each with PIE. Pick the top scorer.
-4. Use ClickVariant's [sample size calculator](/tools/sample-size-calculator/) to set your minimum sample and estimated runtime.
+4. Use PulseCRO's [sample size calculator](/tools/sample-size-calculator/) to set your minimum sample and estimated runtime.
 5. Use the visual editor to create your variant — no developer needed.
 6. Set the calendar reminder for your observation window.
 7. Write the hypothesis and primary metric down in your team wiki before the test goes live.
@@ -199,10 +199,10 @@ That's your framework. It starts with 5 hypotheses and 1 live test. Everything e
 
 ---
 
-## Running Your First A/B Test on ClickVariant
+## Running Your First A/B Test on PulseCRO
 
-ClickVariant is built for teams that need a framework-friendly experimentation tool at a startup budget. The visual editor handles copy, layout, and CTA tests without engineering help. The [sample size calculator](/tools/sample-size-calculator/) is free on all plans — use it before every test, not after. Statistical significance is reported in real-time, and you declare a winner manually so no test gets killed by an automated algorithm on Day 3.
+PulseCRO is built for teams that need a framework-friendly experimentation tool at a startup budget. The visual editor handles copy, layout, and CTA tests without engineering help. The [sample size calculator](/tools/sample-size-calculator/) is free on all plans — use it before every test, not after. Statistical significance is reported in real-time, and you declare a winner manually so no test gets killed by an automated algorithm on Day 3.
 
 For Indian SaaS teams, the Pro plan at ₹1,650/month includes audience targeting (useful if you want to segment Indian vs. global traffic in the same test), redirect experiments, and funnel analysis across test variants.
 
-Start your first structured experiment at [clickvariant.com](https://clickvariant.com).
+Start your first structured experiment at [pulsecro.com](https://pulsecro.com).

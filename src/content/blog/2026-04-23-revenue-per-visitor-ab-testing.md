@@ -3,7 +3,7 @@ title: "Revenue per Visitor vs Conversion Rate: What A/B Tests Should Actually O
 slug: revenue-per-visitor-ab-testing
 description: "Conversion rate is not always the right north-star. Revenue per visitor often gives a better answer for pricing, checkout, and lead-quality tests."
 pubDate: 2026-04-23
-author: ClickVariant Team
+author: PulseCRO Team
 tags: [a/b testing, conversion rate, revenue uplift, cro]
 image: /blog/images/revenue-per-visitor-ab-testing.png
 imageAlt: "Revenue per Visitor vs Conversion Rate: What A/B Tests Should Actually Optimize"
@@ -51,7 +51,7 @@ The best setup is usually:
 - secondary metric: conversion rate
 - guardrails: AOV, refund rate, churn, lead quality
 
-When the result is in, use a [free conversion rate calculator](https://clickvariant.com/tools/conversion-rate-calculator/) to understand the raw lift and confidence interval, then use a [free revenue uplift calculator](https://clickvariant.com/tools/revenue-uplift-calculator/) to translate that lift into monthly value.
+When the result is in, use a [free conversion rate calculator](https://pulsecro.com/tools/conversion-rate-calculator/) to understand the raw lift and confidence interval, then use a [free revenue uplift calculator](https://pulsecro.com/tools/revenue-uplift-calculator/) to translate that lift into monthly value.
 
 ## Where this matters most in India and SEA
 
@@ -65,4 +65,4 @@ If the page directly touches money, optimize for money. If the page is one step 
 
 Good A/B testing does not just answer "which page converts better?" It answers "which version grows the business more?"
 
-**[Start your first A/B test free →](https://clickvariant.com)**
+**[Start your first A/B test free →](https://pulsecro.com)**

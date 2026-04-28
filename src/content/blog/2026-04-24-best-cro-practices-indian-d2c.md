@@ -3,7 +3,7 @@ title: "Best CRO Practices for Indian D2C Brands in 2026"
 slug: best-cro-practices-indian-d2c
 description: "The highest-ROI CRO practices for Indian D2C brands in 2026, from trust and prepaid framing to mobile-first PDP and checkout testing."
 pubDate: 2026-04-24
-author: ClickVariant Team
+author: PulseCRO Team
 tags: [cro, d2c, india, ecommerce]
 keywords: [best cro practices india d2c, indian d2c conversion optimization]
 image: /blog/images/best-cro-practices-indian-d2c.png
@@ -103,7 +103,7 @@ A higher conversion rate is not always a better business result.
 
 If one variant drives more low-value COD orders and another drives slightly fewer but higher-quality prepaid orders, the second variant may be the real winner.
 
-That is why revenue per visitor and order mix often matter more than raw conversion rate on pricing, PDP, and checkout tests. Use a free [revenue uplift calculator](https://clickvariant.com/tools/revenue-uplift-calculator/) when the test affects average order value or purchase quality.
+That is why revenue per visitor and order mix often matter more than raw conversion rate on pricing, PDP, and checkout tests. Use a free [revenue uplift calculator](https://pulsecro.com/tools/revenue-uplift-calculator/) when the test affects average order value or purchase quality.
 
 ## 7. Keep the test queue brutally short
 
@@ -137,7 +137,7 @@ A lot of D2C brands know what to test but never build the habit because the tool
 
 That is where lightweight visual experimentation becomes important. If every test requires developer time or enterprise pricing, the team stops testing.
 
-ClickVariant is built around that gap: A/B testing, exit-intent popups, inline forms, and heatmaps at startup and D2C-friendly pricing. The goal is simple: let the growth team ship real experiments without turning each idea into a long project.
+PulseCRO is built around that gap: A/B testing, exit-intent popups, inline forms, and heatmaps at startup and D2C-friendly pricing. The goal is simple: let the growth team ship real experiments without turning each idea into a long project.
 
 ## Final takeaway
 
@@ -153,4 +153,4 @@ Start where the money is:
 
 That is where the compounding gains usually start.
 
-**Start your first D2C test free at [clickvariant.com](https://clickvariant.com).**
+**Start your first D2C test free at [pulsecro.com](https://pulsecro.com).**

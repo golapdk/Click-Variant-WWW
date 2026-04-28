@@ -2,7 +2,7 @@
 title: "Shopify A/B Testing in 2026: What Rollouts Can and Can't Do"
 description: "Shopify launched free A/B testing in 2026. But Rollouts has serious limitations. Here's what it can't do — and when you need a dedicated tool."
 pubDate: 2026-04-13
-author: "ClickVariant Team"
+author: "PulseCRO Team"
 tags: ["a/b testing", "shopify", "cro", "shopify rollouts"]
 image: /blog/images/2026-04-13-shopify-ab-testing-2026.jpg
 imageAlt: "Shopify A/B Testing in 2026: What Rollouts Can and Can't Do"
@@ -12,9 +12,9 @@ faqs:
   - q: "What can Shopify Rollouts do that third-party tools can't?"
     a: "Rollouts is deeply integrated with Shopify's theme system — it handles Liquid template serving and variant assignment natively. For full theme redesign tests (comparing two entirely different store designs), Rollouts is the easiest option. It's free and requires no external snippet."
   - q: "What can't Shopify Rollouts do?"
-    a: "Rollouts cannot: test individual page elements (headline copy, button text, image placement); run tests on product pages or the cart independently; target by audience segment (device, traffic source, location); run redirect tests to external URLs; or provide heatmaps and click tracking. For element-level and copy testing, you still need a third-party tool like ClickVariant."
-  - q: "How do I install ClickVariant on Shopify?"
-    a: "In Shopify: go to Online Store → Themes → Edit code → theme.liquid. Paste the ClickVariant snippet just before the closing </head> tag. Save. ClickVariant then loads on every page of your store and you can use the visual editor to create variants of any element — product page CTAs, collection page layout, cart page copy — without touching theme code again."
+    a: "Rollouts cannot: test individual page elements (headline copy, button text, image placement); run tests on product pages or the cart independently; target by audience segment (device, traffic source, location); run redirect tests to external URLs; or provide heatmaps and click tracking. For element-level and copy testing, you still need a third-party tool like PulseCRO."
+  - q: "How do I install PulseCRO on Shopify?"
+    a: "In Shopify: go to Online Store → Themes → Edit code → theme.liquid. Paste the PulseCRO snippet just before the closing </head> tag. Save. PulseCRO then loads on every page of your store and you can use the visual editor to create variants of any element — product page CTAs, collection page layout, cart page copy — without touching theme code again."
 ---
 
 Shopify just launched free A/B testing. Here's the catch.
@@ -112,11 +112,11 @@ If any of these sound like you, you've outgrown Rollouts.
 
 ---
 
-## ClickVariant vs Shopify Rollouts: A Quick Comparison
+## PulseCRO vs Shopify Rollouts: A Quick Comparison
 
-Here's how Shopify Rollouts and ClickVariant stack up side by side.
+Here's how Shopify Rollouts and PulseCRO stack up side by side.
 
-| Feature | Shopify Rollouts | ClickVariant |
+| Feature | Shopify Rollouts | PulseCRO |
 |---|---|---|
 | Theme variant testing | Yes | Yes |
 | Checkout testing | No | Yes |
@@ -132,7 +132,7 @@ Here's how Shopify Rollouts and ClickVariant stack up side by side.
 
 Rollouts wins on price — it's free. But for any test that connects to revenue, it lacks the tooling to know if what you're doing is working.
 
-ClickVariant's Pro plan starts at $20/month and gives you conversion tracking, statistical reporting, multi-variant tests, and checkout testing. No developer required. The visual element picker lets you set up a test in minutes.
+PulseCRO's Pro plan starts at $20/month and gives you conversion tracking, statistical reporting, multi-variant tests, and checkout testing. No developer required. The visual element picker lets you set up a test in minutes.
 
 ---
 
@@ -144,4 +144,4 @@ But **Shopify A/B testing** at the level that actually moves revenue requires mo
 
 If you've hit the ceiling of what Rollouts can tell you, it's time for a dedicated tool.
 
-**Start your free trial at [clickvariant.com](https://clickvariant.com)** — no developer needed, set up your first test in under 10 minutes.
+**Start your free trial at [pulsecro.com](https://pulsecro.com)** — no developer needed, set up your first test in under 10 minutes.

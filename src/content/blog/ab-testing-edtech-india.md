@@ -2,7 +2,7 @@
 title: "A/B Testing for EdTech: How Online Learning Platforms Improve Course Enrolment"
 description: "How Indian EdTech platforms and online learning brands use A/B testing to improve course enrolment, demo conversion, and student activation rates."
 pubDate: 2026-04-19
-author: "ClickVariant Team"
+author: "PulseCRO Team"
 tags: ["ab testing edtech", "edtech conversion rate", "course enrolment conversion", "online learning conversion", "ab testing india edtech"]
 image: /blog/images/ab-testing-edtech-india.png
 imageAlt: "A/B Testing for EdTech: How Online Learning Platforms Improve Course Enrolment"
@@ -10,7 +10,7 @@ faqs:
   - q: "What should EdTech brands test first?"
     a: "Start with the course landing page CTA — specifically the button copy and placement. 'Enrol now' vs 'Start learning today' vs 'Watch a free lesson' can produce 20–35% differences in click rate. The second highest-impact test is social proof type: employer logos vs student outcomes vs testimonials."
   - q: "How do EdTech platforms A/B test without a developer?"
-    a: "ClickVariant's visual editor lets your marketing team test any element on a course page — headline, CTA copy, social proof, price display, or curriculum section — without writing code. You install the script tag once (5 minutes) and run experiments from the dashboard."
+    a: "PulseCRO's visual editor lets your marketing team test any element on a course page — headline, CTA copy, social proof, price display, or curriculum section — without writing code. You install the script tag once (5 minutes) and run experiments from the dashboard."
   - q: "What conversion rate should EdTech course pages aim for?"
     a: "For high-ticket courses (₹5,000+), a 1.5–3% conversion rate from paid traffic is strong. For free course sign-ups or webinar registrations, 5–15% is achievable. The highest-impact improvement for most EdTech brands is not the course page itself but the post-click activation sequence."
 ---
@@ -147,12 +147,12 @@ Run these tests in this order:
 
 ## What Tools You Need
 
-**For course landing page tests:** ClickVariant. Visual editor, click any element, no developer needed after one-time setup.
+**For course landing page tests:** PulseCRO. Visual editor, click any element, no developer needed after one-time setup.
 
 **For email sequence tests:** Your ESP (Mailchimp, Klaviyo, ConvertKit) has built-in A/B.
 
-**For activation tracking:** Set up a custom conversion goal in ClickVariant: "video play click" on your first lesson page. Track which landing page variant produces the most students who watch lesson 1.
+**For activation tracking:** Set up a custom conversion goal in PulseCRO: "video play click" on your first lesson page. Track which landing page variant produces the most students who watch lesson 1.
 
-**Cost:** ClickVariant Pro at ₹1,650/month. Run as many concurrent tests as your traffic supports.
+**Cost:** PulseCRO Pro at ₹1,650/month. Run as many concurrent tests as your traffic supports.
 
-[Start your first EdTech A/B test →](https://clickvariant.com)
+[Start your first EdTech A/B test →](https://pulsecro.com)

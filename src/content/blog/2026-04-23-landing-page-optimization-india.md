@@ -3,7 +3,7 @@ title: "Landing Page Optimization India: The Highest-ROI Tests for SaaS Teams"
 slug: landing-page-optimization-india
 description: "Landing page optimization in India needs a different playbook: lower search volume, mobile-first traffic, trust-sensitive buyers, and tighter budgets."
 pubDate: 2026-04-23
-author: ClickVariant Team
+author: PulseCRO Team
 tags: [landing page optimization, India, saas, cro]
 image: /blog/images/landing-page-optimization-india.png
 imageAlt: "Landing Page Optimization India: The Highest-ROI Tests for SaaS Teams"
@@ -40,7 +40,7 @@ For Indian D2C and SaaS teams alike, mobile also matters more. A variant that lo
 
 ## How to avoid wasting six weeks
 
-Before you launch anything, calculate whether the page can realistically finish a test. Use a [free sample size calculator](https://clickvariant.com/tools/sample-size-calculator/) and a [free A/B test duration calculator](https://clickvariant.com/tools/ab-test-duration-calculator/). If the page cannot support the test, move to a higher-traffic page or test a larger change.
+Before you launch anything, calculate whether the page can realistically finish a test. Use a [free sample size calculator](https://pulsecro.com/tools/sample-size-calculator/) and a [free A/B test duration calculator](https://pulsecro.com/tools/ab-test-duration-calculator/). If the page cannot support the test, move to a higher-traffic page or test a larger change.
 
 This is especially important for niche Indian B2B SaaS categories where search and paid volume are limited.
 
@@ -55,8 +55,8 @@ That sequence creates more learning than ten tiny experiments.
 
 ## Use calculators and business math, not gut feel
 
-Once the page is live, translate the result into business value. A 12% lift on a demo page may look modest until you run it through a [free revenue uplift calculator](https://clickvariant.com/tools/revenue-uplift-calculator/) and see what it means for monthly pipeline.
+Once the page is live, translate the result into business value. A 12% lift on a demo page may look modest until you run it through a [free revenue uplift calculator](https://pulsecro.com/tools/revenue-uplift-calculator/) and see what it means for monthly pipeline.
 
 Indian SaaS teams do not need more generic CRO theory. They need a testing process that respects lower volume, mobile-first behaviour, and budget reality. That is what good landing page optimisation in India looks like.
 
-**[Start your first A/B test free →](https://clickvariant.com)**
+**[Start your first A/B test free →](https://pulsecro.com)**

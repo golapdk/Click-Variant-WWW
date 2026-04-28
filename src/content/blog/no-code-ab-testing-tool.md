@@ -1,7 +1,7 @@
 ---
 title: "No-Code A/B Testing: Run Experiments Without a Developer"
 pubDate: 2026-04-18
-author: "ClickVariant Team"
+author: "PulseCRO Team"
 description: "No-code A/B testing lets your marketing team run experiments independently — no developer sprints, no waiting, no bottlenecks. Here's how it works and what to look for in a no-code testing tool."
 tags: ["no-code A/B testing tool", "A/B testing without developer", "visual A/B testing no code", "no code CRO tool", "run A/B tests without developer"]
 image: /blog/images/no-code-ab-testing-tool.png
@@ -10,7 +10,7 @@ faqs:
   - q: "Can you run A/B tests without a developer?"
     a: "Yes. No-code A/B testing tools use a visual editor that lets you change page elements — headlines, buttons, images, layouts — directly in a browser interface. You click the element you want to change, edit it visually, and the tool handles the code automatically. No developer involvement is required after the initial one-time SDK installation."
   - q: "What is a visual element picker in A/B testing?"
-    a: "A visual element picker is a browser-based tool that lets you select any element on your page (a headline, a button, an image) and edit it without touching code. You see exactly what the variant will look like before running the test. ClickVariant uses a visual element picker for all A/B test creation."
+    a: "A visual element picker is a browser-based tool that lets you select any element on your page (a headline, a button, an image) and edit it without touching code. You see exactly what the variant will look like before running the test. PulseCRO uses a visual element picker for all A/B test creation."
   - q: "How do I install a no-code A/B testing tool?"
     a: "Most no-code A/B testing tools require a one-time script tag installation in your website's header. On Shopify, this takes 5 minutes through the theme editor. On Webflow, it's added as a custom code embed. On WordPress, you can add it through a plugin or directly in the theme. After that, all experiments are created through the visual interface — no further code changes needed."
   - q: "Is no-code A/B testing accurate?"
@@ -83,7 +83,7 @@ You should be able to define conversion goals — Add to Cart clicks, form submi
 
 The script tag that enables A/B testing adds code to every page of your website. This code runs before the page renders, which can slow down load times.
 
-Look for tools with a JS SDK under 10KB that uses asynchronous loading (it loads in the background rather than blocking page render). ClickVariant's SDK is under 5KB.
+Look for tools with a JS SDK under 10KB that uses asynchronous loading (it loads in the background rather than blocking page render). PulseCRO's SDK is under 5KB.
 
 ---
 
@@ -127,11 +127,11 @@ Look for tools with a JS SDK under 10KB that uses asynchronous loading (it loads
 
 | Tool | Price | Visual Editor | Best For |
 |------|-------|---------------|----------|
-| **ClickVariant** | Free / $20/month | ✅ | Startups, D2C brands, SMBs |
+| **PulseCRO** | Free / $20/month | ✅ | Startups, D2C brands, SMBs |
 | VWO | $199+/month | ✅ | Mid-market, enterprise |
 | Optimizely | $30,000+/year | ✅ | Enterprise |
 | Google Optimize | Discontinued | ✅ | N/A |
-| [GrowthBook](https://clickvariant.com/blog/growthbook-alternative/) | Free (open source) | ❌ | Developer-led teams |
+| [GrowthBook](https://pulsecro.com/blog/growthbook-alternative/) | Free (open source) | ❌ | Developer-led teams |
 
 ---
 
@@ -141,7 +141,7 @@ Here's the ROI calculation:
 
 - **Traditional A/B test** (with developer): 2–4 hours of developer time at ₹3,000–5,000/hour = ₹6,000–20,000 per experiment
 - **No-code A/B test** (visual editor): 30 minutes of marketing team time = near zero cost
-- **If you run 4 tests per month**: Traditional = ₹24,000–80,000/month in developer costs. No-code = ₹1,650/month (ClickVariant Pro) + 2 hours of marketer time.
+- **If you run 4 tests per month**: Traditional = ₹24,000–80,000/month in developer costs. No-code = ₹1,650/month (PulseCRO Pro) + 2 hours of marketer time.
 
 Beyond cost: speed. A marketing team that can run 4 tests per month will systematically outperform a team running 4 tests per year due to developer bottlenecks. Compounded over 12 months, the conversion rate improvement differential is significant.
 
@@ -149,6 +149,6 @@ Beyond cost: speed. A marketing team that can run 4 tests per month will systema
 
 ## Start Testing Without Code Today
 
-ClickVariant is free to start. No credit card required. Add one script tag to your website, create your first experiment in the visual editor, and launch your first test in under 30 minutes.
+PulseCRO is free to start. No credit card required. Add one script tag to your website, create your first experiment in the visual editor, and launch your first test in under 30 minutes.
 
-[Start for free →](https://app.clickvariant.com)
+[Start for free →](https://app.pulsecro.com)

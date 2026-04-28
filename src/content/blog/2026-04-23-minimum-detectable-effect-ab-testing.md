@@ -3,7 +3,7 @@ title: "Minimum Detectable Effect in A/B Testing: The Metric Most Teams Skip"
 slug: minimum-detectable-effect-ab-testing
 description: "Minimum detectable effect decides whether your A/B test is realistic before it starts. Most teams skip it and waste weeks on inconclusive tests."
 pubDate: 2026-04-23
-author: ClickVariant Team
+author: PulseCRO Team
 tags: [a/b testing, statistics, mde, sample size]
 image: /blog/images/minimum-detectable-effect-ab-testing.png
 imageAlt: "Minimum Detectable Effect in A/B Testing: The Metric Most Teams Skip"
@@ -25,7 +25,7 @@ Minimum detectable effect, or MDE, is the smallest lift worth detecting. If your
 
 MDE controls your required sample size. The smaller the lift you want to detect, the more visitors you need. That is why teams with modest traffic must be honest about what is realistic.
 
-If you care about a 20% relative lift, your test can finish much sooner than if you are trying to prove a 5% lift. Before you launch, use a [free sample size calculator](https://clickvariant.com/tools/sample-size-calculator/) and enter:
+If you care about a 20% relative lift, your test can finish much sooner than if you are trying to prove a 5% lift. Before you launch, use a [free sample size calculator](https://pulsecro.com/tools/sample-size-calculator/) and enter:
 - baseline conversion rate
 - desired confidence
 - desired power
@@ -61,8 +61,8 @@ High-traffic pages can justify smaller MDE targets because they finish faster. L
 
 Once the test is live, MDE keeps you disciplined. If your planned threshold was a 15% lift and the result comes back at 3%, you can stop pretending you found a meaningful win. That makes the next decision easier.
 
-If you want to connect the stats to business impact, run the result through a [free revenue uplift calculator](https://clickvariant.com/tools/revenue-uplift-calculator/) after the test. Small lifts look less impressive when translated into actual monthly value.
+If you want to connect the stats to business impact, run the result through a [free revenue uplift calculator](https://pulsecro.com/tools/revenue-uplift-calculator/) after the test. Small lifts look less impressive when translated into actual monthly value.
 
 The best experimentation teams decide what matters before launch. That is what minimum detectable effect is really for.
 
-**[Start your first A/B test free →](https://clickvariant.com)**
+**[Start your first A/B test free →](https://pulsecro.com)**

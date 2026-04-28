@@ -2,7 +2,7 @@
 title: "A/B Testing for Subscription D2C Brands: The Conversion and Retention Playbook"
 description: "How subscription D2C brands in India use A/B testing to improve trial-to-paid conversion and reduce churn. Includes tests for femtech, health, and beauty subscription brands."
 pubDate: 2026-04-19
-author: "ClickVariant Team"
+author: "PulseCRO Team"
 tags: ["ab testing subscription d2c", "d2c subscription conversion", "subscription trial conversion", "a/b testing d2c india", "crm retention testing"]
 image: /blog/images/ab-testing-subscription-d2c-brands.png
 imageAlt: "A/B Testing for Subscription D2C Brands: The Conversion and Retention Playbook"
@@ -10,7 +10,7 @@ faqs:
   - q: "What should subscription D2C brands test first?"
     a: "Start with the subscription trial page — specifically the offer framing (e.g., '₹199 trial for 3 months' vs '3 months free, then ₹499/month'). Trial page conversion is the highest-leverage test for subscription D2C because every percentage point improvement compounds across the customer lifetime."
   - q: "How do you A/B test a subscription page on Shopify?"
-    a: "Install ClickVariant's script tag on your Shopify store (one-time, 5 minutes). Open the visual editor, select your subscription plan page, and use the element picker to edit the headline, CTA, or pricing display. Set your conversion goal to 'subscription add to cart' click. Launch and read results with statistical significance."
+    a: "Install PulseCRO's script tag on your Shopify store (one-time, 5 minutes). Open the visual editor, select your subscription plan page, and use the element picker to edit the headline, CTA, or pricing display. Set your conversion goal to 'subscription add to cart' click. Launch and read results with statistical significance."
   - q: "What is a good conversion rate for a D2C subscription trial page?"
     a: "For Indian health and wellness D2C subscription brands, a 3–5% trial conversion rate from organic or paid traffic is strong. Brands using active A/B testing typically achieve 5–8% trial conversion rates over 6–12 months of systematic testing."
 ---
@@ -122,13 +122,13 @@ For Indian health D2C, progress-based renewal emails outperform promotional emai
 
 ## The Tools You Need
 
-**For subscription trial page testing:** A/B testing with visual editor (ClickVariant). You should be running at least one trial page test at all times.
+**For subscription trial page testing:** A/B testing with visual editor (PulseCRO). You should be running at least one trial page test at all times.
 
 **For trial → paid and cancel flow testing:** The same tool works — you're testing specific pages in your Shopify/custom store flow.
 
 **For renewal email A/B testing:** Your email platform (Klaviyo, Mailchimp) has built-in A/B testing for email campaigns.
 
-**Cost:** ClickVariant Pro at ₹1,650/month runs all page-level tests. Klaviyo email A/B testing is included in their paid plans. Total CRO stack: ₹2,000–5,000/month for a subscription D2C brand doing ₹1Cr+/month in revenue.
+**Cost:** PulseCRO Pro at ₹1,650/month runs all page-level tests. Klaviyo email A/B testing is included in their paid plans. Total CRO stack: ₹2,000–5,000/month for a subscription D2C brand doing ₹1Cr+/month in revenue.
 
 ---
 
@@ -144,4 +144,4 @@ If you're just starting A/B testing, run these in sequence:
 
 Run each test to statistical significance (95%+) before moving to the next.
 
-[Start testing with ClickVariant →](https://clickvariant.com)
+[Start testing with PulseCRO →](https://pulsecro.com)

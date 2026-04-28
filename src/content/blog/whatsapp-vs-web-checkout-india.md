@@ -2,7 +2,7 @@
 title: "WhatsApp Checkout vs. Web Cart: Which Converts Better for Indian D2C?"
 description: "Should your Indian D2C brand use WhatsApp for checkout? Learn the A/B test results comparing WhatsApp-first vs. standard web carts."
 pubDate: 2026-04-26
-author: "ClickVariant Team"
+author: "PulseCRO Team"
 tags: ["d2c", "india", "whatsapp marketing"]
 image: /blog/images/whatsapp-vs-web-checkout-india.png
 imageAlt: "WhatsApp Checkout vs. Web Cart: Which Converts Better for Indian D2C?"
@@ -19,7 +19,7 @@ If you are running a D2C brand in India in 2026, you’ve faced the dilemma: Sho
 
 The "Buy on WhatsApp" button is everywhere. But does it actually make you more money? Or is it just adding friction for your most high-intent customers?
 
-At ClickVariant, we’ve analyzed data from dozens of [A/B tests for Indian D2C brands](/blog/ab-testing-indian-d2c-brands). Here is the honest breakdown of WhatsApp-first vs. Web-first checkout.
+At PulseCRO, we’ve analyzed data from dozens of [A/B tests for Indian D2C brands](/blog/ab-testing-indian-d2c-brands). Here is the honest breakdown of WhatsApp-first vs. Web-first checkout.
 
 ## The Rise of WhatsApp-First Commerce in India
 
@@ -51,7 +51,7 @@ Before you make the switch, use our [Revenue Uplift Calculator](/tools/revenue-u
 
 You shouldn't just switch to WhatsApp overnight. You should test it.
 
-Using ClickVariant, you can easily run a redirect test:
+Using PulseCRO, you can easily run a redirect test:
 1.  **Group A (Control):** Users are sent to the standard /cart page.
 2.  **Group B (Variant):** The "Add to Cart" button is replaced with "Buy on WhatsApp," which opens a pre-filled chat.
 
@@ -62,4 +62,4 @@ Track not just the clicks, but the final revenue and the RTO status of those ord
 - **Use WhatsApp Checkout** if your audience is primarily in Tier 2/3 cities, your product requires high trust (e.g., jewelry or expensive electronics), or your RTO rates are killing your margins.
 - **Stick to Web Cart** if you are targeting high-income urban users who value speed and "one-tap" UPI payments.
 
-Test your checkout flow today. Start free with ClickVariant.
+Test your checkout flow today. Start free with PulseCRO.

@@ -2,19 +2,19 @@
 title: "Affordable CRO Tool India 2026: Best Options Under ₹2,000/Month"
 description: "VWO now starts at ₹25,000/month. Here are the best affordable conversion rate optimization tools for Indian startups and D2C brands in 2026 — all under ₹2,000/month."
 pubDate: 2026-04-22
-author: "ClickVariant Team"
+author: "PulseCRO Team"
 tags: ["affordable CRO tool India", "cheap CRO tool India", "VWO alternative India", "conversion rate optimization India", "CRO tool India"]
 image: /blog/images/affordable-cro-tool-india-2026.png
 imageAlt: "Affordable CRO Tool India 2026: Best Options Under ₹2,000/Month"
 faqs:
   - q: "What is the most affordable CRO tool in India?"
-    a: "ClickVariant is the most affordable full-featured CRO tool for Indian businesses at ₹1,650/month (Pro plan). It includes a visual A/B testing editor, exit-intent popups (free on all plans including free), heatmaps, and statistical significance reporting — with INR billing. VWO, the closest Indian-built alternative, now starts at ₹25,000/month after the 2026 merger with AB Tasty."
+    a: "PulseCRO is the most affordable full-featured CRO tool for Indian businesses at ₹1,650/month (Pro plan). It includes a visual A/B testing editor, exit-intent popups (free on all plans including free), heatmaps, and statistical significance reporting — with INR billing. VWO, the closest Indian-built alternative, now starts at ₹25,000/month after the 2026 merger with AB Tasty."
   - q: "Is VWO still affordable for Indian startups in 2026?"
-    a: "No. After Everstone PE acquired Wingify and merged it with AB Tasty in January 2026, VWO repriced for enterprise. Their SMB plans now start at ₹25,000–30,000/month. For seed-stage startups and D2C brands, ClickVariant at ₹1,650/month is the affordable alternative built for the same market."
-  - q: "Does ClickVariant support INR billing and GST invoices?"
-    a: "Yes. ClickVariant bills in INR at ₹1,650/month for Pro and ₹8,250/month for Pro Plus. Select India as your billing country during checkout and you'll receive GST-compliant invoices automatically."
-  - q: "What does the ClickVariant free plan include?"
-    a: "ClickVariant's free plan includes A/B testing with a visual editor, exit-intent popups, heatmap experiments, statistical significance (both Bayesian and frequentist), and full analytics reports — no credit card required. The exit-intent popup alone is worth the install: competitors like Privy ($30/month) and Wisepops ($49/month) charge separately for this feature."
+    a: "No. After Everstone PE acquired Wingify and merged it with AB Tasty in January 2026, VWO repriced for enterprise. Their SMB plans now start at ₹25,000–30,000/month. For seed-stage startups and D2C brands, PulseCRO at ₹1,650/month is the affordable alternative built for the same market."
+  - q: "Does PulseCRO support INR billing and GST invoices?"
+    a: "Yes. PulseCRO bills in INR at ₹1,650/month for Pro and ₹8,250/month for Pro Plus. Select India as your billing country during checkout and you'll receive GST-compliant invoices automatically."
+  - q: "What does the PulseCRO free plan include?"
+    a: "PulseCRO's free plan includes A/B testing with a visual editor, exit-intent popups, heatmap experiments, statistical significance (both Bayesian and frequentist), and full analytics reports — no credit card required. The exit-intent popup alone is worth the install: competitors like Privy ($30/month) and Wisepops ($49/month) charge separately for this feature."
 ---
 
 # Affordable CRO Tool India 2026: Best Options Under ₹2,000/Month
@@ -48,7 +48,7 @@ CRO isn't expensive. Using the wrong tool is.
 | Optimizely | $1,000+/month | US enterprise pricing, no INR option |
 | Convert.com | $99–$399/month | US-focused, no India-specific support |
 | Google Optimize | Discontinued | Sunset September 2023 |
-| **ClickVariant** | **₹1,650/month (Pro)** | **India-first pricing, INR billing** |
+| **PulseCRO** | **₹1,650/month (Pro)** | **India-first pricing, INR billing** |
 
 The market has created a vacuum at the ₹500–₹5,000/month tier. Indian startups need a real CRO tool at this price point.
 
@@ -72,7 +72,7 @@ Before comparing tools, know what you actually need:
 
 ## Best Affordable CRO Tools for India 2026
 
-### 1. ClickVariant — ₹1,650/month (Pro)
+### 1. PulseCRO — ₹1,650/month (Pro)
 
 Built for the India/SEA market. ₹1,650/month gets you:
 
@@ -92,7 +92,7 @@ The free plan includes A/B testing, heatmaps, exit-intent popups, and full repor
 
 ### 2. Humblytics — ~₹1,570/month ($19/month)
 
-US-based tool at competitive price. Feature set is lighter than ClickVariant — primarily A/B testing without the popup or heatmap layer.
+US-based tool at competitive price. Feature set is lighter than PulseCRO — primarily A/B testing without the popup or heatmap layer.
 
 **Limitation:** No India-specific support, USD billing only.
 
@@ -104,9 +104,9 @@ Open source. Requires DevOps setup and developer-first workflow. No visual edito
 
 ---
 
-## ClickVariant Free Plan vs VWO vs AB Tasty
+## PulseCRO Free Plan vs VWO vs AB Tasty
 
-| Feature | ClickVariant (Free) | VWO (Cheapest paid) | AB Tasty |
+| Feature | PulseCRO (Free) | VWO (Cheapest paid) | AB Tasty |
 |---------|--------------------|--------------------|---------|
 | A/B Testing | ✅ | ✅ | ✅ |
 | Visual Editor | ✅ | ✅ | ✅ |
@@ -120,14 +120,14 @@ Open source. Requires DevOps setup and developer-first workflow. No visual edito
 
 ## For Shopify Brands: What to Know
 
-If you're on Shopify India, install ClickVariant by pasting your snippet in `theme.liquid` inside `<head>`. Takes 2 minutes. From there, your growth team can build and launch experiments without touching code again.
+If you're on Shopify India, install PulseCRO by pasting your snippet in `theme.liquid` inside `<head>`. Takes 2 minutes. From there, your growth team can build and launch experiments without touching code again.
 
-**Exit-intent popups on Shopify:** ClickVariant's exit-intent popup is free and works on Shopify. Competitors charge ₹5,000–₹15,000/month for this feature.
+**Exit-intent popups on Shopify:** PulseCRO's exit-intent popup is free and works on Shopify. Competitors charge ₹5,000–₹15,000/month for this feature.
 
 ---
 
 ## The Real Cost of Not Testing
 
-If your homepage converts at 2% and a tested variant converts at 2.6%, you've added 30% more output from the same ad spend. At ₹1,650/month, one successful test pays for 3 years of ClickVariant.
+If your homepage converts at 2% and a tested variant converts at 2.6%, you've added 30% more output from the same ad spend. At ₹1,650/month, one successful test pays for 3 years of PulseCRO.
 
-**[Try ClickVariant free →](https://clickvariant.com)**
+**[Try PulseCRO free →](https://pulsecro.com)**

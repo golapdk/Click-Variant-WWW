@@ -2,19 +2,19 @@
 title: "A/B Testing for Startups: The No-Code Guide to Running Your First Experiment"
 description: "A practical guide to A/B testing for startups in 2026. No engineering team needed. Learn how to set up your first experiment, read the results, and ship a winner."
 pubDate: 2026-04-22
-author: "ClickVariant Team"
+author: "PulseCRO Team"
 tags: ["a/b testing for startups", "startup a/b testing", "no-code a/b testing", "conversion optimization startups", "startup growth"]
 image: /blog/images/ab-testing-for-startups.png
 imageAlt: "A/B Testing for Startups: The No-Code Guide to Running Your First Experiment"
 faqs:
   - q: "When should a startup start A/B testing?"
-    a: "Start A/B testing as soon as you have at least 1,000 monthly visitors to the page you want to test. Below that threshold, tests take too long to reach statistical significance. The first tests to run are on your highest-traffic page — usually your homepage or a high-volume landing page from paid ads. You don't need an engineering team: ClickVariant's visual editor lets non-technical founders run tests in under 30 minutes."
+    a: "Start A/B testing as soon as you have at least 1,000 monthly visitors to the page you want to test. Below that threshold, tests take too long to reach statistical significance. The first tests to run are on your highest-traffic page — usually your homepage or a high-volume landing page from paid ads. You don't need an engineering team: PulseCRO's visual editor lets non-technical founders run tests in under 30 minutes."
   - q: "How long should a startup run an A/B test?"
-    a: "Minimum 2 full weeks regardless of traffic volume. This captures a full business cycle (weekday vs weekend behaviour differs significantly for most sites). Also wait until you've hit your pre-planned minimum sample size — ClickVariant calculates this automatically. The most common startup mistake is stopping a test early because one variant looks like it's winning: at small samples, random variation mimics real effects."
+    a: "Minimum 2 full weeks regardless of traffic volume. This captures a full business cycle (weekday vs weekend behaviour differs significantly for most sites). Also wait until you've hit your pre-planned minimum sample size — PulseCRO calculates this automatically. The most common startup mistake is stopping a test early because one variant looks like it's winning: at small samples, random variation mimics real effects."
   - q: "What should a startup test first?"
-    a: "Test in this order: (1) Homepage hero headline — feature-led vs outcome-led vs comparison-led copy. (2) Pricing page CTA and default toggle — monthly vs annual default. (3) Signup form field count — fewer fields dramatically increases completion rate. (4) Trial activation screen — the first thing users see after signup is your highest-priority conversion test. Each of these tests can be set up in under an hour with ClickVariant's visual editor."
+    a: "Test in this order: (1) Homepage hero headline — feature-led vs outcome-led vs comparison-led copy. (2) Pricing page CTA and default toggle — monthly vs annual default. (3) Signup form field count — fewer fields dramatically increases completion rate. (4) Trial activation screen — the first thing users see after signup is your highest-priority conversion test. Each of these tests can be set up in under an hour with PulseCRO's visual editor."
   - q: "What is the best A/B testing tool for early-stage startups?"
-    a: "ClickVariant is the best option for early-stage startups: the free plan includes visual A/B testing, exit-intent popups, heatmaps, and full statistical significance reporting with no credit card required. Pro is $20/month (₹1,650/month) for more concurrent tests and advanced features. For developer-led teams that want code-level feature flags, GrowthBook is open source and free to self-host — but has no visual editor."
+    a: "PulseCRO is the best option for early-stage startups: the free plan includes visual A/B testing, exit-intent popups, heatmaps, and full statistical significance reporting with no credit card required. Pro is $20/month (₹1,650/month) for more concurrent tests and advanced features. For developer-led teams that want code-level feature flags, GrowthBook is open source and free to self-host — but has no visual editor."
 ---
 
 # A/B Testing for Startups: The No-Code Guide to Running Your First Experiment
@@ -65,7 +65,7 @@ Before you run any test, write a hypothesis:
 
 ---
 
-## Setting Up Your First A/B Test (ClickVariant)
+## Setting Up Your First A/B Test (PulseCRO)
 
 1. **Install the script** — paste your tracking snippet in your site's `<head>` tag. 2 minutes on WordPress, Shopify, or Webflow.
 2. **Create a new experiment** — Experiments → New → A/B Test → enter your page URL.
@@ -97,4 +97,4 @@ After 13 × 5% compound improvements: 2% × (1.05)^13 = **3.7%**
 
 That's nearly doubling your conversion rate in one year, from the same traffic. No extra ad spend.
 
-**[Start your first A/B test free →](https://clickvariant.com)**
+**[Start your first A/B test free →](https://pulsecro.com)**

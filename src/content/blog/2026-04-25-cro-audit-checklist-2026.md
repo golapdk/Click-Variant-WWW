@@ -2,7 +2,7 @@
 title: "CRO Audit Checklist 2026: 40 Questions to Find Your Conversion Leaks"
 description: "A complete CRO audit checklist covering homepage, landing pages, pricing, checkout, and mobile. Find where your conversions are leaking before running your next A/B test."
 pubDate: 2026-04-25
-author: "ClickVariant Team"
+author: "PulseCRO Team"
 tags: ["cro audit checklist", "cro audit", "conversion rate optimization checklist", "cro", "landing page audit"]
 image: /blog/images/cro-audit-checklist-2026.png
 imageAlt: "CRO Audit Checklist 2026: 40 Questions to Find Your Conversion Leaks"
@@ -50,7 +50,7 @@ Before auditing anything else, confirm your measurement is accurate.
    — If you cannot see step-by-step drop-off in your funnel, you are auditing blind. Set up the funnel views before you begin.
 
 4. **Is your A/B testing tool installed correctly (no flicker, correct firing)?**
-   — In ClickVariant, go to **Settings → Installation** and verify the green checkmark. If tests are flickering, you are degrading user experience and potentially contaminating results.
+   — In PulseCRO, go to **Settings → Installation** and verify the green checkmark. If tests are flickering, you are degrading user experience and potentially contaminating results.
 
 5. **Are you separating mobile and desktop traffic in your analytics?**
    — Mobile and desktop users behave differently. An aggregate conversion rate masks mobile-specific problems that are often the largest gap.
@@ -173,7 +173,7 @@ This section deserves its own checklist because mobile conversion problems are a
 These final questions confirm you are set up to act on what the audit finds.
 
 35. **Have you installed a heatmap tool on your key pages?**
-    — Heatmaps (ClickVariant, Clarity, or Hotjar) confirm your hypotheses visually before you commit to an A/B test. Use a [sample size calculator](https://clickvariant.com/tools/sample-size-calculator/) to confirm the page has enough traffic.
+    — Heatmaps (PulseCRO, Clarity, or Hotjar) confirm your hypotheses visually before you commit to an A/B test. Use a [sample size calculator](https://pulsecro.com/tools/sample-size-calculator/) to confirm the page has enough traffic.
 
 36. **Do you have a documented test backlog?**
     — List every ⚠️ and ❌ from this audit with: page, hypothesis, expected effect, measurement method. Prioritise by traffic × commercial proximity.
@@ -185,7 +185,7 @@ These final questions confirm you are set up to act on what the audit finds.
     — A test result is worthless if nobody looks at it. Assign an owner for each experiment before it launches. Set a review date in your calendar.
 
 39. **Are you using statistical significance before declaring winners?**
-    — Use ClickVariant's built-in [A/B test significance calculator](https://clickvariant.com/tools/ab-test-calculator/) or the dashboard's significance indicator. Shipping winners before 95% confidence means acting on noise.
+    — Use PulseCRO's built-in [A/B test significance calculator](https://pulsecro.com/tools/ab-test-calculator/) or the dashboard's significance indicator. Shipping winners before 95% confidence means acting on noise.
 
 40. **Is there a documented process for learning from tests that did NOT show improvement?**
     — A test that "failed" still teaches you what does not work. Documenting null results prevents teams from retesting the same hypotheses and creates institutional knowledge about your specific audience.
@@ -202,7 +202,7 @@ After completing the audit:
 
 3. **Write hypotheses.** For each issue: "We believe that [change] will [improve metric] because [reason from audit evidence]."
 
-4. **Calculate sample sizes.** Use the [A/B test duration calculator](https://clickvariant.com/tools/ab-test-duration-calculator/) to confirm each test is feasible given your traffic.
+4. **Calculate sample sizes.** Use the [A/B test duration calculator](https://pulsecro.com/tools/ab-test-duration-calculator/) to confirm each test is feasible given your traffic.
 
 5. **Run in priority order.** One test per page at a time. Document results. Build on what you learn.
 

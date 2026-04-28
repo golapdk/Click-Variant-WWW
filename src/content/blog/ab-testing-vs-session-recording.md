@@ -2,7 +2,7 @@
 title: "A/B Testing vs. Session Recording: Why You Need Both in 2026"
 description: "A/B testing tells you what happened. Session recording tells you why. Learn how to pair them for 10x better CRO results."
 pubDate: 2026-04-26
-author: "ClickVariant Team"
+author: "PulseCRO Team"
 tags: ["cro", "a/b testing", "session recording"]
 image: /blog/images/ab-testing-vs-session-recording.png
 imageAlt: "A/B Testing vs. Session Recording: Why You Need Both in 2026"
@@ -59,10 +59,10 @@ When they watched the session recordings, they found a specific India-market nua
 
 By adding a tiny "COD Available" badge next to the button and re-running the A/B test, the brand saw a 22% lift. The stats showed the failure, but the recordings showed the fix.
 
-## Why ClickVariant Integrates Both
+## Why PulseCRO Integrates Both
 
-We built ClickVariant because we were tired of jumping between three different tools to understand one user journey. In ClickVariant, your A/B test data is directly linked to your recordings.
+We built PulseCRO because we were tired of jumping between three different tools to understand one user journey. In PulseCRO, your A/B test data is directly linked to your recordings.
 
 You don't just see that a variant is losing; you can click a button and watch the exact sessions of the people who didn't convert on that variant.
 
-Get heatmaps and A/B testing in one tool. Try ClickVariant.
+Get heatmaps and A/B testing in one tool. Try PulseCRO.

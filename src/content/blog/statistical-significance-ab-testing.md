@@ -2,7 +2,7 @@
 title: "Statistical Significance in A/B Testing: When to Stop"
 description: "Learn when your A/B test is statistically significant and when you're stopping too early. Includes real calculations for India/SEA traffic levels."
 pubDate: 2026-04-20
-author: "ClickVariant Team"
+author: "PulseCRO Team"
 tags: ["a/b testing", "statistical significance", "cro", "conversion optimization"]
 image: /blog/images/statistical-significance-ab-testing.png
 imageAlt: "Statistical Significance in A/B Testing: When to Stop"
@@ -52,7 +52,7 @@ This difference is not cosmetic. Here's the math:
 
 That's 45% more traffic to detect the same relative improvement — just because your baseline conversion rate is lower. Teams running on 50k monthly visitors in India with 2% conversion rates should plan for 4–6 week test durations, not 2 weeks.
 
-ClickVariant's built-in sample size calculator shows you this exact number before you launch your test — so you're not guessing. For a full breakdown of how to calculate and use sample size, see our [A/B test sample size guide](https://clickvariant.com/blog/ab-testing-sample-size-calculator/).
+PulseCRO's built-in sample size calculator shows you this exact number before you launch your test — so you're not guessing. For a full breakdown of how to calculate and use sample size, see our [A/B test sample size guide](https://pulsecro.com/blog/ab-testing-sample-size-calculator/).
 
 ## The Four Most Common Statistical Significance Mistakes
 
@@ -60,7 +60,7 @@ ClickVariant's built-in sample size calculator shows you this exact number befor
 
 This is the peeking problem. Every time you check your results mid-test and make a stop/continue decision based on what you see, you inflate your false positive rate. Checking daily and stopping at the first 95% reading means your actual confidence level is closer to 70–75% — not 95%.
 
-**The fix:** Decide your sample size before you launch. Don't look at significance until you've hit that number. ClickVariant lets you set a target sample size; when you've hit it, the test flags for review. (For a practical guide on test timing, see [how long to run an A/B test](https://clickvariant.com/blog/how-long-to-run-ab-test/).)
+**The fix:** Decide your sample size before you launch. Don't look at significance until you've hit that number. PulseCRO lets you set a target sample size; when you've hit it, the test flags for review. (For a practical guide on test timing, see [how long to run an A/B test](https://pulsecro.com/blog/how-long-to-run-ab-test/).)
 
 ### Mistake 2: Running Tests for Less Than 2 Full Weeks
 
@@ -92,7 +92,7 @@ What's the smallest lift you'd actually ship? For most teams: 10–15% relative 
 Standard: 95%. High-stakes pages (pricing, checkout): 99%.
 
 **Step 4: Use a calculator**
-ClickVariant calculates this for you when you create an experiment. The output: number of visitors needed per variant. Divide by your daily traffic to the page (split by variants) to get the number of days to run.
+PulseCRO calculates this for you when you create an experiment. The output: number of visitors needed per variant. Divide by your daily traffic to the page (split by variants) to get the number of days to run.
 
 **Example for a Mumbai D2C brand:**
 - Baseline conversion rate: 1.8%
@@ -116,7 +116,7 @@ Gives you a direct probability: "there is an 89% chance that Variant B is better
 
 Best for: Teams that want to make decisions faster or with smaller sample sizes. Marketing teams explaining results to non-technical stakeholders.
 
-ClickVariant supports both. For Indian D2C brands and early-stage SaaS startups with lower traffic volumes, Bayesian analysis often gives actionable results faster — while frequentist results provide the rigour for high-stakes changes.
+PulseCRO supports both. For Indian D2C brands and early-stage SaaS startups with lower traffic volumes, Bayesian analysis often gives actionable results faster — while frequentist results provide the rigour for high-stakes changes.
 
 ## A Quick Reference: When to Stop Your Test
 
@@ -143,4 +143,4 @@ Both choices are valid. The mistake is pretending you have significance when you
 
 ---
 
-Start your first properly-calculated A/B test free at [clickvariant.com](https://clickvariant.com) — the built-in sample size calculator tells you exactly how long to run before you click launch.
+Start your first properly-calculated A/B test free at [pulsecro.com](https://pulsecro.com) — the built-in sample size calculator tells you exactly how long to run before you click launch.

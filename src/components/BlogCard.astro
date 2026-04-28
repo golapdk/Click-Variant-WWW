@@ -11,7 +11,7 @@ interface Props {
   imageAlt?: string;
 }
 
-const { title, description, pubDate, slug, tags = [], author = 'ClickVariant Team', image, imageAlt } = Astro.props;
+const { title, description, pubDate, slug, tags = [], author = 'PulseCRO Team', image, imageAlt } = Astro.props;
 
 const formattedDate = pubDate.toLocaleDateString('en-US', {
   year: 'numeric',

@@ -2,7 +2,7 @@
 title: "Fix Your Onboarding Funnel Before You Touch Your Ads"
 description: "Most SaaS founders spend money on ads before fixing onboarding. Here's why that's backwards — and the A/B tests that move activation rates the most."
 pubDate: 2026-04-15
-author: "ClickVariant Team"
+author: "PulseCRO Team"
 tags: ["a/b testing", "onboarding", "saas", "activation rate", "cro", "plg"]
 image: /blog/images/onboarding-funnel-optimization.png
 imageAlt: "Fix Your Onboarding Funnel Before You Touch Your Ads"
@@ -31,7 +31,7 @@ Here's how to diagnose your onboarding funnel, identify where users drop off, an
 
 "Onboarding" means different things at different companies. For this guide, we'll define it narrowly: **everything that happens between a user signing up and completing their first meaningful action in your product.**
 
-That "first meaningful action" is your activation event. For ClickVariant, it's running a first A/B test. For a project management tool, it's creating a project and inviting a teammate. For an analytics platform, it's connecting a data source and seeing a chart.
+That "first meaningful action" is your activation event. For PulseCRO, it's running a first A/B test. For a project management tool, it's creating a project and inviting a teammate. For an analytics platform, it's connecting a data source and seeing a chart.
 
 The activation event is the moment the user gets value. Before activation, they're on a ticking clock — every hour of inactivity increases the probability of churn.
 
@@ -104,7 +104,7 @@ The user completed setup but hasn't reached their activation event. They've conn
 
 ## The 5 A/B Tests That Move Activation Most
 
-Based on our experience and the most-cited onboarding research, these are the tests with the highest expected impact on activation rate. (Not sure which pages to tackle first? Read our [A/B testing prioritisation guide](https://clickvariant.com/blog/what-to-ab-test-first/).)
+Based on our experience and the most-cited onboarding research, these are the tests with the highest expected impact on activation rate. (Not sure which pages to tackle first? Read our [A/B testing prioritisation guide](https://pulsecro.com/blog/what-to-ab-test-first/).)
 
 ### Test 1: Remove Credit Card from Trial
 
@@ -179,15 +179,15 @@ If your activation rate is under 20%, fix onboarding before touching any other p
 
 ---
 
-## Running Onboarding A/B Tests in ClickVariant
+## Running Onboarding A/B Tests in PulseCRO
 
-You can test most onboarding elements visually with ClickVariant:
+You can test most onboarding elements visually with PulseCRO:
 
-- **Welcome email subject lines**: Use ClickVariant's redirect experiment feature to A/B test different email landing pages
+- **Welcome email subject lines**: Use PulseCRO's redirect experiment feature to A/B test different email landing pages
 - **Onboarding copy and CTA buttons**: Visual editor — click the element, change the text, launch
 - **Step reduction tests**: If your setup wizard is a multi-page flow, test different versions by creating URL-specific variants
 
-For server-side onboarding tests (showing different content to different user cohorts), ClickVariant's lightweight SDK supports programmatic variant assignment.
+For server-side onboarding tests (showing different content to different user cohorts), PulseCRO's lightweight SDK supports programmatic variant assignment.
 
 ---
 
@@ -206,4 +206,4 @@ That's a 40% increase in customers with the same acquisition spend. And this imp
 
 One well-run A/B test on your onboarding flow can be worth more than months of growth marketing spend.
 
-[Fix your onboarding with ClickVariant — start free at clickvariant.com](https://clickvariant.com)
+[Fix your onboarding with PulseCRO — start free at pulsecro.com](https://pulsecro.com)
