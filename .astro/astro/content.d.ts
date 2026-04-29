@@ -477,6 +477,13 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
+"cart-abandonment-recovery-india-2026.md": {
+	id: "cart-abandonment-recovery-india-2026.md";
+  slug: "cart-abandonment-recovery-india-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
 "checkout-ab-testing-d2c-india.md": {
 	id: "checkout-ab-testing-d2c-india.md";
   slug: "checkout-ab-testing-d2c-india";
@@ -512,9 +519,23 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
+"cro-saas-india-2026.md": {
+	id: "cro-saas-india-2026.md";
+  slug: "cro-saas-india-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
 "cro-tool-southeast-asia-2026.md": {
 	id: "cro-tool-southeast-asia-2026.md";
   slug: "cro-tool-southeast-asia-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"ecommerce-conversion-rate-india-benchmark.md": {
+	id: "ecommerce-conversion-rate-india-benchmark.md";
+  slug: "ecommerce-conversion-rate-india-benchmark";
   body: string;
   collection: "blog";
   data: InferEntrySchema<"blog">
@@ -617,6 +638,13 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
+"optimizely-alternative-india-2026.md": {
+	id: "optimizely-alternative-india-2026.md";
+  slug: "optimizely-alternative-india-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
 "optimizely-alternative-startups-2026.md": {
 	id: "optimizely-alternative-startups-2026.md";
   slug: "optimizely-alternative-startups-2026";
@@ -641,6 +669,13 @@ declare module 'astro:content' {
 "posthog-alternative-marketers.md": {
 	id: "posthog-alternative-marketers.md";
   slug: "posthog-alternative-marketers";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"pulsecro-vs-vwo-comparison.md": {
+	id: "pulsecro-vs-vwo-comparison.md";
+  slug: "pulsecro-vs-vwo-comparison";
   body: string;
   collection: "blog";
   data: InferEntrySchema<"blog">

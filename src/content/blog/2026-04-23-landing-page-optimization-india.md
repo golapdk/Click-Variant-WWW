@@ -59,4 +59,6 @@ Once the page is live, translate the result into business value. A 12% lift on a
 
 Indian SaaS teams do not need more generic CRO theory. They need a testing process that respects lower volume, mobile-first behaviour, and budget reality. That is what good landing page optimisation in India looks like.
 
+If your funnel extends beyond the landing page — into demo requests, trial activation, and pricing page conversion — see [CRO for B2B SaaS India](/blog/cro-saas-india-2026/) for a deeper breakdown of each stage.
+
 **[Start your first A/B test free →](https://pulsecro.com)**
