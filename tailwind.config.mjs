@@ -16,7 +16,7 @@ export default {
       },
       backgroundImage: {
         'brand-gradient': 'linear-gradient(125deg, #d61f39 5%, #d94527 125%)',
-        'hero-gradient':  'linear-gradient(135deg, #0d0c2b 0%, #1e1c52 50%, #312e8c 100%)',
+        'hero-gradient':  'linear-gradient(135deg, #9548e5 0%, #32236b 50%, #30226b 100%)',
       },
     },
   },

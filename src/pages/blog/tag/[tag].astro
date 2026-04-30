@@ -38,7 +38,7 @@ const allTags = [...new Set(allPosts.flatMap(p => p.data.tags))].sort();
 
   <main id="main-content">
     <!-- Hero -->
-    <section class="bg-gradient-to-br from-[#0d0c2b] to-[#312e8c] text-white py-16 lg:py-20">
+    <section class="bg-hero-gradient text-white py-16 lg:py-20">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <a href="/blog/" class="inline-flex items-center gap-2 text-sm text-gray-400 hover:text-white transition-colors mb-6">
           <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
@@ -99,7 +99,7 @@ const allTags = [...new Set(allPosts.flatMap(p => p.data.tags))].sort();
     </section>
 
     <!-- CTA -->
-    <section class="bg-brand-navy py-16 text-center text-white">
+    <section class="bg-hero-gradient py-16 text-center text-white">
       <div class="max-w-2xl mx-auto px-4">
         <h2 class="text-3xl font-black mb-4">Ready to start testing?</h2>
         <p class="text-gray-300 mb-8">Run your first A/B test in minutes. No developer needed.</p>
