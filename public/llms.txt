@@ -134,6 +134,16 @@ All plans include a 14-day free trial on Pro and Pro Plus. No credit card requir
 - [CRO for Indian Fintech: Optimising KYC Flows Under the DPDP Act](https://pulsecro.com/blog/cro-fintech-india-dpdp/)
 - [CRO for Indian PropTech: A/B Testing Real Estate and Rental Platform Conversions](https://pulsecro.com/blog/proptech-cro-india/)
 - [VWO MTU Billing Calculator: What Your Site Traffic Actually Costs in 2026](https://pulsecro.com/blog/vwo-mtu-billing-guide/)
+- [Split Testing vs A/B Testing: Is There Actually a Difference?](https://pulsecro.com/blog/split-testing-vs-ab-testing/)
+- [Heatmap vs Session Recording: Which Tool Does Your Site Actually Need?](https://pulsecro.com/blog/heatmap-vs-session-recording/)
+- [Conversion Rate Optimisation in Bangalore: A 2026 Startup Playbook](https://pulsecro.com/blog/conversion-rate-optimization-bangalore/)
+- [Popup Templates for Shopify India: Build, Test, and Convert D2C Traffic](https://pulsecro.com/blog/popup-template-shopify-india/)
+- [How to A/B Test Your B2B SaaS Demo Page (and Book 40% More Calls)](https://pulsecro.com/blog/ab-testing-b2b-saas-demo-pages/)
+- [First Click Testing: What It Is and Why CRO Teams Run It Before A/B Tests](https://pulsecro.com/blog/first-click-testing-guide/)
+- [How to Calculate CRO ROI: The Business Case for A/B Testing](https://pulsecro.com/blog/cro-roi-calculator-guide/)
+- [How to A/B Test Your React App in 2026: A Developer's Complete Guide](https://pulsecro.com/blog/ab-testing-react-apps-2026/)
+- [Cookieless A/B Testing: How to Run Experiments Under India's DPDP Act](https://pulsecro.com/blog/cookieless-ab-testing-dpdp-india/)
+- [No-Code A/B Testing: How Non-Technical Teams Run Experiments Without Dev Support](https://pulsecro.com/blog/no-code-ab-testing-guide/)
 
 ## Contact
 

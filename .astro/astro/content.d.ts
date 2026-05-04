@@ -330,6 +330,41 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
+"2026-05-04-ab-testing-react-apps-2026.md": {
+	id: "2026-05-04-ab-testing-react-apps-2026.md";
+  slug: "2026-05-04-ab-testing-react-apps-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"2026-05-04-cookieless-ab-testing-dpdp-india.md": {
+	id: "2026-05-04-cookieless-ab-testing-dpdp-india.md";
+  slug: "2026-05-04-cookieless-ab-testing-dpdp-india";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"2026-05-04-cro-roi-calculator-guide.md": {
+	id: "2026-05-04-cro-roi-calculator-guide.md";
+  slug: "2026-05-04-cro-roi-calculator-guide";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"2026-05-04-first-click-testing-guide.md": {
+	id: "2026-05-04-first-click-testing-guide.md";
+  slug: "2026-05-04-first-click-testing-guide";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"2026-05-04-no-code-ab-testing-guide.md": {
+	id: "2026-05-04-no-code-ab-testing-guide.md";
+  slug: "2026-05-04-no-code-ab-testing-guide";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
 "ab-tasty-alternative-2026.md": {
 	id: "ab-tasty-alternative-2026.md";
   slug: "ab-tasty-alternative-2026";
@@ -347,6 +382,13 @@ declare module 'astro:content' {
 "ab-test-pricing-page-best-practices.md": {
 	id: "ab-test-pricing-page-best-practices.md";
   slug: "ab-test-pricing-page-best-practices";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"ab-testing-b2b-saas-demo-pages.md": {
+	id: "ab-testing-b2b-saas-demo-pages.md";
+  slug: "ab-testing-b2b-saas-demo-pages";
   body: string;
   collection: "blog";
   data: InferEntrySchema<"blog">
@@ -498,6 +540,13 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
+"conversion-rate-optimization-bangalore.md": {
+	id: "conversion-rate-optimization-bangalore.md";
+  slug: "conversion-rate-optimization-bangalore";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
 "conversion-rate-optimization-checklist.md": {
 	id: "conversion-rate-optimization-checklist.md";
   slug: "conversion-rate-optimization-checklist";
@@ -603,6 +652,13 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
+"heatmap-vs-session-recording.md": {
+	id: "heatmap-vs-session-recording.md";
+  slug: "heatmap-vs-session-recording";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
 "hotjar-alternative-india.md": {
 	id: "hotjar-alternative-india.md";
   slug: "hotjar-alternative-india";
@@ -687,6 +743,13 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
+"popup-template-shopify-india.md": {
+	id: "popup-template-shopify-india.md";
+  slug: "popup-template-shopify-india";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
 "posthog-alternative-marketers.md": {
 	id: "posthog-alternative-marketers.md";
   slug: "posthog-alternative-marketers";
@@ -732,6 +795,13 @@ declare module 'astro:content' {
 "shopify-exit-intent-popup-free.md": {
 	id: "shopify-exit-intent-popup-free.md";
   slug: "shopify-exit-intent-popup-free";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"split-testing-vs-ab-testing.md": {
+	id: "split-testing-vs-ab-testing.md";
+  slug: "split-testing-vs-ab-testing";
   body: string;
   collection: "blog";
   data: InferEntrySchema<"blog">
