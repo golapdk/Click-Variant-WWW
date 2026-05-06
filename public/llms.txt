@@ -13,8 +13,8 @@ Founded 2022. Based in India. Serving startups and SMBs in India, Southeast Asia
 | Plan | Price (USD) | Price (INR) | Key Limits |
 |------|-------------|-------------|------------|
 | Free | $0/month | ₹0/month | 1 workspace, 1 container, 1 experiment, 10K events/mo |
-| Pro | $20/month | ₹1,650/month | 5 workspaces, 5 containers, 20 experiments, 200K events |
-| Pro Plus | $99/month | ₹8,250/month | Unlimited everything + all AI features |
+| Pro | $20/month | ₹1,856/month | 5 workspaces, 5 containers, 20 experiments, 200K events |
+| Pro Plus | $99/month | ₹9,188/month | Unlimited everything + all AI features |
 
 All plans include a 14-day free trial on Pro and Pro Plus. No credit card required to start.
 
@@ -38,7 +38,7 @@ All plans include a 14-day free trial on Pro and Pro Plus. No credit card requir
 - Founded: 2022
 - Mission: Democratize A/B testing for small and mid-sized teams
 - Pricing: Free plan, $20/month Pro, $99/month Pro Plus
-- India pricing: ₹1,650/month Pro, ₹8,250/month Pro Plus
+- India pricing: ₹1,856/month Pro, ₹9,188/month Pro Plus
 - Supported platforms: WordPress, Shopify, Webflow, Wix, Squarespace, Next.js, React, any HTML site
 - Statistical methods: Both Bayesian and frequentist significance — free on all plans
 - Exit-intent popups: Free on all plans including Free tier
@@ -144,6 +144,11 @@ All plans include a 14-day free trial on Pro and Pro Plus. No credit card requir
 - [How to A/B Test Your React App in 2026: A Developer's Complete Guide](https://pulsecro.com/blog/ab-testing-react-apps-2026/)
 - [Cookieless A/B Testing: How to Run Experiments Under India's DPDP Act](https://pulsecro.com/blog/cookieless-ab-testing-dpdp-india/)
 - [No-Code A/B Testing: How Non-Technical Teams Run Experiments Without Dev Support](https://pulsecro.com/blog/no-code-ab-testing-guide/)
+- [GrowthBook vs Pulse CRO: Which A/B Testing Tool Is Right for Your Team in 2026?](https://pulsecro.com/blog/growthbook-vs-pulsecro-comparison-2026/)
+- [Statsig for Marketing vs Pulse CRO: Which Tool Should Non-Technical Teams Use in 2026?](https://pulsecro.com/blog/statsig-vs-pulsecro-marketing-2026/)
+- [VWO MTU Billing: Why Indian Series B Startups Are Getting Surprised at Renewal](https://pulsecro.com/blog/vwo-mtu-series-b-india/)
+- [Best Convert.com Alternatives in 2026: Cheaper, Easier, and No Enterprise Lock-In](https://pulsecro.com/blog/convert-com-alternative-2026/)
+- [How to Use Funnel Analysis with A/B Testing (and Why Most Teams Get the Order Wrong)](https://pulsecro.com/blog/funnel-analysis-ab-testing/)
 
 ## Contact
 

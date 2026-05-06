@@ -365,6 +365,41 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
+"2026-05-05-convert-com-alternative-2026.md": {
+	id: "2026-05-05-convert-com-alternative-2026.md";
+  slug: "2026-05-05-convert-com-alternative-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"2026-05-05-funnel-analysis-ab-testing.md": {
+	id: "2026-05-05-funnel-analysis-ab-testing.md";
+  slug: "2026-05-05-funnel-analysis-ab-testing";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"2026-05-05-growthbook-vs-pulsecro-comparison-2026.md": {
+	id: "2026-05-05-growthbook-vs-pulsecro-comparison-2026.md";
+  slug: "2026-05-05-growthbook-vs-pulsecro-comparison-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"2026-05-05-statsig-vs-pulsecro-marketing-2026.md": {
+	id: "2026-05-05-statsig-vs-pulsecro-marketing-2026.md";
+  slug: "2026-05-05-statsig-vs-pulsecro-marketing-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"2026-05-05-vwo-mtu-series-b-india.md": {
+	id: "2026-05-05-vwo-mtu-series-b-india.md";
+  slug: "2026-05-05-vwo-mtu-series-b-india";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
 "ab-tasty-alternative-2026.md": {
 	id: "ab-tasty-alternative-2026.md";
   slug: "ab-tasty-alternative-2026";
