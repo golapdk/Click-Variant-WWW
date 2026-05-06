@@ -153,4 +153,6 @@ Start where the money is:
 
 That is where the compounding gains usually start.
 
-**Start your first D2C test free at [pulsecro.com](https://pulsecro.com).**
+For a comprehensive list of 25 India-specific A/B tests across D2C, SaaS, mobile-first, and trust signals, see the [India CRO Checklist for 2026](/blog/cro-checklist-india-2026/).
+
+**Start your first D2C test free at [Pulse CRO](https://app.pulsecro.com/auth/sign-up).**

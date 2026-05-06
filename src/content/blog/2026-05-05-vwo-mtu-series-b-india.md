@@ -138,8 +138,8 @@ Most teams find the migration itself is straightforward. The hesitation is usual
 
 At Series B, your experiments are moving from "does this button colour matter?" to "which checkout flow produces the highest LTV customer?" The tool matters less; the velocity and discipline of your experimentation culture matters more.
 
-A tool that bills you more as you run more experiments is misaligned with a high-velocity testing culture. A tool that charges a flat ₹1,650/month removes cost as a variable.
+A tool that bills you more as you run more experiments is misaligned with a high-velocity testing culture. A tool that charges a flat ₹1,856/month removes cost as a variable.
 
-If you are receiving a VWO renewal quote that does not match your growth budget, that is a reasonable time to evaluate the market.
+If you are receiving a VWO renewal quote that does not match your growth budget, that is a reasonable time to evaluate the market. For a full comparison of VWO vs Optimizely vs the alternatives built for Indian startups, see [VWO vs Optimizely in 2026: Which Is Better for Indian Startups?](/blog/vwo-vs-optimizely-india-2026/)
 
-[See how Pulse CRO pricing compares to VWO](https://pulsecro.com) — flat $20/month, no MTU billing, no surprises.
+[See how Pulse CRO pricing compares to VWO](https://app.pulsecro.com/auth/sign-up) — flat $20/month, no MTU billing, no surprises.

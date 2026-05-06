@@ -172,4 +172,6 @@ If you're at a fintech startup in Bangalore, Mumbai, or Delhi NCR and want to st
 2. Use PulseCRO's [A/B test significance calculator](/tools/ab-test-calculator/) to know when your results are statistically valid
 3. For each test that wins: document the specific trust element and why it converted better — your learnings compound faster than your test velocity
 
-PulseCRO's Pro plan at ₹1,650/month includes geo-targeting (essential for metro vs. non-metro trust signal variants), funnel analysis across test variants, and audience rules — tools designed for exactly the complexity of the Indian market.
+Pulse CRO's Pro plan at ₹1,856/month includes geo-targeting (essential for metro vs. non-metro trust signal variants), funnel analysis across test variants, and audience rules — tools designed for exactly the complexity of the Indian market.
+
+For insurance and InsurTech platforms specifically, see [A/B Testing for Indian InsurTech and Insurance Platforms in 2026](/blog/ab-testing-insurance-india/) — covers IRDAI compliance boundaries and the 5 highest-impact tests for insurance landing pages. For Mumbai-specific fintech CRO (KYC flow, EMI display, SEBI trust signals), see [Conversion Rate Optimisation for Mumbai Startups and D2C Brands](/blog/conversion-rate-optimization-mumbai/).

@@ -400,6 +400,41 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
+"2026-05-06-ab-testing-insurance-india.md": {
+	id: "2026-05-06-ab-testing-insurance-india.md";
+  slug: "2026-05-06-ab-testing-insurance-india";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"2026-05-06-conversion-rate-optimization-mumbai.md": {
+	id: "2026-05-06-conversion-rate-optimization-mumbai.md";
+  slug: "2026-05-06-conversion-rate-optimization-mumbai";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"2026-05-06-cro-checklist-india-2026.md": {
+	id: "2026-05-06-cro-checklist-india-2026.md";
+  slug: "2026-05-06-cro-checklist-india-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"2026-05-06-cro-tool-philippines-2026.md": {
+	id: "2026-05-06-cro-tool-philippines-2026.md";
+  slug: "2026-05-06-cro-tool-philippines-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"2026-05-06-vwo-vs-optimizely-india-2026.md": {
+	id: "2026-05-06-vwo-vs-optimizely-india-2026.md";
+  slug: "2026-05-06-vwo-vs-optimizely-india-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
 "ab-tasty-alternative-2026.md": {
 	id: "ab-tasty-alternative-2026.md";
   slug: "ab-tasty-alternative-2026";
