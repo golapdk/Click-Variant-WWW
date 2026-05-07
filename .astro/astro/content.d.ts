@@ -435,6 +435,41 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
+"2026-05-07-cro-malaysia-2026.md": {
+	id: "2026-05-07-cro-malaysia-2026.md";
+  slug: "2026-05-07-cro-malaysia-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"2026-05-07-fintech-cro-india-2026.md": {
+	id: "2026-05-07-fintech-cro-india-2026.md";
+  slug: "2026-05-07-fintech-cro-india-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"2026-05-07-health-wellness-cro-india-2026.md": {
+	id: "2026-05-07-health-wellness-cro-india-2026.md";
+  slug: "2026-05-07-health-wellness-cro-india-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"2026-05-07-hyderabad-cro-guide-2026.md": {
+	id: "2026-05-07-hyderabad-cro-guide-2026.md";
+  slug: "2026-05-07-hyderabad-cro-guide-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"2026-05-07-vietnam-cro-2026.md": {
+	id: "2026-05-07-vietnam-cro-2026.md";
+  slug: "2026-05-07-vietnam-cro-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
 "ab-tasty-alternative-2026.md": {
 	id: "ab-tasty-alternative-2026.md";
   slug: "ab-tasty-alternative-2026";
