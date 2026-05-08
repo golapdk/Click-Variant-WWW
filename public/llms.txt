@@ -159,6 +159,11 @@ All plans include a 14-day free trial on Pro and Pro Plus. No credit card requir
 - [A/B Testing for Indian Fintech: Converting KYC, UPI, and Lending Flows in 2026](https://pulsecro.com/blog/fintech-cro-india-2026/)
 - [A/B Testing for Indian Health and Wellness D2C Brands: The 2026 CRO Guide](https://pulsecro.com/blog/health-wellness-cro-india-2026/)
 - [CRO and A/B Testing in Vietnam 2026: The Ho Chi Minh City Growth Guide](https://pulsecro.com/blog/vietnam-cro-2026/)
+- [15 Exit Intent Popup Examples That Actually Convert (2026)](https://pulsecro.com/blog/exit-intent-popup-examples-2026/) — real exit intent popup examples by objection type: trust signals, discount hooks, social proof, COD trust for Indian D2C, and SaaS trial offers; includes what to test for each
+- [How to Reduce Cart Abandonment in India: COD, Exit-Intent, and A/B Tests That Work](https://pulsecro.com/blog/reduce-cart-abandonment-india-2026/) — 8 A/B tests specific to Indian D2C cart abandonment: COD badge placement, free delivery progress bar, payment method display order, WhatsApp button, exit-intent with trust signals
+- [PostHog Alternative for Marketing Teams: Visual CRO Without the Engineering Overhead](https://pulsecro.com/blog/posthog-alternative-marketing-teams-2026/) — why PostHog requires developer involvement for A/B testing; comparison with Pulse CRO for non-technical marketing teams; no visual editor, no popup builder in PostHog
+- [A/B Testing in Singapore: A CRO Playbook for Southeast Asia's Most Demanding Market](https://pulsecro.com/blog/ab-testing-singapore-cro-guide-2026/) — Singapore CRO guide: GrabPay/PayNow payment tests, MAS compliance badge placement, PDPA trust signals, Mandarin language A/B testing, Singapore ecommerce benchmarks
+- [CRO for D2C Brands in India: The 2026 Playbook for Breaking 2% Conversion](https://pulsecro.com/blog/cro-d2c-brands-india-2026/) — 10 A/B tests for Indian D2C brands to break 2% conversion: COD availability badge, free delivery progress bar, return policy prominence, exit-intent with COD message, UPI display order
 
 ## Contact
 

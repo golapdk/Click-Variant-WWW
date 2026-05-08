@@ -153,6 +153,6 @@ Start where the money is:
 
 That is where the compounding gains usually start.
 
-For a comprehensive list of 25 India-specific A/B tests across D2C, SaaS, mobile-first, and trust signals, see the [India CRO Checklist for 2026](/blog/cro-checklist-india-2026/).
+For a comprehensive list of 25 India-specific A/B tests across D2C, SaaS, mobile-first, and trust signals, see the [India CRO Checklist for 2026](/blog/cro-checklist-india-2026/). For the 10 highest-impact A/B tests specifically built for Indian D2C brands trying to break the 2% conversion barrier — including COD badge placement, exit-intent with COD messaging, and UPI payment order testing — see [CRO for D2C Brands India 2026](/blog/cro-d2c-brands-india-2026/).
 
 **Start your first D2C test free at [Pulse CRO](https://app.pulsecro.com/auth/sign-up).**

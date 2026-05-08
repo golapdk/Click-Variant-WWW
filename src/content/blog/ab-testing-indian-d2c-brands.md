@@ -35,7 +35,7 @@ Most Indian D2C founders think about acquisition first and conversion second. Th
 
 The other reason: traditional CRO tools were enterprise-priced. VWO and Optimizely charge ₹15,000–₹50,000+ per month — out of reach for a brand doing ₹5–50 lakh/month in revenue.
 
-That's changed. Tools like PulseCRO start at ₹1,650/month (Pro plan) and let a non-technical team member run experiments without touching code.
+That's changed. Tools like PulseCRO start at ₹1,856/month (Pro plan) and let a non-technical team member run experiments without touching code.
 
 ---
 
@@ -143,14 +143,16 @@ Here's what a 1% improvement in conversion rate means for a D2C brand:
 | 10,000 visitors | 1.5% | ₹22,50,000 | 2.5% | +₹15,00,000 |
 | 50,000 visitors | 1.5% | ₹1,12,50,000 | 2.5% | +₹75,00,000 |
 
-A 1% CVR improvement at 10,000 monthly visitors and ₹1,500 AOV = ₹15 lakh/month in additional revenue. A/B testing at ₹1,650/month is the highest-ROI growth spend available to a D2C brand.
+A 1% CVR improvement at 10,000 monthly visitors and ₹1,500 AOV = ₹15 lakh/month in additional revenue. A/B testing at ₹1,856/month is the highest-ROI growth spend available to a D2C brand.
 
 ---
 
 ## Getting Started
 
-PulseCRO is free to start. No credit card required. The Pro plan (₹1,650/month) unlocks redirect experiments, audience targeting, export, and all four popup trigger types.
+PulseCRO is free to start. No credit card required. The Pro plan (₹1,856/month) unlocks redirect experiments, audience targeting, export, and all four popup trigger types.
 
 For Indian D2C brands on Shopify: install the PulseCRO script, pick your highest-traffic product page, and run your first test this week.
+
+For a deeper guide covering the 10 highest-impact tests specifically for Indian D2C brands — including COD badge placement, exit-intent with COD messaging, and Hindi product descriptions — see [CRO for D2C Brands India 2026: 10 A/B Tests to Break the 2% Barrier](/blog/cro-d2c-brands-india-2026/). To reduce cart abandonment specifically, see [How to Reduce Cart Abandonment in India: 8 A/B Tests for D2C Brands](/blog/reduce-cart-abandonment-india-2026/).
 
 [Start for free →](https://app.pulsecro.com)
