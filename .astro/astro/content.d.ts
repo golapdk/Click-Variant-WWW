@@ -554,6 +554,13 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
+"ab-testing-indian-gaming-apps-2026.md": {
+	id: "ab-testing-indian-gaming-apps-2026.md";
+  slug: "ab-testing-indian-gaming-apps-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
 "ab-testing-mistakes-to-avoid.md": {
 	id: "ab-testing-mistakes-to-avoid.md";
   slug: "ab-testing-mistakes-to-avoid";
@@ -624,6 +631,13 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
+"bangkok-thailand-cro-guide-2026.md": {
+	id: "bangkok-thailand-cro-guide-2026.md";
+  slug: "bangkok-thailand-cro-guide-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
 "best-ab-testing-tools-india-2026.md": {
 	id: "best-ab-testing-tools-india-2026.md";
   slug: "best-ab-testing-tools-india-2026";
@@ -641,6 +655,13 @@ declare module 'astro:content' {
 "checkout-ab-testing-d2c-india.md": {
 	id: "checkout-ab-testing-d2c-india.md";
   slug: "checkout-ab-testing-d2c-india";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"chennai-saas-cro-guide-2026.md": {
+	id: "chennai-saas-cro-guide-2026.md";
+  slug: "chennai-saas-cro-guide-2026";
   body: string;
   collection: "blog";
   data: InferEntrySchema<"blog">
@@ -841,6 +862,13 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
+"popup-template-builder-guide-2026.md": {
+	id: "popup-template-builder-guide-2026.md";
+  slug: "popup-template-builder-guide-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
 "popup-template-guide.md": {
 	id: "popup-template-guide.md";
   slug: "popup-template-guide";
@@ -872,6 +900,13 @@ declare module 'astro:content' {
 "pulsecro-vs-vwo-comparison.md": {
 	id: "pulsecro-vs-vwo-comparison.md";
   slug: "pulsecro-vs-vwo-comparison";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"pune-saas-cro-guide-2026.md": {
+	id: "pune-saas-cro-guide-2026.md";
+  slug: "pune-saas-cro-guide-2026";
   body: string;
   collection: "blog";
   data: InferEntrySchema<"blog">
