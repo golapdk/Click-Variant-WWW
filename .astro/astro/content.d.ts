@@ -624,6 +624,13 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
+"b2b-saas-demo-page-ab-testing-2026.md": {
+	id: "b2b-saas-demo-page-ab-testing-2026.md";
+  slug: "b2b-saas-demo-page-ab-testing-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
 "b2b-saas-landing-page-ab-testing.md": {
 	id: "b2b-saas-landing-page-ab-testing.md";
   slug: "b2b-saas-landing-page-ab-testing";
@@ -641,6 +648,13 @@ declare module 'astro:content' {
 "best-ab-testing-tools-india-2026.md": {
 	id: "best-ab-testing-tools-india-2026.md";
   slug: "best-ab-testing-tools-india-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"bnpl-checkout-ab-testing-india-2026.md": {
+	id: "bnpl-checkout-ab-testing-india-2026.md";
+  slug: "bnpl-checkout-ab-testing-india-2026";
   body: string;
   collection: "blog";
   data: InferEntrySchema<"blog">
@@ -764,6 +778,13 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
+"google-tag-manager-ab-testing-2026.md": {
+	id: "google-tag-manager-ab-testing-2026.md";
+  slug: "google-tag-manager-ab-testing-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
 "growthbook-alternative-2026.md": {
 	id: "growthbook-alternative-2026.md";
   slug: "growthbook-alternative-2026";
@@ -795,6 +816,13 @@ declare module 'astro:content' {
 "how-long-to-run-ab-test.md": {
 	id: "how-long-to-run-ab-test.md";
   slug: "how-long-to-run-ab-test";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"jakarta-indonesia-cro-guide-2026.md": {
+	id: "jakarta-indonesia-cro-guide-2026.md";
+  slug: "jakarta-indonesia-cro-guide-2026";
   body: string;
   collection: "blog";
   data: InferEntrySchema<"blog">
@@ -998,6 +1026,13 @@ declare module 'astro:content' {
 "vwo-pricing-2026-mtu-cap.md": {
 	id: "vwo-pricing-2026-mtu-cap.md";
   slug: "vwo-pricing-2026-mtu-cap";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"vwo-renewal-price-india-2026.md": {
+	id: "vwo-renewal-price-india-2026.md";
+  slug: "vwo-renewal-price-india-2026";
   body: string;
   collection: "blog";
   data: InferEntrySchema<"blog">
