@@ -680,6 +680,13 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
+"cod-to-prepaid-conversion-india-2026.md": {
+	id: "cod-to-prepaid-conversion-india-2026.md";
+  slug: "cod-to-prepaid-conversion-india-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
 "conversion-rate-optimization-bangalore.md": {
 	id: "conversion-rate-optimization-bangalore.md";
   slug: "conversion-rate-optimization-bangalore";
@@ -736,6 +743,13 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
+"d2c-brand-aggregator-cro-2026.md": {
+	id: "d2c-brand-aggregator-cro-2026.md";
+  slug: "d2c-brand-aggregator-cro-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
 "ecommerce-conversion-rate-india-benchmark.md": {
 	id: "ecommerce-conversion-rate-india-benchmark.md";
   slug: "ecommerce-conversion-rate-india-benchmark";
@@ -767,6 +781,13 @@ declare module 'astro:content' {
 "free-ab-testing-tool-2026.md": {
 	id: "free-ab-testing-tool-2026.md";
   slug: "free-ab-testing-tool-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"free-trial-vs-demo-cta-b2b-saas.md": {
+	id: "free-trial-vs-demo-cta-b2b-saas.md";
+  slug: "free-trial-vs-demo-cta-b2b-saas";
   body: string;
   collection: "blog";
   data: InferEntrySchema<"blog">
@@ -844,6 +865,13 @@ declare module 'astro:content' {
 "mobile-ab-testing-india-2026.md": {
 	id: "mobile-ab-testing-india-2026.md";
   slug: "mobile-ab-testing-india-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"multi-language-ab-testing-india-2026.md": {
+	id: "multi-language-ab-testing-india-2026.md";
+  slug: "multi-language-ab-testing-india-2026";
   body: string;
   collection: "blog";
   data: InferEntrySchema<"blog">
@@ -942,6 +970,13 @@ declare module 'astro:content' {
 "saas-pricing-page-ab-test.md": {
 	id: "saas-pricing-page-ab-test.md";
   slug: "saas-pricing-page-ab-test";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"saas-pricing-page-ab-testing-india-2026.md": {
+	id: "saas-pricing-page-ab-testing-india-2026.md";
+  slug: "saas-pricing-page-ab-testing-india-2026";
   body: string;
   collection: "blog";
   data: InferEntrySchema<"blog">
