@@ -22,6 +22,8 @@ VWO introduced Monthly Tracked User (MTU) caps in Q1 2026 as part of its post-me
 
 This guide gives you the tools to calculate your real VWO cost — and shows you what that traffic level costs on alternative platforms.
 
+If your renewal already landed 2–3x higher than last year, read our step-by-step [VWO renewal shock guide](https://pulsecro.com/blog/vwo-renewal-shock-guide-2026) for what to negotiate and where teams move next, plus the wider [CRO tools comparison for India 2026](https://pulsecro.com/blog/cro-tools-comparison-india-2026).
+
 ## How VWO MTU Billing Works
 
 VWO's MTU billing model charges based on the number of unique visitors your website sends through the VWO tracking script each month.

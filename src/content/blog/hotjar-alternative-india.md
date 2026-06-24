@@ -37,6 +37,8 @@ For a seed-stage Indian startup running 50,000–100,000 sessions/month, Hotjar 
 
 The second issue: Hotjar is heatmap-and-recording only. To run A/B tests, you need a separate tool (VWO, Optimizely, PulseCRO). Most Indian startups end up paying for two tools.
 
+The closest free, uncapped rival to Hotjar is Microsoft Clarity — we break down the head-to-head in [Microsoft Clarity vs Hotjar](https://pulsecro.com/blog/microsoft-clarity-vs-hotjar-2026), and for the full ₹0 toolkit see the [best free CRO tools for Indian startups](https://pulsecro.com/blog/best-free-cro-tools-india-2026).
+
 ---
 
 ## The Best Hotjar Alternatives for Indian Startups
