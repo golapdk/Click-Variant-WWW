@@ -94,7 +94,7 @@ The exit-intent trigger is included on all paid plans.
 
 OptinMonster is the most established popup and lead capture tool for WordPress. It has 400+ templates, a drag-and-drop editor, and exit-intent detection across all plans.
 
-It's primarily built for lead generation — email capture forms, content upgrades, course sign-up popups. Less useful for product/feature CRO or A/B testing.
+It's primarily built for lead generation — [email capture popups](https://pulsecro.com/blog/email-capture-popup-guide-2026/), content upgrades, course sign-up popups. Less useful for product/feature CRO or A/B testing.
 
 **Who it's for:** WordPress sites focused on email list growth, content upgrades, or lead magnets. Not ideal for SaaS product pages or Shopify stores.
 
@@ -119,7 +119,7 @@ VWO's exit-intent capability is part of its "Engage" module — and it's one of 
 Before choosing a tool, know what you're actually comparing:
 
 **1. Trigger accuracy**
-Does the tool accurately detect exit intent, or does it fire too early (annoying) or too late (misses the moment)? Mouse-leave detection is the standard for desktop. For mobile, look for scroll-up detection or back-button triggers.
+Does the tool accurately detect exit intent, or does it fire too early (annoying) or too late (misses the moment)? Mouse-leave detection is the standard for desktop. For mobile, look for scroll-up detection or back-button triggers — the [mobile exit-intent popup guide for India](https://pulsecro.com/blog/mobile-exit-intent-popup-india-2026/) covers these in depth.
 
 **2. Template quality**
 How many templates are available, and how customisable are they? A blank canvas with a bad editor is worse than fewer templates with a good one.

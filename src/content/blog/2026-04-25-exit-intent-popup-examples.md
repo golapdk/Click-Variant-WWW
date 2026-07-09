@@ -57,7 +57,7 @@ Before the examples, the core principles:
 
 **Form:** Email only. One field.
 
-**Why it converts:** The coupon popup is the highest-converting exit intent format for D2C — typically 4–8% of triggered events. The urgency element (24 hours) adds just enough pressure without being manipulative. Lenskart-style brands with long purchase consideration cycles benefit most: a discount code reminds the user they have something to come back to.
+**Why it converts:** The [coupon popup](https://pulsecro.com/blog/coupon-popup-guide-2026/) is the highest-converting exit intent format for D2C — typically 4–8% of triggered events. The urgency element (24 hours) adds just enough pressure without being manipulative. Lenskart-style brands with long purchase consideration cycles benefit most: a discount code reminds the user they have something to come back to.
 
 **What to A/B test:** Percentage discount vs. fixed INR amount ("12% off" vs. "₹500 off"). Fixed amounts often convert better on high-AOV products because the absolute value feels more concrete.
 
@@ -199,7 +199,7 @@ Setup takes about 10 minutes:
 1. Go to **Experiments → New Experiment → Exit-Intent Popup**
 2. Choose a template from the 9 available (Email Capture, Coupon, Lead Form, Announcement, Survey, Social Proof, Video, Age Gate, Custom HTML)
 3. Customise with the visual template editor — no code required for standard templates
-4. Set trigger rules: mouse-leave (desktop), scroll depth (mobile), or time-on-page
+4. Set trigger rules: mouse-leave (desktop), scroll depth (mobile), or time-on-page — the [popup trigger types guide](https://pulsecro.com/blog/popup-trigger-types-guide-2026/) covers when to use each
 5. Set frequency: once per session, once per user (30 days), or always
 6. Launch
 

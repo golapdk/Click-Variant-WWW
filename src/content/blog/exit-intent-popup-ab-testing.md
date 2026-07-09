@@ -34,7 +34,7 @@ The answer is A/B testing. Here's how to test your exit-intent popup to find the
 Exit-intent technology tracks mouse movement. When a visitor's cursor moves toward the top of the browser window — toward the address bar, back button, or close button — the popup fires. This happens in a fraction of a second, before the visitor actually leaves.
 
 On desktop: mouse movement detection works reliably across all browsers.  
-On mobile: exit-intent uses a different trigger (time delay, scroll depth, or back button) since there's no mouse to track. PulseCRO supports this automatically.
+On mobile: exit-intent uses a different trigger (time delay, scroll depth, or back button) since there's no mouse to track. PulseCRO supports this automatically — our guide to [mobile exit-intent popups in India](https://pulsecro.com/blog/mobile-exit-intent-popup-india-2026/) covers the mobile-specific triggers in detail.
 
 ---
 
@@ -175,7 +175,7 @@ Not a conversion test, but critical for user experience. Test these frequency se
 **Headline:** "12,000 growth teams use PulseCRO to test smarter."  
 **Subtext:** "Start free — no credit card required. First test takes 30 minutes to set up."  
 **CTA:** "Start for free"  
-**Why it works:** Social proof anchors the offer. Frictionless CTA (no demo request, no form beyond email).
+**Why it works:** Social proof anchors the offer — the [social proof popup guide](https://pulsecro.com/blog/social-proof-popup-guide-2026/) covers more variants of this pattern. Frictionless CTA (no demo request, no form beyond email).
 
 ---
 
