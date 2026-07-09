@@ -221,6 +221,12 @@ All plans include a 14-day free trial on Pro and Pro Plus. No credit card requir
 - [Quick Commerce Landing Page Optimization for Indian Brands](https://pulsecro.com/blog/quick-commerce-landing-page-optimization-india/) — You can't A/B test ON Blinkit/Zepto/Instamart: validate listing variables (hero, pack size, price anchor) on owned surfaces, convert the brand-search spillover, size it with a survey popup, 2-week experiment plan
 - [Festive Sale Popup Examples for India (2026 Playbook)](https://pulsecro.com/blog/festive-sale-popup-examples-india-2026/) — 6 popups mapped to templates + triggers + the Raksha Bandhan→Diwali calendar: early-access capture, click-to-copy coupons, shipping-cutoff announcements, exit-intent saves, honest social proof, post-sale surveys; frequency caps at 3× traffic
 
+- [Microsoft Clarity Data Retention Limit: What to Know (2026)](https://pulsecro.com/blog/microsoft-clarity-data-retention-limit/) — Clarity keeps data ~30 days vs Hotjar's 365: what expires, the monthly export discipline, turning observations into permanent experiment conclusions, and when Hotjar's retention is genuinely worth paying for
+- [A/B Testing Tools Compared for Singapore Teams (2026)](https://pulsecro.com/blog/singapore-ab-testing-tools-comparison/) — Self-serve availability as the SG criterion: Pulse CRO, VWO, AB Tasty, Optimizely, GrowthBook — pricing posture, visual-editor reality, vendor stability post-merger, verdicts by team type
+- [Thailand Ecommerce CRO Checklist: 15 Checks for 2026](https://pulsecro.com/blog/thailand-ecommerce-cro-checklist/) — 15 concrete checks: PromptPay QR visibility, COD-prepaid nudges, LINE entry points, Thai-language trust signals, mobile page weight, exit-intent saves vs Shopee/Lazada comparison shopping, popup frequency caps, significance discipline
+- [VWO MTU Limit Reached: What Happens and What to Do](https://pulsecro.com/blog/vwo-mtu-limit-reached/) — Exhaustion stops ALL running tests until next cycle (and damages interrupted stats): the four options — wait, mid-cycle upgrade, trim the meter, parallel flat-price run — with honest costs of each
+- [Video Popups That Convert: The 2026 Playbook](https://pulsecro.com/blog/video-popup-guide-2026/) — Completes the 9-template cluster: five plays (SaaS demo, founder trust clip, how-it-works, exit objection-handler, edtech preview) with trigger + metric + A/B test each; lazy-load click-to-play performance rules
+
 ## Contact
 
 - Support: support@pulsecro.com
