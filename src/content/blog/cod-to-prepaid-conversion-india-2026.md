@@ -93,7 +93,7 @@ Each of these segments responds differently to a COD-to-prepaid intervention.
 
 **What the data typically shows:** COD fees reduce COD selection but also reduce overall conversion — some buyers abandon the cart rather than switch to prepaid or pay the fee. Pure prepaid rewards have lower cart abandonment impact. The two-sided differential (Variant C) maximises prepaid conversion but requires careful positioning to avoid feeling punitive.
 
-**India-specific note:** Price-sensitive buyers in Tier 2/3 cities respond negatively to COD fees. Test segments separately if you have significant Tier 2/3 traffic.
+**India-specific note:** Price-sensitive buyers in Tier 2/3 cities respond negatively to COD fees. Test segments separately if you have significant Tier 2/3 traffic. For the reward-side execution — how to frame and deliver the prepaid discount as a popup with click-to-copy codes — see the [coupon popup playbook](https://pulsecro.com/blog/coupon-popup-guide-2026/).
 
 ### Test 5 — Social Proof at Payment Screen
 

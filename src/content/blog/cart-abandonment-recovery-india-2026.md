@@ -69,6 +69,8 @@ Most brands put exit-intent on the homepage or product page. That's fine. But th
 - **Option B — Shipping Threshold:** "₹[X] away from free delivery. Add one more item."
 - **Option C — Trust Signal:** "10,000+ customers in [their city]. Rated 4.8/5 on Google."
 
+If you go with a discount offer, the [coupon popup playbook](https://pulsecro.com/blog/coupon-popup-guide-2026/) covers flat-₹ vs percentage framing and click-to-copy mechanics — flat ₹ usually wins on Indian cart values.
+
 Pulse CRO's exit-intent popup is free on all plans. You can set it to only trigger on the `/checkout` URL path, so it doesn't interrupt browsing — only fires when a buyer is about to leave the checkout.
 
 [Test your exit-intent popup conversion rate with Pulse CRO's free A/B test calculator →](/tools/ab-test-calculator/)
@@ -129,7 +131,7 @@ The last step before payment is where India-specific trust anxiety peaks. Users 
 **Three elements worth testing above your payment button:**
 
 1. **Return policy language:** "Free returns within 7 days" vs "Easy 7-day returns, no questions asked" — test which framing converts better
-2. **Local social proof:** Customer count from their specific city ("2,300+ orders in Bangalore this month") vs general national count
+2. **Local social proof:** Customer count from their specific city ("2,300+ orders in Bangalore this month") vs general national count — the [social proof popup guide](https://pulsecro.com/blog/social-proof-popup-guide-2026/) covers which proof formats Indian shoppers actually believe
 3. **Delivery date promise:** "Delivered by [specific date]" vs "Delivered in 3–5 business days" — specific dates consistently outperform ranges in Indian checkout testing
 
 Each of these is a one-hour test setup in Pulse CRO. You can run all three simultaneously with different segments if you have the traffic.

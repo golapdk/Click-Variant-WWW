@@ -92,7 +92,7 @@ For an Indian D2C brand with 15,000 monthly visitors, the AI experiment planner 
 - "Mobile cart page has 68% bounce on mobile — test sticky Add to Cart bar (estimated +20% lift)"
 - "Payment page shows 30% abandonment — test displaying UPI app logos prominently (estimated +10% lift)"
 
-These are generated from your actual funnel data, not generic recommendations.
+These are generated from your actual funnel data, not generic recommendations. For the wider landscape — what AI in CRO tools is real vs hype at Indian price points — see [AI CRO tools in India](https://pulsecro.com/blog/ai-cro-tools-india-2026/).
 
 ---
 

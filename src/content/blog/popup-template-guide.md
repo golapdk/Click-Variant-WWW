@@ -55,7 +55,7 @@ PulseCRO includes 9 built-in popup templates — here's when to use each and wha
 
 **Conversion benchmark:** 0.5–2% (lower than email capture due to form friction — expected)
 
-**Trigger recommendation:** Exit-intent for visitors who browsed pricing or features pages. Click trigger (Pro) for a "Book demo" button on the pricing page.
+**Trigger recommendation:** Exit-intent for visitors who browsed pricing or features pages. Click trigger (Pro) for a "Book demo" button on the pricing page. (Full breakdown of when each trigger fires and which plan gates it: [popup trigger types guide](https://pulsecro.com/blog/popup-trigger-types-guide-2026/).)
 
 ---
 
@@ -89,7 +89,7 @@ PulseCRO includes 9 built-in popup templates — here's when to use each and wha
 
 **Conversion benchmark:** CTR 5–15% (high — announcement popups are opt-in information, not a hard sell)
 
-**Trigger recommendation:** Time delay (3–5 seconds) or scroll (25%) for announcements. The visitor should have seen your page before the announcement appears.
+**Trigger recommendation:** Time delay (3–5 seconds) or scroll (25%) for announcements. The visitor should have seen your page before the announcement appears. Announcement popups do their heaviest lifting in sale seasons — the [festive popup playbook for India](https://pulsecro.com/blog/festive-sale-popup-examples-india-2026/) maps them to the Raksha Bandhan–Diwali calendar.
 
 ---
 
