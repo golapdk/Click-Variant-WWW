@@ -227,6 +227,12 @@ All plans include a 14-day free trial on Pro and Pro Plus. No credit card requir
 - [VWO MTU Limit Reached: What Happens and What to Do](https://pulsecro.com/blog/vwo-mtu-limit-reached/) — Exhaustion stops ALL running tests until next cycle (and damages interrupted stats): the four options — wait, mid-cycle upgrade, trim the meter, parallel flat-price run — with honest costs of each
 - [Video Popups That Convert: The 2026 Playbook](https://pulsecro.com/blog/video-popup-guide-2026/) — Completes the 9-template cluster: five plays (SaaS demo, founder trust clip, how-it-works, exit objection-handler, edtech preview) with trigger + metric + A/B test each; lazy-load click-to-play performance rules
 
+- [Big Billion Days Conversion Optimization: 2026 Seller Guide](https://pulsecro.com/blog/big-billion-days-conversion-optimization/) — What you can't test inside Flipkart vs what you can on owned surfaces, the D2C spillover funnel during BBD, own-site parallel-sale prep, and a 6-week July→October countdown plan
+- [Tier 2 City Ecommerce Conversion in India: A CRO Guide](https://pulsecro.com/blog/tier-2-city-ecommerce-conversion-india/) — Non-metro buyers convert differently: COD prominence, lighter pages for variable networks, local trust signals, pincode-segmented payment ordering, vernacular CTA tests, metro-vs-Tier-2/3 audience rules
+- [UPI Autopay Subscription Conversion: A CRO Playbook](https://pulsecro.com/blog/upi-autopay-subscription-conversion/) — The recurring-mandate step nobody optimizes: pre-mandate reassurance, mandate-amount framing, trust copy at approval, card vs UPI Autopay fallback, and measuring mandate-approval rate as its own funnel metric
+- [A/B Testing and Content Security Policy (CSP): 2026 Guide](https://pulsecro.com/blog/ab-testing-csp-guide/) — Why a strict CSP silently blocks your test snippet: the script-src/style-src/connect-src directives that matter, nonce vs hash vs unsafe-inline trade-offs, Report-Only debugging, and a pre-launch checklist
+- [Diwali Landing Page Ideas for Ecommerce (2026)](https://pulsecro.com/blog/diwali-landing-page-ideas-ecommerce/) — 7 festive landing-page tests to build in July before the Nov 8 peak: festive hero, gifting UX, offer hierarchy (flat ₹ vs %), shipping-cutoff urgency, trust for new traffic, mobile-first for Tier-2/3
+
 ## Contact
 
 - Support: support@pulsecro.com
