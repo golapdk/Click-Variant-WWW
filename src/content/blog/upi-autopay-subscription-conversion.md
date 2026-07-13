@@ -39,11 +39,11 @@ Three frictions stack at the mandate step, and none of them exist in one-time ch
 - **The cap number scares people.** The UPI app shows a *maximum* mandate amount — a safety ceiling — that is often much higher than the real charge. A visitor about to pay ₹299 a month can see a ₹5,000 limit on the approval screen and back out, convinced they are signing up for more than they agreed to.
 - **The extra hop.** A mandate adds an app-switch and a UPI-PIN authorisation on top of an already-long signup. Every added step sheds people, and this one arrives at the moment of maximum doubt.
 
-You can't remove the mandate — it's how the rail works. But you can reduce the doubt around it. That is what the following tests do.
+You can't remove the mandate, but you can reduce the doubt around it. That is what the following tests do.
 
 ## Tests before the mandate: explainer and framing
 
-The best place to fix a mandate drop-off is *before* the redirect, while the visitor is still on your page and you control every word.
+The best place to fix a mandate drop-off is *before* the redirect, while you still control every word on the page.
 
 **1. The pre-mandate explainer.** Add a short "what happens next" block right before the pay button: what they're approving, the exact amount, the charge date, and how to cancel. Example: "Next, approve a recurring mandate in your UPI app. We charge ₹299 on the 5th of each month. Cancel anytime in two taps." *What good looks like:* more visitors tap through to the UPI app **and** a higher share of them approve — not just one or the other.
 
@@ -57,7 +57,7 @@ The best place to fix a mandate drop-off is *before* the redirect, while the vis
 
 **5. The card fallback.** Not everyone will approve a UPI Autopay mandate, and forcing the rail costs you those buyers. Test three setups: UPI Autopay only, UPI Autopay with a visible card-on-file fallback, and card default with UPI as the alternative. *What good looks like:* higher overall subscription starts without the fallback cannibalising your cheaper UPI approvals. Pair this with the general [UPI checkout tests](https://pulsecro.com/blog/upi-payment-ab-testing/) that govern the one-time flow.
 
-**6. Post-mandate confirmation.** After approval, show a clear, human confirmation: "You're subscribed. First charge ₹299 on 5 August. Manage or cancel anytime here." This screen barely moves the approval number, but it cuts early cancellations and "did it work?" tickets — both of which quietly drain recurring revenue.
+**6. Post-mandate confirmation.** After approval, show a clear, human confirmation: "You're subscribed. First charge ₹299 on 5 August. Manage or cancel anytime here." This screen barely moves the approval number, but it cuts early cancellations and "did it work?" tickets that quietly drain recurring revenue.
 
 ## Measure mandate-approval rate as its own metric
 
@@ -76,7 +76,7 @@ Track it as a distinct funnel stage, separate from checkout-start and first-char
 
 Watch the third row. That is your UPI Autopay conversion number, and it responds to copy far more than most teams expect. To size a test before you start, run your baseline through the [conversion rate calculator](https://pulsecro.com/tools/conversion-rate-calculator/). To learn *why* people bail, fire a one-question [survey popup](https://pulsecro.com/blog/website-survey-popup-guide-2026/) — "what stopped you?" — at the moment they abandon the mandate. The subscription-conversion fundamentals in the [edtech subscription guide](https://pulsecro.com/blog/edtech-subscription-conversion-india/) apply here too; the mandate step is simply the part those checkout tests don't reach.
 
-This is where a tool like Pulse CRO fits. You can build visual A/B tests on the plan and checkout pages, run the "what stopped you?" survey popup at the mandate step, and add heatmaps to see where attention goes on the approval screen — all on the free plan, with no developer queue needed to change a line of billing-page copy. Pro is a flat $20 a month (₹1,856) when you want to export, share, and schedule tests.
+This is where a tool like Pulse CRO fits: visual A/B tests on the plan and checkout pages, the "what stopped you?" survey popup at the mandate step, and heatmaps on the approval screen — all free, with no developer queue to change billing-page copy. Pro is a flat $20 a month (₹1,856) for export, sharing, and scheduling.
 
 ## A two-week starter plan
 
