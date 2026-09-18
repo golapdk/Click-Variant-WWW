@@ -8,7 +8,7 @@ image: /blog/images/hotjar-alternative-india.png
 imageAlt: "Hotjar Alternative India: Best Heatmap Tools for Indian Startups in 2026"
 faqs:
   - q: "Is Hotjar free for Indian startups?"
-    a: "Hotjar has a free plan with limited sessions (35/day) and no heatmaps on the free tier since their 2023 pricing update. For meaningful heatmap data, most Indian startups need the Business plan at $99/month (₹8,200/month) — which is expensive for early-stage teams."
+    a: "Hotjar has a free plan with limited sessions (35/day) and no heatmaps on the free tier since their 2023 pricing update. For meaningful heatmap data, most Indian startups need the Business plan at $99/month (₹9,188/month) — which is expensive for early-stage teams."
   - q: "What is the cheapest heatmap tool for Indian startups?"
     a: "PulseCRO includes heatmap experiments free on all plans — including the free plan. There's no session limit. You install the script tag once and run unlimited heatmap experiments. At $20/month (₹1,856/month) for Pro, it's the most affordable option that bundles heatmaps with full A/B testing."
   - q: "Does PulseCRO work with Shopify?"
@@ -30,7 +30,7 @@ Here's the honest comparison.
 **Hotjar's pricing reality for India:**
 
 - Free plan: 35 sessions/day, no heatmaps (since the 2023 update)
-- Business plan: $99/month (₹8,200/month) — just for heatmaps and session recording
+- Business plan: $99/month (₹9,188/month) — just for heatmaps and session recording
 - Scale plan: $213/month (₹17,700/month)
 
 For a seed-stage Indian startup running 50,000–100,000 sessions/month, Hotjar Business costs ₹1 lakh/year for heatmaps alone. That's before any A/B testing tool.
@@ -106,7 +106,7 @@ The closest free, uncapped rival to Hotjar is Microsoft Clarity — we break dow
 
 | Tool | Price (India) | Heatmaps | Session Recording | A/B Testing | Visual Editor |
 |------|--------------|----------|-------------------|-------------|---------------|
-| Hotjar Business | ₹8,200/month | ✅ | ✅ | ❌ | ❌ |
+| Hotjar Business | ₹9,188/month | ✅ | ✅ | ❌ | ❌ |
 | **PulseCRO Pro** | **₹1,856/month** | **✅** | **❌** | **✅** | **✅** |
 | Microsoft Clarity | Free | ✅ | ✅ | ❌ | ❌ |
 | PostHog | Free (1M events) | ✅ | ✅ | ✅ | ❌ |

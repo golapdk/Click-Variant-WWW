@@ -2,6 +2,7 @@
 title: "Statsig for Marketing vs Pulse CRO: Which Tool Should Non-Technical Teams Use in 2026?"
 description: "Statsig launched 'Statsig for Marketing' to attract non-technical users. How does it compare to Pulse CRO for growth teams running conversion experiments? A direct comparison."
 pubDate: 2026-05-05
+updatedDate: 2026-09-18
 author: "PulseCRO Team"
 tags: ["statsig alternative", "statsig for marketing", "a/b testing for marketers", "no-code ab testing", "conversion rate optimisation"]
 image: /blog/images/statsig-vs-pulsecro-marketing-2026.png
@@ -18,6 +19,8 @@ faqs:
   - q: "Which is better for Indian startups — Statsig or Pulse CRO?"
     a: "For Indian startups where marketing teams need to run landing page and checkout experiments without engineering support, Pulse CRO is the better fit at ₹1,856/month. Statsig is a better fit for product engineering teams that want sophisticated feature flagging, experimentation infrastructure, and are comfortable managing event pipelines and SDK integration."
 ---
+
+> **Updated 18 September 2026 — important ownership context this post was missing.** Since it was written, **Statsig has changed hands twice.** OpenAI acquired it in September 2025, and in **May 2026 Amplitude took on the Statsig brand and customer base** while the engineering team that built the platform stayed at OpenAI. Amplitude holds a perpetual non-exclusive licence and has published a phased plan to converge Statsig with Amplitude analytics. The "Statsig for Marketing" comparison below still describes the product accurately, but read it knowing that a convergence migration is planned — which is a roadmap question the feature comparison cannot answer. If you are evaluating Statsig today, confirm who your contracting party is, where your data is processed, and who provides support before you commit.
 
 Statsig made a significant move in early 2026: they launched "Statsig for Marketing," explicitly targeting non-technical growth and marketing teams for the first time. It is a smart positioning play — the experimentation tools market has historically been split between developer-heavy platforms (Statsig, GrowthBook, Unleash) and visual no-code tools (Pulse CRO, VWO, Optimizely).
 

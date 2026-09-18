@@ -32,7 +32,7 @@ One disclaimer upfront: this post is written by the Pulse CRO team. We've tried 
 | | Pulse CRO | VWO |
 |---|---|---|
 | **Entry plan** | ₹1,856/month ($20) | ₹25,000–30,000/month |
-| **Mid-tier plan** | ₹8,200/month ($99) | ₹50,000+/month |
+| **Mid-tier plan** | ₹9,188/month ($99) | ₹50,000+/month |
 | **Free plan** | ✅ Full features | ❌ |
 | **Free trial** | ✅ | ✅ 30-day |
 | **MTU cap** | No MTU caps on any plan | New MTU caps enforced Q1 2026 |

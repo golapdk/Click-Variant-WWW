@@ -1,14 +1,15 @@
 ---
-title: "Statsig Alternative in 2026: Best Options After OpenAI Acquisition"
-description: "Statsig was acquired by OpenAI in early 2026. Looking for a Statsig alternative for web A/B testing? Here are the best options for non-developer teams."
+title: "Statsig Alternative in 2026: Best Options After the Amplitude Handover"
+description: "Statsig went to OpenAI, then its brand and customers moved to Amplitude. Looking for a Statsig alternative for web A/B testing? Here are your options."
 pubDate: 2026-04-17
+updatedDate: 2026-09-18
 author: "PulseCRO Team"
 tags: ["statsig alternative", "a/b testing tool", "cro", "experimentation platform", "feature flags"]
 image: /blog/images/statsig-alternative-2026.png
-imageAlt: "Statsig Alternative in 2026: Best Options After OpenAI Acquisition"
+imageAlt: "Statsig Alternative in 2026: Best Options After the Amplitude Handover"
 faqs:
   - q: "Why is everyone looking for a Statsig alternative in 2026?"
-    a: "OpenAI acquired Statsig in early 2026, shifting its roadmap toward AI/LLM evaluation and away from general web A/B testing. Teams that used Statsig for landing page and web experiments are now looking for alternatives focused on their use case."
+    a: "Statsig has changed hands twice. OpenAI acquired it in September 2025, and in May 2026 Amplitude took on the Statsig brand and customer base while the engineering team that built the platform stayed at OpenAI. Amplitude holds a perpetual non-exclusive licence and has published a phased plan to converge Statsig with its own analytics product. Teams that used Statsig for web experiments are looking for something with a more predictable roadmap."
   - q: "What is the best Statsig alternative for web A/B testing?"
     a: "For web A/B testing without code, PulseCRO is the closest alternative: visual editor, no developer required, statistical significance built in, starting at $0/month. For feature flag management, GrowthBook (open source) or LaunchDarkly are the main alternatives."
   - q: "Does Statsig have a visual editor?"
@@ -17,15 +18,19 @@ faqs:
     a: "Yes. PulseCRO is priced in both USD ($20/month Pro) and INR (₹1,856/month), making it accessible for Indian and SEA startups. It includes all the web A/B testing features that Statsig offered for non-AI use cases, with a visual editor that requires no developer."
 ---
 
-The **Statsig alternative** search has been growing since early 2026, when OpenAI's acquisition of Statsig shifted the tool's roadmap toward AI-native product development and away from the straightforward web A/B testing use case that many SMB and startup teams relied on it for.
+> **Updated 18 September 2026.** This post originally described Statsig as an OpenAI property. That is no longer accurate, and the correction matters: **Statsig has now changed hands twice.** OpenAI acquired it in September 2025, and in **May 2026 Amplitude took on the Statsig brand and customer base** — while the engineering team that built the platform **stayed at OpenAI**. Amplitude holds a perpetual non-exclusive licence to the technology and has published a phased plan to converge Statsig into its own analytics product.
 
-Statsig was always developer-first. Under OpenAI ownership, it's becoming even more so — oriented around AI model evaluation, automated experiment analysis, and tight integration with OpenAI's platform. That's excellent for companies building LLM applications. It's less useful for a growth team running landing page tests.
+The **Statsig alternative** search keeps growing, and the reason has changed since this post was written.
+
+It was never really about features. Statsig was and is a capable developer-focused experimentation platform. The problem is that the product you would be buying today is owned by one company, was built by a team now at a different company, and is scheduled to be folded into a third product line. For a tool that holds your entire experiment history, that is a roadmap risk rather than a feature gap.
+
+Statsig was always developer-first, and nothing about either transfer changes that. If you are a growth team running landing page tests, it was the wrong shape of tool before the acquisitions and it still is.
 
 This post covers the best Statsig alternatives depending on your specific use case: web A/B testing, feature flagging, or both.
 
 ---
 
-## What Changed with Statsig After OpenAI's Acquisition
+## What Changed with Statsig: OpenAI, Then Amplitude
 
 Statsig was one of the cleaner developer-focused experimentation platforms. Its key selling points were:
 
@@ -34,15 +39,19 @@ Statsig was one of the cleaner developer-focused experimentation platforms. Its 
 - Clean SDK for mobile and web
 - Pulse analytics — fast, readable experiment results
 
-Post-acquisition, the direction has shifted toward:
-- Deep integration with OpenAI's API and model evaluation
-- AI-powered experiment analysis (ChatGPT explains your results)
-- Prompt A/B testing for LLM applications
-- Automated feature rollout decisions using AI agents
+Then two ownership changes in eight months:
 
-If you're building an AI-native product, this is compelling. If you're running headline tests on your SaaS pricing page, it's irrelevant.
+**September 2025 — OpenAI acquires Statsig.** The direction shifted toward AI-native product development: model evaluation, prompt experimentation, and automated rollout decisions. Compelling if you were building an LLM application, irrelevant if you were running headline tests on a pricing page.
 
-Additionally, the free tier has become more restrictive with higher-tier features gating basic functionality that used to be free.
+**May 2026 — Amplitude takes the brand and customer base.** The engineering team stayed at OpenAI. Amplitude licensed the technology on a perpetual non-exclusive basis and published a phased plan to converge Statsig with Amplitude analytics.
+
+What that means practically, if you are a Statsig customer today:
+
+- **Your vendor relationship moved without you moving.** Confirm who your contracting party actually is, which trust centre applies, where your data is processed, and who provides support. In a two-transfer situation none of these are obvious, and all four will come up in your next security review.
+- **A convergence migration is coming.** "Phased convergence with Amplitude analytics" means the product will change shape. That is the point at which historical experiment data typically becomes hard to query.
+- **The people who built it are not maintaining it.** That is not a prediction about quality, but it is the single most relevant fact about the roadmap.
+
+**What to do first, regardless of where you land:** export your experiment history now. Test list, hypotheses, dates, variant definitions, outcomes — into a spreadsheet you own. Do this before any migration, and keep owning that file whatever tool you use next. It is the one asset that should never live only inside a vendor's dashboard.
 
 ---
 
@@ -172,13 +181,15 @@ For 2026, the right approach is still: humans form hypotheses, tools measure res
 | Developer team, feature flags, open source preferred | GrowthBook |
 | Enterprise engineering, compliance requirements | LaunchDarkly |
 | Already on Amplitude for analytics | Amplitude Experiment |
-| Building LLM applications, need prompt A/B testing | Stay on Statsig or use OpenAI's native tools |
+| Building LLM applications, need prompt A/B testing | Use OpenAI's native tooling — that capability stayed with the team at OpenAI |
 
 ---
 
 ## The Bottom Line
 
-Statsig was a good developer tool. Under OpenAI ownership it's becoming a specialised LLM experimentation platform. For marketing teams and growth managers running web A/B tests, that direction is the wrong one.
+Statsig was a good developer tool and the product itself is not the problem. The problem is that it has changed owner twice in eight months, the team that built it is no longer with it, and a convergence migration into Amplitude analytics is planned. For marketing teams and growth managers running web A/B tests, it was never the right shape of tool — and it is now carrying roadmap risk on top of that.
+
+Worth noting how common this has become. Google Optimize shut down. VWO and AB Tasty merged under Everstone and discontinued VWO's free plan. Hotjar was absorbed into Contentsquare and split into three separately-billed modules. Statsig has been sold twice. Of the commercial experimentation tools serving this end of the market, the only one whose ownership has not changed is GrowthBook — which is open-source. That is not a coincidence, and it is worth weighing when you pick the replacement.
 
 PulseCRO fills the specific gap: visual editor, no-code implementation, full stats on all plans, at ₹1,856/month — built for growth teams who need to run experiments without SDK integrations and release cycles.
 

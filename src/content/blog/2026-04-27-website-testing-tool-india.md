@@ -153,7 +153,7 @@ Total: ₹1,856/month. This is the full stack for a lean growth team.
 ### Series A (₹5–50Cr ARR)
 | Tool | Cost | Use |
 |------|------|-----|
-| PulseCRO Pro Plus | ₹8,200/month ($99) | AI optimization, unlimited experiments, advanced segmentation |
+| PulseCRO Pro Plus | ₹9,188/month ($99) | AI optimization, unlimited experiments, advanced segmentation |
 | Microsoft Clarity (or Hotjar) | ₹0–4,100/month | Session recordings with survey capability |
 | Mixpanel or Amplitude | ₹0–8,000+/month | Product analytics and funnel analysis |
 | PostHog | Varies | Feature flags for in-app experiments |
