@@ -83,4 +83,6 @@ Set expectations before testing: Indian D2C sites convert at roughly 1.5–2% ag
 
 One warning: at a 1.5–2% baseline conversion rate, samples are small — a modest-traffic site may need longer than a fortnight per test to reach significance. Run your numbers through the [A/B test duration calculator](https://pulsecro.com/tools/ab-test-duration-calculator/) before declaring anything, and let the survey — which needs responses, not conversions — be the guaranteed result of week one. Pro is $20/month (₹1,856) with no traffic metering, so when a festive quick-commerce spike triples your spillover, the bill stays flat.
 
+Two things worth reading alongside this. [Grocery is the fastest-growing festive category at 48–50%](/blog/grocery-ecommerce-conversion-india-2026/) and it converts on habit rather than persuasion, which inverts most of the advice written for considered purchases. And [the ₹500 threshold](/blog/quick-commerce-under-500-conversion/) explains why quick commerce wins the small-basket contest so decisively — and where its advantage stops.
+
 Quick commerce found your customers; the page they vet you on is yours to fix. Test the page your Blinkit browsers land on — start free at [pulsecro.com](https://pulsecro.com).

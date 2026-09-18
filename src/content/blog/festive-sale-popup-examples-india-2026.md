@@ -69,4 +69,6 @@ With 60%+ of festive orders coming from Tier-2/3 cities, overwhelmingly on phone
 
 Short sale windows are usually a significance trap — but festive week inverts the math: 3× traffic means a test that needs weeks in July can finish in days in November. Spend the slots on two tests: **offer framing** (flat-₹ vs percentage on the same coupon) and **trigger timing** (scroll-30 vs scroll-50, or a 15s vs 30s delay). Check feasibility before the sale with the [A/B test duration calculator](https://pulsecro.com/tools/ab-test-duration-calculator/) using projected festive traffic — and test one variable per popup, because a 10-day window has no room for muddy results.
 
+One caveat if you are reading this during an actual sale rather than before one: the discount-led offers in these templates lose their power once everything on the site is already discounted. [The exit-intent offer that works during a festive sale](/blog/festive-cart-abandonment-exit-intent-india/) covers what to offer instead — delivery certainty, stock confirmation and express shipping rather than another percentage off.
+
 Launch your first festive popup in 10 minutes — free at pulsecro.com.
