@@ -91,7 +91,7 @@ Honest answer: there are tests that visual editors handle poorly.
 - Point-and-click element selection — click any text, image, or button to change it
 - Multi-variant support — test A vs B vs C without code
 - Works on Shopify, WordPress, [Webflow](https://pulsecro.com/blog/webflow-ab-testing/), Next.js, custom HTML — anything with a `<head>` tag
-- India/SEA friendly — INR pricing at ₹1,650/month
+- India/SEA friendly — INR pricing at ₹1,856/month
 
 **Best for:** Small to mid-size growth teams who need to run visual experiments without developer involvement. Particularly strong for India/SEA market teams.
 

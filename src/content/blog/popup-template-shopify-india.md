@@ -12,7 +12,7 @@ faqs:
   - q: "How do I add a popup to my Shopify India store without an app?"
     a: "Install the Pulse CRO JavaScript snippet in your Shopify theme's theme.liquid file (inside the <head> tag). Then create a popup experiment in your Pulse CRO dashboard — no Shopify app required, no app store fees. You get 9 popup templates, 4 trigger options, and full analytics including impressions, CTR, and dismissals."
   - q: "Are popup templates free on Pulse CRO?"
-    a: "Yes. Pulse CRO's popup template feature is free on all plans, including the free plan. You get access to all 9 templates and the time-delay trigger for free. Scroll, exit-intent, and click triggers require the Pro plan (₹1,650/month). Exit-intent popups are free on all plans."
+    a: "Yes. Pulse CRO's popup template feature is free on all plans, including the free plan. You get access to all 9 templates and the time-delay trigger for free. Scroll, exit-intent, and click triggers require the Pro plan (₹1,856/month). Exit-intent popups are free on all plans."
 ---
 
 If you run a Shopify store in India and you're not using popups, you're leaving two things on the table: email subscribers and cart recoveries.
@@ -74,7 +74,7 @@ Pulse CRO offers 4 popup trigger types:
 | Click | When a specific CSS selector is clicked | Secondary CTAs, "see discount" buttons |
 
 **Free triggers (all plans):** Time delay. Exit-intent.
-**Pro triggers (₹1,650/month):** Scroll %, Click.
+**Pro triggers (₹1,856/month):** Scroll %, Click.
 
 For most Indian Shopify D2C stores, time delay + exit-intent covers 80% of popup use cases. Start with these two. The scroll and click triggers become valuable once you've confirmed your popup content works and you want to optimise the timing.
 
@@ -151,4 +151,4 @@ Pulse CRO shows all three metrics in your experiment dashboard for every popup e
 
 ---
 
-*Pulse CRO popup templates are free on all plans. Exit-intent popups are free. Scroll and click triggers on Pro (₹1,650/month). [Start free at pulsecro.com](https://pulsecro.com) — no developer, no Shopify app.*
+*Pulse CRO popup templates are free on all plans. Exit-intent popups are free. Scroll and click triggers on Pro (₹1,856/month). [Start free at pulsecro.com](https://pulsecro.com) — no developer, no Shopify app.*

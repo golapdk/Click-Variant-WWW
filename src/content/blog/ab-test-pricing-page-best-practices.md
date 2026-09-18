@@ -39,7 +39,7 @@ If you are a global SaaS company, you cannot treat the Indian market as an after
 
 In 2026, testing regional pricing (Purchasing Power Parity) is no longer optional. A $49/month plan might be a "no-brainer" in San Francisco, but it’s a significant investment for a startup in Pune.
 
-**The Test:** Show 50% of your Indian traffic prices in USD ($) and the other 50% in INR (₹) with a localized price point (e.g., ₹1,650/mo instead of $20). We frequently see conversion lifts of 40%+ when users see their local currency.
+**The Test:** Show 50% of your Indian traffic prices in USD ($) and the other 50% in INR (₹) with a localized price point (e.g., ₹1,856/mo instead of $20). We frequently see conversion lifts of 40%+ when users see their local currency.
 
 ## How to Run Safe Pricing Tests Without Customer Backlash
 

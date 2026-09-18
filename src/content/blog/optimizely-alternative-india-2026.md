@@ -8,7 +8,7 @@ image: /blog/images/optimizely-alternative-india-2026.png
 imageAlt: "The Best Optimizely Alternative for Indian Startups in 2026"
 faqs:
   - q: "How much does Optimizely cost in India?"
-    a: "Optimizely's Starter plan starts at $15,000/year (~₹12.5 lakhs/year or ~₹1.04 lakhs/month). This is enterprise-tier pricing that makes it inaccessible for Indian startups and SMBs. Alternatives like Pulse CRO start at ₹1,650/month."
+    a: "Optimizely's Starter plan starts at $15,000/year (~₹12.5 lakhs/year or ~₹1.04 lakhs/month). This is enterprise-tier pricing that makes it inaccessible for Indian startups and SMBs. Alternatives like Pulse CRO start at ₹1,856/month."
   - q: "What is the best free Optimizely alternative?"
     a: "GrowthBook and Pulse CRO both have functional free plans. Pulse CRO's free plan includes A/B testing with its visual editor, exit-intent popups, click heatmaps, and full analytics. GrowthBook is open-source and more developer-focused."
   - q: "Can I replace Optimizely with Pulse CRO for A/B testing?"
@@ -31,7 +31,7 @@ This post covers the best Optimizely alternatives for Indian companies in 2026 �
 
 | | Pulse CRO | VWO | GrowthBook | AB Tasty | Optimizely |
 |---|---|---|---|---|---|
-| **India pricing** | ₹1,650/month | ₹25,000+/month | Free (self-hosted) | ₹30,000+/month | ₹1,04,000+/month |
+| **India pricing** | ₹1,856/month | ₹25,000+/month | Free (self-hosted) | ₹30,000+/month | ₹1,04,000+/month |
 | **Visual editor** | ✅ | ✅ | ❌ | ✅ | ✅ |
 | **No developer** | ✅ | Partial | ❌ | Partial | Partial |
 | **Free plan** | ✅ | ❌ | ✅ | ❌ | ❌ |
@@ -55,7 +55,7 @@ Three things happened in early 2026 that are driving Indian B2B SaaS teams to ac
 
 ## The Best Optimizely Alternatives for Indian Startups
 
-### 1. Pulse CRO — Best for Indian SMBs and Startups (₹1,650/month)
+### 1. Pulse CRO — Best for Indian SMBs and Startups (₹1,856/month)
 
 Pulse CRO is built specifically for the Indian and SEA market — the use cases, the pricing, and the workflow are designed for startups running lean growth teams.
 
@@ -126,9 +126,9 @@ If you're evaluating a switch from Optimizely to Pulse CRO, here's the honest mi
 
 ## The Bottom Line
 
-If you're an Indian startup paying Optimizely $15,000/year and getting standard client-side A/B testing out of it, you're overpaying by 75x. Pulse CRO does everything you need for ₹1,650/month.
+If you're an Indian startup paying Optimizely $15,000/year and getting standard client-side A/B testing out of it, you're overpaying by 75x. Pulse CRO does everything you need for ₹1,856/month.
 
-If you're using Optimizely's server-side experimentation engine, feature flags, or DXP personalisation features — those are genuinely enterprise-class capabilities that don't have a direct like-for-like alternative at ₹1,650/month. You need to evaluate GrowthBook (free, open-source, developer-led) as the closest match.
+If you're using Optimizely's server-side experimentation engine, feature flags, or DXP personalisation features — those are genuinely enterprise-class capabilities that don't have a direct like-for-like alternative at ₹1,856/month. You need to evaluate GrowthBook (free, open-source, developer-led) as the closest match.
 
 For 90% of Indian startups doing standard growth experimentation on marketing pages, checkout flows, and landing pages: switch to Pulse CRO, save ₹11 lakhs/year, run your first test today. See the [full India ecommerce conversion rate benchmarks](/blog/ecommerce-conversion-rate-india-benchmark) to understand how much a 0.5% conversion lift is worth at your traffic volume.
 

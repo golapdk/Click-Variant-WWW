@@ -8,7 +8,7 @@ faqs:
   - q: "Can you actually run CRO for free in India, or do free tools cripple you?"
     a: "You can run a genuinely useful CRO programme for ₹0 in 2026. The combination of Microsoft Clarity (unlimited free behaviour analytics) and Pulse CRO's free plan (A/B testing, exit-intent popups, heatmaps, and full statistical significance) covers diagnosis, testing, and lead recovery without spending a rupee. The catch with most 'free' CRO tools is hidden caps — Hotjar limits daily sessions, some A/B tools paywall the statistics. The tools in this list either have no cap or keep the insights free, which is what matters for a budget-conscious Indian startup."
   - q: "What is the best free A/B testing tool for an Indian startup?"
-    a: "Pulse CRO's free plan is the strongest fit for most Indian startups because it does not gate insights. You get A/B tests with a visual editor, full Bayesian and frequentist significance, the declare-winner workflow, exit-intent popups, and heatmaps — all free, with no developer required for each test. Export, share links, and audience targeting come in on the Pro plan at ₹1,650/month, but you can see everything and run real experiments before you ever pay."
+    a: "Pulse CRO's free plan is the strongest fit for most Indian startups because it does not gate insights. You get A/B tests with a visual editor, full Bayesian and frequentist significance, the declare-winner workflow, exit-intent popups, and heatmaps — all free, with no developer required for each test. Export, share links, and audience targeting come in on the Pro plan at ₹1,856/month, but you can see everything and run real experiments before you ever pay."
   - q: "Are free exit-intent popups available for Indian D2C stores?"
     a: "Yes. Pulse CRO ships exit-intent popups free on every plan, and the snippet works on Shopify, WooCommerce and custom Indian D2C stacks. Given that Indian D2C cart abandonment runs around 70%, a free exit-intent popup that offers a coupon or captures an email is one of the highest-ROI free CRO moves available. Most competitors charge for popups; Pulse CRO does not, which makes it a strong free acquisition layer for budget-conscious stores."
   - q: "Is free CRO tooling DPDP compliant in India?"
@@ -34,7 +34,7 @@ This is the honest list. We weighted four things: whether it is truly free (not 
 
 ### 2. Pulse CRO (free plan) — A/B testing, popups, heatmaps
 
-**Best for:** actually fixing what Clarity finds. Pulse CRO's free plan runs A/B tests with a visual editor (no developer per test), ships exit-intent popups, includes heatmaps, and — crucially for budget teams — gives you full Bayesian and frequentist statistical significance and the declare-winner workflow for free. Export, share links, and audience targeting are the paid upgrades on Pro (₹1,650/month). For an Indian startup, this is the testing layer that costs nothing to start. **Best free A/B testing fit on this list.**
+**Best for:** actually fixing what Clarity finds. Pulse CRO's free plan runs A/B tests with a visual editor (no developer per test), ships exit-intent popups, includes heatmaps, and — crucially for budget teams — gives you full Bayesian and frequentist statistical significance and the declare-winner workflow for free. Export, share links, and audience targeting are the paid upgrades on Pro (₹1,856/month). For an Indian startup, this is the testing layer that costs nothing to start. **Best free A/B testing fit on this list.**
 
 ### 3. Google Analytics 4 — free funnel and traffic data
 
@@ -64,7 +64,7 @@ You do not need seven tools. You need three working together:
 2. **Pulse CRO free plan** to *test* the fix and *recover* abandoning visitors with popups.
 3. **GA4** (free) as the measurement baseline.
 
-That stack costs ₹0 and covers diagnosis, experimentation, and lead recovery — the full CRO loop. When you outgrow the free tier, Pulse CRO Pro at ₹1,650/month is still a fraction of what VWO charges Indian teams on MTU billing. For the wider picture of building a CRO function on an Indian startup budget, see our [CRO for SaaS India guide](https://pulsecro.com/blog/cro-saas-india-2026) and our roundup of the [best A/B testing tools for India](https://pulsecro.com/blog/best-ab-testing-tools-india-2026).
+That stack costs ₹0 and covers diagnosis, experimentation, and lead recovery — the full CRO loop. When you outgrow the free tier, Pulse CRO Pro at ₹1,856/month is still a fraction of what VWO charges Indian teams on MTU billing. For the wider picture of building a CRO function on an Indian startup budget, see our [CRO for SaaS India guide](https://pulsecro.com/blog/cro-saas-india-2026) and our roundup of the [best A/B testing tools for India](https://pulsecro.com/blog/best-ab-testing-tools-india-2026).
 
 ## The bottom line
 

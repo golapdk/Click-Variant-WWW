@@ -1,6 +1,6 @@
 ---
 title: "Pulse CRO vs VWO: An Honest Comparison for Indian Teams in 2026"
-description: "Pulse CRO at ₹1,650/month vs VWO at ₹25,000+/month. A feature-by-feature comparison to help Indian SaaS and D2C teams decide which tool is right for their stage."
+description: "Pulse CRO at ₹1,856/month vs VWO at ₹25,000+/month. A feature-by-feature comparison to help Indian SaaS and D2C teams decide which tool is right for their stage."
 pubDate: 2026-04-29
 author: "PulseCRO Team"
 tags: ["vwo", "comparison", "ab testing", "india", "cro tools"]
@@ -31,7 +31,7 @@ One disclaimer upfront: this post is written by the Pulse CRO team. We've tried 
 
 | | Pulse CRO | VWO |
 |---|---|---|
-| **Entry plan** | ₹1,650/month ($20) | ₹25,000–30,000/month |
+| **Entry plan** | ₹1,856/month ($20) | ₹25,000–30,000/month |
 | **Mid-tier plan** | ₹8,200/month ($99) | ₹50,000+/month |
 | **Free plan** | ✅ Full features | ❌ |
 | **Free trial** | ✅ | ✅ 30-day |
@@ -157,6 +157,6 @@ Pulse CRO has no MTU caps. You pay a flat monthly fee regardless of traffic volu
 
 VWO is a better product than Pulse CRO for large teams running complex CRO programmes. Full stop. If you're at the stage where CRO is a dedicated function with 3+ people and a six-figure annual testing budget, VWO's advanced features justify the cost.
 
-For the other 95% of Indian startups and SMBs — teams where one growth manager runs A/B tests alongside 10 other responsibilities — Pulse CRO does everything you need at ₹1,650/month. No MTU caps. Exit-intent popups free. Full analytics free. First test in 30 minutes.
+For the other 95% of Indian startups and SMBs — teams where one growth manager runs A/B tests alongside 10 other responsibilities — Pulse CRO does everything you need at ₹1,856/month. No MTU caps. Exit-intent popups free. Full analytics free. First test in 30 minutes.
 
 [Start free at pulsecro.com →](https://pulsecro.com) — No credit card required.

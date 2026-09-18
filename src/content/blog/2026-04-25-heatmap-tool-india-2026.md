@@ -80,7 +80,7 @@ Here is why they still matter:
 
 ### 3. Microsoft Clarity + PulseCRO — Best Combined Free Option
 
-**Price:** Clarity (free) + PulseCRO free plan (free) or PulseCRO Pro ($20/month / ₹1,650/month).
+**Price:** Clarity (free) + PulseCRO free plan (free) or PulseCRO Pro ($20/month / ₹1,856/month).
 
 **What it does:** This pairing gives you click heatmaps and session recordings (Clarity) alongside A/B testing, experiment-level analytics, and PulseCRO's native heatmap experiment type (Pro plan).
 
@@ -90,7 +90,7 @@ Here is why they still matter:
 - Clarity handles passive observation at zero cost
 - PulseCRO handles experimentation and converts findings into testable hypotheses
 - Both install via a single `<head>` snippet — no complex integration required
-- PulseCRO is priced in INR (₹1,650/month for Pro) — no USD exposure for Indian teams
+- PulseCRO is priced in INR (₹1,856/month for Pro) — no USD exposure for Indian teams
 
 **Best for:** Lean Indian and SEA growth teams who want the full research-to-experiment cycle without paying for multiple enterprise tools.
 
@@ -161,7 +161,7 @@ If you are running a D2C brand on Shopify India with 10,000–100,000 monthly vi
 
 **After two weeks**, you will have clear hypotheses. That is when you bring in PulseCRO to run structured A/B tests against those hypotheses — with statistical significance, variant reporting, and goal tracking that Clarity cannot provide.
 
-The combination costs nothing (Clarity free) or ₹1,650/month (PulseCRO Pro for full experiment tracking). That is roughly what a single Facebook ad click costs in some Indian D2C categories.
+The combination costs nothing (Clarity free) or ₹1,856/month (PulseCRO Pro for full experiment tracking). That is roughly what a single Facebook ad click costs in some Indian D2C categories.
 
 ---
 
@@ -171,7 +171,7 @@ The combination costs nothing (Clarity free) or ₹1,650/month (PulseCRO Pro for
 |------|-------|---------|-------------|---------------|---------|
 | Microsoft Clarity | Free | ✅ | ❌ | N/A | Zero-budget observation |
 | Hotjar | $39/mo+ | ✅ | ❌ | USD only | Surveys + heatmaps combined |
-| PulseCRO (Pro) | ₹1,650/mo | ✅ | ✅ | ✅ INR | Heatmap + A/B testing together |
+| PulseCRO (Pro) | ₹1,856/mo | ✅ | ✅ | ✅ INR | Heatmap + A/B testing together |
 | Crazy Egg | $29/mo+ | ✅ | Basic | USD only | Visual simplicity |
 | Contentsquare | $40k+/yr | ✅ | ✅ | USD only | Enterprise |
 | VWO Insights | ₹25,000+/mo | ✅ | ✅ | ✅ INR | VWO enterprise users |

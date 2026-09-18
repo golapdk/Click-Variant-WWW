@@ -200,7 +200,7 @@ If 60%+ of your traffic is mobile (common for D2C brands and most Indian startup
 
 ## Tools for Landing Page A/B Testing
 
-**PulseCRO** — ₹1,650/month
+**PulseCRO** — ₹1,856/month
 Visual editor, no-code implementation, full statistical significance on all plans, geo-targeting, exit-intent popups. Best for growth teams without dedicated developers.
 
 → [Start free at pulsecro.com](https://pulsecro.com)

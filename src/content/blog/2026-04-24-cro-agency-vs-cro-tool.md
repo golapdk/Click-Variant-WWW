@@ -108,7 +108,7 @@ For smaller SaaS and D2C teams, a tool is often enough if:
 
 This is why lightweight CRO platforms keep winning with startups. They remove the operational barrier without forcing a heavy enterprise commitment.
 
-PulseCRO is built for that use case: visual testing, clear significance reporting, and India-friendly pricing at ₹1,650/month. It is not trying to replace strategic thinking. It is trying to remove the cost of acting on it.
+PulseCRO is built for that use case: visual testing, clear significance reporting, and India-friendly pricing at ₹1,856/month. It is not trying to replace strategic thinking. It is trying to remove the cost of acting on it.
 
 ## Final answer
 

@@ -203,6 +203,6 @@ That's your framework. It starts with 5 hypotheses and 1 live test. Everything e
 
 PulseCRO is built for teams that need a framework-friendly experimentation tool at a startup budget. The visual editor handles copy, layout, and CTA tests without engineering help. The [sample size calculator](/tools/sample-size-calculator/) is free on all plans — use it before every test, not after. Statistical significance is reported in real-time, and you declare a winner manually so no test gets killed by an automated algorithm on Day 3.
 
-For Indian SaaS teams, the Pro plan at ₹1,650/month includes audience targeting (useful if you want to segment Indian vs. global traffic in the same test), redirect experiments, and funnel analysis across test variants.
+For Indian SaaS teams, the Pro plan at ₹1,856/month includes audience targeting (useful if you want to segment Indian vs. global traffic in the same test), redirect experiments, and funnel analysis across test variants.
 
 Start your first structured experiment at [pulsecro.com](https://pulsecro.com).

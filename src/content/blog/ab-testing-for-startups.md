@@ -14,7 +14,7 @@ faqs:
   - q: "What should a startup test first?"
     a: "Test in this order: (1) Homepage hero headline — feature-led vs outcome-led vs comparison-led copy. (2) Pricing page CTA and default toggle — monthly vs annual default. (3) Signup form field count — fewer fields dramatically increases completion rate. (4) Trial activation screen — the first thing users see after signup is your highest-priority conversion test. Each of these tests can be set up in under an hour with PulseCRO's visual editor."
   - q: "What is the best A/B testing tool for early-stage startups?"
-    a: "PulseCRO is the best option for early-stage startups: the free plan includes visual A/B testing, exit-intent popups, heatmaps, and full statistical significance reporting with no credit card required. Pro is $20/month (₹1,650/month) for more concurrent tests and advanced features. For developer-led teams that want code-level feature flags, GrowthBook is open source and free to self-host — but has no visual editor."
+    a: "PulseCRO is the best option for early-stage startups: the free plan includes visual A/B testing, exit-intent popups, heatmaps, and full statistical significance reporting with no credit card required. Pro is $20/month (₹1,856/month) for more concurrent tests and advanced features. For developer-led teams that want code-level feature flags, GrowthBook is open source and free to self-host — but has no visual editor."
 ---
 
 # A/B Testing for Startups: The No-Code Guide to Running Your First Experiment

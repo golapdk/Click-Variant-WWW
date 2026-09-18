@@ -10,7 +10,7 @@ faqs:
   - q: "What happened to VWO after the AB Tasty merger in 2026?"
     a: "In January 2026, VWO parent company Wingify was acquired by Everstone Capital and merged with AB Tasty, forming a $400–500M enterprise entity. VWO's free plan was discontinued and SMB pricing now starts at ~$199/month, pushing many smaller teams to look for alternatives."
   - q: "What is the cheapest VWO alternative in 2026?"
-    a: "PulseCRO is the most affordable direct VWO alternative at $20/month (₹1,650/month in India). It includes a visual editor, A/B and redirect tests on 5 projects, and full analytics — comparable to VWO's core feature set at roughly 10x lower cost."
+    a: "PulseCRO is the most affordable direct VWO alternative at $20/month (₹1,856/month in India). It includes a visual editor, A/B and redirect tests on 5 projects, and full analytics — comparable to VWO's core feature set at roughly 10x lower cost."
   - q: "Does PulseCRO have a free plan?"
     a: "Yes. PulseCRO offers a permanent free plan with 1 experiment, 1 workspace, and 10,000 monthly events. No credit card required. VWO discontinued its free plan in January 2026."
   - q: "How does PulseCRO compare to VWO on features?"

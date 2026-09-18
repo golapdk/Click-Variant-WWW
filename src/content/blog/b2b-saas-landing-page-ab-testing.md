@@ -92,7 +92,7 @@ B2B SaaS pricing page tests consistently produce large conversion lifts.
 
 3. **Annual vs monthly toggle:** Which is pre-selected? Annual pre-selection increases annual plan adoption by 20–30% among buyers who would have chosen monthly.
 
-4. **INR vs USD display:** For Indian buyers, showing ₹1,650/month instead of $20/month reduces price anxiety. Always A/B test currency display if your product serves India.
+4. **INR vs USD display:** For Indian buyers, showing ₹1,856/month instead of $20/month reduces price anxiety. Always A/B test currency display if your product serves India.
 
 ### Test 5 — Demo Form Length
 
@@ -156,7 +156,7 @@ If you have an established competitor (VWO, Hotjar, Salesforce, Zoho), a dedicat
 
 ## Tools
 
-**Page-level tests:** PulseCRO. Visual editor — your marketing team runs all experiments without developer involvement after one-time setup. ₹1,650/month.
+**Page-level tests:** PulseCRO. Visual editor — your marketing team runs all experiments without developer involvement after one-time setup. ₹1,856/month.
 
 **WhatsApp CTA:** Use PulseCRO's Custom HTML popup template to add a WhatsApp button. Track clicks with the `data-abt-cta` attribute.
 

@@ -16,7 +16,7 @@ faqs:
   - q: "Can non-technical users run experiments in GrowthBook?"
     a: "Not independently. GrowthBook requires developers to implement the SDK, write feature flag code, and deploy changes for each experiment. Non-technical users can view results in the GrowthBook UI, but they cannot create or launch experiments without engineering involvement. Pulse CRO is designed specifically for non-technical teams — marketers and founders can run experiments with zero developer support."
   - q: "Which tool is better for Indian SaaS startups?"
-    a: "For Indian SaaS startups with small or overloaded engineering teams, Pulse CRO is the better fit. At ₹1,650/month, it removes the need to involve developers in every conversion experiment. GrowthBook makes sense for product engineering teams that want feature flag infrastructure and are comfortable with a developer-heavy workflow."
+    a: "For Indian SaaS startups with small or overloaded engineering teams, Pulse CRO is the better fit. At ₹1,856/month, it removes the need to involve developers in every conversion experiment. GrowthBook makes sense for product engineering teams that want feature flag infrastructure and are comfortable with a developer-heavy workflow."
 ---
 
 Two tools. Very different philosophies.
@@ -70,7 +70,7 @@ It supports A/B tests, redirect tests, banner templates, exit-intent popups, pop
 | A/B test results | ✅ Full reporting | ✅ Full reporting |
 | Developer required to run tests | ✅ Yes — always | ❌ No — fully self-serve |
 | Starting price (Cloud) | $0 (limited) / $150+ per month | $20/month |
-| India/SEA pricing | $150+/month | ₹1,650/month |
+| India/SEA pricing | $150+/month | ₹1,856/month |
 
 ---
 
@@ -88,7 +88,7 @@ It supports A/B tests, redirect tests, banner templates, exit-intent popups, pop
 - You are testing landing pages, pricing pages, checkout flows, or popups
 - Your engineering team is small or fully allocated to product work
 - You want results in minutes, not sprint cycles
-- You are at seed to Series B stage and ₹1,650/month matters
+- You are at seed to Series B stage and ₹1,856/month matters
 
 ---
 
@@ -122,7 +122,7 @@ Pulse CRO's visual element picker lets a marketer or founder click on any elemen
 - **Pro:** $20/month — redirect tests, popup triggers, export CSV/PDF, audience rules, funnel analysis, banner templates
 - **Pro Plus:** $99/month — AI optimization, unlimited everything
 
-For an Indian startup, ₹1,650/month versus $150+/month (₹12,500+) is a significant difference. GrowthBook's free tier exists but is constrained to 3 experiments and limited seats — not practical for a growth team running daily tests.
+For an Indian startup, ₹1,856/month versus $150+/month (₹12,500+) is a significant difference. GrowthBook's free tier exists but is constrained to 3 experiments and limited seats — not practical for a growth team running daily tests.
 
 ---
 

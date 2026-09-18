@@ -171,6 +171,6 @@ If your growth team is currently filing tickets every time they want to test a h
 
 PulseCRO's visual editor lets marketing and growth teams run conversion experiments on any web page without writing code. The free plan includes unlimited experiments on the same page, full statistical reporting, and the [A/B test significance calculator](/tools/ab-test-calculator/) to know when results are valid.
 
-The Pro plan (₹1,650/month) adds audience targeting, geo-based variants (useful for India vs. international traffic), and funnel analysis — the features that matter when your growth team is running a full-scale experimentation programme.
+The Pro plan (₹1,856/month) adds audience targeting, geo-based variants (useful for India vs. international traffic), and funnel analysis — the features that matter when your growth team is running a full-scale experimentation programme.
 
 Feature flags and A/B tests are both in your toolkit. Now you know which one to reach for.

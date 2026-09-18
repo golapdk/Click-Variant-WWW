@@ -9,7 +9,7 @@ faqs:
   - q: "Why are startups looking for AB Tasty alternatives?"
     a: "After AB Tasty merged with VWO in early 2026, the combined platform moved fully upmarket and removed self-serve access. Startups that previously used AB Tasty's self-serve plans now need a sales call to get pricing — which adds weeks of friction and often results in enterprise-priced contracts."
   - q: "What is the cheapest AB Tasty alternative for small businesses?"
-    a: "PulseCRO starts at $20/month (₹1,650/month) with no sales call required. You can sign up, install the script, and run your first A/B test today. Other budget-friendly options include GrowthBook (open source, free to self-host) and Optimizely's Starter plan at $15,000/year."
+    a: "PulseCRO starts at $20/month (₹1,856/month) with no sales call required. You can sign up, install the script, and run your first A/B test today. Other budget-friendly options include GrowthBook (open source, free to self-host) and Optimizely's Starter plan at $15,000/year."
   - q: "Can I switch from AB Tasty to PulseCRO without developer help?"
     a: "Yes. PulseCRO's visual editor lets your marketing team build and launch experiments without engineering involvement. Replace the AB Tasty script with the PulseCRO snippet — one line of code, done once — and your team runs all future experiments themselves."
   - q: "Does PulseCRO have all the features AB Tasty had for SMBs?"
@@ -40,7 +40,7 @@ The result: hundreds of startup teams previously on AB Tasty's self-serve plans 
 
 ### 1. PulseCRO — Best for India/SEA Startups
 
-**Price:** $20/month (₹1,650/month)
+**Price:** $20/month (₹1,856/month)
 **Free trial:** Yes
 **Setup:** Script-based, 2-minute install
 **Best for:** Indian SaaS startups, D2C brands, SEA growth teams

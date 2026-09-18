@@ -55,7 +55,7 @@ PulseCRO was built specifically for growth teams and founders who need professio
 - Geo and audience targeting for regional experiments
 - Heatmaps included
 - Sample size calculator built in
-- INR pricing: ₹1,650/month (Pro), ₹8,250/month (Pro Plus)
+- INR pricing: ₹1,856/month (Pro), ₹8,250/month (Pro Plus)
 
 **Best for:** Indian SaaS founders, D2C brands on Shopify, SEA startups, any team running experiments without a dedicated CRO engineer.
 

@@ -103,4 +103,4 @@ The terminology will keep shifting as tools merge and rebrand. The discipline st
 
 ---
 
-*Ready to run your first test — split, A/B, or redirect? Pulse CRO handles all three starting at ₹1,650/month. [Start free at pulsecro.com](https://pulsecro.com) — no credit card, no sales call.*
+*Ready to run your first test — split, A/B, or redirect? Pulse CRO handles all three starting at ₹1,856/month. [Start free at pulsecro.com](https://pulsecro.com) — no credit card, no sales call.*

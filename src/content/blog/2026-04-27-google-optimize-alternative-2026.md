@@ -14,7 +14,7 @@ faqs:
   - q: "Does Google Analytics 4 have A/B testing?"
     a: "GA4 does not have native A/B testing. Google removed experimentation from the Analytics product when it shut down Optimize. Some teams use GA4's audience features to segment traffic, but GA4 does not run split tests, assign variants, or measure statistical significance. You need a separate A/B testing tool."
   - q: "What should Indian startups use instead of Google Optimize?"
-    a: "For Indian startups at seed to Series B, PulseCRO is the most direct replacement at ₹1,650/month ($20) — it matches Optimize's core feature set (visual editor, A/B tests, redirect tests, conversion goals) and adds features Optimize never had (exit-intent popups, geo-targeting, heatmaps). The free plan covers A/B testing and is functional enough for teams running their first experiments."
+    a: "For Indian startups at seed to Series B, PulseCRO is the most direct replacement at ₹1,856/month ($20) — it matches Optimize's core feature set (visual editor, A/B tests, redirect tests, conversion goals) and adds features Optimize never had (exit-intent popups, geo-targeting, heatmaps). The free plan covers A/B testing and is functional enough for teams running their first experiments."
 ---
 
 Google Optimize shut down on September 30, 2023. The product is gone — there are no extensions, no Google Optimize 360 successor, no migration path from Google. If you're looking for it in 2026, it no longer exists.
@@ -41,7 +41,7 @@ That's one extra step. It's not a big deal. But it does mean you can't just "swi
 
 ## The Best Google Optimize Alternatives in 2026
 
-### PulseCRO — Free to ₹1,650/month ($20)
+### PulseCRO — Free to ₹1,856/month ($20)
 
 **The closest replacement for most Indian startups.**
 
@@ -58,7 +58,7 @@ PulseCRO matches Optimize's core feature set and adds capabilities Optimize neve
 | Geo-targeting | Basic | Full (Pro) |
 | Heatmaps | ✗ | ✓ |
 | Free plan | ✓ | ✓ |
-| Price | Free (discontinued) | ₹0–₹1,650/month |
+| Price | Free (discontinued) | ₹0–₹1,856/month |
 
 **Setup:** One script tag in your site's `<head>`. Works on any website — WordPress, Webflow, Framer, Shopify, custom Next.js. Takes under 10 minutes. After that, every test is visual — no developer needed.
 

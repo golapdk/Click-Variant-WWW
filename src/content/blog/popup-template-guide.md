@@ -10,7 +10,7 @@ faqs:
   - q: "Which popup template converts best for Indian D2C brands?"
     a: "For Indian D2C brands, the Coupon popup template converts highest — typically 4–8% of exit-intent triggers. The offer of a discount (₹100 off, 10% off, free shipping) removes the price barrier for first-time buyers. Email Capture popups with a content upgrade convert at 2–4% for content-driven brands."
   - q: "Is the popup template feature free on PulseCRO?"
-    a: "Yes — the Popup Template feature is available on all plans including the free plan. The Time Delay trigger (fires after N seconds on page) is free. Scroll %, Exit-Intent, and Click triggers require Pro ($20/month / ₹1,650/month)."
+    a: "Yes — the Popup Template feature is available on all plans including the free plan. The Time Delay trigger (fires after N seconds on page) is free. Scroll %, Exit-Intent, and Click triggers require Pro ($20/month / ₹1,856/month)."
   - q: "Can I A/B test my popup template?"
     a: "Yes. You can create multiple popup experiments with different templates and split traffic between them. PulseCRO tracks Impressions, CTR (clicks), and Dismissals for every popup experiment — giving you the data to pick the winner."
   - q: "Does the popup template work on Shopify?"
@@ -112,7 +112,7 @@ PulseCRO includes 9 built-in popup templates — here's when to use each and wha
 **How it works:** A large number (stat), label, subtext, and CTA button.
 
 **Examples of high-converting social proof popup copy:**
-- "50,000+ experiments run on PulseCRO. ₹1,650/month to start yours."
+- "50,000+ experiments run on PulseCRO. ₹1,856/month to start yours."
 - "₹15 lakh in additional revenue from one A/B test. [read the case study]"
 - "4.8/5 from 200 reviews on G2. Try free."
 

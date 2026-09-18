@@ -153,6 +153,6 @@ Run these tests in this order:
 
 **For activation tracking:** Set up a custom conversion goal in PulseCRO: "video play click" on your first lesson page. Track which landing page variant produces the most students who watch lesson 1.
 
-**Cost:** PulseCRO Pro at ₹1,650/month. Run as many concurrent tests as your traffic supports.
+**Cost:** PulseCRO Pro at ₹1,856/month. Run as many concurrent tests as your traffic supports.
 
 [Start your first EdTech A/B test →](https://pulsecro.com)

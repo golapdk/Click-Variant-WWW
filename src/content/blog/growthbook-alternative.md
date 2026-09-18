@@ -67,7 +67,7 @@ GrowthBook's free self-hosted tier has no dedicated customer support — you rel
 | Developer setup required | ❌ No (2-line script) | ✅ Yes | ✅ Yes | ❌ No |
 | Free plan | ✅ Full features | ✅ 1M events | ❌ No | ❌ 14-day trial |
 | Price (paid) | $20/month | From $0 (usage-based) | $50k+/year | $19/month |
-| India/SEA pricing | ₹1,650/month | US pricing only | US pricing only | US pricing only |
+| India/SEA pricing | ₹1,856/month | US pricing only | US pricing only | US pricing only |
 | Heatmaps | ✅ Yes | ✅ Yes (session replay) | ❌ No | ❌ No |
 | Best for | Marketing + growth teams, India/SEA | Developer-led product teams | Enterprise | Budget-focused SMBs |
 
@@ -79,7 +79,7 @@ If your team runs tests independently without engineering sign-off on every vari
 
 The install is 2 lines of script that you add to your site's `<head>`. No SDK, no feature flags, no warehouse. From installation to running your first experiment is under 20 minutes. The visual editor lets you click any element on your page — text, buttons, images, sections — and create variants without touching code.
 
-Pricing: Free with full analytics. Pro at $20/month (₹1,650/month for India) adds export, audience rules, redirect tests, and heatmap overlays. Pro Plus at $99/month adds AI optimisation and unlimited experiments.
+Pricing: Free with full analytics. Pro at $20/month (₹1,856/month for India) adds export, audience rules, redirect tests, and heatmap overlays. Pro Plus at $99/month adds AI optimisation and unlimited experiments.
 
 **Best for:** Indian SaaS startups, D2C brands on Shopify, SEA startups, digital marketing agencies running CRO for clients.
 

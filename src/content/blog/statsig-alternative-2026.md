@@ -14,7 +14,7 @@ faqs:
   - q: "Does Statsig have a visual editor?"
     a: "No. Statsig is code-based — experiments are set up via feature flags in your application code. It requires developer involvement for every test. If you need a no-code visual editor to test page changes directly in the browser, Statsig is not the right tool."
   - q: "Is PulseCRO a good Statsig alternative for India and Southeast Asia?"
-    a: "Yes. PulseCRO is priced in both USD ($20/month Pro) and INR (₹1,650/month), making it accessible for Indian and SEA startups. It includes all the web A/B testing features that Statsig offered for non-AI use cases, with a visual editor that requires no developer."
+    a: "Yes. PulseCRO is priced in both USD ($20/month Pro) and INR (₹1,856/month), making it accessible for Indian and SEA startups. It includes all the web A/B testing features that Statsig offered for non-AI use cases, with a visual editor that requires no developer."
 ---
 
 The **Statsig alternative** search has been growing since early 2026, when OpenAI's acquisition of Statsig shifted the tool's roadmap toward AI-native product development and away from the straightforward web A/B testing use case that many SMB and startup teams relied on it for.
@@ -63,7 +63,7 @@ Additionally, the free tier has become more restrictive with higher-tier feature
 
 ## The Best Statsig Alternatives for Web A/B Testing
 
-### 1. PulseCRO — ₹1,650/month ($20/month)
+### 1. PulseCRO — ₹1,856/month ($20/month)
 
 **Best for:** Growth teams and founders running web-based experiments without developer support
 
@@ -72,7 +72,7 @@ PulseCRO is purpose-built for the use case that Statsig handles poorly: visual, 
 **Where PulseCRO wins vs Statsig for web testing:**
 - **Visual editor:** Statsig requires SDK implementation for every test variant. PulseCRO's visual editor lets you change any element on any page by clicking it. No SDK calls, no release cycle.
 - **Marketing-focused conversion goals:** Set a conversion goal (form submission, button click, URL visit) from the UI without writing event tracking code.
-- **Price transparency:** ₹1,650/month Pro with no sales call required. Free plan available.
+- **Price transparency:** ₹1,856/month Pro with no sales call required. Free plan available.
 - **India/SEA market focus:** Rupee pricing, relevant benchmarks, geo-targeting for India and Southeast Asia.
 
 **Where Statsig wins vs PulseCRO:**
@@ -180,6 +180,6 @@ For 2026, the right approach is still: humans form hypotheses, tools measure res
 
 Statsig was a good developer tool. Under OpenAI ownership it's becoming a specialised LLM experimentation platform. For marketing teams and growth managers running web A/B tests, that direction is the wrong one.
 
-PulseCRO fills the specific gap: visual editor, no-code implementation, full stats on all plans, at ₹1,650/month — built for growth teams who need to run experiments without SDK integrations and release cycles.
+PulseCRO fills the specific gap: visual editor, no-code implementation, full stats on all plans, at ₹1,856/month — built for growth teams who need to run experiments without SDK integrations and release cycles.
 
 → [Try PulseCRO free — no credit card required](https://pulsecro.com)

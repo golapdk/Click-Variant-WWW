@@ -12,11 +12,11 @@ faqs:
   - q: "Is Statsig good for non-technical users?"
     a: "Statsig's core platform is developer-first and still requires SDK integration, event instrumentation, and developer involvement to run experiments. 'Statsig for Marketing' simplifies the UI layer but does not remove the underlying requirement for engineering setup. For fully independent non-technical experimentation, Pulse CRO's visual editor requires zero developer support after the initial script installation."
   - q: "How much does Statsig cost?"
-    a: "Statsig offers a free tier (up to 1M events/month). Paid plans scale with event volume — typical growth-stage SaaS teams pay $100–$500/month. Enterprise pricing is custom. Pulse CRO starts at $20/month (₹1,650) with no event volume caps."
+    a: "Statsig offers a free tier (up to 1M events/month). Paid plans scale with event volume — typical growth-stage SaaS teams pay $100–$500/month. Enterprise pricing is custom. Pulse CRO starts at $20/month (₹1,856) with no event volume caps."
   - q: "Does Statsig have a visual editor?"
     a: "Statsig does not have a visual element editor for front-end A/B testing. Experiments in Statsig require developers to implement variations in code. Pulse CRO includes a point-and-click visual editor where marketers can modify headlines, CTAs, images, and layouts directly on a live page without touching code."
   - q: "Which is better for Indian startups — Statsig or Pulse CRO?"
-    a: "For Indian startups where marketing teams need to run landing page and checkout experiments without engineering support, Pulse CRO is the better fit at ₹1,650/month. Statsig is a better fit for product engineering teams that want sophisticated feature flagging, experimentation infrastructure, and are comfortable managing event pipelines and SDK integration."
+    a: "For Indian startups where marketing teams need to run landing page and checkout experiments without engineering support, Pulse CRO is the better fit at ₹1,856/month. Statsig is a better fit for product engineering teams that want sophisticated feature flagging, experimentation infrastructure, and are comfortable managing event pipelines and SDK integration."
 ---
 
 Statsig made a significant move in early 2026: they launched "Statsig for Marketing," explicitly targeting non-technical growth and marketing teams for the first time. It is a smart positioning play — the experimentation tools market has historically been split between developer-heavy platforms (Statsig, GrowthBook, Unleash) and visual no-code tools (Pulse CRO, VWO, Optimizely).
@@ -61,7 +61,7 @@ The positioning shift is real. The product gap remains.
 | Frequentist significance | ✅ Yes | ✅ Yes |
 | A/B test without developer involvement | ❌ No | ✅ Yes |
 | SDK integration required | ✅ Yes — for all experiments | ✅ One script tag — then no dev |
-| Pricing (entry) | $0 (1M events) / $100–$500+/month | $20/month (₹1,650) |
+| Pricing (entry) | $0 (1M events) / $100–$500+/month | $20/month (₹1,856) |
 | Event volume caps | ✅ Yes — pricing scales with volume | ❌ No — flat pricing |
 | India/SEA focus | ❌ No specific positioning | ✅ Explicit India/SEA target market |
 
@@ -92,7 +92,7 @@ Pulse CRO pricing is flat:
 - Pro: $20/month — redirect tests, popup triggers, export, funnel analysis
 - Pro Plus: $99/month — AI optimization, unlimited everything
 
-No event volume calculations. No surprise bills at traffic spikes. For Indian and SEA startups, ₹1,650/month versus potentially ₹8,000–₹40,000/month (at Series A/B traffic) is a meaningful difference.
+No event volume calculations. No surprise bills at traffic spikes. For Indian and SEA startups, ₹1,856/month versus potentially ₹8,000–₹40,000/month (at Series A/B traffic) is a meaningful difference.
 
 ---
 
@@ -116,7 +116,7 @@ Statsig is genuinely stronger in three areas:
 
 **3. Front-end CRO toolbox.** Exit-intent popups, popup templates (9 designs), heatmaps, redirect tests, banner templates — all in one platform at $20/month.
 
-**4. India/SEA pricing.** ₹1,650/month is a deliberate positioning against VWO (₹15,000–₹25,000/month) and Optimizely ($15,000+/year).
+**4. India/SEA pricing.** ₹1,856/month is a deliberate positioning against VWO (₹15,000–₹25,000/month) and Optimizely ($15,000+/year).
 
 ---
 
@@ -132,7 +132,7 @@ Statsig is genuinely stronger in three areas:
 - Your marketing or growth team needs to run front-end experiments without engineering involvement
 - You test landing pages, pricing pages, checkout flows, popups, and CTAs
 - You want to launch a test today, not after sprint planning
-- Budget matters: ₹1,650/month versus Statsig's scaled pricing
+- Budget matters: ₹1,856/month versus Statsig's scaled pricing
 
 ---
 

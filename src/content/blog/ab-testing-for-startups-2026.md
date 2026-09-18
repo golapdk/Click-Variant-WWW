@@ -14,7 +14,7 @@ faqs:
   - q: "What should startups A/B test first?"
     a: "Test in this order: (1) headline and value proposition on your homepage or main landing page, (2) CTA button text and placement, (3) pricing page layout, (4) sign-up form length. These have the highest impact on conversion and produce faster, larger results than testing secondary elements."
   - q: "How much does A/B testing cost for a startup?"
-    a: "PulseCRO's free plan allows 1 experiment with 10,000 events/month at no cost. The Pro plan at $20/month (₹1,650/month in India) supports 20 simultaneous experiments and 200,000 events — sufficient for most early-stage startups."
+    a: "PulseCRO's free plan allows 1 experiment with 10,000 events/month at no cost. The Pro plan at $20/month (₹1,856/month in India) supports 20 simultaneous experiments and 200,000 events — sufficient for most early-stage startups."
 ---
 
 Most startups treat A/B testing like a luxury — something you do once you have a proper growth team, a dedicated analyst, and enough traffic to justify the setup time.

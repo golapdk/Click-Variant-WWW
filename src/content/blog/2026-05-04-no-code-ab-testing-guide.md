@@ -158,7 +158,7 @@ Check results daily in the dashboard. Do not act on early results — wait for t
 Indian growth teams typically have one common constraint: developers are allocated to product features, not CRO experiments. No-code testing directly addresses this.
 
 The setup economics for an Indian startup:
-- Pulse CRO Pro: ₹1,650/month
+- Pulse CRO Pro: ₹1,856/month
 - One developer setup: 2 hours, one time, never again
 - Ongoing experiments: zero developer time
 - First successful test (conservative 10% conversion uplift on a ₹10 lakh/month revenue page): ₹1 lakh additional monthly revenue

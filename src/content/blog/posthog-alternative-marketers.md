@@ -73,7 +73,7 @@ Run a test only for visitors from a specific UTM source, geography, or device ty
 
 ## The Best PostHog Alternatives for Marketers
 
-### 1. PulseCRO — ₹1,650/month ($20/month)
+### 1. PulseCRO — ₹1,856/month ($20/month)
 
 **Best for:** Marketing teams, growth managers, founders who need to run experiments without developer dependencies
 
@@ -193,6 +193,6 @@ The two tools are not direct competitors. They serve adjacent but distinct use c
 
 PostHog is a powerful product for engineering-led growth teams. It's not the right tool for marketers who need to run visual experiments on landing pages without developer involvement.
 
-If that's your situation, PulseCRO solves the specific problem: visual editor, no-code after setup, full stats on all plans, at ₹1,650/month.
+If that's your situation, PulseCRO solves the specific problem: visual editor, no-code after setup, full stats on all plans, at ₹1,856/month.
 
 → [Start your first test in 10 minutes — free at pulsecro.com](https://pulsecro.com)

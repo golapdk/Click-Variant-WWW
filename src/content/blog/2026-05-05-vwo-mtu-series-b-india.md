@@ -14,7 +14,7 @@ faqs:
   - q: "Did VWO raise prices in 2026?"
     a: "VWO raised prices approximately 14% in Q1 2026 and introduced tighter MTU enforcement. This followed the Wingify/AB Tasty merger and the subsequent PE acquisition by Everstone. Multiple Indian founders have publicly reported receiving higher-than-expected renewal quotes in Q1–Q2 2026."
   - q: "What is a good alternative to VWO for Indian Series B startups?"
-    a: "Pulse CRO at $20/month (₹1,650) is designed for the India/SEA market as a direct response to VWO's enterprise pricing. It includes visual A/B testing, exit-intent popups, heatmaps, redirect tests, and funnel analysis. No MTU billing — flat monthly pricing regardless of traffic volume."
+    a: "Pulse CRO at $20/month (₹1,856) is designed for the India/SEA market as a direct response to VWO's enterprise pricing. It includes visual A/B testing, exit-intent popups, heatmaps, redirect tests, and funnel analysis. No MTU billing — flat monthly pricing regardless of traffic volume."
   - q: "Can I migrate from VWO to Pulse CRO?"
     a: "Yes. Migration involves: (1) exporting your current VWO test results and learnings, (2) replacing the VWO script with the Pulse CRO script on your site, (3) rebuilding active experiments in the Pulse CRO visual editor. Most teams complete migration in one sprint. Pulse CRO's visual editor matches most VWO experiment types — A/B tests, redirect tests, popup experiments."
 ---
@@ -97,13 +97,13 @@ The combination of rapid growth and per-visitor billing creates a compounding co
 
 ## Pulse CRO's Approach: No MTU Billing
 
-Pulse CRO is priced on a flat monthly model. Pro plan at $20/month (₹1,650). No MTU tiers. No overage fees. No renewal surprise.
+Pulse CRO is priced on a flat monthly model. Pro plan at $20/month (₹1,856). No MTU tiers. No overage fees. No renewal surprise.
 
 Whether you have 10,000 monthly visitors or 2,000,000 monthly visitors, the price is the same.
 
 This is a deliberate positioning decision. The India/SEA market has rapidly growing startups — penalising growth through usage-based billing is the wrong model for this segment.
 
-**What Pulse CRO Pro includes for ₹1,650/month:**
+**What Pulse CRO Pro includes for ₹1,856/month:**
 - Unlimited A/B tests
 - Redirect URL tests
 - Popup templates (9 designs, 4 trigger types)

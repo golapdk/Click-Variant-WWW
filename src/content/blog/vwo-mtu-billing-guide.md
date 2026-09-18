@@ -11,7 +11,7 @@ faqs:
   - q: "How do I calculate my VWO MTU count?"
     a: "Your MTU count is approximately equal to your monthly unique visitors if the VWO script is installed site-wide. If you've scoped the script to specific pages (e.g., only your pricing and landing pages), your MTU count is the unique visitors to those pages only. Check your VWO dashboard under Account Settings → Usage to see your current MTU count."
   - q: "Is there a VWO alternative without MTU caps?"
-    a: "Yes. PulseCRO charges a flat monthly fee with no MTU caps — you pay ₹1,650/month ($20/month) regardless of your traffic. Whether you have 5,000 or 500,000 monthly visitors, your cost doesn't change. This makes PulseCRO significantly cheaper than VWO at any meaningful scale."
+    a: "Yes. PulseCRO charges a flat monthly fee with no MTU caps — you pay ₹1,856/month ($20/month) regardless of your traffic. Whether you have 5,000 or 500,000 monthly visitors, your cost doesn't change. This makes PulseCRO significantly cheaper than VWO at any meaningful scale."
   - q: "What happens if I exceed my VWO MTU cap?"
     a: "VWO either pauses your experiments (stopping data collection) or moves you to the next plan tier automatically and bills the higher rate. The specific behaviour depends on your contract terms. Most Indian VWO customers reported unexpected bill increases in Q1 2026 when the MTU cap enforcement began — bills ranging from ₹10,000 to ₹30,000 higher than expected for a single month."
 ---
@@ -51,7 +51,7 @@ Monthly VWO cost = Base plan fee + max(0, (actual MTUs - plan cap)) × overage r
 
 At VWO's published pricing (unavailable publicly — requires sales call), Starter plans for Indian markets typically land at ₹15,000–₹20,000/month before overage. With 10,000 MTU overage, a small SaaS can be paying ₹20,000–₹30,000/month.
 
-**PulseCRO cost for the same traffic:** ₹1,650/month. No MTU cap. No overage.
+**PulseCRO cost for the same traffic:** ₹1,856/month. No MTU cap. No overage.
 
 ---
 
@@ -65,7 +65,7 @@ At VWO's published pricing (unavailable publicly — requires sales call), Start
 
 For a D2C brand running Diwali campaigns, the single month of peak traffic can generate a VWO bill 3× the normal monthly rate — even though the brand only ran the same experiments they ran every other month.
 
-**PulseCRO cost for the same traffic:** ₹1,650/month in October. Same as any other month.
+**PulseCRO cost for the same traffic:** ₹1,856/month in October. Same as any other month.
 
 ---
 
@@ -120,10 +120,10 @@ Bot traffic (crawlers, monitoring tools) counts toward MTUs. IP exclusions and b
 
 | Monthly Visitors | VWO (estimated) | PulseCRO | GrowthBook (cloud) | Optimizely Starter |
 |-----------------|-----------------|----------|--------------------|--------------------|
-| 10,000 | ₹15,000–₹20,000/mo | ₹1,650/mo | Free–$15/mo | $15,000/year |
-| 50,000 | ₹25,000–₹40,000/mo | ₹1,650/mo | $50–$150/mo | $15,000/year |
-| 150,000 | ₹45,000–₹80,000/mo | ₹1,650/mo | $200–$500/mo | Enterprise |
-| 500,000+ | ₹1L+/mo, enterprise contract | ₹1,650/mo (Pro) or ₹8,250/mo (Pro Plus) | Enterprise | Enterprise |
+| 10,000 | ₹15,000–₹20,000/mo | ₹1,856/mo | Free–$15/mo | $15,000/year |
+| 50,000 | ₹25,000–₹40,000/mo | ₹1,856/mo | $50–$150/mo | $15,000/year |
+| 150,000 | ₹45,000–₹80,000/mo | ₹1,856/mo | $200–$500/mo | Enterprise |
+| 500,000+ | ₹1L+/mo, enterprise contract | ₹1,856/mo (Pro) or ₹8,250/mo (Pro Plus) | Enterprise | Enterprise |
 
 *VWO figures are estimates based on published tier structures and reported bills from Indian customers. VWO does not publish official pricing — contact their sales team for a quote.*
 
@@ -149,4 +149,4 @@ The migration process is straightforward:
 
 Most teams complete the migration in under 2 hours. All future experiments run on PulseCRO with no MTU caps and no billing surprises.
 
-**[See PulseCRO pricing → ₹1,650/month, no MTU caps](https://pulsecro.com/pricing)**
+**[See PulseCRO pricing → ₹1,856/month, no MTU caps](https://pulsecro.com/pricing)**

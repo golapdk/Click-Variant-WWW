@@ -155,4 +155,4 @@ Start with the progress indicator test (Test 2) — it's the lowest-risk, highes
 
 Use our [A/B test duration calculator](/tools/ab-test-duration-calculator/) to estimate how long your test needs to run at your current traffic levels before reaching statistical significance.
 
-**[Start with PulseCRO — ₹1,650/month →](https://app.pulsecro.com)**
+**[Start with PulseCRO — ₹1,856/month →](https://app.pulsecro.com)**

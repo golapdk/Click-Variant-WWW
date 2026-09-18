@@ -141,7 +141,7 @@ Here's the ROI calculation:
 
 - **Traditional A/B test** (with developer): 2–4 hours of developer time at ₹3,000–5,000/hour = ₹6,000–20,000 per experiment
 - **No-code A/B test** (visual editor): 30 minutes of marketing team time = near zero cost
-- **If you run 4 tests per month**: Traditional = ₹24,000–80,000/month in developer costs. No-code = ₹1,650/month (PulseCRO Pro) + 2 hours of marketer time.
+- **If you run 4 tests per month**: Traditional = ₹24,000–80,000/month in developer costs. No-code = ₹1,856/month (PulseCRO Pro) + 2 hours of marketer time.
 
 Beyond cost: speed. A marketing team that can run 4 tests per month will systematically outperform a team running 4 tests per year due to developer bottlenecks. Compounded over 12 months, the conversion rate improvement differential is significant.
 

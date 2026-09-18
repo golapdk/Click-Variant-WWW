@@ -8,11 +8,11 @@ image: /blog/images/affordable-cro-tool-india-2026.png
 imageAlt: "Affordable CRO Tool India 2026: Best Options Under ₹2,000/Month"
 faqs:
   - q: "What is the most affordable CRO tool in India?"
-    a: "PulseCRO is the most affordable full-featured CRO tool for Indian businesses at ₹1,650/month (Pro plan). It includes a visual A/B testing editor, exit-intent popups (free on all plans including free), heatmaps, and statistical significance reporting — with INR billing. VWO, the closest Indian-built alternative, now starts at ₹25,000/month after the 2026 merger with AB Tasty."
+    a: "PulseCRO is the most affordable full-featured CRO tool for Indian businesses at ₹1,856/month (Pro plan). It includes a visual A/B testing editor, exit-intent popups (free on all plans including free), heatmaps, and statistical significance reporting — with INR billing. VWO, the closest Indian-built alternative, now starts at ₹25,000/month after the 2026 merger with AB Tasty."
   - q: "Is VWO still affordable for Indian startups in 2026?"
-    a: "No. After Everstone PE acquired Wingify and merged it with AB Tasty in January 2026, VWO repriced for enterprise. Their SMB plans now start at ₹25,000–30,000/month. For seed-stage startups and D2C brands, PulseCRO at ₹1,650/month is the affordable alternative built for the same market."
+    a: "No. After Everstone PE acquired Wingify and merged it with AB Tasty in January 2026, VWO repriced for enterprise. Their SMB plans now start at ₹25,000–30,000/month. For seed-stage startups and D2C brands, PulseCRO at ₹1,856/month is the affordable alternative built for the same market."
   - q: "Does PulseCRO support INR billing and GST invoices?"
-    a: "Yes. PulseCRO bills in INR at ₹1,650/month for Pro and ₹8,250/month for Pro Plus. Select India as your billing country during checkout and you'll receive GST-compliant invoices automatically."
+    a: "Yes. PulseCRO bills in INR at ₹1,856/month for Pro and ₹8,250/month for Pro Plus. Select India as your billing country during checkout and you'll receive GST-compliant invoices automatically."
   - q: "What does the PulseCRO free plan include?"
     a: "PulseCRO's free plan includes A/B testing with a visual editor, exit-intent popups, heatmap experiments, statistical significance (both Bayesian and frequentist), and full analytics reports — no credit card required. The exit-intent popup alone is worth the install: competitors like Privy ($30/month) and Wisepops ($49/month) charge separately for this feature."
 ---
@@ -33,7 +33,7 @@ Indian e-commerce converts at 1.5–2%, versus 2.86% globally. That gap isn't a 
 
 The math is simple. If your site gets 10,000 visitors/month and converts at 1.8%, you're getting 180 sales. A 10% lift in conversion rate (to 1.98%) gives you 198 sales — 18 more customers per month without increasing ad spend.
 
-At ₹3,000 average order value, that's ₹54,000 in additional monthly revenue. For a tool that costs ₹1,650/month.
+At ₹3,000 average order value, that's ₹54,000 in additional monthly revenue. For a tool that costs ₹1,856/month.
 
 CRO isn't expensive. Using the wrong tool is.
 
@@ -48,7 +48,7 @@ CRO isn't expensive. Using the wrong tool is.
 | Optimizely | $1,000+/month | US enterprise pricing, no INR option |
 | Convert.com | $99–$399/month | US-focused, no India-specific support |
 | Google Optimize | Discontinued | Sunset September 2023 |
-| **PulseCRO** | **₹1,650/month (Pro)** | **India-first pricing, INR billing** |
+| **PulseCRO** | **₹1,856/month (Pro)** | **India-first pricing, INR billing** |
 
 The market has created a vacuum at the ₹500–₹5,000/month tier. Indian startups need a real CRO tool at this price point.
 
@@ -72,9 +72,9 @@ Before comparing tools, know what you actually need:
 
 ## Best Affordable CRO Tools for India 2026
 
-### 1. PulseCRO — ₹1,650/month (Pro)
+### 1. PulseCRO — ₹1,856/month (Pro)
 
-Built for the India/SEA market. ₹1,650/month gets you:
+Built for the India/SEA market. ₹1,856/month gets you:
 
 - Visual A/B testing editor (no code)
 - Exit-intent popups (free on all plans — including free tier)
@@ -128,6 +128,6 @@ If you're on Shopify India, install PulseCRO by pasting your snippet in `theme.l
 
 ## The Real Cost of Not Testing
 
-If your homepage converts at 2% and a tested variant converts at 2.6%, you've added 30% more output from the same ad spend. At ₹1,650/month, one successful test pays for 3 years of PulseCRO.
+If your homepage converts at 2% and a tested variant converts at 2.6%, you've added 30% more output from the same ad spend. At ₹1,856/month, one successful test pays for 3 years of PulseCRO.
 
 **[Try PulseCRO free →](https://pulsecro.com)**

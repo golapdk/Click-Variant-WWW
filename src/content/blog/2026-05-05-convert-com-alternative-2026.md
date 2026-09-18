@@ -56,7 +56,7 @@ Convert.com typically sells annual contracts. For teams that want to test a tool
 
 ### 1. Pulse CRO — Best for Non-Technical Teams and India/SEA Startups
 
-**Price:** Free plan available. Pro: $20/month (₹1,650). Pro Plus: $99/month.
+**Price:** Free plan available. Pro: $20/month (₹1,856). Pro Plus: $99/month.
 
 Pulse CRO is designed for marketing teams that need to run A/B tests without developer involvement. The visual editor lets you click on any element on your live site — headlines, buttons, images, layouts — and create an A and B variation without writing code.
 
@@ -72,7 +72,7 @@ Pulse CRO is designed for marketing teams that need to run A/B tests without dev
 - Full reports on all plans — export requires Pro
 - No MTU billing — flat monthly price
 
-**Best for:** Startups, SaaS companies, and D2C brands running front-end conversion experiments without engineering support. Particularly strong for India and SEA teams where ₹1,650/month versus Convert.com's ₹58,000+/month is a decisive difference.
+**Best for:** Startups, SaaS companies, and D2C brands running front-end conversion experiments without engineering support. Particularly strong for India and SEA teams where ₹1,856/month versus Convert.com's ₹58,000+/month is a decisive difference.
 
 **Where it falls short:** No agency multi-client dashboard. No SSO or SOC 2 certification (relevant for regulated enterprise buyers). No server-side experimentation.
 
@@ -139,7 +139,7 @@ Optimizely is firmly enterprise. They launched a Starter plan in 2025 to address
 
 **Choose Pulse CRO if:**
 - Your marketing team needs to run experiments without dev tickets
-- Budget matters: ₹1,650/month versus ₹58,000+/month (Convert.com)
+- Budget matters: ₹1,856/month versus ₹58,000+/month (Convert.com)
 - You need front-end experimentation: landing pages, checkout flows, popups
 - You want to start without an annual contract
 

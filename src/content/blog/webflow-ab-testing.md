@@ -153,9 +153,9 @@ If you want to test two completely different Webflow page designs (not just elem
 | Exit-intent popups | ✅ Yes (free) | ❌ No |
 | Works outside Webflow | ✅ Yes — any website | ❌ Webflow only |
 | Statistical significance | ✅ Bayesian + Frequentist | Limited |
-| India/SEA pricing | ₹1,650/month | N/A (Webflow billed in USD) |
+| India/SEA pricing | ₹1,856/month | N/A (Webflow billed in USD) |
 
-If you're an Indian startup or agency running client sites on Webflow, PulseCRO at ₹1,650/month is 8x cheaper than upgrading to a Webflow Business plan ($200/month) just for Optimize access.
+If you're an Indian startup or agency running client sites on Webflow, PulseCRO at ₹1,856/month is 8x cheaper than upgrading to a Webflow Business plan ($200/month) just for Optimize access.
 
 And PulseCRO works on your non-Webflow sites too — if you have a Shopify store, a WordPress blog, or a React app alongside your Webflow marketing site, the same PulseCRO account covers all of them.
 

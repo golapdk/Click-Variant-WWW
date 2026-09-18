@@ -42,7 +42,7 @@ Here's an honest comparison of the best exit-intent popup tools in 2026, with re
 
 ## 1. PulseCRO — Best Free Exit-Intent Popup Tool
 
-**Price:** Free on all plans. Pro plan at $20/month (₹1,650/month) adds more triggers and features.
+**Price:** Free on all plans. Pro plan at $20/month (₹1,856/month) adds more triggers and features.
 
 PulseCRO's exit-intent popup is available on the free plan with no restrictions on impressions, experiments, or traffic volume. Once you have it set up, you can also [A/B test your exit-intent popup](/blog/exit-intent-popup-ab-testing/) against other variants — offer vs offer, headline vs headline. You get:
 
@@ -56,7 +56,7 @@ The free plan includes everything you need to run a real exit-intent popup on yo
 
 **Who it's for:** Indian SaaS startups and D2C brands paying too much for VWO, or early-stage teams that can't justify $49+/month for a popup tool.
 
-**Limitation:** Advanced popup template triggers (scroll %, click triggers) require the Pro plan at ₹1,650/month. The exit-intent trigger itself is always free.
+**Limitation:** Advanced popup template triggers (scroll %, click triggers) require the Pro plan at ₹1,856/month. The exit-intent trigger itself is always free.
 
 ---
 
@@ -131,7 +131,7 @@ Can you test two different popup designs against each other? This is how you fin
 Can you see impressions, CTR, and dismissals? Without this data, you don't know if your popup is working or just annoying visitors.
 
 **5. Price in INR**
-If you're an Indian startup or D2C brand, USD pricing matters. $49/month is ₹4,000/month — more than double PulseCRO's Pro plan at ₹1,650/month.
+If you're an Indian startup or D2C brand, USD pricing matters. $49/month is ₹4,000/month — more than double PulseCRO's Pro plan at ₹1,856/month.
 
 ---
 

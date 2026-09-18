@@ -12,7 +12,7 @@ faqs:
   - q: "Which pages should a Bangalore startup A/B test first?"
     a: "Prioritise in this order: (1) your trial sign-up or demo request page — this is where revenue begins; (2) your homepage hero — it sets the frame for everything below; (3) your pricing page — unclear pricing is the #1 reason Indian B2B buyers bounce. These three pages, optimised systematically, produce the highest ROI on CRO investment."
   - q: "How much does CRO tooling cost for an Indian startup?"
-    a: "Pulse CRO starts at ₹1,650/month (Pro plan). VWO — the most used CRO tool in India historically — starts at ₹25,000+/month after the AB Tasty merger. For most Bangalore seed-to-Series-B startups, a dedicated A/B testing tool at ₹1,650/month delivers strong ROI if you're running at least 2 tests per month."
+    a: "Pulse CRO starts at ₹1,856/month (Pro plan). VWO — the most used CRO tool in India historically — starts at ₹25,000+/month after the AB Tasty merger. For most Bangalore seed-to-Series-B startups, a dedicated A/B testing tool at ₹1,856/month delivers strong ROI if you're running at least 2 tests per month."
 ---
 
 Bangalore has produced some of Asia's fastest-growing SaaS companies. But ask any Bangalore SaaS founder whether they're systematically running conversion rate tests on their website, and most will say some version of "we're planning to."
@@ -58,7 +58,7 @@ A hypothesis follows this format: "If we change [X] to [Y], conversion will incr
 
 Good Bangalore SaaS hypotheses:
 
-1. "If we add INR pricing prominently (₹1,650/month) instead of just USD, trial sign-ups from Indian IPs will increase — because Indian buyers hesitate when they have to do currency math."
+1. "If we add INR pricing prominently (₹1,856/month) instead of just USD, trial sign-ups from Indian IPs will increase — because Indian buyers hesitate when they have to do currency math."
 
 2. "If we move our customer logos from below the fold to the hero section, homepage-to-trial conversion will increase — because Indian B2B buyers rely heavily on peer validation before committing."
 
@@ -66,7 +66,7 @@ Good Bangalore SaaS hypotheses:
 
 4. "If we change our headline from [current] to [variant that names a specific pain point — 'Run A/B tests without waiting for engineering sprints'], trial sign-ups will increase — because specificity converts better than generic value statements."
 
-5. "If we add a mobile-fixed CTA bar ('Start Free Trial — ₹1,650/month') to our product pages, mobile conversion will increase — because mobile users who scroll past the fold lose access to the primary CTA."
+5. "If we add a mobile-fixed CTA bar ('Start Free Trial — ₹1,856/month') to our product pages, mobile conversion will increase — because mobile users who scroll past the fold lose access to the primary CTA."
 
 Write your hypotheses in this format. Prioritise by: traffic × conversion impact × implementation ease. The highest-traffic page, with the most obvious problem, and the easiest fix, goes first.
 
@@ -95,7 +95,7 @@ Also check for segmentation surprises: a variation that wins overall may actuall
 
 Beyond the generic CRO playbook, Bangalore SaaS companies have specific high-value tests:
 
-**INR vs USD pricing display.** Test showing ₹1,650/month prominently vs. $20/month prominently on your pricing page. For companies targeting Indian buyers, INR pricing typically converts better — it removes the mental friction of currency conversion and signals local pricing commitment.
+**INR vs USD pricing display.** Test showing ₹1,856/month prominently vs. $20/month prominently on your pricing page. For companies targeting Indian buyers, INR pricing typically converts better — it removes the mental friction of currency conversion and signals local pricing commitment.
 
 **"Request a Demo" vs "Start Free Trial" CTA.** Indian B2B buyers are research-heavy. For complex products, "see it first" (free trial or demo) often outperforms "buy now." But the framing matters. "Book a 15-minute demo" is more concrete than "Request a demo." Test the CTA copy alongside the format.
 
@@ -109,7 +109,7 @@ Beyond the generic CRO playbook, Bangalore SaaS companies have specific high-val
 
 | Tool | Purpose | Cost |
 |------|---------|------|
-| Pulse CRO | A/B testing, heatmaps, popups | ₹1,650/month (Pro) |
+| Pulse CRO | A/B testing, heatmaps, popups | ₹1,856/month (Pro) |
 | Google Analytics 4 | Traffic and funnel data | Free |
 | Microsoft Clarity | Session recordings, heatmaps | Free |
 | Calendly | Demo booking (for demo form tests) | ₹1,500–3,000/month |
@@ -124,10 +124,10 @@ Total CRO stack: under ₹5,000/month. For a Bangalore SaaS company with a ₹50
 
 **Month 3:** Compound the learnings — the insights from Month 2 tests surface Month 3 hypotheses. By Month 3, you have a rhythm: test → learn → ship → test again.
 
-By the end of 90 days, most Bangalore SaaS teams see a 15–30% improvement in conversion rate on their primary acquisition pages. At ₹1,650/month for Pulse CRO, the payback period is typically the revenue from 1–2 additional trial conversions.
+By the end of 90 days, most Bangalore SaaS teams see a 15–30% improvement in conversion rate on their primary acquisition pages. At ₹1,856/month for Pulse CRO, the payback period is typically the revenue from 1–2 additional trial conversions.
 
 The Bangalore ecosystem is full of teams that are excellent at building product. The ones that add systematic conversion rate optimisation to that strength grow meaningfully faster. Start with one test. Measure it properly. Ship the winner. Do it again.
 
 ---
 
-*Ready to start your Bangalore CRO programme? Pulse CRO is ₹1,650/month with no engineer required for most tests. [Start free at pulsecro.com](https://pulsecro.com).*
+*Ready to start your Bangalore CRO programme? Pulse CRO is ₹1,856/month with no engineer required for most tests. [Start free at pulsecro.com](https://pulsecro.com).*

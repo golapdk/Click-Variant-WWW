@@ -11,7 +11,7 @@ faqs:
   - q: "How much did VWO raise its prices in 2026?"
     a: "VWO increased prices approximately 14% across its plans in Q1 2026, following its merger with AB Tasty. The new pricing also introduced stricter MTU caps and moved many features to higher tiers."
   - q: "What is the cheapest VWO alternative for Indian startups?"
-    a: "PulseCRO offers A/B testing starting at ₹1,650/month ($20/month) with no MTU caps — you pay for the plan, not for how many visitors your site gets."
+    a: "PulseCRO offers A/B testing starting at ₹1,856/month ($20/month) with no MTU caps — you pay for the plan, not for how many visitors your site gets."
 ---
 
 # VWO Pricing 2026: What the MTU Cap Actually Costs Indian Startups
@@ -59,7 +59,7 @@ This makes VWO's real cost unpredictable. You can't budget for it accurately. Fo
 
 VWO (Wingify) is a Bangalore company. For years, that created a sense of alignment — Indian product, Indian pricing philosophy, built for the Indian ecosystem.
 
-That changed when Everstone Private Equity acquired Wingify and subsequently merged VWO with AB Tasty (a French CRO platform) to create a combined $400–500M enterprise CRO entity. The resulting pricing structure is designed for enterprise buyers in European and US markets — not for Indian startups at ₹1,650/month price sensitivity.
+That changed when Everstone Private Equity acquired Wingify and subsequently merged VWO with AB Tasty (a French CRO platform) to create a combined $400–500M enterprise CRO entity. The resulting pricing structure is designed for enterprise buyers in European and US markets — not for Indian startups at ₹1,856/month price sensitivity.
 
 The irony is stark: VWO started in Koramangala and is now priced at ₹15,000–30,000+/month for basic access. Indian founders who supported VWO from its early days are now being priced out by a Bangalore-born tool.
 
@@ -81,7 +81,7 @@ The right pricing model for a CRO tool is: pay for capability, not for traffic. 
 
 ## What Your Alternatives Look Like
 
-**PulseCRO ($20/month / ₹1,650/month)**
+**PulseCRO ($20/month / ₹1,856/month)**
 - No MTU caps. No traffic-based billing. One flat price.
 - Visual editor, A/B testing, redirect tests, heatmaps, exit-intent popups, popup templates
 - Free tier includes full analytics, statistical significance, and unlimited impressions
@@ -138,4 +138,4 @@ VWO's Q1 2026 price increase and MTU cap introduction created a real opportunity
 
 If your A/B testing tool's cost scales with your traffic growth, it's penalising you for success. That's not how a growth tool should work.
 
-[Switch to PulseCRO — no MTU caps, no traffic-based billing. Start at ₹1,650/month.](https://pulsecro.com)
+[Switch to PulseCRO — no MTU caps, no traffic-based billing. Start at ₹1,856/month.](https://pulsecro.com)

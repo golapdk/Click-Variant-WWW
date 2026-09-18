@@ -14,7 +14,7 @@ faqs:
   - q: "How long does it take to see ROI from CRO?"
     a: "A well-structured A/B test typically runs 2–4 weeks and produces its first result within a month. If the winning variant is then shipped and produces a 5–10% conversion uplift, the revenue impact begins immediately and continues as long as the variant is live. Most teams see positive ROI within 30–60 days of their first successful test."
   - q: "Is CRO worth it for small Indian startups?"
-    a: "Yes — especially at ₹20/month ($20). The break-even on Pulse CRO's Pro plan is one additional conversion per month from a product priced above ₹1,650. If your product costs more than ₹1,650 and your site gets 500+ monthly visitors, CRO tools will almost certainly pay for themselves within the first experiment."
+    a: "Yes — especially at ₹20/month ($20). The break-even on Pulse CRO's Pro plan is one additional conversion per month from a product priced above ₹1,856. If your product costs more than ₹1,856 and your site gets 500+ monthly visitors, CRO tools will almost certainly pay for themselves within the first experiment."
 ---
 
 Every growth budget conversation eventually hits the same question: what is the return?
@@ -90,7 +90,7 @@ Additional monthly revenue: 105 × ₹1,200 = **₹1,26,000/month**
 
 | Cost category | Monthly amount |
 |--------------|----------------|
-| Pulse CRO Pro plan | ₹1,650/month (~$20) |
+| Pulse CRO Pro plan | ₹1,856/month (~$20) |
 | Growth team time (4 hours/month) | ₹8,000 (estimated) |
 | **Total CRO cost** | **₹9,650/month** |
 
@@ -137,17 +137,17 @@ This is why CRO is one of the highest-ROI activities in a growth budget: you are
 
 The calculation changes slightly for SaaS, where the metric is MRR rather than order value.
 
-**Example (Indian B2B SaaS, Pro plan at ₹1,650/month):**
+**Example (Indian B2B SaaS, Pro plan at ₹1,856/month):**
 - Monthly visitors to pricing page: 5,000
 - Trial-to-paid conversion rate: 4% (industry median: 3–8%)
 - Monthly paid conversions: 200
-- Monthly revenue: ₹3,30,000 (₹1,650 × 200)
+- Monthly revenue: ₹3,30,000 (₹1,856 × 200)
 
-A 10% improvement in trial-to-paid (from 4% to 4.4%) adds 20 customers/month at ₹1,650 = **₹33,000 additional MRR**, compounding forever as long as those customers retain.
+A 10% improvement in trial-to-paid (from 4% to 4.4%) adds 20 customers/month at ₹1,856 = **₹33,000 additional MRR**, compounding forever as long as those customers retain.
 
 Annual uplift from one test: ₹3,96,000 at a minimum (12 months × ₹33,000). In practice, SaaS MRR compounds further because retained customers renew.
 
-Tool cost: ₹1,650/month. ROI: 1,900%+. Break-even: the first additional paid customer.
+Tool cost: ₹1,856/month. ROI: 1,900%+. Break-even: the first additional paid customer.
 
 ---
 
@@ -194,7 +194,7 @@ If you are presenting CRO investment to a founder, CFO, or board:
 | Company type | Realistic first-test lift | Monthly revenue uplift | Annual ROI at ₹9,650/month CRO cost |
 |-------------|--------------------------|----------------------|--------------------------------------|
 | Indian D2C (₹1,200 AOV, 50k visitors, 2% CVR) | 10% | ₹1,26,000 | 1,206% |
-| Indian SaaS B2B (₹1,650 MRR, 5k visitors, 4% trial-to-paid) | 10% | ₹33,000 | 242% |
+| Indian SaaS B2B (₹1,856 MRR, 5k visitors, 4% trial-to-paid) | 10% | ₹33,000 | 242% |
 | Indian D2C (₹800 AOV, 20k visitors, 1.8% CVR) | 15% | ₹43,200 | 348% |
 | EdTech (₹4,000 AOV, 10k visitors, 3% CVR) | 10% | ₹1,20,000 | 1,144% |
 

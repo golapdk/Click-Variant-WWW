@@ -1,6 +1,6 @@
 ---
 title: "VWO Alternative for Indian Startups: What to Use in 2026"
-description: "VWO now costs ₹25,000+/month after the Everstone acquisition. The best VWO alternatives for Indian startups — from ₹1,650/month."
+description: "VWO now costs ₹25,000+/month after the Everstone acquisition. The best VWO alternatives for Indian startups — from ₹1,856/month."
 pubDate: 2026-04-13
 author: "PulseCRO Team"
 tags: ["a/b testing", "vwo alternative", "india", "cro", "wingify"]
@@ -10,9 +10,9 @@ faqs:
   - q: "Why did VWO become unaffordable for Indian startups?"
     a: "In January 2026, Wingify (VWO's parent company, founded in Delhi) was acquired by Everstone Capital for ~$200M and merged with French enterprise tool AB Tasty. VWO India pricing now starts at ₹15,000/month and reaches ₹80,000/month. The free plan was discontinued. Most Indian startups cannot justify these costs."
   - q: "What is the best VWO alternative for Indian startups in 2026?"
-    a: "PulseCRO is the most price-competitive VWO alternative for Indian teams at ₹1,650/month (Pro plan). It includes a visual editor, A/B tests, redirect tests, exit-intent popups, heatmaps, and full analytics — covering the same features VWO offered to SMBs, at roughly 10–50x lower cost."
+    a: "PulseCRO is the most price-competitive VWO alternative for Indian teams at ₹1,856/month (Pro plan). It includes a visual editor, A/B tests, redirect tests, exit-intent popups, heatmaps, and full analytics — covering the same features VWO offered to SMBs, at roughly 10–50x lower cost."
   - q: "How much does PulseCRO cost in India?"
-    a: "PulseCRO pricing in India: Free plan at ₹0/month (1 experiment, 10K events), Pro at ₹1,650/month (20 experiments, 200K events, 5 sites), Pro Plus at ₹8,250/month (unlimited everything + AI features). Compare to VWO India at ₹15,000–80,000/month."
+    a: "PulseCRO pricing in India: Free plan at ₹0/month (1 experiment, 10K events), Pro at ₹1,856/month (20 experiments, 200K events, 5 sites), Pro Plus at ₹8,250/month (unlimited everything + AI features). Compare to VWO India at ₹15,000–80,000/month."
   - q: "Does PulseCRO support Indian payment methods?"
     a: "PulseCRO supports INR pricing and Indian payment methods. GST invoicing support is being added. For teams needing GST invoices for B2B procurement, contact support@pulsecro.com."
   - q: "Can Indian D2C brands on Shopify use PulseCRO?"
@@ -66,9 +66,9 @@ The search for a **Wingify alternative India** option has seen real volume growt
 
 Here are the options worth considering, with honest assessments of each.
 
-### 1. PulseCRO — ₹1,650/month
+### 1. PulseCRO — ₹1,856/month
 
-PulseCRO is built for exactly this moment. A/B testing with a visual editor, no developer needed, statistical significance built in, and INR billing at ₹1,650/month.
+PulseCRO is built for exactly this moment. A/B testing with a visual editor, no developer needed, statistical significance built in, and INR billing at ₹1,856/month.
 
 **Pros:**
 - Visual editor — run experiments without touching code
@@ -162,7 +162,7 @@ Best for: Developer-led product teams already using PostHog for analytics.
 
 | Feature | PulseCRO | VWO (2026) |
 |---|---|---|
-| Price | ₹1,650/month | ₹15,000–₹80,000/month |
+| Price | ₹1,856/month | ₹15,000–₹80,000/month |
 | Visual Editor | Yes — no code needed | Yes |
 | No-Code Setup | Yes | Partially (some features need dev) |
 | Self-Serve Signup | Yes | No (sales call required) |

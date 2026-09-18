@@ -137,7 +137,7 @@ For Indian B2B SaaS selling primarily to Indian SMBs (₹50k–₹2L annual cont
 If you sell to Indian customers AND international customers, you have a pricing page decision to make. Test:
 
 - **Variant A:** USD pricing only (signals global product)
-- **Variant B:** INR pricing as primary, USD in brackets ("₹1,650/month ($20)")
+- **Variant B:** INR pricing as primary, USD in brackets ("₹1,856/month ($20)")
 - **Variant C:** Currency selector (user picks their currency)
 
 For Indian B2B buyers evaluating Indian-built SaaS, INR pricing removes one more friction point. For buyers who see the INR and think "this is a local tool, I want a global one," USD pricing signals differently.

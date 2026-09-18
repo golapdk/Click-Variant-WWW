@@ -58,7 +58,7 @@ Your product page is where 80% of buying decisions are made. It has the highest 
 - **CTA button text**: "Add to Cart" vs "Buy Now" vs "Order Now". For COD-heavy traffic, "Order Now" often outperforms "Add to Cart" because it implies the transaction is already in motion.
 - **CTA button colour**: High-contrast buttons (orange, red, green) typically outperform muted buttons. Test your dominant brand colour vs a contrasting colour.
 - **Hero image**: Product on white background vs lifestyle/in-use image. Indian D2C brands that switched from white-background to lifestyle images have reported 15–25% lift in CTR.
-- **Price display**: Monthly vs annual for SaaS; INR vs USD for India-targeting. Showing ₹1,650/month vs $20/month can change perceived value significantly.
+- **Price display**: Monthly vs annual for SaaS; INR vs USD for India-targeting. Showing ₹1,856/month vs $20/month can change perceived value significantly.
 - **Reviews positioning**: Reviews above the fold vs below the fold. For new brands, moving star rating and review count immediately below the product name increases conversion.
 
 ### Priority 2 — Cart Page
@@ -146,7 +146,7 @@ For a Shopify India store doing ₹50 lakh/month in GMV at 1.8% conversion:
 
 That's ₹2.7 lakh/month in incremental revenue from the same ad spend and same traffic — by improving what happens on your site.
 
-PulseCRO costs ₹1,650/month on Pro. The payback period on a successful CRO programme is typically less than one week.
+PulseCRO costs ₹1,856/month on Pro. The payback period on a successful CRO programme is typically less than one week.
 
 ---
 

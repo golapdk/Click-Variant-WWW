@@ -12,7 +12,7 @@ faqs:
   - q: "How do I install A/B testing on my Shopify store?"
     a: "Install PulseCRO on Shopify in 3 steps: (1) Copy your tracking snippet from Settings → Installation in your PulseCRO dashboard. (2) In Shopify admin, go to Online Store → Themes → Actions → Edit Code → theme.liquid. (3) Paste the snippet immediately after the opening `<head>` tag and save. The visual editor then works on all your Shopify pages — no further code changes needed."
   - q: "What is the best A/B testing tool for Shopify India stores?"
-    a: "PulseCRO is the best A/B testing tool for Shopify India stores — it offers INR billing at ₹1,650/month, a visual editor that works on all Shopify themes, exit-intent popups included free, and heatmaps. The install is a single snippet in theme.liquid. VWO is another option but starts at ₹25,000+/month after the 2026 pricing change."
+    a: "PulseCRO is the best A/B testing tool for Shopify India stores — it offers INR billing at ₹1,856/month, a visual editor that works on all Shopify themes, exit-intent popups included free, and heatmaps. The install is a single snippet in theme.liquid. VWO is another option but starts at ₹25,000+/month after the 2026 pricing change."
   - q: "What should I A/B test first on my Shopify product page?"
     a: "Test in this order: (1) Trust signals above the fold — add a bar showing free returns, COD availability, delivery time, and star rating immediately below your navigation. Expected lift: 8–15% add-to-cart. (2) Exit-intent popup — show a discount or social proof message when visitors are about to leave. Expected: 5–12% recovery. (3) CTA button text — 'Add to Cart' vs 'Buy Now' vs 'Order Now — Free Delivery'. (4) COD vs prepaid framing at checkout."
 ---
@@ -56,7 +56,7 @@ For serious CRO on Shopify, you need a third-party A/B testing tool.
 
 | Tool | Monthly Cost | Visual Editor | Statistical Significance | India Support | Setup |
 |------|-------------|---------------|--------------------------|---------------|-------|
-| **PulseCRO** | Free – ₹1,650/mo | ✅ | ✅ | ✅ INR billing | Paste in theme.liquid |
+| **PulseCRO** | Free – ₹1,856/mo | ✅ | ✅ | ✅ INR billing | Paste in theme.liquid |
 | VWO | ₹25,000+/mo | ✅ | ✅ | ✅ (Indian-built) | Complex setup |
 | AB Tasty | Contact sales | ✅ | ✅ | ❌ | Complex |
 | Shopify Rollouts | Free (in Shopify) | Theme only | ❌ | ✅ | Native |

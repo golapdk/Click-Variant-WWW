@@ -10,7 +10,7 @@ faqs:
   - q: "What is GrowthBook and why do teams look for alternatives?"
     a: "GrowthBook is an open-source A/B testing and feature flagging platform. It's powerful for developer-led experimentation — SDK-based, warehouse-native, and free to self-host. Teams look for alternatives primarily because GrowthBook has no visual editor (every test requires a developer to write and deploy code) and self-hosting requires ongoing engineering maintenance. Non-technical marketing and growth teams find it too complex to operate independently."
   - q: "What is the best GrowthBook alternative for non-technical teams?"
-    a: "PulseCRO is the best GrowthBook alternative for marketing and growth teams who want to run A/B tests without developer dependencies. It has a visual element picker (click on any page element to test it), installs with a one-line script, includes exit-intent popups free on all plans, and runs on $20/month (₹1,650/month) with statistical significance on free plans too."
+    a: "PulseCRO is the best GrowthBook alternative for marketing and growth teams who want to run A/B tests without developer dependencies. It has a visual element picker (click on any page element to test it), installs with a one-line script, includes exit-intent popups free on all plans, and runs on $20/month (₹1,856/month) with statistical significance on free plans too."
   - q: "Can I use both GrowthBook and PulseCRO together?"
     a: "Yes — they're complementary. Use GrowthBook for SDK-level feature flags and code-based product experiments (managed by your engineering team). Use PulseCRO for visual experiments on your marketing site and landing pages (managed by your marketing or growth team). The two tools serve different use cases and different audiences within the same organisation."
   - q: "Is GrowthBook actually free?"
@@ -78,11 +78,11 @@ What you get that GrowthBook doesn't offer:
 - Exit-intent popups (free on all plans)
 - Popup templates (9 designs, 4 trigger types)
 - Heatmaps
-- INR billing (₹1,650/month for Pro)
+- INR billing (₹1,856/month for Pro)
 - No self-hosting required
 
 **Statistical engine:** Both Bayesian and frequentist significance, same as GrowthBook.
-**Price:** Free plan available. Pro at ₹1,650/month ($20/month).
+**Price:** Free plan available. Pro at ₹1,856/month ($20/month).
 
 ### 2. PostHog — Best for product analytics + A/B testing combined
 
@@ -106,7 +106,7 @@ Indian-built, strong visual editor. Post-merger pricing starts at ₹25,000+/mon
 
 | Tool | Price | Visual Editor | Non-Technical Teams | Exit-Intent | India Billing |
 |------|-------|---------------|---------------------|-------------|---------------|
-| **PulseCRO** | Free–₹1,650/mo | ✅ | ✅ | ✅ Free | ✅ INR |
+| **PulseCRO** | Free–₹1,856/mo | ✅ | ✅ | ✅ Free | ✅ INR |
 | GrowthBook | Free (self-host)/$200+ | ❌ | ❌ | ❌ | ❌ |
 | PostHog | Free (self-host)/$500+ | Limited | ❌ | ❌ | ❌ |
 | Statsig | Custom | ❌ | ❌ | ❌ | ❌ |

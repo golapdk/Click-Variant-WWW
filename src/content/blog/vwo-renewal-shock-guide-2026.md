@@ -10,7 +10,7 @@ faqs:
   - q: "Can I negotiate my VWO renewal down?"
     a: "Sometimes, partially. You can ask for a longer-term (2–3 year) commitment in exchange for a discount, push back on the list-price increase, or request a lower MTU tier if your committed traffic is lower than the quote assumes. But negotiation only resets the price, not the model — next year your traffic grows again and the same shock returns. If your testing volume is modest (a few experiments a month) the structural fix is to move to flat, predictable pricing rather than re-negotiating MTU every renewal."
   - q: "What's the cheapest way to keep running A/B tests after a VWO price hike?"
-    a: "Move to a tool that charges a flat monthly fee instead of metering visitors. Pulse CRO's free plan covers A/B testing, exit-intent popups, heatmaps and full statistical significance with no traffic cap on insights, and Pro is a flat USD 20/month (about ₹1,650). For a team running a handful of tests a month that previously paid ₹15,000+ on VWO MTU billing, that is typically an 8x or larger reduction — and the bill does not climb just because your traffic did."
+    a: "Move to a tool that charges a flat monthly fee instead of metering visitors. Pulse CRO's free plan covers A/B testing, exit-intent popups, heatmaps and full statistical significance with no traffic cap on insights, and Pro is a flat USD 20/month (about ₹1,856). For a team running a handful of tests a month that previously paid ₹15,000+ on VWO MTU billing, that is typically an 8x or larger reduction — and the bill does not climb just because your traffic did."
   - q: "Will I lose my experiment history if I switch away from VWO?"
     a: "Your concluded experiment learnings — which variant won, by how much — are yours to keep regardless of tool; export or screenshot your VWO reports before your contract lapses. You cannot directly import VWO's raw historical data into another platform, but you rarely need to: what matters going forward is your live and upcoming tests. Most teams export their VWO results for the record, rebuild any still-running experiments in the new tool (usually a 30-minute job in a visual editor), and move on. The switching cost is far smaller than the renewal delta."
 ---
@@ -60,7 +60,7 @@ The pattern we see repeatedly: teams that hit the VWO renewal shock and run mode
 [Pulse CRO](https://pulsecro.com) is built for exactly this case. It runs A/B tests with a visual editor — click the element, change it, split traffic, no developer per test — and it charges a flat fee, not by visitor:
 
 - **Free plan:** A/B tests, exit-intent popups, heatmaps, full Bayesian + frequentist significance, and the declare-winner workflow — with no traffic cap on the insights themselves.
-- **Pro at USD 20/month (~₹1,650):** export and share reports, audience targeting, redirect tests, banner templates, and all popup triggers.
+- **Pro at USD 20/month (~₹1,856):** export and share reports, audience targeting, redirect tests, banner templates, and all popup triggers.
 
 For a team coming off ₹15,000+/month VWO MTU billing and running a few tests a month, that is typically an 8x or larger reduction — and, critically, the bill does not climb next year just because your traffic did. We compare the full India landscape in our [VWO alternative for India guide](https://pulsecro.com/blog/vwo-alternative-india-2026).
 

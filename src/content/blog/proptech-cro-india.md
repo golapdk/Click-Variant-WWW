@@ -153,4 +153,4 @@ PulseCRO works on any PropTech platform that accepts a JavaScript snippet. Insta
 
 Start with the CTA copy test (Test 2). It's the fastest to implement, has zero risk, and gives you a signal in 7 days. If your platform receives 10,000+ monthly listing views, use our [sample size calculator](/tools/sample-size-calculator/) to confirm your test will reach significance in the time available.
 
-**[Start free — ₹1,650/month →](https://app.pulsecro.com)**
+**[Start free — ₹1,856/month →](https://app.pulsecro.com)**

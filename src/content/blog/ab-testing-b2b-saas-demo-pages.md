@@ -101,7 +101,7 @@ For Indian buyers who do more pre-call research, the longer page can reduce "I n
 
 Beyond the global CRO playbook, Indian B2B SaaS teams should test:
 
-**INR pricing mention on demo page.** Even if your product is priced in USD, showing the INR equivalent near the form reduces "will this be too expensive?" anxiety. "Starting from ₹1,650/month — see pricing after your demo" is more reassuring than leaving pricing entirely unclear.
+**INR pricing mention on demo page.** Even if your product is priced in USD, showing the INR equivalent near the form reduces "will this be too expensive?" anxiety. "Starting from ₹1,856/month — see pricing after your demo" is more reassuring than leaving pricing entirely unclear.
 
 **WhatsApp as alternate contact.** Indian B2B buyers often prefer WhatsApp for initial contact, especially in mid-market. Add "or WhatsApp us at [number]" below the form and track whether it generates additional leads that wouldn't have completed the form.
 

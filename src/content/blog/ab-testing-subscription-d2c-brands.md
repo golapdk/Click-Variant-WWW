@@ -128,7 +128,7 @@ For Indian health D2C, progress-based renewal emails outperform promotional emai
 
 **For renewal email A/B testing:** Your email platform (Klaviyo, Mailchimp) has built-in A/B testing for email campaigns.
 
-**Cost:** PulseCRO Pro at ₹1,650/month runs all page-level tests. Klaviyo email A/B testing is included in their paid plans. Total CRO stack: ₹2,000–5,000/month for a subscription D2C brand doing ₹1Cr+/month in revenue.
+**Cost:** PulseCRO Pro at ₹1,856/month runs all page-level tests. Klaviyo email A/B testing is included in their paid plans. Total CRO stack: ₹2,000–5,000/month for a subscription D2C brand doing ₹1Cr+/month in revenue.
 
 ---
 
