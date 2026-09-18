@@ -75,7 +75,7 @@ Then price the market against that shorter list. The comparison changes complete
 
 While you are at it, check two things almost nobody checks until renewal:
 
-**Can you export your experiment history?** Test results, hypotheses, dates, outcomes. If it only lives in a dashboard you rent, you do not own your own track record. Keep a parallel log in a spreadsheet you control, starting now.
+**Can you export your experiment history?** Test results, hypotheses, dates, outcomes. If it only lives in a dashboard you rent, you do not own your own track record. Keep a parallel log in a spreadsheet you control, starting now. This is the core of what [CRO tool vendor lock-in](/blog/cro-tool-vendor-lock-in-2026/) actually costs you.
 
 **Does the invoice work for your finance team?** A USD invoice from a foreign entity means FX cost, GST complications and a slower approval. A tool that bills in INR with a GST-compliant invoice removes a recurring monthly argument you may have stopped noticing.
 
@@ -93,7 +93,7 @@ The question is not which tool is better in the abstract. It is whether you are 
 
 Category consolidation is usually described as a pricing event. Prices go up, buyers complain, everyone adjusts. This one is a **segment** event.
 
-VWO, AB Tasty and Hotjar-into-Contentsquare have all moved the same direction in eighteen months: fewer free tiers, more modules, less published pricing, more enterprise focus. The accessible middle of the CRO market — the ₹2,000-a-month team with real traffic and no CRO hire — is not being served worse by these companies. It is being **exited**.
+VWO, AB Tasty and Hotjar-into-Contentsquare have all moved the same direction in eighteen months: fewer free tiers, more modules, less published pricing, more enterprise focus. The full ledger, including Google Optimize and Statsig, is in our [experimentation platform consolidation guide](/blog/experimentation-platform-consolidation-2026/), and the specific fallout from [VWO discontinuing its free plan](/blog/vwo-free-plan-discontinued-alternatives-2026/) is worth reading if that is the tier you were on. The accessible middle of the CRO market — the ₹2,000-a-month team with real traffic and no CRO hire — is not being served worse by these companies. It is being **exited**.
 
 If you are in that middle, the practical consequence is simple: stop waiting for your current vendor's roadmap to come back toward you. Ninety percent of its revenue is telling it to walk the other way.
 

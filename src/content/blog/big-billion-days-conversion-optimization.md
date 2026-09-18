@@ -65,4 +65,6 @@ With the sale in October, July gives you a genuine runway — enough time to tes
 
 Before you commit to any of these tests, check that your traffic can actually reach significance in the window you have — the [A/B test duration calculator](https://pulsecro.com/tools/ab-test-duration-calculator/) tells you whether a July image test will conclude before you need the answer.
 
+**Timing update for 2026:** BBD opens early access Oct 8 and goes public Oct 9. Counting back a 14-day test and a 7-day rollout, [the last viable start date for a festive test was September 18](/blog/festive-sale-ab-test-deadline-2026/) — that post covers what to freeze, what to ship untested, and what to only measure.
+
 Start validating your Big Billion Days listings on a surface you own — free at pulsecro.com.

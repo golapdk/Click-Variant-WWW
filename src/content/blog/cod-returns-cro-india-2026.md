@@ -66,7 +66,7 @@ Practical fixes, in order of effort:
 - Ask for a landmark separately, because in much of India it is what the delivery partner actually navigates by
 - Verify the phone number, since a delivery agent who cannot reach the customer marks the order undelivered
 
-This is inline-form work. It is not glamorous and it moves RTO more reliably than anything else on this list.
+This is inline-form work. It is not glamorous and it moves RTO more reliably than anything else on this list. The rest of the checkout surface is covered in [ecommerce checkout optimization for India](/blog/ecommerce-checkout-optimization-india-2026/).
 
 ### 3. COD was the default, not the choice
 
@@ -78,7 +78,7 @@ The fix is not removing COD — for a lot of Indian brands, COD is how a first-t
 - UPI as the first and most prominent option, because it is the lowest-friction prepaid method in the market
 - A short, factual line about faster dispatch on prepaid orders, if it is true
 
-Each of these is a clean A/B test with a clear primary metric — prepaid share of orders — and a secondary metric you must watch: total orders. If prepaid share rises while total orders fall by more, you have traded volume for mix, and that is only a win if the returned orders were costing you more than the lost ones. Measure both.
+Each of these is a clean A/B test with a clear primary metric — prepaid share of orders — and a secondary metric you must watch: total orders. We have covered the payment-method switch itself in more depth in [COD to prepaid conversion](/blog/cod-to-prepaid-conversion-india-2026/); this post is about what the returned orders cost you. If prepaid share rises while total orders fall by more, you have traded volume for mix, and that is only a win if the returned orders were costing you more than the lost ones. Measure both.
 
 ### 4. The discount attracted the wrong intent
 
@@ -88,7 +88,7 @@ Price-led intent returns more. You cannot design that away entirely, but you can
 
 ## What to fix before October 9
 
-Big Billion Days opens **October 9** and Diwali is **November 8**. Every change above is a days-not-weeks change, and the hard freeze on checkout should land around **October 8**.
+Big Billion Days opens **October 9** and Diwali is **November 8**. Every change above is a days-not-weeks change, and the hard freeze on checkout should land around **October 8** — see the [full festive freeze schedule](/blog/festive-sale-ab-test-deadline-2026/) for the dates either side of it.
 
 A three-week sequence that fits:
 

@@ -75,6 +75,7 @@ Ship these now, without a test:
 - **A visible, working search bar.** During a sale, search intent spikes and a bad search experience is pure loss.
 - **Payment-method logos above the fold on mobile.** Trust signals for UPI, cards and COD.
 - **A cutoff-date countdown for delivery before the festival.** Time-bound, factually true, and it stops working the moment the date passes, so there is nothing to learn from testing it.
+- **Structured address fields with pin-code validation.** Worth doing before the freeze for its own reason: [COD returns run near 58% in the festive quarter](/blog/cod-returns-cro-india-2026/), and bad address data is one of the biggest causes.
 
 Ship them, instrument them, and leave them alone.
 
@@ -89,6 +90,8 @@ Set up now, while you still have time:
 - **Form abandonment on your lead capture.** If you collect phone numbers or addresses, the sale is when form friction shows up at scale.
 
 This is the part of the plan that pays for itself. You are not optimising during the sale. You are buying next year's hypothesis backlog at the only time of year the data is cheap.
+
+One warning about reading anything you collect in that window: [your baseline is lying during a festive sale](/blog/festive-traffic-test-baseline-2026/). Conversion rates rise because the visitor mix changes, not because your pages improved, so record the conditions alongside every number. And if you want the full month-by-month view rather than just the next three weeks, the [India festive season CRO calendar](/blog/festive-season-cro-calendar-india-2026/) covers the whole run to Diwali.
 
 With Pulse CRO, all of this runs from one place — the A/B tests you start today, the exit-intent offer on cart, and the click heatmaps you leave running through the sale — at ₹1,856/month on Pro, with no MTU-based bill that punishes you for a traffic spike. That last part matters more than usual in October: a festive spike on usage-priced tooling is how a ₹2,000 month becomes a ₹20,000 month.
 

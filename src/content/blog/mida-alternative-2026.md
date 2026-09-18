@@ -62,7 +62,7 @@ What you get for it is substantial, and it is worth being specific because this 
 
 That is a serious experimentation platform. Mida also markets itself on speed — its claim is being around 10x faster than typical testing tools, with an emphasis on not damaging Core Web Vitals or SEO, which is a real concern with script-injected testing and a reasonable thing to build a product around.
 
-If your bottleneck is experimentation depth — you are running many concurrent tests, you need server-side, you want the tool to allocate traffic automatically — then Mida Growth is a defensible purchase and this article is not going to talk you out of it.
+If your bottleneck is experimentation depth — you are running many concurrent tests, you need server-side, you want the tool to allocate traffic automatically — then Mida Growth is a defensible purchase and this article is not going to talk you out of it. If you want that depth without the price, [GrowthBook is the open-source comparison worth reading](/blog/2026-05-05-growthbook-vs-pulsecro-comparison-2026/).
 
 ## Where the comparison actually splits
 
@@ -123,6 +123,8 @@ Skip the feature matrices and answer three questions about your own last six mon
 **Did you need a developer for any of it?** If your tests are visual-editor changes, the server-side SDK is not the thing holding you back.
 
 **How many other tools are you paying for?** If you have a popup tool, a form tool and a heatmap tool alongside your testing tool, consolidation is the larger saving — probably larger than the difference between any two testing platforms.
+
+One more thing worth weighing that has nothing to do with features: Mida's ownership has been stable, which is more than can be said for most of this category. [Statsig has changed hands twice in eight months](/blog/statsig-alternative-2026/), and a [wider set of tool comparisons for India](/blog/cro-tools-comparison-india-2026/) shows how much of the market has consolidated.
 
 Most small teams in India and South East Asia answer those questions in a way that points toward breadth at a low flat price rather than experimentation depth at $299/month. Some do not, and for those teams Mida Growth is a good product honestly priced for what it does.
 

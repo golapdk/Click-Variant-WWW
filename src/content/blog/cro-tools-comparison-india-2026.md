@@ -75,4 +75,6 @@ Before you commit to any of them, sanity-check the business case. The free [reve
 
 For the great majority of Indian startups and SMBs in 2026, the winning combination is free Microsoft Clarity for diagnosis and Pulse CRO for testing and popups — a real CRO programme for ₹0 to start and ₹1,856/month at scale. VWO and Optimizely are built for enterprises with the budgets to match. GrowthBook is built for engineers. Pick by your team, not by the loudest brand.
 
+One tool worth adding to your shortlist since this was written: [Mida](/blog/mida-alternative-2026/) offers a free tier with 100,000 monthly tested users, though it caps you at two variants and two concurrent tests, and its paid Growth plan is $299/month. That comparison also covers the four capabilities Mida has that we do not.
+
 Start optimising your conversion rate free — run your first experiment at [pulsecro.com](https://pulsecro.com).

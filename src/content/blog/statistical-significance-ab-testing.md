@@ -143,4 +143,6 @@ Both choices are valid. The mistake is pretending you have significance when you
 
 ---
 
+One seasonal caveat worth knowing before you trust a number: during a sale, significance arrives faster because your baseline moved, not because your change worked. [Your baseline is lying during a festive sale](/blog/festive-traffic-test-baseline-2026/) explains why a distorted sample still produces a confident-looking result.
+
 Start your first properly-calculated A/B test free at [pulsecro.com](https://pulsecro.com) — the built-in sample size calculator tells you exactly how long to run before you click launch.

@@ -66,9 +66,9 @@ The rolling baseline that quietly averages September and October together is the
 
 ## Rules that hold during a sale
 
-**Do not start a test after the sale opens.** A test that begins on October 10 is measuring the sale, not your change. If it was not running before the traffic arrived, wait.
+**Do not start a test after the sale opens.** A test that begins on October 10 is measuring the sale, not your change. If it was not running before the traffic arrived, wait — and note that the [last viable start date before Big Billion Days](/blog/festive-sale-ab-test-deadline-2026/) has already passed for most stores.
 
-**Do not stop a running test early because it crossed significance.** Significance reached on a distorted sample is still a distorted result, and festive traffic will get you there fast. Let it run its planned duration. If you want to see exactly how fast an inflated baseline pulls your required sample down, run both numbers through the [A/B test duration calculator](/tools/ab-test-duration-calculator/) and compare.
+**Do not stop a running test early because it crossed significance.** Significance reached on a distorted sample is still a distorted result, and festive traffic will get you there fast — which is worth understanding properly if [statistical significance](/blog/statistical-significance-ab-testing/) is the thing your team argues about. Let it run its planned duration. If you want to see exactly how fast an inflated baseline pulls your required sample down, run both numbers through the [A/B test duration calculator](/tools/ab-test-duration-calculator/) and compare.
 
 **Segment before you conclude.** At minimum, split the result by new versus returning and by traffic source. If a variant wins overall but loses among returning customers, you have found a change that appeals to first-time discount shoppers and annoys your actual base. That is worth knowing before you make it permanent.
 
@@ -82,7 +82,7 @@ The sale is your largest observational dataset of the year. You get about a mont
 
 Set up three things before **October 8**, because after that you will not have the attention:
 
-1. **Click heatmaps on your top five landing pages, running continuously.** You want the before, the during and the after.
+1. **Click heatmaps on your top five landing pages, running continuously.** You want the before, the during and the after. If you are deciding what to run alongside them, [heatmaps and session recordings answer different questions](/blog/heatmap-vs-session-recording/).
 2. **Funnel drop-off broken out by traffic source.** Quick commerce spillover, marketplace referral, paid social and direct, tracked separately from the start.
 3. **A written experiment log** with the two baselines recorded and a conditions field on every entry.
 

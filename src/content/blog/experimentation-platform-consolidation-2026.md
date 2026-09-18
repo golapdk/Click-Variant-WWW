@@ -82,4 +82,6 @@ Pulse CRO is built to pass its own screen: independent, with flat pricing printe
 
 The wave isn't over — $400–500M entities with private-equity majorities eventually need exits of their own. Buy like the scoreboard will get longer.
 
+**Two updates since this was published.** The VWO and AB Tasty merger completed, and [roughly 90% of the combined entity's revenue comes from the US and Europe](/blog/vwo-ab-tasty-merger-india-2026/) — which reframes the whole thing as a segment exit rather than a price rise if you buy from India or SEA. And [Statsig has now changed hands twice](/blog/statsig-alternative-2026/): OpenAI in September 2025, then Amplitude taking the brand and customer base in May 2026 while the engineering team stayed behind.
+
 Run your experiments on a platform with its price on a public page — start free at [pulsecro.com](https://pulsecro.com).
