@@ -477,9 +477,23 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
+"ab-tasty-alternative-singapore-2026.md": {
+	id: "ab-tasty-alternative-singapore-2026.md";
+  slug: "ab-tasty-alternative-singapore-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
 "ab-tasty-alternative-startups.md": {
 	id: "ab-tasty-alternative-startups.md";
   slug: "ab-tasty-alternative-startups";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"ab-tasty-pricing-2026.md": {
+	id: "ab-tasty-pricing-2026.md";
+  slug: "ab-tasty-pricing-2026";
   body: string;
   collection: "blog";
   data: InferEntrySchema<"blog">
@@ -498,6 +512,13 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
+"ab-testing-csp-guide.md": {
+	id: "ab-testing-csp-guide.md";
+  slug: "ab-testing-csp-guide";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
 "ab-testing-ecommerce-guide.md": {
 	id: "ab-testing-ecommerce-guide.md";
   slug: "ab-testing-ecommerce-guide";
@@ -508,6 +529,13 @@ declare module 'astro:content' {
 "ab-testing-edtech-india.md": {
 	id: "ab-testing-edtech-india.md";
   slug: "ab-testing-edtech-india";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"ab-testing-flicker-core-web-vitals-2026.md": {
+	id: "ab-testing-flicker-core-web-vitals-2026.md";
+  slug: "ab-testing-flicker-core-web-vitals-2026";
   body: string;
   collection: "blog";
   data: InferEntrySchema<"blog">
@@ -596,6 +624,20 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
+"ab-testing-tool-data-export.md": {
+	id: "ab-testing-tool-data-export.md";
+  slug: "ab-testing-tool-data-export";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"ab-testing-travel-booking-india-2026.md": {
+	id: "ab-testing-travel-booking-india-2026.md";
+  slug: "ab-testing-travel-booking-india-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
 "ab-testing-vs-session-recording.md": {
 	id: "ab-testing-vs-session-recording.md";
   slug: "ab-testing-vs-session-recording";
@@ -624,9 +666,44 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
+"ahmedabad-gujarat-d2c-cro-guide-2026.md": {
+	id: "ahmedabad-gujarat-d2c-cro-guide-2026.md";
+  slug: "ahmedabad-gujarat-d2c-cro-guide-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"ai-cro-tools-india-2026.md": {
+	id: "ai-cro-tools-india-2026.md";
+  slug: "ai-cro-tools-india-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"ai-split-testing-2026.md": {
+	id: "ai-split-testing-2026.md";
+  slug: "ai-split-testing-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"b2b-marketplace-cro-india-2026.md": {
+	id: "b2b-marketplace-cro-india-2026.md";
+  slug: "b2b-marketplace-cro-india-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
 "b2b-saas-demo-page-ab-testing-2026.md": {
 	id: "b2b-saas-demo-page-ab-testing-2026.md";
   slug: "b2b-saas-demo-page-ab-testing-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"b2b-saas-free-trial-optimization-2026.md": {
+	id: "b2b-saas-free-trial-optimization-2026.md";
+  slug: "b2b-saas-free-trial-optimization-2026";
   body: string;
   collection: "blog";
   data: InferEntrySchema<"blog">
@@ -648,6 +725,20 @@ declare module 'astro:content' {
 "best-ab-testing-tools-india-2026.md": {
 	id: "best-ab-testing-tools-india-2026.md";
   slug: "best-ab-testing-tools-india-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"best-free-cro-tools-india-2026.md": {
+	id: "best-free-cro-tools-india-2026.md";
+  slug: "best-free-cro-tools-india-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"big-billion-days-conversion-optimization.md": {
+	id: "big-billion-days-conversion-optimization.md";
+  slug: "big-billion-days-conversion-optimization";
   body: string;
   collection: "blog";
   data: InferEntrySchema<"blog">
@@ -676,6 +767,13 @@ declare module 'astro:content' {
 "chennai-saas-cro-guide-2026.md": {
 	id: "chennai-saas-cro-guide-2026.md";
   slug: "chennai-saas-cro-guide-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"cod-returns-cro-india-2026.md": {
+	id: "cod-returns-cro-india-2026.md";
+  slug: "cod-returns-cro-india-2026";
   body: string;
   collection: "blog";
   data: InferEntrySchema<"blog">
@@ -715,6 +813,13 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
+"coupon-popup-guide-2026.md": {
+	id: "coupon-popup-guide-2026.md";
+  slug: "coupon-popup-guide-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
 "cro-fintech-india-dpdp.md": {
 	id: "cro-fintech-india-dpdp.md";
   slug: "cro-fintech-india-dpdp";
@@ -743,9 +848,58 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
+"cro-tool-vendor-lock-in-2026.md": {
+	id: "cro-tool-vendor-lock-in-2026.md";
+  slug: "cro-tool-vendor-lock-in-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"cro-tools-comparison-india-2026.md": {
+	id: "cro-tools-comparison-india-2026.md";
+  slug: "cro-tools-comparison-india-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
 "d2c-brand-aggregator-cro-2026.md": {
 	id: "d2c-brand-aggregator-cro-2026.md";
   slug: "d2c-brand-aggregator-cro-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"delhi-ncr-cro-guide-2026.md": {
+	id: "delhi-ncr-cro-guide-2026.md";
+  slug: "delhi-ncr-cro-guide-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"delivery-date-promise-ecommerce-conversion.md": {
+	id: "delivery-date-promise-ecommerce-conversion.md";
+  slug: "delivery-date-promise-ecommerce-conversion";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"diwali-landing-page-ideas-ecommerce.md": {
+	id: "diwali-landing-page-ideas-ecommerce.md";
+  slug: "diwali-landing-page-ideas-ecommerce";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"ecommerce-checkout-optimization-india-2026.md": {
+	id: "ecommerce-checkout-optimization-india-2026.md";
+  slug: "ecommerce-checkout-optimization-india-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"ecommerce-code-freeze-checklist-india.md": {
+	id: "ecommerce-code-freeze-checklist-india.md";
+  slug: "ecommerce-code-freeze-checklist-india";
   body: string;
   collection: "blog";
   data: InferEntrySchema<"blog">
@@ -764,6 +918,13 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
+"email-capture-popup-guide-2026.md": {
+	id: "email-capture-popup-guide-2026.md";
+  slug: "email-capture-popup-guide-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
 "exit-intent-popup-ab-testing.md": {
 	id: "exit-intent-popup-ab-testing.md";
   slug: "exit-intent-popup-ab-testing";
@@ -771,9 +932,72 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
+"exit-intent-popup-fashion-ecommerce-2026.md": {
+	id: "exit-intent-popup-fashion-ecommerce-2026.md";
+  slug: "exit-intent-popup-fashion-ecommerce-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
 "exit-intent-popup-tools-2026.md": {
 	id: "exit-intent-popup-tools-2026.md";
   slug: "exit-intent-popup-tools-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"experimentation-platform-consolidation-2026.md": {
+	id: "experimentation-platform-consolidation-2026.md";
+  slug: "experimentation-platform-consolidation-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"festive-cart-abandonment-exit-intent-india.md": {
+	id: "festive-cart-abandonment-exit-intent-india.md";
+  slug: "festive-cart-abandonment-exit-intent-india";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"festive-sale-ab-test-deadline-2026.md": {
+	id: "festive-sale-ab-test-deadline-2026.md";
+  slug: "festive-sale-ab-test-deadline-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"festive-sale-popup-examples-india-2026.md": {
+	id: "festive-sale-popup-examples-india-2026.md";
+  slug: "festive-sale-popup-examples-india-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"festive-season-analytics-measurement.md": {
+	id: "festive-season-analytics-measurement.md";
+  slug: "festive-season-analytics-measurement";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"festive-season-cro-calendar-india-2026.md": {
+	id: "festive-season-cro-calendar-india-2026.md";
+  slug: "festive-season-cro-calendar-india-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"festive-traffic-test-baseline-2026.md": {
+	id: "festive-traffic-test-baseline-2026.md";
+  slug: "festive-traffic-test-baseline-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"fintech-merchant-acquisition-cro-india-2026.md": {
+	id: "fintech-merchant-acquisition-cro-india-2026.md";
+  slug: "fintech-merchant-acquisition-cro-india-2026";
   body: string;
   collection: "blog";
   data: InferEntrySchema<"blog">
@@ -806,6 +1030,13 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
+"grocery-ecommerce-conversion-india-2026.md": {
+	id: "grocery-ecommerce-conversion-india-2026.md";
+  slug: "grocery-ecommerce-conversion-india-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
 "growthbook-alternative-2026.md": {
 	id: "growthbook-alternative-2026.md";
   slug: "growthbook-alternative-2026";
@@ -834,6 +1065,20 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
+"hotjar-contentsquare-migration-guide.md": {
+	id: "hotjar-contentsquare-migration-guide.md";
+  slug: "hotjar-contentsquare-migration-guide";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"hotjar-pricing-increase-2026.md": {
+	id: "hotjar-pricing-increase-2026.md";
+  slug: "hotjar-pricing-increase-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
 "how-long-to-run-ab-test.md": {
 	id: "how-long-to-run-ab-test.md";
   slug: "how-long-to-run-ab-test";
@@ -841,9 +1086,23 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
+"is-hotjar-free-2026.md": {
+	id: "is-hotjar-free-2026.md";
+  slug: "is-hotjar-free-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
 "jakarta-indonesia-cro-guide-2026.md": {
 	id: "jakarta-indonesia-cro-guide-2026.md";
   slug: "jakarta-indonesia-cro-guide-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"kolkata-saas-cro-guide-2026.md": {
+	id: "kolkata-saas-cro-guide-2026.md";
+  slug: "kolkata-saas-cro-guide-2026";
   body: string;
   collection: "blog";
   data: InferEntrySchema<"blog">
@@ -862,9 +1121,72 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
+"lead-form-ab-testing-2026.md": {
+	id: "lead-form-ab-testing-2026.md";
+  slug: "lead-form-ab-testing-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"microsoft-clarity-data-retention-limit.md": {
+	id: "microsoft-clarity-data-retention-limit.md";
+  slug: "microsoft-clarity-data-retention-limit";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"microsoft-clarity-pulse-cro-integration-2026.md": {
+	id: "microsoft-clarity-pulse-cro-integration-2026.md";
+  slug: "microsoft-clarity-pulse-cro-integration-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"microsoft-clarity-vs-hotjar-2026.md": {
+	id: "microsoft-clarity-vs-hotjar-2026.md";
+  slug: "microsoft-clarity-vs-hotjar-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"mida-alternative-2026.md": {
+	id: "mida-alternative-2026.md";
+  slug: "mida-alternative-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
 "mobile-ab-testing-india-2026.md": {
 	id: "mobile-ab-testing-india-2026.md";
   slug: "mobile-ab-testing-india-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"mobile-app-onboarding-ab-testing-india-2026.md": {
+	id: "mobile-app-onboarding-ab-testing-india-2026.md";
+  slug: "mobile-app-onboarding-ab-testing-india-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"mobile-exit-intent-popup-india-2026.md": {
+	id: "mobile-exit-intent-popup-india-2026.md";
+  slug: "mobile-exit-intent-popup-india-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"mobile-first-cro-india-2026.md": {
+	id: "mobile-first-cro-india-2026.md";
+  slug: "mobile-first-cro-india-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"multi-armed-bandit-vs-ab-testing.md": {
+	id: "multi-armed-bandit-vs-ab-testing.md";
+  slug: "multi-armed-bandit-vs-ab-testing";
   body: string;
   collection: "blog";
   data: InferEntrySchema<"blog">
@@ -876,9 +1198,30 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
+"multivariate-testing-vs-ab-testing-2026.md": {
+	id: "multivariate-testing-vs-ab-testing-2026.md";
+  slug: "multivariate-testing-vs-ab-testing-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
 "multivariate-testing-vs-ab-testing.md": {
 	id: "multivariate-testing-vs-ab-testing.md";
   slug: "multivariate-testing-vs-ab-testing";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"navratri-dussehra-ecommerce-prep-2026.md": {
+	id: "navratri-dussehra-ecommerce-prep-2026.md";
+  slug: "navratri-dussehra-ecommerce-prep-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"need-it-now-vs-planned-premium-shopper.md": {
+	id: "need-it-now-vs-planned-premium-shopper.md";
+  slug: "need-it-now-vs-planned-premium-shopper";
   body: string;
   collection: "blog";
   data: InferEntrySchema<"blog">
@@ -939,6 +1282,20 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
+"popup-trigger-types-guide-2026.md": {
+	id: "popup-trigger-types-guide-2026.md";
+  slug: "popup-trigger-types-guide-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"post-festive-cro-analysis.md": {
+	id: "post-festive-cro-analysis.md";
+  slug: "post-festive-cro-analysis";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
 "posthog-alternative-marketers.md": {
 	id: "posthog-alternative-marketers.md";
   slug: "posthog-alternative-marketers";
@@ -963,6 +1320,48 @@ declare module 'astro:content' {
 "pune-saas-cro-guide-2026.md": {
 	id: "pune-saas-cro-guide-2026.md";
   slug: "pune-saas-cro-guide-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"quick-commerce-landing-page-optimization-india.md": {
+	id: "quick-commerce-landing-page-optimization-india.md";
+  slug: "quick-commerce-landing-page-optimization-india";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"quick-commerce-under-500-conversion.md": {
+	id: "quick-commerce-under-500-conversion.md";
+  slug: "quick-commerce-under-500-conversion";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"quick-commerce-vs-own-website-d2c.md": {
+	id: "quick-commerce-vs-own-website-d2c.md";
+  slug: "quick-commerce-vs-own-website-d2c";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"raksha-bandhan-ecommerce-conversion-2026.md": {
+	id: "raksha-bandhan-ecommerce-conversion-2026.md";
+  slug: "raksha-bandhan-ecommerce-conversion-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"rto-reduction-checkout-design-india.md": {
+	id: "rto-reduction-checkout-design-india.md";
+  slug: "rto-reduction-checkout-design-india";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"saas-hiring-page-ab-testing-india-2026.md": {
+	id: "saas-hiring-page-ab-testing-india-2026.md";
+  slug: "saas-hiring-page-ab-testing-india-2026";
   body: string;
   collection: "blog";
   data: InferEntrySchema<"blog">
@@ -1002,6 +1401,20 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
+"singapore-ab-testing-tools-comparison.md": {
+	id: "singapore-ab-testing-tools-comparison.md";
+  slug: "singapore-ab-testing-tools-comparison";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"social-proof-popup-guide-2026.md": {
+	id: "social-proof-popup-guide-2026.md";
+  slug: "social-proof-popup-guide-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
 "split-testing-vs-ab-testing.md": {
 	id: "split-testing-vs-ab-testing.md";
   slug: "split-testing-vs-ab-testing";
@@ -1023,6 +1436,41 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
+"switching-ab-testing-tools-checklist.md": {
+	id: "switching-ab-testing-tools-checklist.md";
+  slug: "switching-ab-testing-tools-checklist";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"thailand-ecommerce-cro-checklist.md": {
+	id: "thailand-ecommerce-cro-checklist.md";
+  slug: "thailand-ecommerce-cro-checklist";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"tier-2-city-ecommerce-conversion-india.md": {
+	id: "tier-2-city-ecommerce-conversion-india.md";
+  slug: "tier-2-city-ecommerce-conversion-india";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"upi-autopay-subscription-conversion.md": {
+	id: "upi-autopay-subscription-conversion.md";
+  slug: "upi-autopay-subscription-conversion";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"upi-default-payment-checkout-test.md": {
+	id: "upi-default-payment-checkout-test.md";
+  slug: "upi-default-payment-checkout-test";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
 "upi-payment-ab-testing.md": {
 	id: "upi-payment-ab-testing.md";
   slug: "upi-payment-ab-testing";
@@ -1030,9 +1478,23 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
+"video-popup-guide-2026.md": {
+	id: "video-popup-guide-2026.md";
+  slug: "video-popup-guide-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
 "visual-ab-testing-2026.md": {
 	id: "visual-ab-testing-2026.md";
   slug: "visual-ab-testing-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"vwo-ab-tasty-merger-india-2026.md": {
+	id: "vwo-ab-tasty-merger-india-2026.md";
+  slug: "vwo-ab-tasty-merger-india-2026";
   body: string;
   collection: "blog";
   data: InferEntrySchema<"blog">
@@ -1051,9 +1513,30 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
+"vwo-free-plan-discontinued-alternatives-2026.md": {
+	id: "vwo-free-plan-discontinued-alternatives-2026.md";
+  slug: "vwo-free-plan-discontinued-alternatives-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"vwo-modular-pricing-cost-2026.md": {
+	id: "vwo-modular-pricing-cost-2026.md";
+  slug: "vwo-modular-pricing-cost-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
 "vwo-mtu-billing-guide.md": {
 	id: "vwo-mtu-billing-guide.md";
   slug: "vwo-mtu-billing-guide";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"vwo-mtu-limit-reached.md": {
+	id: "vwo-mtu-limit-reached.md";
+  slug: "vwo-mtu-limit-reached";
   body: string;
   collection: "blog";
   data: InferEntrySchema<"blog">
@@ -1065,6 +1548,13 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
+"vwo-renewal-negotiation-guide-2026.md": {
+	id: "vwo-renewal-negotiation-guide-2026.md";
+  slug: "vwo-renewal-negotiation-guide-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
 "vwo-renewal-price-india-2026.md": {
 	id: "vwo-renewal-price-india-2026.md";
   slug: "vwo-renewal-price-india-2026";
@@ -1072,9 +1562,23 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
+"vwo-renewal-shock-guide-2026.md": {
+	id: "vwo-renewal-shock-guide-2026.md";
+  slug: "vwo-renewal-shock-guide-2026";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
 "webflow-ab-testing.md": {
 	id: "webflow-ab-testing.md";
   slug: "webflow-ab-testing";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"website-survey-popup-guide-2026.md": {
+	id: "website-survey-popup-guide-2026.md";
+  slug: "website-survey-popup-guide-2026";
   body: string;
   collection: "blog";
   data: InferEntrySchema<"blog">
