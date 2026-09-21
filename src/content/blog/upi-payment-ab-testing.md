@@ -146,4 +146,6 @@ For Indian fintech brands, the full CRO stack for payment optimisation typically
 
 The goal is to own the full funnel from "user lands on checkout" to "transaction confirmed" — not just the payment selection screen.
 
+One test worth running before any of the flow-level ones: [the order of the payment methods themselves](/blog/upi-default-payment-checkout-test/). Defaults decide your prepaid mix more reliably than any incentive, and payment mix decides what an order is actually worth once returns are counted.
+
 [Start A/B testing your UPI flow with PulseCRO — free plan includes full analytics and statistical significance.](https://pulsecro.com)

@@ -128,4 +128,6 @@ One more thing worth weighing that has nothing to do with features: Mida's owner
 
 Most small teams in India and South East Asia answer those questions in a way that points toward breadth at a low flat price rather than experimentation depth at $299/month. Some do not, and for those teams Mida Growth is a good product honestly priced for what it does.
 
+If auto-allocation is the specific capability drawing you to Mida Growth, it is worth understanding what you are buying first — [multi-armed bandit versus fixed-split A/B testing](/blog/multi-armed-bandit-vs-ab-testing/) covers where bandits genuinely win and where they quietly make a result uninterpretable.
+
 Either way, work out what a conversion improvement is worth to your business before you spend anything on tooling. Put your traffic and average order value into the [revenue uplift calculator](/tools/revenue-uplift-calculator/) — it is free, and it regularly shows that the subscription was never the expensive part of the decision.

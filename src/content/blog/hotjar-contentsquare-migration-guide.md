@@ -122,4 +122,6 @@ Nobody wanted this email. But a forced migration is also the one moment when swi
 
 Audit what you use, export everything, price your real mix, and make the decision on your terms — not the vendor's timeline.
 
+One question that comes up constantly during these migrations: [is Hotjar still free in 2026?](/blog/is-hotjar-free-2026/) The short answer is that free tiers exist but one free Hotjar does not — the old single plan now spans products that are packaged and priced separately.
+
 See where your visitors click before your Hotjar cutover — set up a free heatmap in minutes at [pulsecro.com](https://pulsecro.com).
