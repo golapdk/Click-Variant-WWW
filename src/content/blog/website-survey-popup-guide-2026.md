@@ -11,6 +11,7 @@ faqs:
     a: "Well-timed one-question popups typically see 5–15% response — dramatically higher than emailed surveys (1–3%) because the context is live. Below 3%, your trigger is firing at the wrong moment or the question reads like homework. Response volume matters less than you'd think: 100 answers to 'what almost stopped you' will surface the top two objections with complete clarity, and those two objections are your next two A/B tests."
   - q: "How do I turn survey answers into A/B tests?"
     a: "Treat each dominant answer as a hypothesis about page failure. 'Shipping cost surprised me' → test showing delivery cost on the product page. 'Not sure it works for my platform' → test a compatibility badge row above the fold. 'Price' → test annual-default pricing or a scaled-down tier presentation. Run the survey until one answer clearly leads (usually 1–2 weeks), ship the test it implies, then re-run the same survey after — falling objection share is the cleanest proof your fix actually fixed the thing."
+seoTitle: "Survey Popups That Feed Your Testing Backlog"
 ---
 
 Every A/B testing program eventually hits the same wall: not tooling, not traffic — **hypothesis quality**. You can only test "shorter headline vs longer headline" so many times before admitting you're guessing. The cheapest way out is embarrassing in its simplicity: ask the visitors.

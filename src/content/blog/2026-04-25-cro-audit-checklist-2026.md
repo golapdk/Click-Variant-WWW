@@ -15,6 +15,7 @@ faqs:
     a: "For Indian D2C brands: CTA placement below the fold on mobile. For SaaS: unclear value propositions above the fold. For both: missing or unconvincing trust signals (reviews, security badges, payment logos) at purchase and signup steps."
   - q: "Do I need a specialist to run a CRO audit?"
     a: "Not for the basics. This checklist covers everything a competent growth marketer can audit independently. For complex funnels (multi-step checkout, product configurators), a specialist CRO session recording review adds value that a checklist cannot capture."
+seoTitle: "CRO Audit Checklist: 40 Questions to Find Leaks"
 ---
 
 Most teams start A/B testing before they know what they are testing. They have a hunch that the hero headline is weak, or that the CTA button colour might matter, so they run those tests first.

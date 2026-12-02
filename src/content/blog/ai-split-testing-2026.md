@@ -15,6 +15,7 @@ faqs:
     a: "Yes. Pulse CRO Pro Plus at ₹9,188/month includes AI optimization that uses multi-armed bandit algorithms to automatically allocate traffic toward better-performing variants during the test. It also includes an AI experiment planner that suggests which elements to test based on your conversion funnel data, prioritised by estimated impact. For Indian companies running 5+ simultaneous experiments across multiple pages, Pro Plus automates the winner selection process and continuously optimises traffic distribution without manual intervention."
   - q: "What is the multi-armed bandit algorithm and why does it matter for CRO?"
     a: "The multi-armed bandit algorithm is borrowed from probability theory — the name comes from slot machines (one-armed bandits). The algorithm continuously balances 'exploration' (testing new variants) with 'exploitation' (sending more traffic to currently winning variants). For CRO, this means: instead of splitting traffic 50/50 until test end, the algorithm shifts to 60/40, then 70/30, then 80/20 as one variant performs better — without ever fully stopping the test. The practical benefit for Indian ecommerce: if you run a test during a sale period, the algorithm adjusts to the sale-period winner automatically, rather than averaging performance across pre-sale and sale periods."
+seoTitle: "AI Split Testing: How Machine Learning Helps"
 ---
 
 A/B testing has been the foundation of conversion rate optimisation for two decades. You split traffic, wait for significance, pick the winner. It works.

@@ -15,6 +15,7 @@ faqs:
     a: "Common tools for first click testing include Optimal Workshop (Chalkmark), Maze, and UserTesting. For A/B testing and ongoing conversion optimisation after your UX is validated, Pulse CRO lets you run experiments visually without engineering support."
   - q: "How many participants do I need for first click testing?"
     a: "Research suggests 8–15 participants can surface 80–85% of major usability issues. First click tests are qualitative and directional — they do not require statistical significance the way A/B tests do. Five participants is enough to catch obvious navigation problems; 15 gives you reliable confidence for design decisions."
+seoTitle: "First Click Testing: What It Is and When to Use It"
 ---
 
 Most CRO teams skip straight to A/B testing. They change a button colour, swap a headline, test a new layout — and then wait six weeks to discover the result is flat.

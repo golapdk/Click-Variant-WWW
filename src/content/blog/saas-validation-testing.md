@@ -11,6 +11,7 @@ faqs:
     a: "A fake door test is a validation technique where you show a CTA for a feature or product that doesn't exist yet to measure how many people would actually click it."
   - q: "How many visitors do I need to validate a SaaS idea?"
     a: "It depends on the expected conversion rate, but generally, you want at least 100-200 targeted visitors to see a clear signal of intent."
+seoTitle: "SaaS Validation Testing With A/B Tests"
 ---
 
 # SaaS Validation Testing: Building the Right Thing First

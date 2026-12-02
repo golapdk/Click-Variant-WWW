@@ -13,6 +13,7 @@ faqs:
     a: "A redirect test (or split URL test) sends traffic to two different URLs to compare entirely different page designs."
   - q: "When should I use a redirect test instead of a visual test?"
     a: "Use it for major layout overhauls, rebuilt pages, or testing different page structures that are too complex for a visual editor."
+seoTitle: "Redirect URL Testing: When Split URLs Win"
 ---
 
 # Redirect URL Testing: When a Split URL Test Beats a Visual A/B Test

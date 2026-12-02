@@ -15,6 +15,7 @@ faqs:
     a: "Yes. PulseCRO's script tag can be added to any Shopify store's theme.liquid file. Heatmap experiments and A/B tests work on all Shopify pages including product pages, collection pages, and the cart."
   - q: "Can I use a heatmap tool without a developer?"
     a: "Yes. PulseCRO's heatmap experiment type requires only a one-time script tag install (5 minutes, any developer or Shopify admin can do it). After setup, you create and launch heatmap experiments from the visual dashboard — no code required."
+seoTitle: "Hotjar Alternatives for Indian Startups (2026)"
 ---
 
 # Hotjar Alternative India: Best Heatmap Tools for Indian Startups in 2026

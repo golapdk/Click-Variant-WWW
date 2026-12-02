@@ -13,6 +13,7 @@ faqs:
     a: "After Wingify's acquisition by private equity, VWO's pricing has moved steadily toward enterprise: MTU-based billing, renewal increases that Indian SaaS teams have publicly reported at 2–3x, advanced features unbundled into add-ons, and now sales-gated pricing. That model works for large enterprises with procurement teams. It leaves self-serve SMBs, startups, and agencies — the users the free plan served — looking for tools priced for them."
   - q: "Can I migrate my VWO test history to another tool?"
     a: "No A/B testing platform can import another platform's raw experiment data with statistical integrity — visitor bucketing and conversion attribution are platform-specific. Before your VWO access lapses: export every completed experiment report (winner, lift, confidence, dates, screenshots of variants), save your audience/targeting definitions, and document your goal setup. You'll recreate the setup in the new tool, but you keep the institutional knowledge of what won and why."
+seoTitle: "VWO Free Plan Gone: Free A/B Testing Alternatives"
 ---
 
 VWO's free Starter plan — for years the default answer to "how do I try A/B testing without a budget" — is gone. New signups no longer get a free tier, and VWO has also removed public pricing from its site entirely: getting a number now requires a demo call, and billing is based on monthly tracked users (MTU).

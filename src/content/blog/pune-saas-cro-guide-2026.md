@@ -14,6 +14,7 @@ faqs:
     a: "Pulse CRO installs on any website via one JS snippet. For Pune B2B SaaS teams, it works on Next.js, React, Angular, and enterprise CMS platforms. The Pro plan at ₹1,856/month includes audience targeting rules (target test traffic by company size, industry, or UTM source — useful for enterprise segmentation), funnel analysis, and share-able report links for internal stakeholder reporting."
   - q: "What A/B testing tools do Pune companies currently use?"
     a: "BrowserStack's internal engineering blog mentions custom tooling for their own experimentation. Most Pune B2B SaaS companies under Series B use VWO (₹25,000–30,000/month — often prohibitive), Google Optimize (discontinued), or no dedicated A/B testing tool at all. The market gap is companies with 50–500 daily visitors to key pages who need a professional tool but not enterprise pricing. Pulse CRO at ₹1,856/month is specifically designed for this segment."
+seoTitle: "Pune SaaS CRO Guide: A/B Testing for Startups"
 ---
 
 Pune doesn't get enough credit in India's startup conversation. While Bangalore dominates the unicorn announcements and Chennai produces the bootstrapped SaaS legends, Pune builds enterprise software at scale — quietly, consistently, and with a talent pool that rivals any Indian city.

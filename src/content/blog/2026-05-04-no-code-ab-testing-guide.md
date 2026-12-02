@@ -15,6 +15,7 @@ faqs:
     a: "A lightweight JavaScript snippet (under 5KB) is added to your site once by a developer. After that, all experiments are configured in the Pulse CRO dashboard. The snippet reads the experiment configuration and applies DOM modifications to matching elements on page load. The modification happens before the user sees the page (sub-50ms), preventing visible flicker."
   - q: "Is no-code A/B testing accurate?"
     a: "Yes, when implemented correctly. No-code tools apply changes via JavaScript DOM modification, which is identical to what a developer would implement in code. The statistical methodology (Bayesian or frequentist significance testing) is the same regardless of how the variant was created. The key is ensuring the snippet loads synchronously to prevent flicker and that conversion tracking fires on the correct events."
+seoTitle: "No-Code A/B Testing for Non-Technical Teams"
 ---
 
 When an A/B test requires a developer ticket, a sprint slot, code review, QA, and deployment, most tests never get run. The idea lives in a backlog for three months and dies when priorities shift.

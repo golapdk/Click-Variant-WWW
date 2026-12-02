@@ -15,6 +15,7 @@ faqs:
     a: "Usually yes. Popup copy and offer text are content rather than checkout logic, and they are reversible in seconds. The freeze should cover checkout, payments, cart logic and forms, not banner and popup copy."
   - q: "How many exit-intent popups should run during a sale?"
     a: "One per page type at most, with frequency capping so a returning visitor does not see the same popup on every visit. During a sale people visit repeatedly over several days, which makes frequency capping matter far more than it does in a normal month."
+seoTitle: "Festive Cart Abandonment: Exit Offers That Work"
 ---
 
 Your exit-intent popup probably offers a discount. During a festive sale, that stops working — and most teams do not notice, because the overall conversion rate is rising anyway for reasons that have nothing to do with the popup.

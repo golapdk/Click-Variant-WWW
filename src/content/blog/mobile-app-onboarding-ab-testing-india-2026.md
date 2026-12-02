@@ -15,6 +15,7 @@ faqs:
     a: "Yes. Pulse CRO works on any web property — including the web pages that drive your app install funnel (Play Store / App Store referrer pages, deep-link landing pages, PWAs, app web-views). For native iOS/Android in-app screens, you'll typically pair Pulse CRO (web layer) with Firebase Remote Config or LaunchDarkly (native flags). The Pulse CRO Pro plan at ₹1,856/month covers the web side of the funnel, where most install drop-off actually happens before the user ever sees a native screen."
   - q: "What is the first A/B test I should run on my Indian app's onboarding?"
     a: "Test the first decision point your user encounters after install. For most Indian consumer apps, this is the OTP signup screen. Test two variants: (A) OTP-only signup — phone number, enter OTP, done; (B) OTP + optional email — phone number, OTP, then 'Add email to recover your account (optional)'. Variant A typically increases the install-to-signup conversion 15–25%. This single test pays for an annual Pulse CRO subscription within the first week for most consumer apps with reasonable install volume."
+seoTitle: "A/B Testing Mobile App Onboarding in India"
 ---
 
 Indian mobile app onboarding is where the war for user retention is actually fought and lost. By the time a user reaches their fifth in-app interaction, the outcome is usually decided. Most consumer-facing Indian apps in 2026 lose 40–70% of installed users between the install moment and Day 7 — almost all of it in the first 3 minutes after first launch.

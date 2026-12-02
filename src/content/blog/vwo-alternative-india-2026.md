@@ -15,6 +15,7 @@ faqs:
     a: "Yes. PulseCRO is built in Guwahati, India. The product is specifically built for the needs of Indian and Southeast Asian startups: INR pricing, DPDP Act compliance, mobile-first testing, and a free plan that actually works."
   - q: "Can PulseCRO do everything VWO does?"
     a: "For most SMB use cases, yes. PulseCRO covers visual A/B testing, redirect tests, heatmaps, exit-intent popups, audience targeting, and statistical significance — all the features that made VWO popular for growth teams. VWO's enterprise features (session replays, server-side testing, advanced segmentation) are not covered, but most Indian startups don't need those."
+seoTitle: "VWO Alternatives for Indian Startups (2026)"
 ---
 
 Indian founders have a specific problem right now: **VWO alternative India** searches have spiked by over 60% since January 2026, when Wingify's VWO — a product literally built in Bangalore — merged with French enterprise tool AB Tasty and repriced itself out of the Indian startup market.

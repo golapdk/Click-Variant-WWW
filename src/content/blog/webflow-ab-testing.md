@@ -15,6 +15,7 @@ faqs:
     a: "Yes. PulseCRO works on any website, including Webflow sites. Add the PulseCRO script to your Webflow site's Head Code in Project Settings. Once installed, use the visual editor to click any element on your page and create test variants — without touching your Webflow design or writing any code."
   - q: "What is the cheapest A/B testing tool for Webflow?"
     a: "PulseCRO has a free plan that includes A/B testing, full analytics, heatmaps, and exit-intent popups. This is significantly cheaper than Webflow Optimize (which requires a $200+/month Webflow Business plan). PostHog is free up to 1M events but requires developer setup. VWO starts at $200+/month for their smallest plan."
+seoTitle: "Webflow A/B Testing Without Webflow Optimize"
 ---
 
 You built your site on Webflow. Great choice — fast to design, easy to maintain, and the CMS is excellent for content-heavy marketing sites. But when you want to run your first A/B test, you hit a wall.

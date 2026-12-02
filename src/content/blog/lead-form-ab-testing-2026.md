@@ -11,6 +11,7 @@ faqs:
     a: "Only if someone will actually call within a day or two — and expect it to cost you completions: phone fields are among the highest-friction asks because they promise interruption. Two honest compromises test well: make the field optional and labelled so ('Phone — only if you prefer a call'), or move the phone ask to the success step after the form is submitted, where it converts among your most serious leads without taxing everyone else."
   - q: "What's the highest-impact thing to A/B test on a form?"
     a: "In rough order of observed impact: field count (cut one), the CTA label (specific outcome beats 'Submit' — 'Get my quote' vs 'Submit' is the classic), field order (easy asks first — email before company size), error handling (inline validation vs on-submit errors), and only then visual design. Teams usually start with button color; button color is last on this list for a reason."
+seoTitle: "Lead Form A/B Testing: What to Cut First"
 ---
 
 Your lead form is a negotiation. You're asking for attention, contact details, and implicit permission to follow up; the visitor is deciding whether whatever you're offering is worth the interrogation. Every field is a demand. Every demand has a completion price.

@@ -15,6 +15,7 @@ faqs:
     a: "Removing third-party cookies improves data quality for A/B tests, because third-party cookie blocking (Safari ITP, Firefox ETP, Chrome CHIPS) was already causing uneven variant assignment. Users with cookies blocked were falling into the 'control' group by default in most SDKs, biasing results. Cookieless and first-party cookie approaches produce more consistent assignment across all users."
   - q: "Does Pulse CRO support cookieless A/B testing?"
     a: "PulseCRO sets no cookies: it keeps a random visitor ID and the variant assignment in your site's own browser storage (localStorage), not on a third-party tracking domain. No cross-site profiles are built and visitor IP addresses are not stored. With consent mode on, nothing is stored or sent until the visitor consents, which is the safe setup under the DPDP Act."
+seoTitle: "Cookieless A/B Testing Under India's DPDP Act"
 ---
 
 India's Digital Personal Data Protection (DPDP) Act 2023 is now operative. If you are running A/B tests using third-party cookies — which includes most major A/B testing platforms' default configurations — you need to audit your setup before running your next experiment.

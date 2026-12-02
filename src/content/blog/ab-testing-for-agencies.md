@@ -15,6 +15,7 @@ faqs:
     a: "An A/B testing agency provides the strategy, execution, and analysis. An A/B testing tool (like PulseCRO) provides the technology to run tests. Agencies use tools. The question is not 'agency vs tool' — it's 'which tool does my agency use?' The best agencies use tools that are affordable enough to be profitable at the retainer rates their clients will pay."
   - q: "How many A/B tests should an agency run per client per month?"
     a: "For most clients, 2–3 running experiments at any time is the practical ceiling — it takes time to analyse results and action learnings. Prioritise test velocity (new tests per quarter) over concurrent test volume. 3 tests running simultaneously across 3 pages is better than 1 test running on 1 page for 3 months."
+seoTitle: "A/B Testing for Agencies Without Enterprise Pricing"
 ---
 
 # A/B Testing for Agencies: Run CRO for Clients Without Enterprise Pricing

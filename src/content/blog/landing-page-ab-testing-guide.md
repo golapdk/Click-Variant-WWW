@@ -15,6 +15,7 @@ faqs:
     a: "Stop when you have (1) reached 95% statistical confidence or higher, (2) completed at least one full week to account for day-of-week variation, and (3) met your minimum sample size target. Do not stop based on early results — peeking at results before sample size is reached is the #1 cause of false positives in A/B testing."
   - q: "Can I A/B test a landing page without a developer?"
     a: "Yes. PulseCRO's visual editor lets you test any landing page element — headline, CTA copy, images, form fields, layout — without writing code. Install one JavaScript snippet once (takes 5 minutes with developer help or via CMS custom code field), then run unlimited tests from the visual dashboard."
+seoTitle: "Landing Page A/B Testing: The Complete Guide"
 ---
 
 **Landing page A/B testing** is the highest-ROI activity available to most growth teams. The math is straightforward: a landing page with 10,000 monthly visitors converting at 3% generates 300 leads. The same page converting at 4% generates 400 leads — a 33% increase in leads from the same traffic, for the cost of one test.

@@ -11,7 +11,7 @@ const { a } = Astro.props;
 const { Content } = await a.render();
 const updated = a.data.updatedDate.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
 ---
-<Layout title={`${a.data.title} — PulseCRO Help`} description={a.data.description} canonicalPath={`/help/${a.slug}/`}>
+<Layout title={a.data.title.length > 44 ? a.data.title : `${a.data.title} — PulseCRO Help`} description={a.data.description} canonicalPath={`/help/${a.slug}/`}>
   <Navbar />
   <main id="main-content">
     <article class="py-14 lg:py-20">

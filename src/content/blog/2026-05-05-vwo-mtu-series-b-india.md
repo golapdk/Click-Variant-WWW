@@ -17,6 +17,7 @@ faqs:
     a: "Pulse CRO at $20/month (₹1,856) is designed for the India/SEA market as a direct response to VWO's enterprise pricing. It includes visual A/B testing, exit-intent popups, heatmaps, redirect tests, and funnel analysis. No MTU billing — flat monthly pricing regardless of traffic volume."
   - q: "Can I migrate from VWO to Pulse CRO?"
     a: "Yes. Migration involves: (1) exporting your current VWO test results and learnings, (2) replacing the VWO script with the Pulse CRO script on your site, (3) rebuilding active experiments in the Pulse CRO visual editor. Most teams complete migration in one sprint. Pulse CRO's visual editor matches most VWO experiment types — A/B tests, redirect tests, popup experiments."
+seoTitle: "VWO MTU Billing: Surprises at Renewal for Startups"
 ---
 
 Somewhere in a Bangalore Series B startup's finance Slack channel right now, there is a message that reads: "VWO just sent our renewal quote. It's double what we paid last year."

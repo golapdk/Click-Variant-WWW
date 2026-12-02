@@ -15,6 +15,7 @@ faqs:
     a: "Yes, particularly for COD and gifting orders. A parcel that arrives after the occasion has passed is frequently refused at the door. Stating the date before purchase filters out that order at a point where it costs you nothing instead of a full round trip in logistics."
   - q: "Should I test delivery-date messaging during the festive season?"
     a: "No, ship it. Structural checkout changes should be frozen from 8 October, and this is not a hypothesis worth an experiment — you are not testing whether accurate information helps a customer with a deadline."
+seoTitle: "Delivery-Date Promises: Copy That Converts"
 ---
 
 Most Indian e-commerce sites answer the customer's most important question in the worst possible way: with a range, at the wrong moment, after the decision has already been made.

@@ -13,6 +13,7 @@ faqs:
     a: "In A/B tests across Indian fintech checkout pages, the highest-performing trust signals are: (1) Bank partner logos placed immediately above the payment CTA, (2) RBI/SEBI registration numbers in visible text (not greyed-out footer), (3) '256-bit SSL' badges near the payment button, and (4) Social proof showing number of transactions processed or users. For UPI specifically, showing all supported UPI apps (PhonePe, GPay, Paytm, BHIM) as icon rows consistently outperforms a generic 'Pay via UPI' text link."
   - q: "Should Indian fintech apps show prices in INR or USD?"
     a: "Always INR for Indian audiences. A/B tests consistently show that displaying prices in USD to Indian users adds 'mental math friction' at the exact moment of conversion — the user has to calculate the INR equivalent. Even for products priced in USD, showing the INR equivalent directly reduces this drop-off. Tools like PulseCRO's geo-targeting allow you to show INR prices to Indian visitors and USD to international visitors from a single experiment."
+seoTitle: "A/B Testing for Indian Fintech: Trust Signals"
 ---
 
 In Indian fintech, trust is the conversion metric. Not copy clarity. Not button colour. Trust.

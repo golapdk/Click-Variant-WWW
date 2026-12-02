@@ -11,6 +11,7 @@ faqs:
     a: "Test a flat rupee amount against a percentage — on typical Indian D2C cart values (₹800–2,500), '₹200 off' reads more concrete than '10% off' and often wins, while costing the same or less. The highest-ROI coupon in the Indian stack isn't acquisition at all: it's the prepaid-payment nudge ('₹150 off if you pay online') at the COD decision, which converts margin-negative COD orders into prepaid ones and cuts RTO losses at the same time."
   - q: "Should the popup show the code or auto-apply it?"
     a: "Click-to-copy is the pragmatic default: the visitor sees the code, taps once, and the code travels with them to checkout — no retyping failures, no 'where do I paste this' abandonment. Auto-apply is smoother still if your cart supports it, but it hides the value moment (people like seeing the code they 'earned'). Whichever you pick, track the full chain — impressions → copies → redemptions — so you can see where the drop-off actually is."
+seoTitle: "Coupon Popups for D2C: Codes, Click-to-Copy, RTO"
 ---
 
 The coupon popup is the bluntest instrument in CRO — and one of the few popups visitors are genuinely glad to see. Nobody dismisses free money angrily. The craft isn't convincing people to want a discount; it's showing the right discount, at the right moment, to the people whose decision it actually changes.

@@ -12,6 +12,7 @@ faqs:
     a: "VWO increased prices approximately 14% across its plans in Q1 2026, following its merger with AB Tasty. The new pricing also introduced stricter MTU caps and moved many features to higher tiers."
   - q: "What is the cheapest VWO alternative for Indian startups?"
     a: "PulseCRO offers A/B testing starting at ₹1,856/month ($20/month) with no MTU caps — you pay for the plan, not for how many visitors your site gets."
+seoTitle: "VWO Pricing 2026: What the MTU Cap Costs"
 ---
 
 # VWO Pricing 2026: What the MTU Cap Actually Costs Indian Startups

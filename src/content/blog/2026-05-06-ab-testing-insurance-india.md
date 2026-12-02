@@ -17,6 +17,7 @@ faqs:
     a: "Claim settlement ratio is one of the most influential trust signals on Indian insurance pages — IRDAI publishes this annually and consumers know to look for it. Test its placement (above the fold vs below), its format (98.2% vs '982 out of 1000 claims settled'), and its pairing with other signals (CSR + IRDAI licence number + number of policies sold). Do not test whether to show it — always show it. Test how to show it."
   - q: "Does Pulse CRO work on Salesforce or insurance platform tech stacks?"
     a: "Yes. Pulse CRO runs as a JavaScript snippet on any webpage, regardless of the backend technology. It works on custom-built insurance platforms, WordPress, Webflow, Shopify (for D2C insurance products), and any CMS. The snippet loads asynchronously and does not affect page speed or underlying policy calculation logic."
+seoTitle: "A/B Testing for Indian InsurTech Platforms"
 ---
 
 Insurance conversion in India is a fundamentally different problem from SaaS or D2C ecommerce. Users arrive with higher anxiety, lower trust, and more questions — and the product they are buying is invisible until they need to claim it.

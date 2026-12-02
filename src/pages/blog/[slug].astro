@@ -7,7 +7,14 @@ import { tagToSlug } from '../../utils/tags';
 
 export async function getStaticPaths() {
   const posts = await getCollection('blog', ({ data }) => !data.draft);
+  // Search title: long headlines like "X: the 9 tests that ..." use the part before the colon when it stands on its
+  // own (25-60 chars) and no other post would get the same title.
+  const short = (t: string) => { const h = t.split(':')[0].trim(); return t.length > 60 && h.length >= 25 && h.length <= 60 ? h : t; };
+  const titleOf = (p: any) => p.data.seoTitle ?? short(p.data.title);
+  const counts = new Map<string, number>();
+  for (const p of posts) counts.set(titleOf(p), (counts.get(titleOf(p)) ?? 0) + 1);
   return posts.map(post => {
+    const seoTitle = counts.get(titleOf(post)) === 1 ? titleOf(post) : post.data.title;
     // Related: most shared tags, then newest. Three posts.
     const related = posts
       .filter(p => p.slug !== post.slug)
@@ -16,11 +23,11 @@ export async function getStaticPaths() {
       .sort((a, b) => b.shared - a.shared || b.p.data.pubDate.getTime() - a.p.data.pubDate.getTime())
       .slice(0, 3)
       .map(x => ({ slug: x.p.slug, title: x.p.data.title, description: x.p.data.description }));
-    return { params: { slug: post.slug }, props: { post, related } };
+    return { params: { slug: post.slug }, props: { post, related, seoTitle } };
   });
 }
 
-const { post, related } = Astro.props;
+const { post, related, seoTitle } = Astro.props;
 const { Content, remarkPluginFrontmatter, headings } = await post.render();
 const toc = headings.filter(h => h.depth === 2);
 
@@ -89,7 +96,7 @@ const structuredData = [
 ---
 
 <Layout
-  title={post.data.title}
+  title={seoTitle}
   description={post.data.description}
   canonicalPath={`/blog/${post.slug}/`}
   ogImage={post.data.image || '/og-image.svg'}

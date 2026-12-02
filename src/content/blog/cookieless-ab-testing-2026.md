@@ -15,6 +15,7 @@ faqs:
     a: "Cookieless A/B testing uses first-party storage (localStorage or first-party cookies) instead of third-party tracking cookies to maintain consistent variant assignment for a visitor. This is not the same as no-cookie testing — it means no third-party (cross-site) cookies, which is what privacy regulations restrict."
   - q: "Does PulseCRO support cookieless A/B testing?"
     a: "Yes. PulseCRO uses first-party JavaScript and does not depend on third-party cookies. Variant assignments are kept in your site's own browser storage (localStorage), so Safari ITP and Firefox ETP cookie limits do not apply. The PulseCRO script sets no cookies."
+seoTitle: "Cookieless A/B Testing Without Third-Party Cookies"
 ---
 
 Third-party cookies are disappearing — and your A/B testing setup might not survive the transition.

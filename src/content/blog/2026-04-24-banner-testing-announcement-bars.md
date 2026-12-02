@@ -13,6 +13,7 @@ faqs:
     a: "Yes, when used to address specific objections like shipping costs or trust, they can significantly improve conversion rates."
   - q: "What should I test in an announcement bar?"
     a: "Test different offers, sticky vs. static placement, and specific vs. generic messaging."
+seoTitle: "Banner Testing: Announcement Bars That Convert"
 ---
 
 # Banner Testing: How to Use Announcement Bars to Drive Conversions

@@ -15,6 +15,7 @@ faqs:
     a: "Yes. You can create multiple popup experiments with different templates and split traffic between them. PulseCRO tracks Impressions, CTR (clicks), and Dismissals for every popup experiment — giving you the data to pick the winner."
   - q: "Does the popup template work on Shopify?"
     a: "Yes. Add the PulseCRO script tag to your Shopify theme.liquid file. Popup Template experiments work on all Shopify pages — product pages, collection pages, cart, and checkout (note: Shopify checkout has script restrictions on non-Plus plans)."
+seoTitle: "Popup Template Guide: 9 Designs With Tips"
 ---
 
 # Popup Template Guide: 9 Designs for Every Use Case

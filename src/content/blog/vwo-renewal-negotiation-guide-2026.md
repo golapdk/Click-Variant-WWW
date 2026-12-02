@@ -11,6 +11,7 @@ faqs:
     a: "Usually a combination of MTU-based billing catching up with your traffic growth, list-price increases applied at renewal rather than mid-term, expiring first-year discounts, and modular products (Testing, Insights, Personalize, Rollouts) being repriced separately. Indian SaaS teams have publicly reported 2–3x renewal jumps through 2025–26. The important structural point: negotiation can reset the number once, but the billing model still scales with traffic — the pressure returns every renewal."
   - q: "When does switching beat negotiating?"
     a: "Run the three-renewal test: project your MTU growth forward three renewal cycles at your negotiated discount. If the projected spend still climbs past what your testing program actually returns — or if you're paying for modules you don't use — switching wins even after accounting for migration effort (which is mostly re-creating experiments, not moving data; historical results can't transfer anywhere). Teams running standard visual A/B tests, popups, and heatmaps can replicate that stack at a flat $20–99/month with no MTU meter."
+seoTitle: "How to Negotiate Your VWO Renewal in 2026"
 ---
 
 Here's the most useful fact in any VWO renewal conversation: **contracts commonly close 15–40% below list price.** Multi-year commitments, product bundles, and quarter-end timing all pull the number down.

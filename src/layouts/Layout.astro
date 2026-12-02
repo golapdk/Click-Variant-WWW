@@ -26,7 +26,8 @@ const {
 const SITE = 'https://pulsecro.com';
 const canonicalUrl = `${SITE}${canonicalPath}`;
 const ogImageUrl = ogImage.startsWith('http') ? ogImage : `${SITE}${ogImage}`;
-const fullTitle = `${title} | PulseCRO`;
+// Keep <title> within ~60 characters where possible: add the brand only when it fits, skip it if the title already names us.
+const fullTitle = /pulse ?cro/i.test(title) || title.length + 11 > 60 ? title : `${title} | PulseCRO`;
 
 // Base structured data always present on every page
 const orgSchema = {

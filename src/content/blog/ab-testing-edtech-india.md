@@ -13,6 +13,7 @@ faqs:
     a: "PulseCRO's visual editor lets your marketing team test any element on a course page — headline, CTA copy, social proof, price display, or curriculum section — without writing code. You install the script tag once (5 minutes) and run experiments from the dashboard."
   - q: "What conversion rate should EdTech course pages aim for?"
     a: "For high-ticket courses (₹5,000+), a 1.5–3% conversion rate from paid traffic is strong. For free course sign-ups or webinar registrations, 5–15% is achievable. The highest-impact improvement for most EdTech brands is not the course page itself but the post-click activation sequence."
+seoTitle: "A/B Testing for EdTech: Improve Course Enrolment"
 ---
 
 # A/B Testing for EdTech: How Online Learning Platforms Improve Course Enrolment

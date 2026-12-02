@@ -12,6 +12,7 @@ faqs:
     a: "Indian fintech KYC drop-off rates typically run 40–65%. The highest drop-off points are: Aadhaar OTP verification (network + trust issues), PAN upload step (users don't have the document ready), and the video KYC step (camera permission friction on Android). Each of these is a testable conversion surface."
   - q: "How do I A/B test a KYC flow without violating data protection regulations?"
     a: "Test the UI presentation — form layout, field order, progress indicators, copy — not the data you collect. A/B testing which screen shows Aadhaar first vs PAN first is testing UX, not data handling. You are not changing what data you collect; you are changing how you ask for it. This is compliant A/B testing under DPDP as long as your consent mechanism for the test itself is in order."
+seoTitle: "CRO for Indian Fintech: KYC Flows Under DPDP"
 ---
 
 # CRO for Indian Fintech: Optimising KYC Flows Under the DPDP Act

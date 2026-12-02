@@ -15,6 +15,7 @@ faqs:
     a: "Yes. That's the whole point of visual A/B testing. Install one JavaScript snippet (usually one line added to your site's head — your developer does this once), then use the visual editor to run as many tests as you want with no further engineering help."
   - q: "Does visual A/B testing work on Shopify, Webflow, and WordPress?"
     a: "Yes. PulseCRO's visual editor works on any website that allows custom JavaScript — including Shopify, Webflow, WordPress, Wix, Squarespace, and custom-built sites. You paste the snippet in your site's head tag (each platform has a custom code section for this) and the editor loads on top of your existing pages."
+seoTitle: "Visual A/B Testing Without Writing Code"
 ---
 
 Every growth team eventually hits the same wall: you have a hypothesis, you know what to test, but you can't run the experiment without opening a developer ticket. The developer is busy. The ticket sits in the backlog for two weeks. By the time the test launches, the campaign it was meant to support is over.

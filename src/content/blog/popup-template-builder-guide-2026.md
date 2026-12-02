@@ -14,6 +14,7 @@ faqs:
     a: "For Indian D2C brands, the Coupon template (with exit-intent trigger) and Social Proof template (with scroll trigger) consistently show the highest lift. The Coupon template works because Indian buyers are price-sensitive — a 10% discount popup at cart exit recovers 5–12% of abandoning carts. The Social Proof popup works because Indian buyers need trust signals — showing '4,200 orders shipped this week' or '★★★★★ 2,400 reviews' at the 60% scroll point anchors confidence before checkout."
   - q: "How do I track popup performance?"
     a: "Pulse CRO tracks every popup with three metrics: Impressions (how many times the popup was shown), CTR (percentage who clicked the primary CTA button), and Dismissals (percentage who closed it). Each popup experiment has its own performance report accessible from the dashboard. For the exit-intent popup specifically, you can also see Conversion Rate — the percentage of popup impressions that resulted in the defined conversion goal (purchase, sign-up, email submit). All analytics are available on the Free plan."
+seoTitle: "Popup Templates: 9 Designs and the Right Trigger"
 ---
 
 Popup builders come in two flavours. There are the complex ones — drag-and-drop editors with 50 configuration options, pricing at $200/month, documentation that requires a weekend to read. And then there are the ones that just work: pick a template, set a trigger, add your copy, deploy.

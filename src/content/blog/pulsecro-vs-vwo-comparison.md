@@ -15,6 +15,7 @@ faqs:
     a: "Yes, for most Indian SMBs and startups. Pulse CRO has A/B testing with a visual editor, exit-intent popups (free), click heatmaps, and full analytics. It does not have VWO's session recording, advanced form analytics, or visitor segmentation features — those are premium VWO capabilities."
   - q: "Why did VWO raise prices in 2026?"
     a: "VWO (Wingify) was acquired by Everstone Private Equity and merged with AB Tasty to form a larger enterprise CRO platform. The combined entity is focused on enterprise contracts, which led to a 14% price increase in Q1 2026 and new MTU (Monthly Tracked Users) caps that increased bills for many existing customers."
+seoTitle: "PulseCRO vs VWO: An Honest Comparison (2026)"
 ---
 
 # Pulse CRO vs VWO: An Honest Comparison for Indian Teams in 2026

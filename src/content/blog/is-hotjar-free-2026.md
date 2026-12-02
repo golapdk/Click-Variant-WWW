@@ -15,6 +15,7 @@ faqs:
     a: "Transfer terms vary by account and historical data is not guaranteed to carry over in a form you can query later. Export your heatmap screenshots, key recordings and survey CSVs before your cutover date, and treat anything not exported as gone."
   - q: "How much does Contentsquare cost for a small business?"
     a: "There is no single published number, which is itself the answer. Pricing is packaged per module and typically quoted rather than listed, so a team that used one Hotjar plan can end up evaluating two or three separate line items. Get a written quote covering every module you actually use before committing."
+seoTitle: "Is Hotjar Free in 2026? The Honest Answer"
 ---
 
 "Is Hotjar free?" used to have a one-word answer. It now has a paragraph, and the paragraph is the point.

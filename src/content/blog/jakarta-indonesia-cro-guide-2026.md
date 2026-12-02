@@ -14,6 +14,7 @@ faqs:
     a: "Indonesian ecommerce converts at 1.5–2.5% on average, with mobile-specific rates often lower (1–1.8%) due to payment friction. The highest conversion rates are on Tokopedia/Shopee where the payment infrastructure is already trusted. Independent brand stores (D2C) typically convert at 0.8–1.5% — significantly below the platform-dependent rate, indicating a large CRO opportunity for brands building direct channels."
   - q: "How does Pulse CRO handle Bahasa Indonesia testing?"
     a: "Pulse CRO's visual editor works on any page content — you can create Bahasa Indonesia variants of headlines, CTA buttons, and body copy without any developer involvement. The targeting rules also let you segment by browser language (bahasa Indonesia vs English) to serve the right variant to the right audience."
+seoTitle: "Jakarta CRO Guide: A/B Testing in Indonesia"
 ---
 
 Indonesia is Southeast Asia's largest economy and its fastest-growing ecommerce market. In 2026, Indonesian digital commerce is projected to hit $82 billion — surpassing Malaysia and the Philippines combined. Jakarta is the epicenter.

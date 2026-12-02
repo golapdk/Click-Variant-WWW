@@ -15,6 +15,7 @@ faqs:
     a: "PulseCRO's free plan includes: 1 workspace, 1 container (website), 1 active experiment at a time, 10,000 events per month, visual editor, A/B tests, real-time analytics, and exit-intent popups. It's sufficient for teams running one experiment at a time on a single site."
   - q: "When should I upgrade from a free A/B testing plan?"
     a: "Upgrade when you need to run more than 1 experiment simultaneously, exceed 10,000 monthly events, or test across multiple websites. PulseCRO's Pro plan at $20/month supports 20 simultaneous experiments, 200,000 events, and 5 workspaces."
+seoTitle: "Best Free A/B Testing Tools in 2026"
 ---
 
 "Free" is the most searched word in the A/B testing tool category — and the most misleading.

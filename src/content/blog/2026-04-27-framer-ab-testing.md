@@ -15,6 +15,7 @@ faqs:
     a: "Yes. Tools like PulseCRO use a visual element picker — you click on the element you want to test (a headline, a button, an image), make your change, and the test runs automatically. No code required after the initial script installation."
   - q: "What's the best A/B testing tool for Framer?"
     a: "For Framer sites, you need a tool that installs via a script tag and uses a visual editor to modify page elements. PulseCRO, Optimizely, and VWO all work this way. PulseCRO is the most affordable option at $20/month (₹1,856/month) and offers a generous free plan — making it practical for Framer sites that aren't yet at enterprise scale."
+seoTitle: "A/B Testing in Framer: Run Experiments on Framer"
 ---
 
 Framer has become the go-to design tool for ambitious landing pages and portfolio sites in 2026. Designers love it. Growth teams love the output. But there's a gap: Framer has no native A/B testing.

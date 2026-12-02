@@ -13,6 +13,7 @@ faqs:
     a: "Test the CTA copy and the form length first — these two variables produce the largest, fastest results. Replace 'Request a Demo' with something specific like 'Book a 20-Minute Product Walkthrough' and simultaneously test a 3-field form (name, email, company) vs. a 6-field form (adding phone, team size, use case). Most teams see meaningful improvement from these two tests alone."
   - q: "Should I use Calendly or a form on my demo page?"
     a: "Test both. Forms have higher completion rates because they don't require the prospect to immediately commit to a calendar slot. But Calendly embeds produce higher show-up rates because the prospect self-schedules. The right answer depends on your sales process — if your SDR team books demos after a form submission, a form is fine. If you want prospects to self-serve into your calendar, test a Calendly embed."
+seoTitle: "How to A/B Test Your B2B SaaS Demo Page"
 ---
 
 The "Request a Demo" page might be the most important page in your entire B2B SaaS funnel — and almost nobody A/B tests it.

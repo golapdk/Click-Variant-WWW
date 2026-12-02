@@ -15,6 +15,7 @@ faqs:
     a: "Funnel drop-off split by traffic source. Quick commerce spillover, marketplace referral, paid social and direct convert very differently during a sale, and a blended funnel hides which one collapsed. It is also the cheapest to set up."
   - q: "When should I analyse what I collected?"
     a: "After the window closes. Diwali 2026 runs 6-10 November, so start the analysis on 11 November when the freeze lifts and you have a full month of traffic on an unchanged site — a controlled measurement you cannot get at any other time of year."
+seoTitle: "What to Measure During Big Billion Days"
 ---
 
 From 8 October to 10 November your checkout is frozen, your tests are concluded, and the biggest traffic month of your year happens to a site you are not allowed to touch.

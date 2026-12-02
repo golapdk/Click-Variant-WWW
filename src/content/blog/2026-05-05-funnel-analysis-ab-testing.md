@@ -17,6 +17,7 @@ faqs:
     a: "Pulse CRO's funnel analysis (available on Pro plans) lets you define a sequence of pages or events and measures conversion rates at each step. You can run A/B tests directly on the pages where drop-off is highest and measure whether your variations improve the funnel conversion rate, not just page-level metrics."
   - q: "What are the most common funnel drop-off points for SaaS and D2C teams?"
     a: "For SaaS: landing page → pricing page (30–60% drop), pricing page → sign-up (40–70% drop), sign-up → first meaningful action (50–80% drop in 7 days). For D2C: product page → add to cart (70–90% abandon), cart → checkout (60–80% abandon), checkout → payment (20–40% abandon). The highest-leverage A/B tests target the step with the largest absolute drop-off, not just the worst percentage."
+seoTitle: "Funnel Analysis with A/B Testing: The Right Order"
 ---
 
 Most teams run A/B tests in the wrong order.

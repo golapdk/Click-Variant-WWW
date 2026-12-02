@@ -15,6 +15,7 @@ faqs:
     a: "For Mumbai fintech, the primary conversion challenges are: (1) KYC drop-off — Aadhaar and PAN verification abandonment is typically 30–50% in the KYC step; (2) trust signals for new brands — Mumbai financial consumers are sophisticated and skeptical; (3) regulatory disclosure friction — SEBI/IRDAI/RBI-mandated disclosures reduce page flow, requiring design-level CRO to maintain compliance without harming conversion."
   - q: "What A/B testing tool is best for Mumbai startups?"
     a: "For Mumbai startups that need to run landing page and conversion experiments without large engineering teams, Pulse CRO at ₹1,856/month is designed for this stage. It includes a visual editor, exit-intent popups, heatmaps, funnel analysis, and full statistical significance reporting — with no MTU billing that would penalise Mumbai brands growing fast."
+seoTitle: "CRO for Mumbai Startups and D2C Brands"
 ---
 
 Mumbai is where a disproportionate share of India's fintech, D2C beauty, and media startup capital concentrates. It is also one of the most competitive digital markets in India — where brand spend is high, consumer expectations are sophisticated, and the difference between a 2% and 4% conversion rate is significant ARR.

@@ -15,6 +15,7 @@ faqs:
     a: "Not entirely. Agentic AI handles the mechanical layer — variant creation, traffic allocation, significance monitoring, winner declaration. It doesn't replace the strategic layer: understanding your customer, forming high-quality hypotheses, and deciding which problems are worth testing. Teams that use AI to eliminate mechanical work run 3–5x more tests without adding headcount."
   - q: "What is multi-armed bandit testing and how is it related to agentic AI?"
     a: "Multi-armed bandit testing is an algorithm that continuously reallocates traffic toward better-performing variants rather than waiting for a fixed test to end. It's the mechanism behind AI Auto-Optimization. Unlike traditional A/B tests (fixed 50/50 split until significance), bandit testing reduces 'traffic wasted' on losing variants — relevant when tests run on high-revenue pages."
+seoTitle: "How Agentic AI Is Changing A/B Testing in 2026"
 ---
 
 Your A/B testing tool shouldn't need you to read the results before it knows what to do next.

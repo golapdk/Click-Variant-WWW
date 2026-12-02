@@ -12,6 +12,7 @@ faqs:
     a: "For property listing portals: test the lead form position (above the fold vs anchored to the bottom of the listing), the CTA copy ('Contact Owner' vs 'Get Exact Price' vs 'Schedule Visit'), and the trust signals on the form (MahaRERA registration number, broker verification badges). For B2B PropTech SaaS: test the demo request form length and the proof elements (testimonial from a known builder vs ROI stat vs number of units managed)."
   - q: "How do I A/B test on NoBroker, 99acres, or a custom-built PropTech platform?"
     a: "PulseCRO installs via a single JavaScript snippet in the page <head>. It works on custom-built platforms (React, Node.js, PHP), Webflow-based platforms, and any site where you can add a script. NoBroker and 99acres run on proprietary infrastructure — you can only test these if you own the platform. PulseCRO is designed for PropTech teams who own their website or app."
+seoTitle: "CRO for Indian PropTech and Rental Platforms"
 ---
 
 # CRO for Indian PropTech: A/B Testing Real Estate and Rental Platform Conversions
