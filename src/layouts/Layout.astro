@@ -168,6 +168,10 @@ const schemas = [
       <script type="application/ld+json" set:html={JSON.stringify(schema)} />
     ))}
 
+    <style is:global>
+      /* Phones: 16px form text so iOS Safari does not zoom into the field */
+      @media (max-width: 640px) { input, select, textarea { font-size: 16px !important; } }
+    </style>
     <style>
       * { box-sizing: border-box; }
       html { scroll-behavior: smooth; overflow-x: hidden; }
@@ -209,6 +213,8 @@ const schemas = [
     </style>
   </head>
   <body class="bg-white text-gray-900 antialiased">
+    <!-- Cloudflare: don't obfuscate our support address (saves the email-decode script request on every page) -->
+    <Fragment set:html="<!--email_off-->" />
     <!-- Skip to main content -->
     <a
       href="#main-content"
@@ -228,5 +234,6 @@ const schemas = [
         window.dataLayer.push({ event: 'cta_click', cta_section: sec ? (sec.id || sec.tagName.toLowerCase()) : 'other', cta_text: (a.textContent || '').trim().slice(0, 60), cta_page: location.pathname });
       }, true);
     </script>
+    <Fragment set:html="<!--/email_off-->" />
   </body>
 </html>
