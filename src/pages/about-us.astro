@@ -1,229 +1,77 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import Navbar from '../components/Navbar.astro';
+import CTASection from '../components/CTASection.astro';
+import Footer from '../components/Footer.astro';
 
+// About: the reason and the promises, no company-history claims. Founding year and the founder note wait for the
+// owner (CRO-PLAN items 7 and 78).
 const aboutSchema = {
   "@context": "https://schema.org",
   "@type": "AboutPage",
   "name": "About PulseCRO",
-  "url": "https://www.pulsecro.com/about-us/",
-  "description": "PulseCRO was founded in 2022 to make conversion rate optimization accessible to every marketing and product team — without requiring dedicated engineers or expensive enterprise contracts.",
+  "url": "https://pulsecro.com/about-us/",
+  "description": "PulseCRO is built in Guwahati, India, to make conversion rate optimization possible for teams without a developer or an enterprise budget.",
   "mainEntity": {
     "@type": "Organization",
     "name": "PulseCRO",
-    "foundingDate": "2022",
-    "url": "https://www.pulsecro.com",
-    "description": "No-code CRO platform — A/B testing, lead capture forms, exit-intent popups, and heatmaps for any website.",
-    "contactPoint": {
-      "@type": "ContactPoint",
-      "email": "support@pulsecro.com",
-      "contactType": "customer support"
-    }
+    "legalName": "Pulse CRO",
+    "url": "https://pulsecro.com",
+    "address": { "@type": "PostalAddress", "addressLocality": "Guwahati", "addressRegion": "Assam", "addressCountry": "IN" },
+    "contactPoint": { "@type": "ContactPoint", "email": "support@pulsecro.com", "contactType": "customer support" }
   }
 };
-import Navbar from '../components/Navbar.astro';
-import StatsSection from '../components/StatsSection.astro';
-import CTASection from '../components/CTASection.astro';
-import Footer from '../components/Footer.astro';
 
-const values = [
-  { icon: '🔬', title: 'Data over opinions', desc: 'We built PulseCRO because we believe every design decision should be backed by evidence, not assumptions.' },
-  { icon: '⚡', title: 'Speed matters', desc: 'Fast feedback loops beat perfect plans. We build for teams who want to test quickly and learn continuously.' },
-  { icon: '🎯', title: 'Simplicity wins', desc: 'CRO shouldn\'t require a data science team. We obsess over making the complex — A/B tests, forms, popups, heatmaps — feel effortless.' },
-  { icon: '🤝', title: 'Customer first', desc: 'Our roadmap is driven by the teams using PulseCRO every day. Your feedback shapes what we build next.' },
-  { icon: '🔒', title: 'Privacy by design', desc: 'We don\'t sell your data. We don\'t track your visitors beyond what\'s needed to run your experiments.' },
-  { icon: '📈', title: 'Growth mindset', desc: 'We practice what we preach — we A/B test our own product, our docs, and our marketing constantly.' },
-];
-
-const timeline = [
-  { year: '2022', event: 'PulseCRO founded. Identified that most A/B testing tools were too complex or too expensive for small and mid-sized teams.' },
-  { year: '2023', event: 'Launched the visual editor and anti-flicker snippet. First 200 teams run their first experiments.' },
-  { year: '2024', event: 'Added heatmaps, click maps, popup templates, and redirect tests. Crossed 10,000 experiments run on the platform.' },
-  { year: '2025', event: 'Launched workspace team management, Pro Plus plan, and AI-powered experiment suggestions.' },
-  { year: '2026', event: 'Launched exit-intent popups and inline lead forms free on all plans. Added form analytics, CAPTCHA, multi-step forms, and webhooks. Expanded to India, Singapore, and Southeast Asia with local INR pricing.' },
+const promises = [
+  { title: 'Honest numbers', desc: 'Results only call a winner when the data is solid, and the dashboard says so when it isn’t yet. We would rather tell you "keep running" than give you a false win.' },
+  { title: 'Simple first', desc: 'One snippet, plain words, templates that work. If a step needs a developer, we treat that as our bug.' },
+  { title: 'A free plan that is useful', desc: 'One website, one live experiment and one heatmap, free for as long as you want. Upgrade only when you need more.' },
+  { title: 'Your data stays yours', desc: 'We never sell data. Visitor tracking is limited to what an experiment needs, and the snippet can wait for consent.' },
+  { title: 'A real person answers', desc: 'Email support@pulsecro.com and the people who build PulseCRO reply, within one business day.' },
+  { title: 'We use it ourselves', desc: 'The exit offer and blog slide-in on this website run on PulseCRO, with the same plan limits you get.' },
 ];
 ---
 
 <Layout
-  title="About PulseCRO — No-Code CRO Platform for Every Team"
-  description="PulseCRO was founded in 2022 to make conversion rate optimization accessible to every team — A/B tests, lead forms, exit-intent popups, and heatmaps. No code. Plans from $0/month."
+  title="About PulseCRO — CRO for teams without a developer"
+  description="Why PulseCRO exists: heatmaps, exit-intent popups, lead forms and A/B tests for teams without a developer or an enterprise budget. Built in Guwahati, India."
   canonicalPath="/about-us/"
   structuredData={aboutSchema}
 >
   <Navbar />
   <main id="main-content">
-
-    <!-- Hero -->
     <section class="bg-hero-gradient text-white py-20 lg:py-28">
-      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-        <div class="inline-flex items-center gap-2 bg-white/10 border border-white/20 rounded-full px-4 py-1.5 mb-6">
-          <span class="text-xs font-semibold text-brand-coral uppercase tracking-wider">Our Story</span>
-        </div>
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
         <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold mb-6">
-          Built because A/B testing<br/>
-          <span class="gradient-text">shouldn't be this hard</span>
+          Built because CRO<br/><span class="gradient-text">shouldn't need a big team</span>
         </h1>
-        <p class="text-lg text-gray-300 max-w-2xl mx-auto leading-relaxed">
-          Most CRO tools are built for enterprise teams with dedicated specialists and months of onboarding. We built PulseCRO for everyone else — A/B tests, lead forms, exit-intent popups, and heatmaps in one no-code platform, for teams who need results without the complexity.
+        <p class="text-lg text-gray-300 leading-relaxed">
+          Most CRO tools are built for enterprise teams with specialists and long onboarding. PulseCRO is for everyone else: heatmaps, exit-intent popups, lead forms and A/B tests in one tool, for teams who need results without the complexity.
         </p>
       </div>
     </section>
 
-    <!-- Mission -->
-    <section class="py-20 bg-white">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="grid md:grid-cols-2 gap-12 lg:gap-20 items-center">
-          <div>
-            <div class="inline-flex items-center gap-2 bg-brand-navy/5 rounded-full px-4 py-1.5 mb-4">
-              <span class="text-xs font-semibold text-brand-navy uppercase tracking-wider">Why we exist</span>
-            </div>
-            <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-navy mb-6">
-              Democratizing <span class="gradient-text">experimentation</span>
-            </h2>
-            <p class="text-gray-600 leading-relaxed mb-5">
-              Conversion rate optimization used to be gated behind expensive tools, complex setups, and dedicated engineers. A small marketing team at a growing startup had no practical way to run A/B tests, capture leads, or understand visitor behavior on their site.
-            </p>
-            <p class="text-gray-600 leading-relaxed mb-5">
-              We changed that. PulseCRO puts A/B testing, exit-intent popups, inline lead forms, and click heatmaps in the hands of marketers, designers, and product teams — no code, no DevOps, no bottlenecks.
-            </p>
-            <p class="text-gray-600 leading-relaxed">
-              Install one snippet. Convert more visitors. Let data tell you what works. That's our promise.
-            </p>
-          </div>
-          <!-- Dashboard mockup -->
-          <div class="relative">
-            <div class="bg-white rounded-2xl shadow-2xl border border-gray-200 overflow-hidden">
-              <div class="bg-gray-100 border-b border-gray-200 px-4 py-2.5 flex items-center gap-3">
-                <div class="flex gap-1.5">
-                  <div class="w-2.5 h-2.5 rounded-full bg-red-400"></div>
-                  <div class="w-2.5 h-2.5 rounded-full bg-yellow-400"></div>
-                  <div class="w-2.5 h-2.5 rounded-full bg-green-400"></div>
-                </div>
-                <div class="flex-1 bg-white rounded border border-gray-200 px-3 py-1 text-xs text-gray-500 font-mono">app.pulsecro.com/dashboard</div>
-              </div>
-              <div class="p-4">
-                <!-- Stat cards -->
-                <div class="grid grid-cols-3 gap-2 mb-4">
-                  {[
-                    { label: 'Active tests', value: '4', color: 'text-brand-navy' },
-                    { label: 'This month', value: '21K', color: 'text-violet-600' },
-                    { label: 'Best lift', value: '+81%', color: 'text-green-600' },
-                  ].map(s => (
-                    <div class="bg-gray-50 rounded-xl p-3 text-center border border-gray-100">
-                      <div class={`text-xl font-extrabold ${s.color}`}>{s.value}</div>
-                      <div class="text-xs text-gray-500">{s.label}</div>
-                    </div>
-                  ))}
-                </div>
-                <!-- Experiments list -->
-                <div class="space-y-2 mb-3">
-                  {[
-                    { name: 'Hero headline copy', status: 'Running', lift: '+22%', color: 'text-green-600' },
-                    { name: 'Pricing CTA button', status: 'Winner found', lift: '+81%', color: 'text-green-600' },
-                    { name: 'Exit-intent popup', status: 'Running', lift: '+14%', color: 'text-green-600' },
-                    { name: 'Product page layout', status: 'Draft', lift: '—', color: 'text-gray-600' },
-                  ].map(e => (
-                    <div class="flex items-center justify-between bg-white border border-gray-100 rounded-lg px-3 py-2">
-                      <div class="flex items-center gap-2">
-                        <div class={`w-1.5 h-1.5 rounded-full ${e.status === 'Draft' ? 'bg-gray-300' : 'bg-green-400'}`}></div>
-                        <span class="text-xs text-gray-700 font-medium">{e.name}</span>
-                      </div>
-                      <div class="flex items-center gap-3">
-                        <span class="text-xs text-gray-600">{e.status}</span>
-                        <span class={`text-xs font-bold ${e.color}`}>{e.lift}</span>
-                      </div>
-                    </div>
-                  ))}
-                </div>
-                <!-- Mini chart -->
-                <div class="bg-gray-50 rounded-xl p-3 border border-gray-100">
-                  <div class="text-xs text-gray-500 mb-2">Conversion rate trend (30 days)</div>
-                  <div class="flex items-end gap-1 h-10">
-                    {[30, 28, 33, 36, 34, 40, 42, 45, 43, 50, 52, 55, 58, 62].map(h => (
-                      <div class="flex-1 bg-violet-200 rounded-sm" style={`height: ${(h/62)*100}%`}></div>
-                    ))}
-                  </div>
-                </div>
-              </div>
-            </div>
-            <!-- Stat overlays -->
-            <div class="hidden sm:flex absolute -top-4 -right-4 bg-white rounded-xl px-3 py-2 shadow-xl border border-gray-100 items-center gap-2">
-              <div class="text-lg">🔬</div>
-              <div>
-                <div class="text-xs font-bold text-brand-navy">Bayesian stats</div>
-                <div class="text-xs text-gray-500">no sampling</div>
-              </div>
-            </div>
-            <div class="hidden sm:flex absolute -bottom-4 -left-4 bg-white rounded-xl px-3 py-2 shadow-xl border border-gray-100 items-center gap-2">
-              <div class="text-lg">⚡</div>
-              <div>
-                <div class="text-xs font-bold text-brand-navy">2-min install</div>
-                <div class="text-xs text-gray-500">One snippet</div>
-              </div>
-            </div>
-          </div>
-        </div>
+    <section class="py-16 lg:py-20 bg-white">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 space-y-5 text-gray-700 leading-relaxed">
+        <h2 class="text-3xl font-extrabold text-brand-navy mb-2">Why we built it</h2>
+        <p>Small teams pay for every visitor through ads, content and social, then watch most of them leave. Finding out why usually means three separate tools, a developer for every change, and a bill sized for a much bigger company.</p>
+        <p>PulseCRO puts the whole loop in one place. A heatmap shows where people get stuck. A popup or lead form catches some of the people who leave. An A/B test tells you which fix really works. You install it once, with one line of code or Google Tag Manager.</p>
+        <p>PulseCRO is built in Guwahati, Assam, India, and runs on servers in India. Prices are in US dollars and Indian rupees.</p>
       </div>
     </section>
 
-    <StatsSection />
-
-    <!-- Timeline -->
-    <section class="py-20 bg-white">
-      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="text-center mb-14">
-          <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-navy mb-4">Our journey</h2>
-          <p class="text-gray-500">From idea to a platform used by thousands of teams.</p>
-        </div>
-        <div class="relative">
-          <div class="absolute left-5 top-0 bottom-0 w-0.5 bg-gradient-to-b from-brand-coral to-brand-purple"></div>
-          <div class="space-y-8">
-            {timeline.map(t => (
-              <div class="flex items-start gap-6 pl-14 relative">
-                <div class="absolute left-0 w-10 h-10 rounded-full bg-brand-gradient flex items-center justify-center text-white text-xs font-bold shadow-md flex-shrink-0">
-                  {t.year.slice(2)}
-                </div>
-                <div class="bg-white border border-gray-100 rounded-xl p-4 shadow-sm flex-1 hover:shadow-md transition-shadow">
-                  <div class="text-xs font-bold text-brand-coral mb-1">{t.year}</div>
-                  <p class="text-sm text-gray-700">{t.event}</p>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Values -->
-    <section class="py-20 lg:py-28 bg-gray-50">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="text-center mb-14">
-          <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-navy mb-4">
-            What we <span class="gradient-text">believe in</span>
-          </h2>
-        </div>
-        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-          {values.map(v => (
-            <div class="bg-white rounded-2xl p-6 border border-gray-100 shadow-sm hover:shadow-md transition-shadow">
-              <div class="text-3xl mb-3">{v.icon}</div>
-              <h3 class="text-base font-bold text-brand-navy mb-2">{v.title}</h3>
-              <p class="text-sm text-gray-600 leading-relaxed">{v.desc}</p>
+    <section class="py-16 lg:py-20 bg-gray-50">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-3xl font-extrabold text-brand-navy mb-10 text-center">What we promise</h2>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+          {promises.map(p => (
+            <div class="bg-white rounded-2xl p-6 border border-gray-200">
+              <h3 class="font-bold text-brand-navy mb-2">{p.title}</h3>
+              <p class="text-sm text-gray-600 leading-relaxed">{p.desc}</p>
             </div>
           ))}
         </div>
-      </div>
-    </section>
-
-    <!-- Careers -->
-    <section class="py-16 bg-white border-y border-gray-100">
-      <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-        <h3 class="text-2xl font-extrabold text-brand-navy mb-3">Join the team</h3>
-        <p class="text-gray-600 mb-6">We're a small team with a big mission. If you believe in data-driven decisions and making powerful tools accessible, we'd love to talk.</p>
-        <a href="mailto:careers@pulsecro.com" class="inline-flex items-center gap-2 px-6 py-3.5 text-sm font-semibold text-white rounded-xl bg-brand-gradient hover:opacity-90 transition-opacity shadow-md">
-          See Open Roles
-          <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/>
-          </svg>
-        </a>
+        <p class="text-center text-sm text-gray-600 mt-8">See what changed recently in the <a href="/changelog/" class="underline">changelog</a>, or read how we handle <a href="/security/" class="underline">security</a>.</p>
       </div>
     </section>
 
