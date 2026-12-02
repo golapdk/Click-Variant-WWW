@@ -1,187 +1,196 @@
 ---
-title: "The India CRO Checklist for 2026: 25 Tests Worth Running for D2C and SaaS Teams"
-description: "A conversion rate optimisation checklist built for Indian market conditions — COD vs prepaid, mobile-first traffic, UPI trust signals, and Tier 2/3 city buyers. 25 tests, ranked by impact."
+title: "CRO Checklist for Indian D2C Brands: 20 Tests Worth Running"
+seoTitle: "CRO Checklist for Indian D2C Brands (2026)"
+description: "A practical CRO checklist for Indian D2C stores: COD and prepaid messaging, delivery promises, UPI trust signals, mobile layout, Tier 2/3 buyers and exit-intent offers. 20 tests, what to measure, and where each one can run."
 pubDate: 2026-05-06
+updatedDate: 2026-12-03
 author: "PulseCRO Team"
-tags: ["cro checklist india", "conversion rate optimisation india", "a/b testing checklist", "d2c cro india", "saas cro india 2026"]
+tags: ["cro checklist india", "conversion rate optimisation india", "a/b testing checklist", "d2c cro india"]
 image: /blog/images/cro-checklist-india-2026.webp
-imageAlt: "India CRO checklist 2026 — 25 tests for D2C and SaaS teams"
+imageAlt: "CRO Checklist for Indian D2C Brands: 20 Tests Worth Running"
 faqs:
-  - q: "What is the average conversion rate for Indian D2C ecommerce?"
-    a: "Indian D2C ecommerce is widely reported to convert below global averages. The gap is driven by high COD preference, trust barriers for new brands, mobile-first checkout friction, and lower average order values that make buyers more price-sensitive. There is significant headroom for CRO to close this gap — the best-performing Indian D2C brands convert well above the typical rate."
-  - q: "What makes CRO different for Indian markets compared to global benchmarks?"
-    a: "Four factors make Indian CRO distinct: (1) COD dominance — offering cash on delivery often lifts conversion but changes your return rate and cash flow; (2) mobile-first traffic — most Indian ecommerce traffic is mobile, so desktop-optimised tests often fail on mobile; (3) trust signals differ — Indian buyers respond to specific signals like brand recognition, star ratings on Indian platforms (Myntra, Amazon.in), and COD as a trust proxy; (4) Tier 2/3 city buyers have different objections than metro buyers — price and delivery time outweigh brand for Tier 2."
-  - q: "What is the highest-impact CRO test for Indian Shopify D2C brands?"
-    a: "The highest-impact single test for Indian D2C brands is typically the COD vs prepaid payment order — testing whether showing COD first (above UPI/card) increases conversion rate. Secondary tests: adding a WhatsApp support badge to the product page, and testing 'Free delivery above ₹499' vs 'Free delivery on all orders' as the shipping incentive bar."
-  - q: "How should I prioritise CRO tests for a SaaS product targeting India?"
-    a: "For Indian SaaS, prioritise in this order: (1) pricing page — test INR pricing displayed vs USD, test annual vs monthly toggle default; (2) sign-up form — test social login (Google OAuth) vs email/password form; (3) onboarding first-value test — reduce time to first 'aha moment'; (4) trust signals — G2 India reviews, Inc42 coverage, and 'trusted by X Indian startups' badge all test well for Indian SaaS buyers."
+  - q: "What makes CRO different for Indian D2C brands?"
+    a: "A few things shape most tests: many buyers want cash on delivery, which affects both conversion and returns; a large share of traffic is usually on phones; buyers outside the big metros often worry more about delivery and price; and payment trust signals such as familiar UPI apps matter. Check your own analytics before assuming any of these applies to your store."
+  - q: "Can I test COD vs prepaid order on my Shopify checkout?"
+    a: "Not with a script in your theme. Shopify's checkout pages aren't controlled by theme.liquid, so a testing snippet there doesn't run on checkout. You can test COD and prepaid messaging on product and cart pages instead. If your checkout runs on pages where your snippet loads, you can test it there."
+  - q: "Which CRO test should an Indian D2C brand run first?"
+    a: "Usually a trust or delivery message on your best-selling product page, such as showing COD availability or a delivery date near the price. These are quick to set up in a visual editor and sit on the page with the most buying intent. Exit-intent popups with a real first-order offer are another quick start."
+  - q: "How much traffic do I need to A/B test?"
+    a: "Enough for each version to collect a meaningful number of conversions. PulseCRO won't let you declare a winner until every version has at least 100 visitors and 25 conversions and the test has run 7 days. If your page gets fewer than a few hundred visitors a day, start with a heatmap or an exit-intent popup."
 ---
 
-A generic CRO checklist will tell you to test your hero headline, try a new CTA colour, and add social proof. None of that advice accounts for COD preference, UPI anxiety, mobile-first traffic, or the fact that your Tier 2 buyer thinks your brand is too expensive by default.
+Generic CRO checklists tell you to test your headline, your button colour and your social proof. Those still matter, but they miss what shapes buying decisions for many Indian D2C stores: cash on delivery, delivery anxiety, payment trust and phone-first browsing.
 
-This checklist is built for Indian conditions. Every test on this list is structured around how Indian buyers actually behave — not how US conversion research says they should behave.
+This checklist is for Indian D2C brands. Each test lists what to change, what to measure, and where it can run. None of them is guaranteed to win on your store. That's why you test.
 
-For Mumbai-specific tests (KYC flow, EMI display, SEBI trust signals), see [Conversion Rate Optimisation for Mumbai Startups](/blog/2026-05-06-conversion-rate-optimization-mumbai/). For InsurTech-specific tests and IRDAI compliance, see [A/B Testing for Indian InsurTech Platforms](/blog/2026-05-06-ab-testing-insurance-india/).
+For checkout-specific ideas, see [checkout A/B testing for Indian D2C](/blog/checkout-ab-testing-d2c-india/). For moving buyers from COD to prepaid, see [COD to prepaid conversion](/blog/cod-to-prepaid-conversion-india-2026/).
 
----
+## Before you start
 
-## Section 1: D2C Ecommerce Tests (Highest Impact)
+Three checks save a lot of wasted tests:
 
-### Test 1: COD First vs Prepaid First in Payment Options
-**Hypothesis:** Indian buyers who see COD as the first payment option convert at a higher rate than those who see UPI or credit card first.
-**Expected impact:** possible lift in checkout completion
-**Caveat:** COD orders have a much higher RTO (Return to Origin) rate than prepaid — measure net margin, not gross conversion
+1. **Know where your snippet runs.** A testing script added to your theme runs on your storefront pages: home, collection, product and cart. On Shopify, it does not run on Shopify's own checkout pages. Plan checkout ideas as messages on the cart and product pages instead.
+2. **Look at your own data first.** Check your device split, top landing pages, and where people drop off. A free [heatmap](/blog/how-to-read-a-heatmap/) on your best-selling product page is a good start.
+3. **Check your traffic.** Use the [sample size calculator](/tools/sample-size-calculator/) before each test. On low traffic, run fewer, bigger tests.
 
-### Test 2: Free Delivery Threshold Communication
-**Control:** "Free delivery above ₹499"
-**Variant A:** "Add ₹123 more for free delivery" (dynamic, based on cart value)
-**Variant B:** "Free delivery on all orders above ₹499 — your cart qualifies" (confirmation for qualifying carts)
-**Expected impact:** possible lift in cart completion for carts near the threshold
+## Section 1: COD, prepaid and payment trust
 
-### Test 3: WhatsApp Support Badge on Product Page
-**Hypothesis:** Adding "Chat on WhatsApp for questions" with a WhatsApp icon on the product page increases purchase confidence for first-time buyers.
-**Indian context:** WhatsApp is the primary support channel for most Indian D2C brands. Displaying it as a purchase-time signal (not just a post-purchase channel) reduces hesitancy.
-**Expected impact:** possible lift in add-to-cart rate
+### Test 1: COD availability near the price
+- **Control:** COD mentioned only in the shipping section or at checkout.
+- **Variant:** A short line next to the price: "Cash on delivery available".
+- **Measure:** Add-to-cart clicks.
+- **Watch:** If more COD orders follow, check your return-to-origin (RTO) rate too, not just orders.
 
-### Test 4: COD Availability Signal Above the Fold
-**Control:** COD availability listed in shipping section below the fold
-**Variant:** "COD available ✓" badge displayed next to the price on the product detail page
-**Expected impact:** possible lift in add-to-cart for new visitors
+### Test 2: Prepaid benefit on the product page
+- **Control:** No mention of prepaid.
+- **Variant:** "Pay online and get [your real benefit]", such as faster dispatch or a small discount, if you offer it.
+- **Measure:** Add-to-cart clicks, then the share of prepaid orders in your store reports.
+- **Where:** Product page or cart page.
 
-### Test 5: Indian Star Rating Source (Amazon.in vs Google vs G2)
-**Hypothesis:** Indian buyers trust Amazon.in ratings more than website-native review widgets for physical products.
-**Test:** Amazon.in star count + link vs on-site review widget (same rating, different source)
-**Expected impact:** possible lift in product page conversion
+### Test 3: UPI app logos instead of plain text
+- **Control:** "UPI accepted" as text.
+- **Variant:** The logos of UPI apps your payment gateway supports, under the add-to-cart or checkout button.
+- **Measure:** Clicks on the checkout button from the cart page.
 
-### Test 6: Delivery Time Specificity
-**Control:** "Delivery in 3–5 business days"
-**Variant:** "Arrives by [day], [date]" (dynamic based on pincode)
-**Expected impact:** possible conversion uplift, especially for Tier 2/3 pincodes where delivery anxiety is higher
+### Test 4: Payment and returns reassurance on the cart page
+- **Control:** Cart with only the item list and checkout button.
+- **Variant:** One line under the checkout button with what's true for you: "COD available · Easy returns · Secure payment".
+- **Measure:** Clicks on the checkout button.
 
-### Test 7: Prepaid Discount as Default Nudge
-**Hypothesis:** Showing "Save ₹50 on prepaid — pay online instead of COD" at checkout converts more buyers to prepaid without losing the sale.
-**Expected impact:** possible shift towards prepaid at equivalent or better overall conversion
+More on reducing returns at the design stage: [RTO reduction through checkout design](/blog/rto-reduction-checkout-design-india/).
 
-### Test 8: Trust Badge Combination Test
-**Control:** Generic "Secure checkout" badge
-**Variant:** India-specific trust stack — "COD Available | Free Returns | DPIIT Recognised Brand | 4.7★ on Amazon.in"
-**Expected impact:** possible lift in checkout initiation
+## Section 2: Delivery and Tier 2/3 buyers
 
----
+### Test 5: Specific delivery date
+- **Control:** "Delivery in 3–5 business days".
+- **Variant:** "Get it by [day]", if your store can calculate it.
+- **Measure:** Add-to-cart clicks.
+- **Note:** Only show dates you can meet. A missed promise costs more than a vague one.
 
-## Section 2: SaaS India Tests
+### Test 6: Pincode check near the button
+- **Control:** No pincode check, or one hidden lower on the page.
+- **Variant:** A pincode check directly under the price.
+- **Measure:** Add-to-cart clicks.
+- **Note:** This needs a pincode widget from your theme or a logistics app. The test only moves it.
 
-### Test 9: INR Pricing vs USD on the Pricing Page
-**Hypothesis:** Showing ₹1,856/month (Pro) converts better than $20/month for Indian visitors.
-**Indian context:** USD pricing creates currency conversion friction and signals "this is an international product" — both reduce intent for Indian-market SaaS buyers.
-**Expected impact:** possible lift in pricing page → sign-up conversion for India-traffic cohorts
+### Test 7: Free-delivery threshold message
+- **Control:** "Free delivery above ₹[your threshold]".
+- **Variant:** On the cart page: "Add ₹[amount] more for free delivery", if your theme or an app can calculate it.
+- **Measure:** Checkout button clicks, and average order value in your store reports.
 
-### Test 10: Annual vs Monthly Toggle Default
-**Control:** Pricing page defaults to annual (commonly done to show lower monthly rate)
-**Variant:** Default to monthly — let the buyer choose to switch to annual for savings
-**Indian context:** Indian SaaS buyers have higher price sensitivity and shorter commitment horizons. Monthly-first respects that.
-**Expected impact:** possible lift in plan selection, at the cost of higher monthly churn rate (measure net revenue per cohort)
+### Test 8: Returns policy in plain words
+- **Control:** A "Returns policy" link in the footer.
+- **Variant:** "Easy returns within [your real number] days" near the add-to-cart button.
+- **Measure:** Add-to-cart clicks.
 
-### Test 11: Google OAuth vs Email/Password Sign-Up
-**Control:** Email/password sign-up form
-**Variant:** "Continue with Google" as the primary CTA, email/password as secondary
-**Expected impact:** possible lift in sign-up completion rate. Indian SaaS users are heavily Google Workspace-based.
+Related reading: [Tier 2 city ecommerce conversion](/blog/tier-2-city-ecommerce-conversion-india/).
 
-### Test 12: "Trusted by X Indian Startups" Social Proof
-**Hypothesis:** India-specific customer count ("Trusted by [N] Indian startups") outperforms generic count ("Trusted by [N] teams"), using your real, verifiable number, on the pricing page.
-**Expected impact:** possible lift in sign-up intent from Indian traffic
+## Section 3: Product page trust
 
-### Test 13: WhatsApp Demo Booking vs Calendly Form
-**Control:** "Book a demo" → Calendly form
-**Variant:** "Chat with us on WhatsApp" → WhatsApp link (with pre-filled message "Hi, I'd like to see a demo of Pulse CRO")
-**Indian context:** WhatsApp demo requests often get better response and completion than Calendly bookings for Indian SaaS buyers.
-**Expected impact:** possible lift in demo request completions
+### Test 9: Rating and review count near the title
+- **Control:** Reviews at the bottom of the page.
+- **Variant:** Star rating and review count under the product title, linking down to the reviews.
+- **Measure:** Add-to-cart clicks.
+- **Note:** Use your own real reviews only.
 
-### Test 14: Startup Pricing Angle
-**Control:** Pro plan at ₹1,856/month
-**Variant:** Highlight "Startup pricing — no investor approval needed. ₹1,856/month on a card, cancel anytime."
-**Context:** Indian startup operators often have to get approvals for SaaS tools above certain thresholds. Under-approval-threshold framing reduces friction.
+### Test 10: WhatsApp help link on the product page
+- **Control:** Support details only in the footer or contact page.
+- **Variant:** "Questions? Chat with us on WhatsApp" near the add-to-cart button, if you reply on WhatsApp.
+- **Measure:** Add-to-cart clicks (primary), WhatsApp link clicks (additional objective).
+- **Note:** Only add it if someone will actually answer quickly.
 
-### Test 15: G2 Rating Badge vs Inc42 / YourStory Coverage Badge
-**Hypothesis:** Indian SaaS buyers respond to Indian media coverage as a trust signal more than G2 (US review platform) ratings.
-**Test:** G2 badge vs "As featured in Inc42" vs "Recommended by YourStory"
-**Expected impact:** possible lift in conversion from Indian organic traffic
+### Test 11: Benefits first, description second
+- **Control:** Long paragraph description.
+- **Variant:** Three or four short benefit bullets above the paragraph.
+- **Measure:** Add-to-cart clicks.
 
----
+### Test 12: "Made in India" or origin message
+- **Control:** No origin message.
+- **Variant:** A short, true origin line, such as "Made in India" or where the product is made.
+- **Measure:** Add-to-cart clicks.
+- **Note:** Results vary by category. Test it rather than assume.
 
-## Section 3: Mobile-First Tests (Critical for India)
+## Section 4: Mobile-first tests
 
-### Test 16: Sticky CTA Bar on Mobile
-**Control:** CTA button fixed in the hero section, scrolls out of view
-**Variant:** Sticky bottom bar with CTA that persists across all scrolling
-**Indian context:** Most Indian ecommerce and SaaS landing page traffic is mobile. Sticky bars reduce the effort to convert.
-**Expected impact:** possible lift in mobile CTA clicks
+Many Indian D2C stores get most of their traffic on phones. Check your own split, then run these on the device where most of your buyers are. Showing a test only to mobile visitors needs audience rules (Pro plan and above). On Free, design the change so it looks right on every device.
 
-### Test 17: Mobile Form Field Tap Targets
-**Control:** Standard form fields (44px height)
-**Variant:** Larger tap targets (56px height), larger font (16px to prevent iOS zoom), auto-focus on first field
-**Expected impact:** possible lift in mobile form completion rate
+### Test 13: Add-to-cart in the first screen on phones
+- **Control:** Price and button below a tall image gallery.
+- **Variant:** Shorter gallery or price and button moved up so they appear without scrolling.
+- **Measure:** Add-to-cart clicks.
 
-### Test 18: Full-Screen Mobile Popup Timing
-**Test:** Exit-intent popup displayed as full-screen on mobile vs half-screen card
-**Indian context:** Mobile users have smaller screens — full-screen popups with large CTA buttons convert better on mobile, while being intrusive on desktop.
-**Expected impact:** possible lift in mobile popup conversion
+### Test 14: Sticky add-to-cart bar
+- **Control:** Button scrolls out of view.
+- **Variant:** A bar fixed to the bottom of the screen with the price and button, if your theme supports it.
+- **Measure:** Add-to-cart clicks.
 
----
+### Test 15: Form fields that are easy to tap
+- **Control:** Small inputs.
+- **Variant:** Taller inputs, with at least 16px text so iPhones don't zoom in when the field is tapped, and the right keyboard for phone and pincode fields.
+- **Measure:** Form submissions.
 
-## Section 4: Trust and Localisation Tests
+### Test 16: Language of the main message
+- **Control:** English headline.
+- **Variant:** Hindi or a regional language headline, for campaigns that target that language.
+- **Measure:** Clicks on the main button.
+- **Note:** Run it only on the landing pages that get that traffic. See [multi-language A/B testing](/blog/multi-language-ab-testing-india-2026/).
 
-### Test 19: Tier 2/3 City Delivery Confidence
-**Control:** Standard shipping info
-**Variant:** "We deliver to 28,000+ pincodes — enter yours to confirm" with a pincode check widget
-**Context:** Tier 2/3 buyers abandon carts at higher rates due to delivery uncertainty. Pincode confirmation reduces this.
+## Section 5: Capture visitors who are leaving
 
-### Test 20: UPI Brand Logo Display
-**Control:** Generic "UPI Accepted" text
-**Variant:** Display specific UPI app logos — PhonePe, GPay, Paytm, BHIM — alongside UPI text
-**Expected impact:** possible lift in payment page conversion from UPI users
+### Test 17: Exit-intent popup with a real first-order offer
+- **Control:** No popup, or a generic "Subscribe for updates".
+- **Variant:** "Before you go: [your real offer] on your first order", with a code.
+- **Measure:** CTA clicks and code use.
+- **Note:** Exit-intent popups are on every PulseCRO plan, including Free. On phones they show when a visitor scrolls back up quickly or returns to the tab. See [mobile exit-intent popups](/blog/mobile-exit-intent-popup-india-2026/).
 
-### Test 21: Hindi/Vernacular vs English on Landing Pages
-**Test:** A/B test Hindi CTA copy vs English on landing pages targeting Hindi-speaking traffic from Google Ads
-**Expected impact:** Highly variable — most promising for Tier 2 paid traffic from Hindi states
+### Test 18: Popup size on phones
+- **Control:** Full-screen popup.
+- **Variant:** Smaller card or slide-in that leaves the page visible.
+- **Measure:** CTA clicks and dismiss rate.
+- **Note:** Google has long advised against intrusive pop-ups that cover the main content on mobile, so a smaller format is worth testing for search landing pages too.
 
-### Test 22: "Made in India" Badge
-**Hypothesis:** "Made in India" or "Indian Brand" badge increases conversion for Indian D2C buyers, especially in beauty, health, and F&B categories.
-**Post-Vocal for Local context:** This signal has measurable conversion lift in certain categories (apparel, beauty, food).
-**Expected impact:** possible lift for categories where brand origin resonates
+### Test 19: WhatsApp number or email in the capture form
+- **Control:** Email field.
+- **Variant:** WhatsApp number field, if you'll message buyers there and have their consent.
+- **Measure:** Form submissions, then repeat purchases from each list in your own reports.
 
----
+### Test 20: Offer against no offer
+- **Control:** Exit-intent popup with a discount.
+- **Variant:** Same popup with a non-discount reason to stay: free delivery, a size guide, or a "need help choosing?" link.
+- **Measure:** CTA clicks, and orders in your store reports.
+- **Note:** Use the popup's **Measure the lift** option to keep a share of visitors who never see it, so you can tell whether the popup helps at all.
 
-## Section 5: High-Intent Capture Tests
+## How to prioritise
 
-### Test 23: Exit-Intent with India-Specific Offer
-**Control:** Generic "Subscribe for updates" popup
-**Variant:** "Before you go — get our India A/B testing guide + ₹500 off your first month" (for SaaS) or "Before you go — get 10% off with code FIRSTORDER" (for D2C)
-**Expected impact:** possible lift in exit-intent email capture rate
+| Order | Tests | Why |
+|---|---|---|
+| Run first | 1, 5, 9, 13, 17 | On high-intent pages, quick to set up in a visual editor |
+| Run next | 3, 4, 8, 10, 14 | Small changes on product and cart pages |
+| Run after | 2, 6, 7, 11, 15 | Need data from your store or an app to set up |
+| Run when ready | 12, 16, 18, 19, 20 | Depend on your category, campaigns or follow-up process |
 
-### Test 24: WhatsApp Opt-In vs Email Opt-In
-**Test:** Exit-intent and lead form with WhatsApp number capture vs email capture
-**Indian context:** WhatsApp messages in India are typically opened far more often than marketing emails. For nurture sequences, WhatsApp leads can be much higher value.
-**Expected impact:** Varies by brand — WhatsApp leads often engage more than email leads
+Run one test per page at a time, and leave each one for at least a full week. PulseCRO only unlocks **Declare Winner** after 7 days, with at least 100 visitors and 25 conversions per version, once the leader reaches your confidence threshold. See [Reading your results](/help/reading-your-results/).
 
-### Test 25: Live Chat Widget — WhatsApp vs Intercom/Freshdesk
-**Control:** Intercom chat widget (common in SaaS)
-**Variant:** WhatsApp Business chat widget
-**Indian context:** Indian users disproportionately prefer WhatsApp for business communication. Replacing a Western chat widget with WhatsApp typically increases support interactions and purchase confidence.
+## What you need to run this list
 
----
+All of the tests above can run from one snippet. With PulseCRO:
 
-## How to Prioritise This List
+- **Free plan:** one live experience plus one heatmap on one website, 10,000 events a month. A/B tests and exit-intent popups are included.
+- **Pro (₹1,856 or $20 a month):** 20 live experiences plus one heatmap, five websites, audience rules (for example mobile only), redirect tests, banners and scheduling. 14-day free trial, no card needed.
 
-Not all 25 tests are equal. Use this prioritisation framework:
+See [plans and pricing](/plans-and-pricing/). Installing on Shopify takes a few minutes: [Install PulseCRO on Shopify](/help/install-on-shopify/).
 
-| Priority | Tests | Why |
-|----------|-------|-----|
-| Run first | 1, 3, 11, 16, 23 | Highest expected lift, lowest implementation effort |
-| Run next | 2, 4, 9, 10, 17 | High impact, moderate effort |
-| Run after | 6, 12, 19, 20, 24 | Significant impact, requires setup (pincode widget, WhatsApp integration) |
-| Run last | 7, 13, 15, 21, 22 | Conditional on traffic volume or brand stage |
+## Checklist summary
 
-Use a [sample size calculator](/tools/sample-size-calculator/) before starting any test. If your daily traffic at the tested page is under 200 visitors, some tests will require 4–8 weeks to reach significance.
+- [ ] Snippet installed and verified on your storefront
+- [ ] Heatmap running on your best-selling product page
+- [ ] Device split and top landing pages checked
+- [ ] COD and delivery message tests on product pages
+- [ ] Payment and returns reassurance on the cart page
+- [ ] Mobile layout tests on your highest-traffic product
+- [ ] Exit-intent popup with a real offer, measured with a holdout
+- [ ] RTO and prepaid share tracked alongside conversion
 
-[Start running these tests in Pulse CRO](https://app.pulsecro.com/auth/sign-up) — ₹1,856/month, no developer required.
+For more ideas specific to India, see [Conversion Rate Optimisation for Mumbai Startups](/blog/2026-05-06-conversion-rate-optimization-mumbai/) and [A/B testing for Indian D2C brands](/blog/ab-testing-indian-d2c-brands/).
+
+[Start free with PulseCRO](https://app.pulsecro.com/auth/sign-up). No developer needed.
