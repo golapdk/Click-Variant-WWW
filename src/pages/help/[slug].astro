@@ -1,0 +1,33 @@
+---
+import { getCollection } from 'astro:content';
+import Layout from '../../layouts/Layout.astro';
+import Navbar from '../../components/Navbar.astro';
+import Footer from '../../components/Footer.astro';
+
+export async function getStaticPaths() {
+  return (await getCollection('help')).map(a => ({ params: { slug: a.slug }, props: { a } }));
+}
+const { a } = Astro.props;
+const { Content } = await a.render();
+const updated = a.data.updatedDate.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
+---
+<Layout title={`${a.data.title} — PulseCRO Help`} description={a.data.description} canonicalPath={`/help/${a.slug}/`}>
+  <Navbar />
+  <main id="main-content">
+    <article class="py-14 lg:py-20">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+        <a href="/help/" class="text-sm text-brand-purple hover:underline">← Help center</a>
+        <p class="text-xs font-semibold uppercase tracking-wider text-gray-500 mt-6">{a.data.section}</p>
+        <h1 class="text-3xl font-extrabold text-brand-navy mt-1 mb-2">{a.data.title}</h1>
+        <p class="text-sm text-gray-500 mb-8">Updated {updated}</p>
+        <div class="prose prose-gray max-w-none prose-headings:text-brand-navy prose-a:text-brand-purple">
+          <Content />
+        </div>
+        <div class="rounded-2xl bg-gray-50 border border-gray-200 p-6 mt-12">
+          <p class="text-gray-700 text-sm">Didn't solve it? Email <a class="text-brand-purple underline" href="mailto:support@pulsecro.com">support@pulsecro.com</a>. A person replies within 1 business day.</p>
+        </div>
+      </div>
+    </article>
+  </main>
+  <Footer />
+</Layout>

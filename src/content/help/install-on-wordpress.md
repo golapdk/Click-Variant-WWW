@@ -1,0 +1,37 @@
+---
+title: "Install PulseCRO on WordPress"
+description: "Add PulseCRO to a WordPress site with our plugin or with the free WPCode plugin."
+section: "Install"
+order: 2
+updatedDate: 2026-12-02
+---
+
+You can install PulseCRO on WordPress without editing your theme. Use our plugin (recommended) or, if you already use it, the free WPCode plugin. Either way you only do this once.
+
+## Option 1: the PulseCRO plugin
+
+1. Download the plugin: [pulsecro.com/downloads/pulsecro-wordpress.zip](https://pulsecro.com/downloads/pulsecro-wordpress.zip).
+2. In WordPress, go to **Plugins → Add New → Upload Plugin**, choose the zip file, click **Install Now**, then **Activate**.
+3. In PulseCRO, open your container and click **Settings**. Copy the **Container ID** shown under Container details. It looks like AB-123-C4-D5. (In the setup wizard it is shown as "Your site ID".)
+4. In WordPress, go to **Settings → PulseCRO**, paste the ID into **Site ID** and click **Save Changes**. The page then says "Installed. Now press Verify in PulseCRO."
+5. In PulseCRO, click **Verify installation**.
+
+The plugin adds the snippet near the top of the `<head>` on every page of your site. It does not load on the WordPress admin screens.
+
+## Option 2: WPCode
+
+1. Install and activate the free **WPCode** plugin (Plugins → Add New).
+2. In PulseCRO, open your container's **Settings** and click **Copy** on the snippet.
+3. In WordPress, go to **Code Snippets → Header & Footer**.
+4. Paste the snippet into the **Header** box and click **Save**.
+5. In PulseCRO, click **Verify installation**.
+
+Use only one of the two options, not both.
+
+## If Verify says "not found"
+
+- **Caching plugins** (and host or CDN caches) can keep serving the old page without the snippet. Clear the cache, then verify again.
+- Check that the website address saved in your container is the live WordPress site, not a staging copy.
+- Maintenance or "coming soon" modes hide the real page from our check.
+
+More fixes: [Verify says "not found"](/help/verify-says-not-found/).

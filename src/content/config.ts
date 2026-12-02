@@ -16,4 +16,16 @@ const blog = defineCollection({
   }),
 });
 
-export const collections = { blog };
+// Help center: short how-to articles shown at /help/<slug>/ (grouped by `section`, sorted by `order`).
+const help = defineCollection({
+  type: 'content',
+  schema: z.object({
+    title: z.string(),
+    description: z.string(),
+    section: z.enum(['Get started', 'Install', 'Experiences', 'Results', 'Account and billing']),
+    order: z.number().default(100),
+    updatedDate: z.coerce.date(),
+  }),
+});
+
+export const collections = { blog, help };

@@ -1,0 +1,57 @@
+---
+import { getCollection } from 'astro:content';
+import Layout from '../../layouts/Layout.astro';
+import Navbar from '../../components/Navbar.astro';
+import Footer from '../../components/Footer.astro';
+
+const SECTIONS = ['Get started', 'Install', 'Experiences', 'Results', 'Account and billing'] as const;
+const all = (await getCollection('help')).sort((a, b) => a.data.order - b.data.order || a.data.title.localeCompare(b.data.title));
+---
+<Layout title="Help center — PulseCRO" description="Short guides for PulseCRO: install the snippet, run a heatmap, popup or A/B test, and read your results." canonicalPath="/help/">
+  <Navbar />
+  <main id="main-content">
+    <section class="py-16 lg:py-20">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h1 class="text-3xl sm:text-4xl font-extrabold text-brand-navy mb-3">Help center</h1>
+        <p class="text-gray-600 mb-6">Short guides. Most take two minutes to read.</p>
+        <input id="help-search" type="search" placeholder="Search help (e.g. Shopify, popup, results)" aria-label="Search help"
+          class="w-full rounded-xl border border-gray-300 px-4 py-3 text-sm mb-10 focus:outline-none focus:ring-2 focus:ring-brand-purple" />
+        {SECTIONS.map(sec => {
+          const items = all.filter(a => a.data.section === sec);
+          return items.length > 0 && (
+            <div class="mb-10 help-section">
+              <h2 class="text-lg font-bold text-brand-navy mb-3">{sec}</h2>
+              <ul class="divide-y divide-gray-100 border border-gray-200 rounded-xl bg-white">
+                {items.map(a => (
+                  <li class="help-item" data-text={(a.data.title + ' ' + a.data.description).toLowerCase()}>
+                    <a href={`/help/${a.slug}/`} class="block px-5 py-3.5 hover:bg-gray-50">
+                      <span class="font-semibold text-brand-navy">{a.data.title}</span>
+                      <span class="block text-sm text-gray-600">{a.data.description}</span>
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          );
+        })}
+        <p id="help-empty" class="hidden text-gray-600">Nothing found. Email <a class="underline" href="mailto:support@pulsecro.com">support@pulsecro.com</a> and we'll help.</p>
+        <div class="rounded-2xl bg-gray-50 border border-gray-200 p-6 mt-6">
+          <h2 class="font-bold text-brand-navy mb-1">Still stuck?</h2>
+          <p class="text-gray-700 text-sm">Email <a class="text-brand-purple underline" href="mailto:support@pulsecro.com">support@pulsecro.com</a> with your website address. A person replies within 1 business day.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <Footer />
+  <script is:inline>
+    (function () {
+      var q = document.getElementById('help-search'); if (!q) return;
+      q.addEventListener('input', function () {
+        var t = q.value.trim().toLowerCase(), any = false;
+        document.querySelectorAll('.help-item').forEach(function (li) { var on = !t || li.getAttribute('data-text').indexOf(t) !== -1; li.classList.toggle('hidden', !on); if (on) any = true; });
+        document.querySelectorAll('.help-section').forEach(function (s) { s.classList.toggle('hidden', !s.querySelector('.help-item:not(.hidden)')); });
+        document.getElementById('help-empty').classList.toggle('hidden', any);
+      });
+    })();
+  </script>
+</Layout>
