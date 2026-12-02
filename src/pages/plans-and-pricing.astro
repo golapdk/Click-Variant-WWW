@@ -21,7 +21,7 @@ const plans = [
     includes: [
       { label: '1 workspace', ok: true },
       { label: '1 container (website)', ok: true },
-      { label: '1 active experiment', ok: true },
+      { label: '1 live experiment + 1 heatmap', ok: true },
       { label: '1 team member', ok: true },
       { label: '10,000 events / month', ok: true },
       { label: '10,000 heatmap clicks / month', ok: true },
@@ -46,7 +46,7 @@ const plans = [
       { label: 'Export & share reports', ok: false },
       { label: 'AI optimization', ok: false },
     ],
-    cta: 'Start Free',
+    cta: 'Start free',
     ctaStyle: 'border border-gray-300 text-gray-700 hover:bg-gray-50',
   },
   {
@@ -62,7 +62,7 @@ const plans = [
     includes: [
       { label: '5 workspaces', ok: true },
       { label: '5 containers (websites)', ok: true },
-      { label: '20 active experiments', ok: true },
+      { label: '20 live experiments + 1 heatmap', ok: true },
       { label: '5 team members', ok: true },
       { label: '200,000 events / month', ok: true },
       { label: '200,000 heatmap clicks / month', ok: true },
@@ -86,7 +86,7 @@ const plans = [
       { label: 'Export & share reports', ok: true },
       { label: 'AI optimization', ok: false },
     ],
-    cta: 'Start Pro Trial',
+    cta: 'Try Pro free for 14 days',
     ctaStyle: 'bg-gradient-to-r from-[#943ff0] to-[#7c3aed] text-white hover:opacity-90 shadow-md',
   },
   {
@@ -115,7 +115,7 @@ const plans = [
       { label: 'Priority support & SLA', ok: true },
       { label: 'Dedicated account manager', ok: true },
     ],
-    cta: 'Start Pro Plus Trial',
+    cta: 'Start free, then upgrade',
     ctaStyle: 'bg-gradient-to-r from-[#f15162] to-[#f4705a] text-white hover:opacity-90 shadow-md',
   },
 ];
@@ -156,7 +156,7 @@ const comparison = [
 const faqItems = [
   {
     q: 'Is there a free trial for paid plans?',
-    a: 'Yes — both Pro and Pro Plus come with a 14-day free trial. No credit card required to start.',
+    a: 'Pro has a 14-day free trial: click "Try Pro free" and it starts when you sign up, no credit card. Afterwards you stay on the free plan unless you upgrade. Pro Plus has no trial; start free and upgrade from Billing.',
   },
   {
     q: 'What counts as an "event"?',
@@ -184,7 +184,7 @@ const faqItems = [
   },
   {
     q: 'Will A/B testing slow down my site?',
-    a: 'No. Our snippet is asynchronous, loads from a global CDN, and includes an anti-flicker mechanism. Typical overhead is under 15ms and invisible to visitors.',
+    a: 'The snippet loads in the background (async), so your page shows first. Only while an A/B or redirect test is live does the page stay hidden for a moment, until the test is applied, so visitors never see the old version flash. Popups and heatmaps never hide the page.',
   },
   {
     q: 'What AI features does Pro Plus include?',
@@ -276,10 +276,10 @@ const productSchema = {
           <span style="background: linear-gradient(125deg,#f15162,#f4705a); -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text;">No surprises.</span>
         </h1>
         <p class="text-lg text-gray-300 mb-4 max-w-xl mx-auto">
-          Start free. Upgrade as you grow. Every plan includes a 14-day trial — no credit card needed.
+          Start free. Upgrade as you grow. Try Pro free for 14 days — no credit card needed.
         </p>
-        <p class="text-sm text-gray-600 max-w-sm mx-auto mb-4">
-          Not satisfied with a paid plan? We'll refund you within 30 days — no questions asked.
+        <p class="text-sm text-gray-400 max-w-sm mx-auto mb-4">
+          Cancel any time. Your plan runs until the end of the month you paid for.
         </p>
 
         <!-- Visual plan selector hint -->
@@ -292,7 +292,7 @@ const productSchema = {
             <div class="flex items-center gap-2 bg-white/10 border border-white/20 rounded-xl px-5 py-2.5">
               <div class="w-2.5 h-2.5 rounded-full flex-shrink-0" style={`background:${p.color}`}></div>
               <span class="text-sm font-semibold text-white">{p.name}</span>
-              <span class="text-sm text-gray-600">{p.price}</span>
+              <span class="text-sm text-gray-300">{p.price}</span>
             </div>
           ))}
         </div>
@@ -327,14 +327,17 @@ const productSchema = {
                   {plan.period !== 'forever' && <span class="text-sm text-gray-500">/{plan.period}</span>}
                   {plan.period === 'forever' && <span class="text-sm text-gray-500">/ forever</span>}
                 </div>
-                {plan.name !== 'Free' && (
-                  <p class="text-xs text-gray-500">Billed monthly · Cancel anytime · 14-day trial</p>
+                {plan.name === 'Pro' && (
+                  <p class="text-xs text-gray-500">Billed monthly · Cancel anytime · 14-day free trial</p>
+                )}
+                {plan.name === 'Pro Plus' && (
+                  <p class="text-xs text-gray-500">Billed monthly · Cancel anytime · Upgrade from Billing</p>
                 )}
                 {plan.name === 'Free' && (
                   <p class="text-xs text-gray-500">No credit card · No time limit</p>
                 )}
 
-                <a href="https://app.pulsecro.com/auth/sign-up" class={`mt-5 block w-full text-center py-3 text-sm font-semibold rounded-xl transition-all ${plan.ctaStyle}`}>
+                <a href={`https://app.pulsecro.com/auth/sign-up?${plan.name === 'Pro' ? 'plan=pro&' : ''}utm_source=site&utm_medium=pricing`} class={`mt-5 block w-full text-center py-3 text-sm font-semibold rounded-xl transition-all ${plan.ctaStyle}`}>
                   {plan.cta}
                 </a>
               </div>

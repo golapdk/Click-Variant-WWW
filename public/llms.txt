@@ -16,7 +16,7 @@ Founded 2022. Based in India. Serving startups and SMBs in India, Southeast Asia
 | Pro | $20/month | ₹1,856/month | 5 workspaces, 5 containers, 20 experiments, 200K events |
 | Pro Plus | $99/month | ₹9,188/month | Unlimited everything + all AI features |
 
-All plans include a 14-day free trial on Pro and Pro Plus. No credit card required to start.
+Free plan forever (no credit card). Pro has a 14-day free trial that starts at sign-up from the pricing page; Pro Plus has no trial. Paid plans are billed monthly, can be cancelled any time, and are not refunded.
 
 ## Key Features
 
