@@ -226,9 +226,27 @@ const schemas = [
     <!-- End Google Tag Manager (noscript) -->
     <slot />
     <script is:inline>
+      // CRO 411/412: remember the campaign a visitor arrived with (first touch in this tab) ...
+      (function () { try {
+        var q = new URLSearchParams(location.search), u = {};
+        ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content'].forEach(function (k) { if (q.get(k)) u[k] = q.get(k).slice(0, 100); });
+        if (u.utm_source && !sessionStorage.getItem('pcro_utm')) sessionStorage.setItem('pcro_utm', JSON.stringify(u));
+      } catch (_) {} })();
       // One event for every sign-up / sign-in click, tagged with the section it came from (GTM: event "cta_click").
       document.addEventListener('click', function (e) {
         var a = e.target.closest && e.target.closest('a[href*="app.pulsecro.com/auth/"]'); if (!a) return;
+        // ... and pass it on the sign-up link (stored by the sign-up page); otherwise tag the page it came from.
+        try {
+          var url = new URL(a.href);
+          if (url.pathname.indexOf('/auth/sign-up') === 0 && !url.searchParams.get('utm_source')) {
+            var first = JSON.parse(sessionStorage.getItem('pcro_utm') || 'null');
+            var path = location.pathname.replace(/^\/|\/$/g, '') || 'home';
+            var tags = first || { utm_source: 'pulsecro.com', utm_medium: path.split('/')[0] === 'blog' ? 'blog' : path.split('/')[0] === 'help' ? 'help' : 'site', utm_campaign: path.slice(0, 100) };
+            if (first) tags.utm_content = path.slice(0, 100);
+            Object.keys(tags).forEach(function (k) { url.searchParams.set(k, tags[k]); });
+            a.href = url.toString();
+          }
+        } catch (_) {}
         var sec = a.closest('section[id], header, footer, [id="mobile-cta"]');
         window.dataLayer = window.dataLayer || [];
         window.dataLayer.push({ event: 'cta_click', cta_section: sec ? (sec.id || sec.tagName.toLowerCase()) : 'other', cta_text: (a.textContent || '').trim().slice(0, 60), cta_page: location.pathname });
