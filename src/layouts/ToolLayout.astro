@@ -104,4 +104,24 @@ const {
   if (new URLSearchParams(window.location.search).get('embed') === '1') {
     document.documentElement.classList.add('embed-mode');
   }
+  // CRO 338: tag sign-up links with the tool (the sign-up page stores utm_*), and count first use of each tool.
+  (function () {
+    var tool = location.pathname.split('/').filter(Boolean).pop() || 'tools';
+    var embed = document.documentElement.classList.contains('embed-mode');
+    document.addEventListener('DOMContentLoaded', function () {
+      document.querySelectorAll('a[href^="https://app.pulsecro.com/auth/sign-up"]').forEach(function (a) {
+        var u = new URL(a.href);
+        u.searchParams.set('utm_source', embed ? 'calculator-embed' : 'pulsecro.com');
+        u.searchParams.set('utm_medium', 'free-tool');
+        u.searchParams.set('utm_campaign', tool);
+        a.href = u.toString();
+        if (embed) { a.target = '_blank'; a.rel = 'noopener'; }
+      });
+    });
+    var used = false;
+    document.addEventListener('input', function () {
+      if (used) return; used = true;
+      (window.dataLayer = window.dataLayer || []).push({ event: 'tool_used', tool: tool, embed: embed });
+    });
+  })();
 </script>
