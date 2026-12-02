@@ -1,0 +1,117 @@
+---
+import ToolLayout from '../../layouts/ToolLayout.astro';
+
+// CRO-PLAN item 331: a self-check grader. The browser can't fetch other sites, so the visitor answers 12 yes/no
+// questions about their page; speed links out to Google PageSpeed Insights for their URL. Nothing is sent anywhere.
+const SITE = 'https://pulsecro.com';
+const TOOL_URL = `${SITE}/tools/landing-page-grader/`;
+const checks = [
+  { g: 'Headline', q: 'Does the headline say what you offer and who it is for, in plain words?', fix: 'Rewrite the headline as "[Result] for [who]". Test it against your current one.' },
+  { g: 'Headline', q: 'Can a new visitor tell what to do next within 5 seconds?', fix: 'Show one main action in the first screen and remove competing links near it.' },
+  { g: 'Call to action', q: 'Is there one main button, visible without scrolling on a phone?', fix: 'Move the main button into the first screen on mobile and make it the only bright button.' },
+  { g: 'Call to action', q: 'Does the button text say what happens next ("Get my quote", not "Submit")?', fix: 'Change the button to describe the result: "Start my free trial", "Get my 10% code".' },
+  { g: 'Call to action', q: 'Is the form short (only the fields you use in the first week)?', fix: 'Remove every field you don\'t need yet. Ask the rest later.' },
+  { g: 'Trust', q: 'Are there real reviews, logos or numbers you can back up, near the button?', fix: 'Add two or three short, real quotes with names next to the main button.' },
+  { g: 'Trust', q: 'Does the page answer the main worry (price, delivery, refunds, data) before the visitor has to ask?', fix: 'Add a one-line risk reducer under the button, like "Free returns" or "Cancel any time", if it\'s true.' },
+  { g: 'Trust', q: 'Is it easy to find who you are and how to contact you?', fix: 'Add contact details and a short "about us" line in the footer.' },
+  { g: 'Speed', q: 'Does PageSpeed Insights give your page a mobile score of 70 or more?', fix: 'Compress images (WebP), remove unused apps and scripts, and lazy-load images below the first screen.' },
+  { g: 'Speed', q: 'Does the page look right and work on a phone, with text you can read without zooming?', fix: 'Check on a real phone: tap targets at least 44 px, text at least 16 px, no sideways scrolling.' },
+  { g: 'Focus', q: 'Is the page about one offer, without a full menu pulling people away?', fix: 'On ad landing pages, hide the main menu and keep only links that support the offer.' },
+  { g: 'Measurement', q: 'Do you track the action that matters (sign-up, purchase, lead) on this page?', fix: 'Set up a goal for it before changing anything, so you can see what works.' },
+];
+const faqs = [
+  { q: 'How is the score calculated?', a: 'Each "yes" is worth one point out of 12. It\'s a checklist, not a measurement of your traffic. The fixes for each "no" are the useful part.' },
+  { q: 'Why doesn\'t it scan my page automatically?', a: 'You know your page better than a scanner does, and nothing you type leaves your browser. For speed, the tool opens Google PageSpeed Insights for your URL.' },
+  { q: 'What should I fix first?', a: 'Start with headline and call to action. They affect every visitor. Then A/B test the change against the old version to see if it really helps.' },
+];
+const faqSchema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
+const breadcrumbSchema = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+  { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE}/` },
+  { '@type': 'ListItem', position: 2, name: 'Free Tools', item: `${SITE}/tools/` },
+  { '@type': 'ListItem', position: 3, name: 'Landing Page Grader', item: TOOL_URL },
+] };
+---
+
+<ToolLayout
+  title="Landing Page Grader: Free 12-Point CRO Checklist"
+  description="Grade your landing page in 2 minutes: 12 yes/no checks on headline, call to action, trust and speed, with a score and the fix for every gap."
+  canonicalPath="/tools/landing-page-grader/"
+  heading="Landing Page Grader"
+  subheading="Answer 12 quick yes/no checks about your page. Get a score and the exact fix for every gap."
+  structuredData={[faqSchema, breadcrumbSchema]}
+>
+  <section class="py-16 lg:py-20 bg-gray-50">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-[1fr_320px] gap-8 items-start">
+      <div class="space-y-6">
+        <div class="bg-white rounded-2xl border border-gray-200 p-5">
+          <label for="lpg-url" class="block text-sm font-semibold text-brand-navy">Your page URL <span class="font-normal text-gray-500">(optional, for the speed check)</span></label>
+          <div class="flex flex-col sm:flex-row gap-2 mt-1">
+            <input id="lpg-url" type="url" inputmode="url" placeholder="https://yoursite.com/landing" class="flex-1 px-3 py-2.5 text-base border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-brand-purple/40" />
+            <a id="lpg-psi" href="https://pagespeed.web.dev/" target="_blank" rel="noopener" class="px-4 py-2.5 text-sm font-semibold text-brand-navy border border-gray-200 rounded-xl hover:border-brand-purple text-center">Check speed ↗</a>
+          </div>
+        </div>
+        <ol id="lpg-list" class="space-y-3">
+          {checks.map((c, i) => (
+            <li class="bg-white rounded-2xl border border-gray-200 p-4">
+              <p class="text-xs font-semibold text-gray-400">{i + 1}. {c.g}</p>
+              <p class="font-semibold text-brand-navy mt-1">{c.q}</p>
+              <div class="flex gap-2 mt-3" role="radiogroup" aria-label={c.q}>
+                <label class="lpg-opt"><input type="radio" name={`q${i}`} value="1" class="sr-only peer" /><span class="peer-checked:bg-green-600 peer-checked:text-white peer-checked:border-green-600 peer-focus-visible:ring-2 ring-brand-purple/40">Yes</span></label>
+                <label class="lpg-opt"><input type="radio" name={`q${i}`} value="0" class="sr-only peer" /><span class="peer-checked:bg-red-600 peer-checked:text-white peer-checked:border-red-600 peer-focus-visible:ring-2 ring-brand-purple/40">No</span></label>
+                <label class="lpg-opt"><input type="radio" name={`q${i}`} value="?" class="sr-only peer" /><span class="peer-checked:bg-gray-700 peer-checked:text-white peer-checked:border-gray-700 peer-focus-visible:ring-2 ring-brand-purple/40">Not sure</span></label>
+              </div>
+              <p class="lpg-fix hidden mt-3 text-sm text-gray-700 bg-amber-50 border border-amber-200 rounded-lg p-3"><strong>Fix:</strong> {c.fix}</p>
+            </li>
+          ))}
+        </ol>
+      </div>
+      <aside class="lg:sticky lg:top-24 bg-white rounded-2xl border border-gray-200 p-6 text-center">
+        <p class="text-sm font-semibold text-gray-500">Your score</p>
+        <p class="text-5xl font-black text-brand-navy my-2"><span id="lpg-score">0</span><span class="text-2xl text-gray-400">/12</span></p>
+        <p id="lpg-verdict" class="text-sm text-gray-600">Answer the checks to see your score.</p>
+        <p id="lpg-left" class="text-xs text-gray-500 mt-2"></p>
+        <a href="https://app.pulsecro.com/auth/sign-up" class="mt-5 block px-4 py-3 text-sm font-bold text-white rounded-xl bg-brand-gradient hover:opacity-90">Test your fixes with A/B tests, free →</a>
+        <p class="text-xs text-gray-500 mt-3">Nothing you enter leaves your browser.</p>
+      </aside>
+    </div>
+  </section>
+
+  <section class="py-12 bg-white">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6 text-gray-700 leading-relaxed">
+      <h2 class="text-2xl font-extrabold text-brand-navy">Questions</h2>
+      {faqs.map(f => (<div><h3 class="font-bold text-brand-navy">{f.q}</h3><p>{f.a}</p></div>))}
+    </div>
+  </section>
+</ToolLayout>
+
+<style>
+  .lpg-opt span { display: inline-block; padding: 0.5rem 1rem; border: 1px solid #e5e7eb; border-radius: 0.75rem; font-size: 0.875rem; font-weight: 600; cursor: pointer; min-height: 44px; line-height: 1.75rem; }
+</style>
+
+<script is:inline>
+(function () {
+  var list = document.getElementById('lpg-list');
+  function update() {
+    var items = list.querySelectorAll('li'), score = 0, answered = 0;
+    items.forEach(function (li, i) {
+      var v = (li.querySelector('input:checked') || {}).value;
+      if (v !== undefined) answered++;
+      if (v === '1') score++;
+      li.querySelector('.lpg-fix').classList.toggle('hidden', !(v === '0' || v === '?'));
+    });
+    document.getElementById('lpg-score').textContent = score;
+    var verdict = answered < items.length ? 'Keep going: answer all 12.' :
+      score >= 10 ? 'Strong page. A/B test your next idea instead of guessing.' :
+      score >= 7 ? 'Good base. Fix the gaps shown in yellow, headline and button first.' :
+      'Lots of easy wins. Fix the yellow items before spending more on traffic.';
+    document.getElementById('lpg-verdict').textContent = verdict;
+    document.getElementById('lpg-left').textContent = answered < items.length ? (items.length - answered) + ' checks left' : '';
+  }
+  list.addEventListener('change', update);
+  var url = document.getElementById('lpg-url'), psi = document.getElementById('lpg-psi');
+  url.addEventListener('input', function () {
+    var u = url.value.trim();
+    psi.href = /^https?:\/\/\S+\.\S+/.test(u) ? 'https://pagespeed.web.dev/analysis?url=' + encodeURIComponent(u) + '&form_factor=mobile' : 'https://pagespeed.web.dev/';
+  });
+})();
+</script>
