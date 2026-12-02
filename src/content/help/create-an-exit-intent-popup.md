@@ -32,6 +32,14 @@ An exit-intent popup appears when a visitor moves their cursor to leave the page
 
 To change the popup later, stop the experience first. The editor is locked while it is live.
 
+## How it works on phones
+
+Phones have no mouse leaving the window. There, the popup shows when a visitor scrolls back up quickly after reading, or comes back to your tab after switching away. It only arms after the delay you set.
+
+## Seeing it yourself again
+
+Each visitor sees the popup at most as often as its frequency allows, and that includes you. While it is live, click **See it again on your site** at the top of the experience. It opens your page and makes your browser forget that it already saw the popup.
+
 ## See the results
 
 Open the experience and click **Reports**. You will see **Impressions**, **Sessions**, **CTA Clicks**, **Dismissals** and **Dismiss Rate**, plus a daily breakdown. If your popup collects details, such as an email capture, the entries appear under **Form Submissions**. Leads are always saved, even if you go over your monthly event limit.
