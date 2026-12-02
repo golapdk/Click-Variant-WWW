@@ -72,6 +72,22 @@ const schemas = [
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- PulseCRO snippet directly in <head> (CRO 283-285): loads before GTM so A/B tests don't flicker; the anti-flicker
+         part only hides the page while an A/B or redirect test is live, for at most 1 s. Container 17 = pulsecro.com
+         (consent mode on). After deploying, remove the PulseCRO tag from GTM so it isn't loaded twice. -->
+    <script is:inline>(function(w,e,b,s,i){
+  if(w.localStorage&&w.localStorage.getItem('__cv_af_needed')==='1'){
+    var af=e.createElement('style');af.id='__cv_af';af.textContent='html{opacity:0!important;transition:opacity 0.15s}';e.head.appendChild(af);
+    w.__cv_aft=setTimeout(function(){var el=e.getElementById('__cv_af');if(el)el.remove();},1000);
+  }
+  w.we=w.we||function(){(w.we.q=w.we.q||[]).push(arguments)};
+  w._settings={cid:'IN-480-UU-NQ'};
+  var origin=encodeURIComponent(w.location.origin);
+  s=e.getElementsByTagName('head')[0];
+  i=e.createElement('script');i.async=1;
+  i.src=b+w._settings.cid+'&origin='+origin;
+  s.appendChild(i);
+})(window,document,'https://app.pulsecro.com/api/ab-tool/script.min.js?id=');</script>
 
     <!-- Primary SEO -->
     <title>{fullTitle}</title>
