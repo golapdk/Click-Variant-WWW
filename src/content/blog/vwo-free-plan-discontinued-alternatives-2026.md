@@ -8,9 +8,9 @@ faqs:
   - q: "Did VWO discontinue its free plan?"
     a: "Yes. As of mid-2026, VWO's free Starter plan is no longer available for new signups, and VWO has removed public pricing from its website — plans are now quoted through a demo/sales process and billed by monthly tracked users (MTU). Existing free-tier accounts are being pushed toward paid tiers. If you relied on VWO Starter, you need a migration plan: export your historical experiment data while you still have account access, because test results cannot be transferred between platforms."
   - q: "What is the best free alternative to VWO's Starter plan?"
-    a: "It depends on who runs your tests. If your team is developer-led, GrowthBook's open-source core is powerful but has no visual editor — every test is code. If you're a marketing team that used VWO for its point-and-click editor, Pulse CRO's free plan is the closest like-for-like: visual A/B tests, full reports and statistical significance, exit-intent popups, and heatmap experiments — all free, with paid plans starting at $20/month (~₹1,856) rather than enterprise MTU pricing."
+    a: "It depends on who runs your tests. If your team is developer-led, GrowthBook's open-source core is powerful but developer-first — most tests are code. If you're a marketing team that used VWO for its point-and-click editor, Pulse CRO's free plan is the closest like-for-like: visual A/B tests, full reports and statistical significance, exit-intent popups, and heatmap experiments — all free, with paid plans starting at $20/month (~₹1,856) rather than enterprise MTU pricing."
   - q: "Why did VWO move upmarket?"
-    a: "After Wingify's acquisition by private equity, VWO's pricing has moved steadily toward enterprise: MTU-based billing, renewal increases that Indian SaaS teams have publicly reported at 2–3x, advanced features unbundled into add-ons, and now sales-gated pricing. That model works for large enterprises with procurement teams. It leaves self-serve SMBs, startups, and agencies — the users the free plan served — looking for tools priced for them."
+    a: "VWO's pricing and packaging have changed in recent years, moving steadily toward enterprise: MTU-based billing, sharp renewal increases that some Indian SaaS teams have publicly complained about, advanced features unbundled into add-ons, and now sales-gated pricing. That model works for large enterprises with procurement teams. It leaves self-serve SMBs, startups, and agencies — the users the free plan served — looking for tools priced for them."
   - q: "Can I migrate my VWO test history to another tool?"
     a: "No A/B testing platform can import another platform's raw experiment data with statistical integrity — visitor bucketing and conversion attribution are platform-specific. Before your VWO access lapses: export every completed experiment report (winner, lift, confidence, dates, screenshots of variants), save your audience/targeting definitions, and document your goal setup. You'll recreate the setup in the new tool, but you keep the institutional knowledge of what won and why."
 seoTitle: "VWO Free Plan Gone: Free A/B Testing Alternatives"
@@ -25,8 +25,8 @@ If you're one of the teams this strands, this post is the practical version of w
 Three moves, all pointing the same direction:
 
 1. **The free Starter plan is discontinued** for new users. The entry point into VWO is now a paid conversation.
-2. **Public pricing is gone.** Where the site once listed plan prices, there's now a demo request. Community reports and our own checks put entry-level paid plans at roughly **$490+/month billed annually** for SMB tiers, scaling with MTU — with teams past 100K MTU reporting effective costs around **$665/month and up**, before add-ons.
-3. **Renewal increases keep surfacing.** Through 2026, Indian SaaS teams have publicly posted about 2–3x renewal jumps on MTU billing — what we've been calling the [VWO renewal shock](https://pulsecro.com/blog/vwo-renewal-shock-guide-2026) — and the [MTU billing model](https://pulsecro.com/blog/vwo-mtu-billing-guide) means your bill scales with traffic whether or not you run more tests.
+2. **Public pricing is gone.** Where the site once listed plan prices, there's now a demo request. As of July 2026, community reports and our own checks put entry-level paid plans at roughly **$490+/month billed annually** for SMB tiers, scaling with MTU — with teams past 100K MTU reporting effective costs around **$665/month and up**, before add-ons.
+3. **Renewal increases keep surfacing.** Through 2026, some Indian SaaS teams have publicly posted about steep renewal jumps on MTU billing — what we've been calling the [VWO renewal shock](https://pulsecro.com/blog/vwo-renewal-shock-guide-2026) — and the [MTU billing model](https://pulsecro.com/blog/vwo-mtu-billing-guide) means your bill scales with traffic whether or not you run more tests.
 
 None of this makes VWO a bad product. It makes VWO an **enterprise product**. The uncomfortable part is that the free tier was how startups, D2C brands, and agencies in India and Southeast Asia — VWO's home market — could use it at all.
 
@@ -52,11 +52,11 @@ Pulse CRO's free plan is the closest replacement for what VWO Starter actually d
 - **Heatmap experiments free** — click tracking without a separate tool
 - **Popup templates** — 9 built-in templates with a free time-delay trigger
 
-Where money enters: Pro is **$20/month (~₹1,856)** for CSV/PDF export, shared report links, redirect tests, audience rules, and all four popup triggers — a different universe from MTU-based enterprise pricing. For Indian teams, that's roughly 1/13th of VWO's reported entry pricing. (Compare tools side-by-side in our [India CRO tools comparison](https://pulsecro.com/blog/cro-tools-comparison-india-2026).)
+Where money enters: Pro is **$20/month (~₹1,856)** for CSV/PDF export, shared report links, redirect tests, audience rules, and all four popup triggers — a different universe from MTU-based enterprise pricing. For Indian teams, that's a small fraction of VWO's reported entry pricing as of July 2026. (Compare tools side-by-side in our [India CRO tools comparison](https://pulsecro.com/blog/cro-tools-comparison-india-2026).)
 
 ### If developers run your tests: GrowthBook (open source)
 
-GrowthBook's open-source core is genuinely free if you self-host, with solid feature-flagging and experiment analysis. The catch is unchanged in 2026: **there is no visual editor** — the maintainers have closed the request as won't-fix — so every experiment is an engineering ticket. If your bottleneck was "marketing can't ship tests without devs," GrowthBook recreates that bottleneck by design.
+GrowthBook's open-source core is genuinely free if you self-host, with solid feature-flagging and experiment analysis. The catch is unchanged in 2026: **it is developer-first**, so most experiments are an engineering ticket. If your bottleneck was "marketing can't ship tests without devs," GrowthBook recreates that bottleneck by design.
 
 ### If you only need behavior insight, not testing: Microsoft Clarity
 
@@ -64,7 +64,7 @@ Clarity is free, excellent at session recordings and heatmaps, and has been [rap
 
 ### The honorable mentions
 
-- **Convert.com, AB Tasty, Optimizely** — capable platforms, all priced for enterprise; AB Tasty has [pulled back from SEA self-serve](https://pulsecro.com/blog/ab-tasty-alternative-singapore-2026).
+- **Convert.com, AB Tasty, Optimizely** — capable platforms, all priced for enterprise; AB Tasty [sells through enterprise sales in SEA](https://pulsecro.com/blog/ab-tasty-alternative-singapore-2026).
 - **Google Optimize** — still discontinued; if you're finding this post from an old migration guide, that door closed in 2023.
 
 Our full [free CRO tools roundup for India](https://pulsecro.com/blog/best-free-cro-tools-india-2026) covers the wider stack — analytics, forms, and testing.

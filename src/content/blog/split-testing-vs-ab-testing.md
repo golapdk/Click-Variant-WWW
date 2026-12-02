@@ -57,7 +57,7 @@ Multivariate testing sounds efficient, but it requires significantly more traffi
 
 ## Why the Confusion Persists
 
-Shopify Rollouts uses "split" in its interface. Optimizely historically talked about "A/B experiments." Google Optimize (discontinued in 2023) used "experience variants." The consolidation of VWO and AB Tasty in early 2026 created more terminology inconsistency as both platforms merged their interfaces.
+Shopify Rollouts uses "split" in its interface. Optimizely historically talked about "A/B experiments." Google Optimize (discontinued in 2023) used "experience variants." Vendors' changing pricing, packaging and product names in recent years have added to the terminology inconsistency.
 
 The underlying methodology is the same. You split traffic, show different experiences, measure outcomes, and pick a winner when you've reached statistical significance. Whether you call it split testing or A/B testing, the maths doesn't care.
 
@@ -77,7 +77,7 @@ Pulse CRO provides both. Use the [A/B test significance calculator](/tools/ab-te
 
 For India/SEA teams specifically, this calculation matters more than in most markets:
 
-If your page converts at 2% (roughly the India D2C benchmark), you need approximately 5,000 visitors per variation to detect a 20% improvement with 95% confidence. That's 10,000 total visitors to run a clean two-variation test.
+For example, if your page converts at 2%, you need approximately 5,000 visitors per variation to detect a 20% improvement with 95% confidence. That's 10,000 total visitors to run a clean two-variation test.
 
 If your traffic is lower than this — say, 300 visitors per week — you should still run tests, but you need to be patient. Set a minimum test duration of 4 weeks regardless of what the significance calculator shows, to account for weekly traffic patterns. Use the [sample size calculator](/tools/sample-size-calculator/) to know exactly how long your test needs to run before you can trust the result.
 
@@ -93,7 +93,7 @@ Both types include the same full analytics suite: conversion tracking, custom ob
 
 ## The Practical Answer for Most Teams
 
-For 90% of CRO work, element-level A/B testing is the right approach. It's faster to set up, requires less traffic per test, and gives you clear answers on specific variables.
+For most CRO work, element-level A/B testing is the right approach. It's faster to set up, requires less traffic per test, and gives you clear answers on specific variables.
 
 Use redirect testing when you've exhausted element-level optimisation on a page and you want to test a fundamentally different approach — a completely different layout, a different page builder, or a different angle on your value proposition.
 

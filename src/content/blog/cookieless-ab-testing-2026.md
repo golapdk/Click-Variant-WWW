@@ -127,9 +127,9 @@ PulseCRO's lightweight JS SDK is designed to work with consent management platfo
 
 **Sample size impact:** If a portion of your users deny cookie consent, they won't be included in your experiments. This reduces your effective sample size and increases the time needed to [reach statistical significance](https://pulsecro.com/blog/ab-testing-sample-size-calculator/).
 
-**Rule of thumb:** Expect 15–30% of users to deny cookie consent in European markets, 5–15% in Indian and SEA markets where DPDP and similar laws are earlier stage. This is significant but manageable if you plan for it.
+**Rule of thumb:** Expect a noticeable share of users to deny cookie consent in European markets, and usually a smaller share in Indian and SEA markets where DPDP and similar laws are earlier stage. This is significant but manageable if you plan for it.
 
-**What to do:** Add 20–30% to your expected sample size when calculating test duration. PulseCRO's sample size calculator factors this in if you input your expected traffic.
+**What to do:** Pad your expected sample size (by your measured consent-denial rate) when calculating test duration. PulseCRO's sample size calculator factors this in if you input your expected traffic.
 
 ---
 

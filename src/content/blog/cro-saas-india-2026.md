@@ -8,11 +8,11 @@ image: /blog/images/cro-saas-india-2026.png
 imageAlt: "CRO for B2B SaaS in India: Demo Pages, Trial Activation, and Pricing Pages"
 faqs:
   - q: "What is a good demo request conversion rate for B2B SaaS in India?"
-    a: "For Indian B2B SaaS companies, a demo request conversion rate of 3–6% from organic landing page traffic is typical. Above 8% is excellent. The biggest variable is traffic quality — account-based or high-intent organic traffic converts far better than paid broad-match traffic."
+    a: "For Indian B2B SaaS companies, demo request conversion rates from organic landing page traffic vary widely by product and audience. The biggest variable is traffic quality — account-based or high-intent organic traffic converts far better than paid broad-match traffic."
   - q: "How do I improve free trial activation for my SaaS product in India?"
     a: "Focus on reducing time-to-first-value. A/B test your onboarding flow: shorter sign-up form vs full qualification form, guided tour vs self-service, first-session task suggestion vs blank canvas. For Indian SaaS, WhatsApp onboarding support often outperforms email for first-week activation."
   - q: "What should I A/B test on my SaaS pricing page?"
-    a: "High-impact pricing page tests for Indian B2B SaaS: annual vs monthly billing toggle (which is the default?), INR vs USD pricing display (especially for Indian-focused plans), plan name labels (Starter/Growth/Scale vs Basic/Pro/Enterprise), and the placement of your 'most popular' flag. These tests typically yield 10–30% variation in trial start rates."
+    a: "High-impact pricing page tests for Indian B2B SaaS: annual vs monthly billing toggle (which is the default?), INR vs USD pricing display (especially for Indian-focused plans), plan name labels (Starter/Growth/Scale vs Basic/Pro/Enterprise), and the placement of your 'most popular' flag. These tests can produce meaningful variation in trial start rates."
   - q: "Should Indian SaaS companies show INR pricing or USD pricing?"
     a: "Test it. Indian companies with primarily Indian customers convert better with INR pricing — it removes currency conversion anxiety and signals the product is designed for the Indian market. Companies targeting Indian enterprise teams or global customers may convert better with USD pricing that signals international credibility."
 ---
@@ -66,7 +66,7 @@ The specificity test: "30 minutes" often increases conversion because it reduces
 
 Most B2B SaaS pages put social proof at the bottom of the page, below the fold. Test moving your 3–5 most recognisable customer logos immediately below the CTA button — before the form, not after.
 
-For Indian B2B SaaS, Indian customer logos outperform global logos for Indian buyers. "Used by teams at Learnyst, Rocketlane, and [your customers]" converts better than "Used by 200 companies globally" for the Indian B2B audience.
+For Indian B2B SaaS, Indian customer logos outperform global logos for Indian buyers. "Used by teams at [Indian Customer A], [Indian Customer B], and more" converts better than "Used by 200 companies globally" for the Indian B2B audience.
 
 **Test 4: The video vs no video question**
 
@@ -112,7 +112,7 @@ The guided task wins for most B2B SaaS — it defines success for the user inste
 
 Day 1 activation email (sent 1 hour after sign-up) vs Day 0 activation email (sent within 10 minutes of sign-up). For Indian users who sign up and then get distracted by other work, the 10-minute email captures them while the product is still in their browser.
 
-Also test: WhatsApp onboarding check-in at 24 hours vs email. Indian B2B professionals use WhatsApp more consistently than email for quick replies. Teams like Leena AI and Zomentum report significantly higher onboarding response rates via WhatsApp than email.
+Also test: WhatsApp onboarding check-in at 24 hours vs email. Indian B2B professionals use WhatsApp more consistently than email for quick replies. For many Indian B2B audiences, WhatsApp check-ins get noticeably faster replies than email — test it on yours.
 
 ---
 
@@ -152,7 +152,7 @@ The test: take your current plan names and try one alternative set. Measure not 
 
 The "most popular" flag on pricing pages creates anchoring — it tells undecided buyers which plan other customers chose. The question is whether it should be on your mid-tier (where you want most new customers) or your highest tier (to anchor the decision-making higher).
 
-For Indian B2B SaaS, mid-tier "most popular" badges typically increase mid-tier selection by 15–25%. Test the badge on different plans and measure the distribution of trial starts across tiers.
+For Indian B2B SaaS, mid-tier "most popular" badges often increase mid-tier selection. Test the badge on different plans and measure the distribution of trial starts across tiers.
 
 ---
 
@@ -177,7 +177,7 @@ Use Pulse CRO's [sample size calculator](/tools/sample-size-calculator/) before 
 
 Every team runs pricing page tests. Almost nobody tests the page-to-demo **transition moment** — specifically, what happens to visitors who click "Book a Demo" and land on a Calendly or HubSpot scheduling page.
 
-That scheduling page is not Pulse CRO territory — but the friction between clicking "Book a Demo" and actually booking is real. Reduce the number of steps from the pricing page CTA to a confirmed demo booking, and you'll recover 10–20% of the leads who currently drop between clicking the button and completing the booking.
+That scheduling page is not Pulse CRO territory — but the friction between clicking "Book a Demo" and actually booking is real. Reduce the number of steps from the pricing page CTA to a confirmed demo booking, and you'll recover some of the leads who currently drop between clicking the button and completing the booking.
 
 This is a process optimisation test, not a CRO tool test. But it compounds with everything else you do on the pricing page.
 

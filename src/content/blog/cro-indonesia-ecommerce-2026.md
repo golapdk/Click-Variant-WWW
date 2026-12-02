@@ -1,6 +1,6 @@
 ---
 title: "CRO for Indonesian eCommerce: A/B Testing in Southeast Asia's Biggest Market"
-description: "Indonesia has 270 million people, a 42% ecommerce growth rate, and almost no dedicated CRO tooling. Here's how Indonesian brands can start A/B testing today."
+description: "Indonesia has one of the world's largest populations, fast-growing ecommerce, and little dedicated CRO tooling. Here's how Indonesian brands can start A/B testing today."
 pubDate: 2026-04-28
 author: "PulseCRO Team"
 tags: ["indonesia", "southeast asia", "ecommerce", "cro"]
@@ -11,14 +11,14 @@ faqs:
   - q: "What are the best A/B testing tools for Indonesian ecommerce?"
     a: "Most enterprise tools (Optimizely, AB Tasty) are priced for US/EU markets and are inaccessible for Indonesian SMBs. PulseCRO at $20/month is built for exactly this gap — English-language support, no MTU caps, works on any platform."
   - q: "What is the average conversion rate for Indonesian ecommerce?"
-    a: "Indonesian ecommerce conversion rates average 1.8–2.5% depending on the category. Mobile commerce dominates at over 70% of transactions. This combination makes mobile-first A/B testing especially high-ROI."
+    a: "Indonesian ecommerce conversion rates vary by category and are often modest. Mobile commerce dominates, with most transactions happening on a smartphone. This combination makes mobile-first A/B testing especially high-ROI."
 ---
 
 # CRO for Indonesian eCommerce: A/B Testing in Southeast Asia's Biggest Market
 
 Indonesia is one of the most underserved ecommerce markets in the world when it comes to CRO tooling.
 
-The numbers tell the story: 270 million people, the world's 4th largest population. An ecommerce market projected to hit $130 billion by 2030. A digital consumer base that grew 37% in 2024 alone. Mobile-first commerce at scale — 70%+ of Indonesian ecommerce transactions happen on a smartphone.
+The fundamentals tell the story: the world's 4th largest population, a large and fast-growing ecommerce market, and a quickly expanding digital consumer base. Mobile-first commerce at scale — most Indonesian ecommerce transactions happen on a smartphone.
 
 And yet, almost no affordable CRO tooling exists for Indonesian brands that aren't Tokopedia or GoTo-level enterprises.
 
@@ -38,7 +38,7 @@ Indonesia has a fast-growing SaaS ecosystem. BukuWarung (SMB bookkeeping SaaS), 
 
 ### The Mobile-First Reality
 
-If there's one thing that defines Indonesian ecommerce CRO, it's this: test for mobile first. 72% of Indonesian internet users access the web exclusively on mobile. Desktop-first A/B test designs that work in the US or Europe will fail in Indonesia because the user's screen size, interaction model, and data connection speed are fundamentally different.
+If there's one thing that defines Indonesian ecommerce CRO, it's this: test for mobile first. A large share of Indonesian internet users access the web only on mobile. Desktop-first A/B test designs that work in the US or Europe will fail in Indonesia because the user's screen size, interaction model, and data connection speed are fundamentally different.
 
 This has specific implications for what to test:
 
@@ -103,13 +103,13 @@ Indonesian consumers frequently prefer to message a brand on WhatsApp before pur
 Add the PulseCRO snippet to your site's `<head>` tag. Works on Shopify, WooCommerce, custom PHP, and any platform that lets you edit the HTML. Takes 10 minutes.
 
 **Step 2 — Define mobile-first variants**
-When building your test variants in the visual editor, preview and edit them in mobile viewport first. Indonesian traffic is 70%+ mobile — a variant that looks good on desktop but breaks on mobile will produce skewed results.
+When building your test variants in the visual editor, preview and edit them in mobile viewport first. Indonesian traffic is mostly mobile — a variant that looks good on desktop but breaks on mobile will produce skewed results.
 
 **Step 3 — Set your conversion goal**
 For ecommerce: use a page visit goal on your order confirmation URL, or a click goal on your "Place Order" button. For lead generation: use a click goal on your WhatsApp chat button or a page visit goal on your thank-you page.
 
 **Step 4 — Calculate your required sample size**
-Use the [sample size calculator](/tools/sample-size-calculator/) to determine how many visitors you need to reach statistical significance. With typical Indonesian D2C conversion rates (1.8–2.5%), you'll need approximately:
+Use the [sample size calculator](/tools/sample-size-calculator/) to determine how many visitors you need to reach statistical significance. For example, with Indonesian D2C conversion rates around 2%, you'll need approximately:
 - 2% baseline conversion, detecting a 15% relative improvement: ~4,200 visitors per variant
 - At 500 daily visitors: run the test for ~17 days
 

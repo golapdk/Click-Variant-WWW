@@ -12,7 +12,7 @@ faqs:
   - q: "Can I run geo-targeted A/B tests for different SEA markets from one experiment?"
     a: "Yes. PulseCRO's audience targeting lets you create market-specific variants in a single experiment. For example, you can show different trust signals to Singapore visitors versus Malaysian visitors, all tracked in one unified report."
   - q: "What is the average conversion rate for Singapore SaaS startups?"
-    a: "Singapore SaaS landing pages typically convert at 2.5–5% for demo requests. Top performers (with active CRO programmes) reach 8–12%. Singapore buyers are digital-savvy and respond well to social proof, pricing transparency, and localised trust signals."
+    a: "There is no reliable published benchmark for Singapore SaaS demo-request rates — it varies widely by traffic source and price point. Top performers with active CRO programmes convert noticeably better than the typical page. Singapore buyers are digital-savvy and respond well to social proof, pricing transparency, and localised trust signals."
   - q: "Is PulseCRO compliant with Singapore's PDPA?"
     a: "PulseCRO tracks aggregate conversion data (page views, clicks, conversions) and does not collect personally identifiable information (PII) by default. No cookies beyond session-based experiment assignment are set. For PDPA compliance, this falls within standard analytics data collection."
 ---
@@ -25,20 +25,20 @@ If you're building a SaaS product or D2C brand in Singapore — or expanding fro
 
 ## Why A/B Testing Matters More in SEA Than You Think
 
-Southeast Asia's ecommerce market hit $159B GMV in 2024 and is heading to $215-230B by end of 2026. But the conversion rates across the region tell a different story.
+Southeast Asia's ecommerce market is large and growing fast. But the conversion rates across the region tell a different story.
 
-**Singapore conversion benchmarks (2026):**
-- B2B SaaS landing page: 3–6% visitor-to-lead (global median: 5–8%)
-- D2C ecommerce: 1.5–2.5% (Singapore), 1.2–1.8% (Indonesia/Malaysia)
-- App download conversion: 8–12% from landing page traffic
+**Rough reference ranges (indicative only, not from a published study):**
+- B2B SaaS landing page: low-to-mid single-digit visitor-to-lead
+- D2C ecommerce: low single digits, often lower in Indonesia/Malaysia than Singapore
+- App download conversion: higher than either, from landing page traffic
 
-The gap between Singapore's numbers and global top-performers is entirely closeable through systematic A/B testing. The brands winning in Singapore are running 3–5 concurrent experiments at all times.
+Much of the gap between typical pages and top performers can be closed through systematic A/B testing. The brands winning in Singapore tend to keep several experiments running at all times.
 
 What makes Singapore different from testing in India or the US:
 - **Multilingual audience**: English + Mandarin + Malay + Tamil — headlines that work in English may underperform for Chinese-speaking buyers
 - **Trust signals**: Security certifications (ISO 27001, SOC 2) are more conversion-relevant in regulated Singapore industries
 - **Price sensitivity**: Singapore B2B buyers have higher willingness to pay than SEA averages but want to see clear ROI before committing
-- **Mobile-first**: 89% of Singapore internet users are on mobile — test for mobile conversion, not desktop
+- **Mobile-first**: Most Singapore internet users browse on mobile — test for mobile conversion, not desktop
 
 ---
 
@@ -64,9 +64,9 @@ PulseCRO was built for startups and growth teams in emerging markets. The $20/mo
 
 ### 2. Mozark — Enterprise SEA Testing Platform
 
-**Price:** Enterprise, requires quote (raised $40M Series B, March 2026)
+**Price:** Enterprise, requires quote
 
-Mozark is Singapore-headquartered and raised $40M in March 2026 to expand its digital experience testing platform across Southeast Asia. Their focus is enterprise digital transformation — banks, telcos, large retail.
+Mozark is Singapore-headquartered and is expanding its digital experience testing platform across Southeast Asia. Their focus is enterprise digital transformation — banks, telcos, large retail.
 
 **Best for:** Enterprise companies (300+ employees) with dedicated CRO teams and complex testing needs across multiple SEA markets.
 
@@ -74,21 +74,21 @@ Mozark is Singapore-headquartered and raised $40M in March 2026 to expand its di
 
 ---
 
-### 3. VWO — Full-Featured but Post-Merger Expensive
+### 3. VWO — Full-Featured but Expensive
 
-**Price:** Starts at $314/month after the AB Tasty merger (January 2026)
+**Price:** Paid plans start at a few hundred dollars a month (around $314/month as of April 2026)
 
-VWO was the go-to enterprise A/B testing tool for SEA's growing tech companies. Post-merger, pricing has moved significantly upward. The free tier was discontinued.
+VWO was the go-to enterprise A/B testing tool for SEA's growing tech companies. Its pricing and packaging have changed in recent years, and it increasingly targets larger teams.
 
 **Worth it if:** You're a Series C+ company with a dedicated CRO function and need session recordings, full heatmaps, and an established support team.
 
-**Not worth it if:** You're a startup testing for the first time — $314/month is difficult to justify before you've proven ROI.
+**Not worth it if:** You're a startup testing for the first time — a few hundred dollars a month is difficult to justify before you've proven ROI.
 
 ---
 
 ### 4. Convert.com — Best for Privacy-First Teams
 
-**Price:** From $99/month
+**Price:** From $99/month (as of April 2026)
 
 Convert positions itself as the privacy-first alternative to VWO and Optimizely. GDPR-compliant, PDPA-compatible, EU data residency option. Strong for Singapore teams with European customers or strict compliance requirements.
 
@@ -111,7 +111,7 @@ GrowthBook is popular among Singapore's developer-heavy SaaS startups who want f
 If you're just starting your testing program in Singapore, here are the five highest-leverage experiments for the local market:
 
 ### Test 1: Language Toggle
-Singapore's audience is genuinely multilingual. Test whether a Mandarin-language version of your hero section increases engagement from Chinese-speaking visitors. Even 15–20% of your traffic responding better to Mandarin content can meaningfully change your conversion rate.
+Singapore's audience is genuinely multilingual. Test whether a Mandarin-language version of your hero section increases engagement from Chinese-speaking visitors. Even a minority of your traffic responding better to Mandarin content can meaningfully change your conversion rate.
 
 **What to test:** English hero vs. Mandarin hero — serve based on browser language settings.
 
@@ -131,7 +131,7 @@ For Singapore buyers, pricing anchored in SGD feels local. USD can feel like an 
 **What to test:** Pricing page showing $20 USD vs. S$27 SGD — track demo/trial conversion rate.
 
 ### Test 5: Mobile CTA Size and Position
-With 89% of Singapore users on mobile, your CTA needs to be optimised for thumb navigation. For a deeper mobile testing playbook, see our [mobile A/B testing guide for the India/SEA market](https://pulsecro.com/blog/mobile-ab-testing-india-2026/). Test CTA placement (above fold vs. sticky bottom), size, and copy specifically for mobile visitors.
+With most Singapore users on mobile, your CTA needs to be optimised for thumb navigation. For a deeper mobile testing playbook, see our [mobile A/B testing guide for the India/SEA market](https://pulsecro.com/blog/mobile-ab-testing-india-2026/). Test CTA placement (above fold vs. sticky bottom), size, and copy specifically for mobile visitors.
 
 **What to test:** Fixed-position bottom CTA bar vs. inline above-fold CTA — track mobile-specific conversion.
 
@@ -139,9 +139,9 @@ With 89% of Singapore users on mobile, your CTA needs to be optimised for thumb 
 
 ## Singapore Conversion Benchmarks to Know
 
-Use these when setting goals for your experiments:
+These are rough, illustrative ranges (not from a published study) to sanity-check your goals — your own baseline matters more:
 
-| Page Type | Singapore Median | Top 10% |
+| Page Type | Typical (illustrative) | Strong (illustrative) |
 |-----------|-----------------|---------|
 | SaaS sign-up page | 3–4% | 8–12% |
 | Demo request page | 2–3% | 6–8% |
@@ -149,7 +149,7 @@ Use these when setting goals for your experiments:
 | D2C product page (add to cart) | 2–3% | 5–8% |
 | App download landing page | 10–12% | 20–25% |
 
-If you're at median, getting to top-10% is a 2–3x improvement. That's not a product problem — it's a testing problem.
+If you're at the typical end, getting to the strong end can be a 2–3x improvement. That's not a product problem — it's a testing problem.
 
 ---
 

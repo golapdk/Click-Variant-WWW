@@ -21,7 +21,7 @@ So the 2026 playbook starts from a different premise: **social proof is evidence
 
 In rough order of strength for SMB and D2C sites:
 
-1. **Specific outcomes** — "D2C brands on Pulse CRO cut RTO 15–25% with prepaid nudges" beats any happy-customer count, because it describes the visitor's future, not your past.
+1. **Specific outcomes** — "Stores using our prepaid nudge cut RTO by [your measured %]" beats any happy-customer count, because it describes the visitor's future, not your past.
 2. **Aggregate scale with texture** — "12,400 orders shipped last quarter" (dated, specific) over "thousands of customers" (neither).
 3. **Ratings + volume** — 4.6★ means nothing alone; 4.6★ from 900 reviews is evidence.
 4. **Recognizable logos** — strongest in B2B, where "companies like mine use this" is most of the decision.
@@ -31,7 +31,7 @@ In rough order of strength for SMB and D2C sites:
 
 The Social Proof template in Pulse CRO's popup system (stat number + label + subtext + CTA) is deliberately shaped for one number and one claim. Deploy it where that number answers the live question:
 
-- **Pricing page** → segment proof: "Trusted by 400+ Indian SaaS and D2C teams" with a [click trigger](https://pulsecro.com/blog/popup-trigger-types-guide-2026/) on "See who uses us" — opt-in proof outperforms interruptive proof
+- **Pricing page** → segment proof: "Trusted by [N]+ teams like yours" (only with a real, current count) with a [click trigger](https://pulsecro.com/blog/popup-trigger-types-guide-2026/) on "See who uses us" — opt-in proof outperforms interruptive proof
 - **Product page** → scale + rating on scroll-50%: the visitor has read the pitch; now corroborate it
 - **Checkout** → safety proof (payments processed, easy-returns count) — though test a static trust bar first; checkout popups need to clear a high bar
 - **Exit-intent** → the strongest single stat you own, as the closing argument for leavers

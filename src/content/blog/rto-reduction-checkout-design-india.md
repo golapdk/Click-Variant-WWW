@@ -12,14 +12,14 @@ faqs:
   - q: "Should I make phone verification mandatory at checkout?"
     a: "Verify the number's format and reachability, but think carefully before adding an OTP step to the checkout itself. An OTP adds friction at the highest-intent moment. A good compromise is validating format inline and confirming the number by message after the order is placed, before dispatch."
   - q: "How much does a failed COD delivery cost?"
-    a: "Typically ₹300-600 per order in forward and reverse logistics alone, before accounting for the packaging, the handling, and the fact that the returned unit often cannot be resold at full value. That number is what makes a small prepaid incentive obviously worth paying."
+    a: "Often several hundred rupees per order in forward and reverse logistics alone, before accounting for the packaging, the handling, and the fact that the returned unit often cannot be resold at full value. That number is what makes a small prepaid incentive obviously worth paying."
   - q: "Can I A/B test checkout changes during the festive season?"
     a: "Not after the freeze. Structural checkout changes should be locked from 8 October through the Diwali window. Ship the unambiguous fixes before 2 October, test only the one change that has a genuine trade-off, and freeze the rest."
 ---
 
 Your returns number belongs to operations. Your conversion rate belongs to growth. And the decision that produced the returned parcel was made in a form field that neither team owns.
 
-Indian D2C treats RTO as a logistics cost, which is why it never gets fixed. [58% COD returns in the festive quarter is a conversion problem](/blog/cod-returns-cro-india-2026/), and this post is the field-by-field version of the fix — what to actually change in your checkout, in what order, before the 8 October freeze.
+Indian D2C treats RTO as a logistics cost, which is why it never gets fixed. [High COD return rates in the festive quarter are a conversion problem](/blog/cod-returns-cro-india-2026/), and this post is the field-by-field version of the fix — what to actually change in your checkout, in what order, before the 8 October freeze.
 
 ## Start with the address, because it is the worst offender
 
@@ -69,7 +69,7 @@ Do not remove COD. For a large share of Indian D2C — especially outside the me
 Make prepaid marginally easier and marginally better rewarded instead:
 
 - **UPI first and most prominent.** Lowest-friction prepaid method in the market by a wide margin.
-- **A small, visible prepaid incentive** — free shipping, ₹50 off, a loyalty credit. Compare its cost against your per-order RTO cost of roughly ₹300–600. The arithmetic is not close.
+- **A small, visible prepaid incentive** — free shipping, ₹50 off, a loyalty credit. Compare its cost against your per-order RTO cost, which often runs to several hundred rupees. The arithmetic is not close.
 - **One factual line about faster dispatch on prepaid**, if it is true.
 
 This is the one change on this list with a genuine trade-off, so this is the one worth testing. Primary metric: prepaid share of orders. Secondary metric you must watch: **total orders.** If prepaid share rises while total orders fall further, you have traded volume for mix — and that is only a win if the returned orders were costing more than the lost ones. Measure both or you will draw the wrong conclusion confidently.

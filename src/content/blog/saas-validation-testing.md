@@ -60,13 +60,13 @@ Users who complete all three steps have a much higher intent than those who just
 ### Step 3: Traffic and Sample Size
 Run ads (LinkedIn or Meta) to your page. Use our [sample size calculator](/tools/sample-size-calculator/) to determine how many visitors you need to be confident in your results. For early validation, you usually want at least 50-100 "conversions" (clicks on the fake door) to prove there is a market.
 
-## Case Study: From Landing Page Test to $10k MRR
+## Example: Validating Price Before Writing Code
 
-A founder in Bangalore wanted to build an AI-powered inventory manager for Kirana stores. Instead of building the app, he created a landing page in Kannada and Hindi and ran local Facebook ads.
+Imagine a founder in Bangalore who wants to build an AI-powered inventory manager for Kirana stores. Instead of building the app, he creates a landing page in Kannada and Hindi and ran local Facebook ads.
 
-He tested three different pricing points: ₹499/mo, ₹999/mo, and ₹1,499/mo. 
+He tests three different pricing points: ₹499/mo, ₹999/mo, and ₹1,499/mo. 
 
-By tracking the clicks on each "Subscribe" button, he realized that the ₹999 price point had the highest revenue potential. He had $2,000 in "pre-committed" interest before he wrote a single line of React code. Six months later, he’s at $10k MRR.
+By tracking the clicks on each "Subscribe" button, he can see which price point has the highest revenue potential — and how much "pre-committed" interest exists — before he writes a single line of React code.
 
 ## Validating Hyper-Niche Ideas in 48 Hours
 

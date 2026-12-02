@@ -77,7 +77,7 @@ This log is what makes the numbers interpretable later. It takes five minutes a 
 
 The single most important discipline: record this as a **festive baseline**, separate from your normal one, and never merge them.
 
-Festive conversion lifts are mostly composition — marketplace conversion moved from roughly 4.4% to 6.1% across the 2025 festive period on unchanged pages, because the arriving audience had already decided to buy. Carrying a festive number into a normal month, or sizing a January test against an October baseline, produces confident nonsense. [The baseline problem is worth understanding properly](/blog/festive-traffic-test-baseline-2026/) before you start reading any of this data.
+Festive conversion lifts are mostly composition — conversion can jump on unchanged pages because the arriving audience had already decided to buy. Carrying a festive number into a normal month, or sizing a January test against an October baseline, produces confident nonsense. [The baseline problem is worth understanding properly](/blog/festive-traffic-test-baseline-2026/) before you start reading any of this data.
 
 Every artefact you collect should carry: dates, traffic sources, whether a sale was running, and discount depth. A result without its conditions is not reusable.
 

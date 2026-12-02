@@ -8,7 +8,7 @@ image: /blog/images/2026-04-13-ab-testing-for-saas-founders.jpg
 imageAlt: "A/B Testing for SaaS Founders: How to Run Your First Experiment"
 faqs:
   - q: "Where should a SaaS founder start with A/B testing?"
-    a: "Start with your highest-traffic, highest-intent page — usually your pricing page or trial signup page. Test one element: the primary CTA button copy. 'Start free trial' vs 'Get started' vs 'Try [Product] free' frequently produces 15–25% lift and takes under a day to implement. Once you have one winner, build a monthly testing cadence from there."
+    a: "Start with your highest-traffic, highest-intent page — usually your pricing page or trial signup page. Test one element: the primary CTA button copy. 'Start free trial' vs 'Get started' vs 'Try [Product] free' can produce a meaningful lift and takes under a day to implement. Once you have one winner, build a monthly testing cadence from there."
   - q: "How much traffic does a SaaS startup need to A/B test?"
     a: "If your key pages get 50+ unique daily visitors, you can run meaningful A/B tests targeting a 20%+ relative lift in 1–2 weeks. With 20–50 daily visitors, focus on higher-effect-size tests (headline, social proof, major layout changes) and expect 3–4 week test durations."
   - q: "What pages should SaaS founders test first?"

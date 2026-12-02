@@ -1,6 +1,6 @@
 ---
 title: "How to Calculate CRO ROI: The Business Case for A/B Testing"
-description: "Before spending on CRO, prove it pays. Here's the exact calculation to build a business case for A/B testing — with benchmarks for Indian SaaS and D2C."
+description: "Before spending on CRO, prove it pays. Here's the exact calculation to build a business case for A/B testing — with worked examples for Indian SaaS and D2C."
 pubDate: 2026-05-04
 author: "PulseCRO Team"
 tags: ["cro roi", "a/b testing roi", "conversion rate optimisation", "cro business case", "a/b testing"]
@@ -8,13 +8,13 @@ image: /blog/images/cro-roi-calculator-guide.png
 imageAlt: "How to Calculate CRO ROI for A/B Testing"
 faqs:
   - q: "What is a good ROI for CRO?"
-    a: "Industry studies suggest a median ROI of 223% for CRO programs, with top performers seeing 1,000%+ ROI. The key driver is the compounding effect: a 10% conversion rate improvement on a page with ₹50 lakh monthly traffic value creates ongoing revenue — not a one-time gain. Most CRO tools pay for themselves within the first successful experiment."
+    a: "It depends on your traffic, order value and tool costs, but CRO programs with a steady testing cadence can return many times their cost. The key driver is the compounding effect: a 10% conversion rate improvement on a page with ₹50 lakh monthly traffic value creates ongoing revenue — not a one-time gain. Most CRO tools pay for themselves within the first successful experiment."
   - q: "How do you calculate conversion rate ROI?"
     a: "CRO ROI = (Revenue uplift from conversion improvement − Cost of CRO tool and team) / Cost × 100. Use Pulse CRO's revenue uplift calculator at /tools/revenue-uplift-calculator/ to compute the revenue impact of any conversion rate change before you run the test."
   - q: "How long does it take to see ROI from CRO?"
-    a: "A well-structured A/B test typically runs 2–4 weeks and produces its first result within a month. If the winning variant is then shipped and produces a 5–10% conversion uplift, the revenue impact begins immediately and continues as long as the variant is live. Most teams see positive ROI within 30–60 days of their first successful test."
+    a: "A well-structured A/B test typically runs 2–4 weeks and produces its first result within a month. If the winning variant is then shipped and produces a 5–10% conversion uplift, the revenue impact begins immediately and continues as long as the variant is live. For many teams, ROI turns positive soon after their first successful test."
   - q: "Is CRO worth it for small Indian startups?"
-    a: "Yes — especially at ₹20/month ($20). The break-even on Pulse CRO's Pro plan is one additional conversion per month from a product priced above ₹1,856. If your product costs more than ₹1,856 and your site gets 500+ monthly visitors, CRO tools will almost certainly pay for themselves within the first experiment."
+    a: "Yes — especially at ₹1,856/month ($20). The break-even on Pulse CRO's Pro plan is one additional conversion per month from a product priced above ₹1,856. If your product costs more than ₹1,856 and your site gets 500+ monthly visitors, CRO tools will almost certainly pay for themselves within the first experiment."
 ---
 
 Every growth budget conversation eventually hits the same question: what is the return?
@@ -35,7 +35,7 @@ Where:
 - **Revenue uplift** = additional monthly revenue from the conversion rate improvement
 - **CRO cost** = monthly cost of the tool + any team time allocated to running experiments
 
-A 200% ROI means every ₹1 spent on CRO returns ₹3. A 1,000% ROI — common for well-run programs — means every ₹1 returns ₹11.
+A 200% ROI means every ₹1 spent on CRO returns ₹3. A 1,000% ROI means every ₹1 returns ₹11.
 
 ---
 
@@ -51,7 +51,7 @@ You need four numbers:
 
 **Example (Indian D2C brand):**
 - Monthly visitors to product page: 50,000
-- Current conversion rate: 2.1% (Indian ecommerce baseline is 1.5–2.5%)
+- Current conversion rate: 2.1%
 - Monthly conversions (purchases): 1,050
 - Average order value: ₹1,200
 - Monthly revenue from this page: ₹12,60,000
@@ -60,16 +60,16 @@ You need four numbers:
 
 ### Step 2 — Set a realistic improvement target
 
-Research-backed benchmarks for conversion rate improvements from A/B testing:
+Rough planning guide for how much different test types can move conversion (results vary widely, and many tests produce no lift at all):
 
-| Test type | Typical uplift range | Time to see results |
+| Test type | Potential uplift | Time to see results |
 |-----------|---------------------|---------------------|
-| CTA button copy/colour | 5–25% | 2–3 weeks |
-| Headline change | 10–40% | 2–4 weeks |
-| Form field reduction | 15–50% | 2–4 weeks |
-| Social proof addition | 10–35% | 3–5 weeks |
-| Pricing page redesign | 10–60% | 4–8 weeks |
-| Checkout flow simplification | 20–70% | 3–6 weeks |
+| CTA button copy/colour | Small | 2–3 weeks |
+| Headline change | Small to moderate | 2–4 weeks |
+| Form field reduction | Moderate | 2–4 weeks |
+| Social proof addition | Small to moderate | 3–5 weeks |
+| Pricing page redesign | Moderate to large | 4–8 weeks |
+| Checkout flow simplification | Moderate to large | 3–6 weeks |
 
 For a conservative business case, use 10% relative improvement (e.g., 2.1% → 2.31%).
 
@@ -139,7 +139,7 @@ The calculation changes slightly for SaaS, where the metric is MRR rather than o
 
 **Example (Indian B2B SaaS, Pro plan at ₹1,856/month):**
 - Monthly visitors to pricing page: 5,000
-- Trial-to-paid conversion rate: 4% (industry median: 3–8%)
+- Trial-to-paid conversion rate: 4%
 - Monthly paid conversions: 200
 - Monthly revenue: ₹3,30,000 (₹1,856 × 200)
 
@@ -173,7 +173,7 @@ CRO is not always the highest-ROI activity. Two cases where it is not:
 
 **Low-traffic pages.** If a page gets fewer than 200 monthly visitors, A/B tests will take months to reach statistical significance. A 10% conversion uplift on 200 visitors is 20 additional conversions — statistically undetectable in short runtimes. Use qualitative research (first click testing, user interviews) instead of A/B testing for low-traffic pages.
 
-**Broken funnels.** If your checkout page has a broken payment gateway for UPI (still 15–20% failure rates at some Indian payment processors), fixing the technical error will produce a larger conversion lift than any A/B test. Fix technical errors before running optimisation experiments.
+**Broken funnels.** If your checkout page has a broken payment gateway for UPI (failure rates can still be significant at some Indian payment processors), fixing the technical error will produce a larger conversion lift than any A/B test. Fix technical errors before running optimisation experiments.
 
 ---
 
@@ -185,7 +185,7 @@ If you are presenting CRO investment to a founder, CFO, or board:
 
 **Lead with the opportunity cost.** If your site converts at 2% and the industry median is 3.5%, you are leaving 43% of your potential revenue on the table. That is the number that gets budget approved.
 
-**Run one test to prove the model.** The strongest business case is a result, not a projection. Run one well-structured test, show the lift, and use the actual result to justify ongoing investment. The first successful test typically produces a 15–40% conversion improvement and justifies the entire annual tool budget in a single month.
+**Run one test to prove the model.** The strongest business case is a result, not a projection. Run one well-structured test, show the lift, and use the actual result to justify ongoing investment. A single successful test can justify the entire annual tool budget in a single month.
 
 ---
 

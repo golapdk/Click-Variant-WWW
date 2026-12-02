@@ -8,11 +8,11 @@ image: /blog/images/multivariate-testing-vs-ab-testing.png
 imageAlt: "Multivariate Testing vs A/B Testing: Which One to Run"
 faqs:
   - q: "What is the difference between multivariate testing and A/B testing?"
-    a: "An A/B test compares two versions of a page — one change, two variants, clear winner. A multivariate test changes multiple elements simultaneously and tests all combinations. If you change the headline AND the CTA AND the image, a multivariate test evaluates all 8 possible combinations (2×2×2). Multivariate tests require significantly more traffic — typically 5–10x more than an A/B test on the same page."
+    a: "An A/B test compares two versions of a page — one change, two variants, clear winner. A multivariate test changes multiple elements simultaneously and tests all combinations. If you change the headline AND the CTA AND the image, a multivariate test evaluates all 8 possible combinations (2×2×2). Multivariate tests require significantly more traffic — often several times more than an A/B test on the same page."
   - q: "When should I use multivariate testing instead of A/B testing?"
     a: "Use multivariate testing when: you have very high traffic (50,000+ monthly visitors to the page), you have already identified through A/B tests which elements affect conversion, and you need to optimise the interaction between multiple elements simultaneously. For most early and mid-stage startups, A/B testing is the right starting point."
   - q: "What traffic do I need to run a multivariate test?"
-    a: "A good rule: multiply your A/B test sample size requirement by the number of variants you're testing. If an A/B test needs 10,000 visitors, a multivariate test with 3 elements (2 options each = 8 combinations) needs approximately 80,000 visitors to the same page. For Indian e-commerce with 1.5–2% conversion rates, this is rarely achievable at early and mid-stage."
+    a: "A good rule: multiply your A/B test sample size requirement by the number of variants you're testing. If an A/B test needs 10,000 visitors, a multivariate test with 3 elements (2 options each = 8 combinations) needs approximately 80,000 visitors to the same page. For Indian e-commerce stores with low single-digit conversion rates, this is rarely achievable at early and mid-stage."
   - q: "Can I run multivariate tests in PulseCRO?"
     a: "PulseCRO supports A/B testing and multi-variant testing (testing more than two variants of the same change). Full multivariate testing across multiple page elements simultaneously is available on Pro Plus. For most teams, running sequential A/B tests on individual elements is more efficient than a full multivariate test."
 ---

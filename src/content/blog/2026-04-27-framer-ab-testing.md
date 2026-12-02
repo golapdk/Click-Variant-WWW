@@ -164,7 +164,7 @@ You see all of this on the free plan. Export, share reports, and funnel analysis
 
 The answer depends entirely on your traffic. Use the [A/B test duration calculator](/tools/ab-test-duration-calculator/) to get an exact number before launching.
 
-A rough benchmark: if your Framer site gets 1,000 unique visitors/month and your current CTA conversion rate is 4%, you'll need approximately 3,000 conversions per variant to detect a 20% improvement with 95% confidence. At that traffic level, a test takes about 6 months.
+A rough benchmark: if your Framer site gets 1,000 unique visitors/month and your current CTA conversion rate is 4%, you'll need roughly 10,000 visitors per variant to detect a 20% relative improvement with 95% confidence. At that traffic level, a test takes well over a year.
 
 That's a long time. The solution: test on higher-impact pages with more traffic first, or focus on detecting larger MDE (minimum detectable effects). A headline test that can produce a 30–40% swing is more appropriate for lower-traffic Framer sites than a button colour test chasing a 5% gain.
 

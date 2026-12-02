@@ -8,9 +8,9 @@ image: /blog/images/ab-testing-for-agencies.png
 imageAlt: "A/B Testing for Agencies: Run CRO for Clients Without Enterprise Pricing"
 faqs:
   - q: "Can I use PulseCRO for client A/B testing?"
-    a: "Yes. PulseCRO supports multiple sites from one account, making it practical for agencies managing A/B tests across multiple client websites. Each client gets their own PulseCRO script and experiment dashboard. Pro plan at $20/month (₹1,856/month) covers unlimited experiments per site."
+    a: "Yes. PulseCRO supports multiple sites from one account, making it practical for agencies managing A/B tests across multiple client websites. Each client gets their own PulseCRO script and experiment dashboard. Pro plan at $20/month (₹1,856/month) covers up to 20 live experiments across 5 sites; Pro Plus removes those limits."
   - q: "How should agencies price CRO services?"
-    a: "Indian digital agencies typically price CRO as a monthly retainer: ₹20,000–50,000/month for 2–3 running experiments plus monthly reporting. Tool cost (PulseCRO at ₹1,856/month per client) is a pass-through or wrapped into the retainer. At that margin, a 5-client CRO practice generates ₹1–2.5 lakh/month in retainer revenue."
+    a: "Indian digital agencies often price CRO as a monthly retainer — for example, ₹20,000–50,000/month for 2–3 running experiments plus monthly reporting. Tool cost (PulseCRO at ₹1,856/month per client) is a pass-through or wrapped into the retainer. At that margin, a 5-client CRO practice generates ₹1–2.5 lakh/month in retainer revenue."
   - q: "What's the difference between A/B testing agencies and A/B testing tools?"
     a: "An A/B testing agency provides the strategy, execution, and analysis. An A/B testing tool (like PulseCRO) provides the technology to run tests. Agencies use tools. The question is not 'agency vs tool' — it's 'which tool does my agency use?' The best agencies use tools that are affordable enough to be profitable at the retainer rates their clients will pay."
   - q: "How many A/B tests should an agency run per client per month?"
@@ -22,7 +22,7 @@ seoTitle: "A/B Testing for Agencies Without Enterprise Pricing"
 
 Building a CRO practice on VWO is a margin problem.
 
-VWO starts at ₹15,000–25,000/month per client for an SMB plan. If you're charging a client ₹30,000/month for CRO services and paying ₹15,000 for the tool, your contribution margin is 50% before you account for your team's time.
+VWO's SMB plans have been around ₹15,000–25,000/month per client (as of April 2026). If you're charging a client ₹30,000/month for CRO services and paying ₹15,000 for the tool, your contribution margin is 50% before you account for your team's time.
 
 Indian digital agencies can't build sustainable CRO practices on those economics. The tool eats the retainer.
 
@@ -32,7 +32,7 @@ Here's how to run professional A/B testing for clients at a price that makes the
 
 ## The Agency CRO Economics Problem
 
-Most CRO tool pricing is designed for brands, not agencies. Here's what the typical tool cost structure looks like for an Indian agency:
+Most CRO tool pricing is designed for brands, not agencies. Here's roughly what the tool cost structure looks like for an Indian agency (competitor figures approximate, as of April 2026):
 
 | Tool | Per-client cost | Margin at ₹30k retainer |
 |------|----------------|-------------------------|
@@ -41,12 +41,12 @@ Most CRO tool pricing is designed for brands, not agencies. Here's what the typi
 | Optimizely | Enterprise only (₹50,000+) | Negative at this retainer |
 | **PulseCRO** | **₹1,856/month** | **94% before time cost** |
 
-At ₹1,856/month, PulseCRO costs less than 6% of a ₹30,000 retainer. That changes the unit economics of a CRO practice from "maybe viable" to "clearly profitable."
+At ₹1,856/month, PulseCRO costs about 6% of a ₹30,000 retainer. That changes the unit economics of a CRO practice from "maybe viable" to "clearly profitable."
 
 A 10-client agency CRO practice on PulseCRO:
-- Tool cost: 10 × ₹1,856 = ₹16,500/month
+- Tool cost: 10 × ₹1,856 = ₹18,560/month
 - Retainer revenue: 10 × ₹30,000 = ₹3 lakh/month
-- Tool cost as % of revenue: 5.5%
+- Tool cost as % of revenue: about 6.2%
 
 ---
 
@@ -149,13 +149,13 @@ The pitch that works:
 
 The math makes the sale. Don't sell "A/B testing" — sell "more customers from your current spend."
 
-The first objection: "Can we really move the conversion rate that much?" Answer: "Not always in month 1. But we run 2–3 tests per month, and a single winning test often produces a 15–30% lift on the tested page. Three tests in three months — that's where the compounding starts."
+The first objection: "Can we really move the conversion rate that much?" Answer: "Not always in month 1. But we run 2–3 tests per month, and a single winning test can produce a meaningful lift on the tested page. Three tests in three months — that's where the compounding starts."
 
 ---
 
 ## Why Enterprise Tools Don't Make Sense for Agency CRO
 
-VWO is a good product. For enterprise clients (Series B+ companies with dedicated CRO teams), the advanced features are worth the ₹15,000+/month price.
+VWO is a good product. For enterprise clients (Series B+ companies with dedicated CRO teams), the advanced features can be worth VWO's higher price.
 
 But for an agency running CRO on behalf of a ₹50 lakh/month D2C brand or a Series A SaaS startup, those features aren't relevant. You need:
 
@@ -171,7 +171,7 @@ PulseCRO covers all of these at ₹1,856/month per client. You're not buying a f
 
 ## Start Your Agency CRO Practice This Month
 
-A 5-client CRO practice at ₹30,000/month retainer generates ₹1.5 lakh/month in recurring revenue. Tool cost: ₹8,250/month (5 × ₹1,856). Net margin before team time: 94.5%.
+A 5-client CRO practice at ₹30,000/month retainer generates ₹1.5 lakh/month in recurring revenue. Tool cost: ₹9,280/month (5 × ₹1,856). Margin before team time: about 94%.
 
 That's a business unit worth building.
 

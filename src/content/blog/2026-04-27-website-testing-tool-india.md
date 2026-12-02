@@ -10,16 +10,16 @@ faqs:
   - q: "Is Google Optimize still available in 2026?"
     a: "No. Google Optimize was permanently shut down on September 30, 2023. It is no longer available and existing experiments stopped running on that date. Teams that were on the free tier need a replacement — the most direct alternatives for Indian startups are PulseCRO (free plan available, Pro at ₹1,856/month) and GrowthBook (open-source, self-hosted)."
   - q: "What is the best A/B testing tool for Indian startups?"
-    a: "For Indian startups at seed to Series B, PulseCRO is the most cost-effective option at ₹1,856/month ($20). It offers a visual editor for no-code experiments, full statistical significance reporting, and geo-targeting — all essential for the India market. VWO (Wingify) is India-built but now priced at ₹25,000–30,000/month after its enterprise acquisition, making it too expensive for most startups."
+    a: "For Indian startups at seed to Series B, PulseCRO is the most cost-effective option at ₹1,856/month ($20). It offers a visual editor for no-code experiments, full statistical significance reporting, and geo-targeting — all essential for the India market. VWO (Wingify) is India-built but was priced at around ₹25,000–30,000/month (as of April 2026), making it too expensive for most startups."
   - q: "What's the difference between A/B testing tools and heatmap tools?"
     a: "A/B testing tools test whether a specific change (new headline, button, layout) improves a conversion metric. Heatmap tools show you where users click and how far they scroll — they help you generate hypotheses about what to test, but don't give you statistical certainty that a change works. The best website testing stack uses both: heatmaps to find friction, A/B tests to validate the fix."
   - q: "Do Indian startups need DPDP-compliant website testing tools?"
     a: "India's Digital Personal Data Protection (DPDP) Act 2023 applies to any collection of personal data. Basic A/B testing tools that track behavioral events (clicks, conversions) without collecting personal identifiers are generally lower-risk under DPDP. However, session recording tools that capture form input or PII require more careful compliance consideration. Check your tool's data processing agreements and whether data is stored in India or abroad."
   - q: "What is a good conversion rate for an Indian startup website?"
-    a: "For SaaS sign-up pages in India, 3–6% is a reasonable benchmark. For D2C Shopify stores, add-to-cart rates of 5–10% are typical for well-optimised product pages. These are lower than global averages because Indian consumers generally conduct more research before transacting — which means trust signals, social proof, and content quality matter more than CTA copy in the India market."
+    a: "There is no single benchmark: it depends on traffic source, price point and category, so track your own baseline and improve on it. Rates in India are often lower than global averages because Indian consumers generally conduct more research before transacting — which means trust signals, social proof, and content quality matter more than CTA copy in the India market."
 ---
 
-Indian startups in 2026 have a website testing problem that's different from their counterparts in the US or Europe. VWO — the tool built in Bangalore — now costs ₹25,000–30,000/month after its acquisition and merger with AB Tasty. That's enterprise pricing for a company that generated 20,000 pageviews in its first month.
+Indian startups in 2026 have a website testing problem that's different from their counterparts in the US or Europe. VWO — the best-known Indian-built tool — cost around ₹25,000–30,000/month (as of April 2026). That's enterprise pricing for a company that generated 20,000 pageviews in its first month.
 
 The market has a gap. This guide fills it: the best website testing tools for Indian startups, at Indian startup budgets, with Indian market context.
 
@@ -55,13 +55,13 @@ A complete website testing stack uses all three. The mistake is using only one l
 
 **Statistical reporting:** Full Bayesian + frequentist confidence levels. Free on all plans — you never need to upgrade just to see if your test is statistically valid.
 
-**Compared to VWO India:** VWO starts at ₹25,000–30,000/month (approximately 15–18x the price). VWO's feature set is deeper for enterprise workflows, but for a Bangalore SaaS startup or a D2C brand on Shopify, the gap doesn't justify the cost.
+**Compared to VWO India:** VWO started at around ₹25,000–30,000/month as of April 2026 (more than 10x the price). VWO's feature set is deeper for enterprise workflows, but for a Bangalore SaaS startup or a D2C brand on Shopify, the gap doesn't justify the cost.
 
 ---
 
 ### Google Optimize (Discontinued — Sept 2023)
 
-Google Optimize shut down in September 2023. If your team is still looking for it or relying on tutorials that reference it: it's gone. The replacement is either Google Analytics 4's built-in A/B testing (limited) or switching to a dedicated tool.
+Google Optimize shut down in September 2023. If your team is still looking for it or relying on tutorials that reference it: it's gone. GA4 does not run A/B tests, so the replacement is a dedicated testing tool.
 
 Many Indian startups were on Google Optimize's free tier. The post-Optimize migration created the current market for affordable tools like PulseCRO, GrowthBook, and Mida.so.
 
@@ -77,9 +77,9 @@ Many Indian startups were on Google Optimize's free tier. The post-Optimize migr
 
 ---
 
-### VWO (Visual Website Optimizer) — ₹25,000+/month
+### VWO (Visual Website Optimizer) — ₹25,000+/month (as of April 2026)
 
-**Context:** VWO is a Bangalore product, built by Wingify. It was acquired by Everstone PE in 2022 and merged with AB Tasty in January 2026 into a $400–500M enterprise entity. The product is excellent. The pricing is now enterprise-first.
+**Context:** VWO is an Indian product, built by Wingify. Its pricing and packaging have changed in recent years. The product is excellent. The pricing is now enterprise-first.
 
 **When to use it:** If you're at Series C+ with a dedicated CRO team and need advanced segmentation, server-side testing, and enterprise SLA support. Not for seed or Series A startups.
 
@@ -99,13 +99,13 @@ Many Indian startups were on Google Optimize's free tier. The post-Optimize migr
 
 ---
 
-### Hotjar — ₹4,100/month (for Observe plan with more sessions)
+### Hotjar — around ₹4,100/month (for Observe plan with more sessions, as of April 2026)
 
 **What it does:** Heatmaps, session recordings, and user feedback surveys. The original heatmap product — well-designed and widely used.
 
 **When to pay for Hotjar over using Clarity free:** When you need user surveys and feedback forms integrated with your session data, or when you need higher recording volume on high-traffic pages. For basic heatmaps and recordings, Clarity free handles most use cases at Indian startup scale.
 
-**India pricing note:** Hotjar's pricing is in USD. At ₹4,100/month for the basic Observe plan, it's comparable to a month of PulseCRO Pro — choose based on whether heatmaps alone or full experimentation is your current priority.
+**India pricing note:** Hotjar's pricing is in USD. At roughly ₹4,100/month for the basic Observe plan, it costs about twice a month of PulseCRO Pro — choose based on whether heatmaps alone or full experimentation is your current priority.
 
 ---
 
@@ -121,7 +121,7 @@ PulseCRO includes heatmap experiments as part of the Pro plan. This means you ca
 
 For session recordings, Clarity handles the basics better than any paid alternative at the 0–5,000 sessions/day range. Start here.
 
-### FullStory — ₹8,000+/month
+### FullStory — ₹8,000+/month (as of April 2026)
 
 Enterprise session recording with deeper search and analytics. Not practical for most Indian startups before Series B.
 
@@ -164,7 +164,7 @@ Total: ₹10,000–20,000/month. Built for a dedicated growth team running 5–1
 
 ## What Indian Startups Get Wrong About Website Testing
 
-**Mistake 1: Testing before you have enough traffic.** A startup with 500 monthly visitors testing a 5% conversion improvement needs 18 months to reach significance. Use the [sample size calculator](/tools/sample-size-calculator/) before every test. If your test takes more than 8 weeks, either raise your minimum detectable effect or wait until you have more traffic.
+**Mistake 1: Testing before you have enough traffic.** A startup with 500 monthly visitors testing a 5% conversion improvement could wait years to reach significance. Use the [sample size calculator](/tools/sample-size-calculator/) before every test. If your test takes more than 8 weeks, either raise your minimum detectable effect or wait until you have more traffic.
 
 **Mistake 2: Only testing the homepage.** The homepage typically converts the least efficiently per visitor because it serves everyone. Your pricing page, sign-up page, and demo request page have higher-intent visitors and test results that directly impact MRR.
 

@@ -10,7 +10,7 @@ faqs:
   - q: "What makes an exit intent popup convert well?"
     a: "The best-converting exit intent popups have one specific offer, a headline focused on what the user gains (not what they are losing), a single CTA with first-person copy ('Claim my discount' vs 'Get discount'), and no more than one required form field. Simplicity consistently outperforms complexity."
   - q: "What is a good exit intent popup conversion rate?"
-    a: "Industry benchmarks range from 2–10% of triggered exit intent events. Well-optimised popups for D2C coupon offers typically convert at 4–8%. B2B lead gen popups average 2–4%. Below 1% usually means the offer, timing, or copy is mismatched to the audience."
+    a: "It varies a lot by offer, audience and timing, so measure against your own baseline. D2C coupon offers tend to convert better than B2B lead gen popups. A very low rate usually means the offer, timing, or copy is mismatched to the audience."
   - q: "Should an exit intent popup show on mobile?"
     a: "Standard exit intent detection (mouse tracking toward browser chrome) does not work on mobile — there is no cursor. For mobile, use scroll-depth or time-on-page triggers instead. PulseCRO's popup targeting lets you separate desktop and mobile trigger logic."
   - q: "How do I A/B test my exit intent popup?"
@@ -31,7 +31,7 @@ Before the examples, the core principles:
 
 **One offer, one CTA.** Popups that present multiple options — "take a discount OR read our blog OR follow us on social" — convert at a fraction of focused popups. Give the user one thing to do.
 
-**First-person CTA copy consistently outperforms third-person.** "Claim my 15% off" outperforms "Get the discount" in almost every test. The copy should feel like the user is making a decision, not receiving a generic offer.
+**First-person CTA copy often outperforms third-person.** "Claim my 15% off" is usually a stronger starting point than "Get the discount." The copy should feel like the user is making a decision, not receiving a generic offer.
 
 **The headline should name the value, not the fear.** "Wait — don't leave!" is a low-converting opener because it acknowledges the exit without offering a reason to stay. "Get 15% off your first order before you go" names the reward.
 
@@ -57,7 +57,7 @@ Before the examples, the core principles:
 
 **Form:** Email only. One field.
 
-**Why it converts:** The [coupon popup](https://pulsecro.com/blog/coupon-popup-guide-2026/) is the highest-converting exit intent format for D2C — typically 4–8% of triggered events. The urgency element (24 hours) adds just enough pressure without being manipulative. Lenskart-style brands with long purchase consideration cycles benefit most: a discount code reminds the user they have something to come back to.
+**Why it converts:** The [coupon popup](https://pulsecro.com/blog/coupon-popup-guide-2026/) is often the strongest exit intent format for D2C. The urgency element (24 hours) adds just enough pressure without being manipulative. Lenskart-style brands with long purchase consideration cycles benefit most: a discount code reminds the user they have something to come back to.
 
 **What to A/B test:** Percentage discount vs. fixed INR amount ("12% off" vs. "₹500 off"). Fixed amounts often convert better on high-AOV products because the absolute value feels more concrete.
 
@@ -205,7 +205,7 @@ Setup takes about 10 minutes:
 
 Analytics show impressions, clicks (CTR), and dismissals in real-time. You can add a second variant and split-test the popup design the same way you would split-test any other experiment.
 
-**The exit-intent popup experiment type is free on all PulseCRO plans**, including the free plan. Competitors (Privy, Wisepops, Sleeknote) charge $30–60/month just for the popup feature. PulseCRO includes it in the free tier because getting people to test something is more important than charging for the entry point.
+**The exit-intent popup experiment type is free on all PulseCRO plans**, including the free plan. Dedicated popup tools (Privy, Wisepops, Sleeknote) charged roughly $30–60/month for popups (as of April 2026). PulseCRO includes it in the free tier because getting people to test something is more important than charging for the entry point.
 
 To run A/B tests on popup variants with statistical significance tracking, you will need the PulseCRO free plan with the popup A/B test experiment type — same free plan, no upgrade required for popup experimentation.
 

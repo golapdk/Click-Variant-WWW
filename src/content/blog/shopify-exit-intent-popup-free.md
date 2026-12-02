@@ -1,6 +1,6 @@
 ---
 title: "Free Exit-Intent Popup for Shopify: Setup in 15 Minutes"
-description: "Add a free exit-intent popup to your Shopify store without paying ₹4,000/month. PulseCRO's exit-intent popup is free on all plans. Here's how to set it up."
+description: "Add a free exit-intent popup to your Shopify store without paying for a monthly popup app. PulseCRO's exit-intent popup is free on all plans. Here's how to set it up."
 pubDate: 2026-04-21
 author: "PulseCRO Team"
 tags: ["shopify exit intent popup free", "shopify popup", "exit intent popup shopify", "shopify cro", "shopify conversion"]
@@ -19,7 +19,7 @@ faqs:
 
 # Free Exit-Intent Popup for Shopify: Setup in 15 Minutes
 
-Privy removed its free plan. Wisepops starts at $49/month. Most Shopify popup apps charge ₹1,200–4,000/month for features that most stores use once.
+As of April 2026, Privy has no free plan and Wisepops starts at $49/month. Many Shopify popup apps charge roughly ₹1,200–4,000/month for features that most stores use once.
 
 You don't need to pay for an exit-intent popup on Shopify.
 
@@ -124,14 +124,14 @@ Visit your Shopify store and test it: browse a product page, then move your mous
 
 ## What to Expect
 
-Exit-intent popups on Shopify typically convert at:
-- **2–4%** for email capture offers ("subscribe for updates" — weak)
-- **4–8%** for coupon/discount offers ("10% off first order" — strong)
-- **3–6%** for free shipping offers ("free shipping on ₹500+ orders")
+Conversion rates vary a lot by offer:
+- **Email capture offers** ("subscribe for updates") — usually the weakest
+- **Coupon/discount offers** ("10% off first order") — usually the strongest
+- **Free shipping offers** ("free shipping on ₹500+ orders") — often in between
 
-For a Shopify store with 5,000 monthly visitors and a 70% bounce rate, that's 3,500 exit-intent triggers per month. At 5% conversion, that's 175 additional subscribers or first-time buyers per month who would otherwise have left without converting.
+For example, suppose a Shopify store has 5,000 monthly visitors and a 70% bounce rate: that's 3,500 exit-intent triggers per month. If 5% of them converted, that would be 175 additional subscribers or first-time buyers per month who would otherwise have left without converting.
 
-At ₹1,500 average order value, 175 extra orders = ₹2.6 lakh/month in incremental revenue from a popup that costs ₹0.
+At a ₹1,500 average order value, if all 175 bought, that would be about ₹2.6 lakh/month in incremental revenue from a popup that costs ₹0. Your own numbers will differ — measure them.
 
 ---
 
@@ -174,9 +174,9 @@ Works because: For brands with an educational angle, a content upgrade converts 
 
 **Showing it too early**: A popup that fires 5 seconds after page load is not an exit-intent popup — it's an intrusion. Set exit-intent trigger (not time delay) as your primary desktop trigger.
 
-**No mobile fallback**: Exit-intent doesn't work on mobile. If you don't set a mobile trigger, 70% of your Indian Shopify traffic won't see the popup at all.
+**No mobile fallback**: Exit-intent doesn't work on mobile. If you don't set a mobile trigger, most of your Indian Shopify traffic won't see the popup at all.
 
-**Generic offer**: "Subscribe to our newsletter" converts at 0.5–1% on exit. "Get 15% off your first order" converts at 5–8%. The offer is everything.
+**Generic offer**: "Subscribe to our newsletter" rarely converts on exit. "Get 15% off your first order" usually converts far better. The offer is everything.
 
 **Not testing**: Running one popup for 12 months without testing a variant means you'll never know if a different offer or headline would double your results.
 

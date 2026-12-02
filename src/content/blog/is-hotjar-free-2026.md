@@ -64,9 +64,9 @@ That second half is where Pulse CRO fits. Click heatmaps, A/B testing, exit-inte
 The Hotjar split is not an isolated repackaging. In eighteen months:
 
 - **Google Optimize** shut down entirely
-- **VWO and AB Tasty** merged under Everstone, and [VWO's free Starter plan was discontinued](/blog/vwo-free-plan-discontinued-alternatives-2026/)
+- **VWO** changed its pricing and packaging, and [its free Starter plan was discontinued](/blog/vwo-free-plan-discontinued-alternatives-2026/)
 - **Hotjar** became three Contentsquare modules
-- **Statsig** was acquired by OpenAI, then its brand and customer base moved to Amplitude
+- **Statsig** was acquired by OpenAI
 
 Four vendors, four different mechanisms, one direction: fewer free tiers, more modules, less published pricing. The [consolidation ledger](/blog/experimentation-platform-consolidation-2026/) has the full version.
 

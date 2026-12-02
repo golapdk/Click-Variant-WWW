@@ -1,15 +1,15 @@
 ---
 title: "AB Tasty Alternative for Startups: 5 Tools That Don't Require a Sales Call"
-description: "AB Tasty removed self-serve access after merging with VWO. Here are the best AB Tasty alternatives for startups that you can actually sign up for today."
+description: "AB Tasty routes new accounts through sales. Here are the best AB Tasty alternatives for startups that you can actually sign up for today."
 pubDate: 2026-04-30
 author: "PulseCRO Team"
 tags: ["ab tasty alternative", "a/b testing", "startups"]
 image: /blog/images/ab-tasty-alternative-startups.png
 faqs:
   - q: "Why are startups looking for AB Tasty alternatives?"
-    a: "After AB Tasty merged with VWO in early 2026, the combined platform moved fully upmarket and removed self-serve access. Startups that previously used AB Tasty's self-serve plans now need a sales call to get pricing — which adds weeks of friction and often results in enterprise-priced contracts."
+    a: "AB Tasty is focused on mid-market and enterprise teams, and the vendor landscape around AB Tasty and VWO has changed in recent years. Startups typically need a sales call to get pricing — which adds weeks of friction and often results in enterprise-priced contracts."
   - q: "What is the cheapest AB Tasty alternative for small businesses?"
-    a: "PulseCRO starts at $20/month (₹1,856/month) with no sales call required. You can sign up, install the script, and run your first A/B test today. Other budget-friendly options include GrowthBook (open source, free to self-host) and Optimizely's Starter plan at $15,000/year."
+    a: "PulseCRO starts at $20/month (₹1,856/month) with no sales call required. You can sign up, install the script, and run your first A/B test today. Other budget-friendly options include GrowthBook (open source, free to self-host) and Optimizely's entry-level plan, quoted at around $15,000/year as of April 2026."
   - q: "Can I switch from AB Tasty to PulseCRO without developer help?"
     a: "Yes. PulseCRO's visual editor lets your marketing team build and launch experiments without engineering involvement. Replace the AB Tasty script with the PulseCRO snippet — one line of code, done once — and your team runs all future experiments themselves."
   - q: "Does PulseCRO have all the features AB Tasty had for SMBs?"
@@ -20,21 +20,21 @@ faqs:
 
 If you've tried to access AB Tasty recently and hit a "Request a Demo" wall, you're not imagining it.
 
-In early 2026, AB Tasty completed its merger with VWO (Visual Website Optimizer) under the Everstone PE acquisition umbrella. The combined entity rebranded around the enterprise market. Self-serve access — which previously allowed startups to sign up, get a script, and start testing within minutes — is gone. Every new account now goes through a sales process.
+The vendor landscape around AB Tasty and VWO (Visual Website Optimizer) has changed in recent years, and AB Tasty's go-to-market is built around the enterprise market. Getting started typically means a demo request and a sales process rather than signing up, getting a script, and testing within minutes.
 
 For startups and small SaaS teams, this is a significant problem. You don't have weeks for a procurement cycle. You have a hypothesis, a test to run, and a conversion rate to improve.
 
 Here are five AB Tasty alternatives that you can actually access today.
 
-## Why the AB Tasty Merger Matters for Startups
+## Why AB Tasty's Sales-Led Model Matters for Startups
 
-Before the merger, AB Tasty had two clear segments: an enterprise product for large brands (Decathlon, Kering, Fnac Darty) and a self-serve product that startups could access without a sales conversation.
+AB Tasty's core product is built for large brands (Decathlon, Kering, Fnac Darty) and sold through a sales conversation.
 
-Post-merger, that self-serve tier is gone. The VWO/AB Tasty entity serves one segment: companies large enough to justify a multi-month sales cycle and an enterprise contract.
+That model serves companies large enough to justify a multi-month sales cycle and an enterprise contract.
 
-This is a common pattern in SaaS consolidation. When two enterprise tools merge, the combined entity rationalises its go-to-market by dropping the unprofitable, high-support, low-ACV segment — which is usually startups.
+This is a common pattern in SaaS. As vendors move upmarket, they rationalise their go-to-market by de-prioritising the high-support, low-ACV segment — which is usually startups.
 
-The result: hundreds of startup teams previously on AB Tasty's self-serve plans are now re-evaluating their options.
+The result: startup teams that want to self-serve are looking at other options.
 
 ## The 5 Best AB Tasty Alternatives for Startups
 
@@ -65,7 +65,7 @@ Key features:
 
 ### 2. GrowthBook — Best for Developer Teams Who Want Full Control
 
-**Price:** Free (open source, self-hosted) or $0–$200/month (cloud)
+**Price:** Free (open source, self-hosted) or from $0 to a few hundred dollars a month (cloud, as of April 2026)
 **Free trial:** Free tier available
 **Best for:** Engineering-led teams comfortable with self-hosting
 
@@ -77,12 +77,12 @@ The self-hosted version is genuinely free with no restrictions. The cloud versio
 
 ---
 
-### 3. VWO — The Merged Parent (Only If You Need Enterprise)
+### 3. VWO — Only If You Need Enterprise
 
-**Price:** Starting ~₹25,000+/month, enterprise contract required
+**Price:** Around ₹25,000+/month for larger plans (as of April 2026)
 **Best for:** Enterprises with dedicated CRO teams and large budgets
 
-After the AB Tasty merger, VWO is now an enterprise-only product. If you were on AB Tasty's enterprise plan and want continuity, VWO is the natural migration path — they share infrastructure and support teams.
+VWO's pricing and packaging have changed in recent years, and its focus is increasingly on larger teams. If you need a full enterprise suite, it is worth evaluating.
 
 For startups: VWO is not the right move. Pricing starts well above most startup budgets, MTU caps add billing complexity, and the sales cycle takes weeks.
 
@@ -90,7 +90,7 @@ For startups: VWO is not the right move. Pricing starts well above most startup 
 
 ### 4. Convert.com — Solid Mid-Market Option
 
-**Price:** Starting around $699/month
+**Price:** Starting around $699/month (as of April 2026)
 **Best for:** Mid-market teams with $1M+ ARR who need GDPR compliance focus
 
 Convert.com is a mature A/B testing platform with strong GDPR/CCPA compliance tooling. It's particularly popular with European ecommerce teams.
@@ -101,10 +101,10 @@ For most India/SEA startups, the price point is high relative to what you get. C
 
 ### 5. Optimizely Web — If Budget Isn't a Constraint
 
-**Price:** Starter from $15,000/year, growth from $50,000+/year
+**Price:** Custom; entry-level contracts around $15,000/year, larger plans considerably more (as of April 2026)
 **Best for:** Enterprise teams who need deep personalisation
 
-Optimizely Web is the most powerful visual testing platform on the market — and the most expensive. Their Starter plan launched in 2026 at $15,000/year (still 75x above PulseCRO pricing).
+Optimizely Web is the most powerful visual testing platform on the market — and the most expensive. An entry-level contract around $15,000/year is still more than 60x PulseCRO's $20/month Pro plan.
 
 If you're evaluating Optimizely as an AB Tasty replacement, the feature set is there — but you're making a budget decision, not just a tool decision.
 
@@ -137,9 +137,9 @@ Most teams complete this in under an hour. Experiments in PulseCRO use the same 
 
 ---
 
-## The Real Issue With Post-Merger A/B Testing Platforms
+## The Real Issue With Enterprise-Focused A/B Testing Platforms
 
-The VWO + AB Tasty merger is not an isolated event. The CRO tool market has been consolidating toward enterprise for three years. Google Optimize shut down in 2023. AB Tasty removed self-serve in 2026. Optimizely has always been enterprise-only.
+AB Tasty is not an isolated case. The CRO tool market has been drifting toward enterprise for years. Google Optimize shut down in 2023. AB Tasty and VWO focus on larger accounts. Optimizely has always been enterprise-only.
 
 What this leaves behind is a large segment of startup teams — well-funded, conversion-focused, technically capable — who can't afford enterprise contracts and don't want to wait for a sales call to run an A/B test.
 

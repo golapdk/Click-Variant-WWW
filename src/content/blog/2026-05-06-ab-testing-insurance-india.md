@@ -10,9 +10,9 @@ faqs:
   - q: "Can insurance companies legally run A/B tests in India?"
     a: "Yes. A/B testing on marketing pages — landing pages, comparison pages, lead capture forms — is legal in India. IRDAI regulates insurance product disclosures, premium calculations, and policy wordings, not the presentation of marketing pages. You can A/B test headlines, CTAs, benefit summaries, trust signals, and form designs freely. What you cannot do is test or misrepresent the actual terms, premiums, or coverage in your ads or policy documents."
   - q: "What are the highest-impact A/B tests for Indian insurance platforms?"
-    a: "The highest-impact tests are: (1) trust signal placement — where you put ratings, claim settlement ratios, and regulator badges; (2) premium display format — showing monthly vs annual premium prominently changes intent; (3) form length — each field removed from a lead form typically increases form starts by 10–15%; (4) benefit framing — 'covers hospitalisation up to ₹5 lakh' outperforms 'comprehensive coverage' in direct tests; (5) exit-intent offers — showing a comparison summary or 'save quote' prompt when users try to leave."
+    a: "The highest-impact tests are: (1) trust signal placement — where you put ratings, claim settlement ratios, and regulator badges; (2) premium display format — showing monthly vs annual premium prominently changes intent; (3) form length — removing unnecessary fields from a lead form often increases form starts; (4) benefit framing — 'covers hospitalisation up to ₹5 lakh' often outperforms 'comprehensive coverage'; (5) exit-intent offers — showing a comparison summary or 'save quote' prompt when users try to leave."
   - q: "What is the average conversion rate for Indian insurance landing pages?"
-    a: "Indian insurance landing pages typically convert at 2–5% for lead form submissions, lower for direct-purchase (term/health) flows. Aggregator platforms (PolicyBazaar, Coverfox) have higher rates due to comparison utility. The gap between the best and worst insurance landing pages in India can be 3–4x conversion rate — making A/B testing extremely high-ROI in this vertical."
+    a: "Indian insurance landing pages typically convert a small share of visitors into lead form submissions, and fewer still in direct-purchase (term/health) flows. Aggregator platforms (PolicyBazaar, Coverfox) have higher rates due to comparison utility. The gap between the best and worst insurance landing pages in India can be large — making A/B testing extremely high-ROI in this vertical."
   - q: "How should I handle the claim settlement ratio (CSR) in A/B testing?"
     a: "Claim settlement ratio is one of the most influential trust signals on Indian insurance pages — IRDAI publishes this annually and consumers know to look for it. Test its placement (above the fold vs below), its format (98.2% vs '982 out of 1000 claims settled'), and its pairing with other signals (CSR + IRDAI licence number + number of policies sold). Do not test whether to show it — always show it. Test how to show it."
   - q: "Does Pulse CRO work on Salesforce or insurance platform tech stacks?"
@@ -30,7 +30,7 @@ A/B testing works in this environment. It just requires understanding which vari
 
 The Indian insurance market is large, underpenetrated, and increasingly digital. IRDAI's digital-first mandate, the rise of InsurTech platforms, and post-COVID health insurance awareness have created a market where:
 
-- **Paid acquisition is expensive:** Cost per lead for health and term insurance in India ranges from ₹300–₹2,000 depending on channel. A 1% improvement in lead form conversion is equivalent to reducing your CAC by 20–50%.
+- **Paid acquisition is expensive:** Cost per lead for health and term insurance in India can run to hundreds or thousands of rupees depending on channel. Even a small improvement in lead form conversion meaningfully reduces your CAC — for example, lifting conversion from 2% to 2.5% cuts cost per lead by a fifth.
 - **Comparison platforms dominate top-of-funnel:** PolicyBazaar, Coverfox, and InsuranceDekho have trained users to compare before buying. Platform conversion rates are high; direct-insurer rates are lower.
 - **Trust is the primary conversion variable.** An Indian buyer choosing between two health plans with similar premiums will convert based on who they trust more — claim settlement ratio, IRDAI licence visibility, customer review count.
 
@@ -47,7 +47,7 @@ IRDAI claim settlement ratio (CSR) is the single most influential third-party si
 **Control:** CSR displayed in footer or "why us" section below the fold
 **Variant:** CSR displayed immediately below the plan name, above the premium, formatted as "98.2% claims settled in 2024–25 (IRDAI)"
 
-Typical result: 12–25% improvement in form start rate when CSR is placed above the fold next to the plan premium.
+Placing CSR above the fold next to the plan premium can noticeably improve form start rate — worth testing first.
 
 **Additional trust tests:**
 - IRDAI licence number displayed vs hidden
@@ -64,7 +64,7 @@ How you show the premium changes intent significantly. Indian insurance buyers a
 - Monthly premium + annual total displayed together vs separately
 - Tax benefit callout: "Save up to ₹46,800 in tax under 80C" alongside the premium
 
-**Highest-performing pattern (from industry data):** Lead with monthly premium, show annual as the commitment, lead with 80D tax benefit for health insurance.
+**A common pattern worth testing:** Lead with monthly premium, show annual as the commitment, lead with 80D tax benefit for health insurance.
 
 ### Test 3: Form Length and Field Order
 
@@ -76,7 +76,7 @@ Indian lead forms for insurance frequently ask for 7–12 fields before showing 
 - Move mobile number to after name and email (reduces bot-anxiety)
 - Progressive disclosure: show 3 fields, then reveal more after first interaction
 
-Research across Indian insurance forms shows removing 3 unnecessary fields typically increases form completion by 18–30%.
+Removing unnecessary fields often increases form completion noticeably — test it rather than assume.
 
 ### Test 4: Benefit Language — Specific vs Generic
 
@@ -89,11 +89,11 @@ Specific benefit descriptions almost always outperform generic ones on Indian in
 
 ### Test 5: Exit-Intent with Quote Save
 
-Indian insurance buyers have long consideration cycles — 3–7 days from first visit to purchase is typical. Capturing intent at exit is high-value.
+Indian insurance buyers have long consideration cycles — often several days from first visit to purchase. Capturing intent at exit is high-value.
 
 **Test:** On exit-intent, show a popup with the user's configured quote and a "Save this quote and compare later" email capture.
 
-This single test can capture 8–15% of abandoning users as email leads with high purchase intent — significantly higher value than a generic newsletter signup.
+This single test can capture a meaningful share of abandoning users as email leads with high purchase intent — significantly higher value than a generic newsletter signup.
 
 Use Pulse CRO's exit-intent experiment type (free on all plans) to deploy this without a developer.
 

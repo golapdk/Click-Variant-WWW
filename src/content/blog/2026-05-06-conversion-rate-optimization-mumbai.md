@@ -12,7 +12,7 @@ faqs:
   - q: "How does Mumbai's consumer profile affect CRO strategy?"
     a: "Mumbai consumers are more credit-card and UPI-comfortable than the national average — COD preference is lower in Mumbai than in Tier 2/3 cities. This means payment page tests perform differently: prepaid nudges work better, and credit card instalment options (EMI) are a meaningful conversion lever. Mumbai also has higher average order values and higher brand sensitivity than national averages."
   - q: "What are the top conversion challenges for Mumbai fintech brands?"
-    a: "For Mumbai fintech, the primary conversion challenges are: (1) KYC drop-off — Aadhaar and PAN verification abandonment is typically 30–50% in the KYC step; (2) trust signals for new brands — Mumbai financial consumers are sophisticated and skeptical; (3) regulatory disclosure friction — SEBI/IRDAI/RBI-mandated disclosures reduce page flow, requiring design-level CRO to maintain compliance without harming conversion."
+    a: "For Mumbai fintech, the primary conversion challenges are: (1) KYC drop-off — Aadhaar and PAN verification is often where the most users abandon; (2) trust signals for new brands — Mumbai financial consumers are sophisticated and skeptical; (3) regulatory disclosure friction — SEBI/IRDAI/RBI-mandated disclosures reduce page flow, requiring design-level CRO to maintain compliance without harming conversion."
   - q: "What A/B testing tool is best for Mumbai startups?"
     a: "For Mumbai startups that need to run landing page and conversion experiments without large engineering teams, Pulse CRO at ₹1,856/month is designed for this stage. It includes a visual editor, exit-intent popups, heatmaps, funnel analysis, and full statistical significance reporting — with no MTU billing that would penalise Mumbai brands growing fast."
 seoTitle: "CRO for Mumbai Startups and D2C Brands"
@@ -38,7 +38,7 @@ CRO in Mumbai is not the same as CRO in a generic market. The buyer profile, the
 
 ### KYC Flow Optimisation
 
-KYC is the most significant conversion drop-off in Indian fintech, and Mumbai fintech brands face it acutely. Typical KYC abandonment: 30–50% of users who start the KYC process do not complete it.
+KYC is the most significant conversion drop-off in Indian fintech, and Mumbai fintech brands face it acutely. A large share of users who start the KYC process do not complete it.
 
 **Tests worth running:**
 - **Step count display:** "Step 1 of 3" vs showing all steps upfront vs hiding step count entirely

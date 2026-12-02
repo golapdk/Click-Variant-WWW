@@ -8,9 +8,9 @@ image: /blog/images/landing-page-ab-testing-2026.png
 imageAlt: "Landing Page A/B Testing in 2026: What to Test, in What Order"
 faqs:
   - q: "What should I A/B test on a landing page first?"
-    a: "Test in this order: (1) headline and value proposition, (2) CTA button copy and color, (3) hero image or video, (4) social proof placement, (5) form length. Headlines typically produce the largest lift — 10–30% improvement is common. CTA copy changes move conversion rates by 5–15%."
+    a: "Test in this order: (1) headline and value proposition, (2) CTA button copy and color, (3) hero image or video, (4) social proof placement, (5) form length. Headlines often produce the largest lift, and CTA copy changes can also move conversion rates noticeably."
   - q: "How much traffic do I need to A/B test a landing page?"
-    a: "For a landing page at 3% conversion rate, you need roughly 2,400 visitors per variant to detect a 20% relative improvement at 95% confidence. At 1,000 visitors/month split across 2 variants, this test takes approximately 5 months."
+    a: "For a landing page at 3% conversion rate, you need roughly 14,000 visitors per variant to detect a 20% relative improvement at 95% confidence and 80% power. At 1,000 visitors/month split across 2 variants, that test would take over two years — so low-traffic pages should test bolder changes."
   - q: "How do I run a landing page A/B test without a developer?"
     a: "Install the PulseCRO JavaScript snippet on your page. Open the visual editor, click any element to change it, create your variant, set traffic split and conversion goal, and launch. No coding required. Setup takes under 15 minutes for a simple text or CTA test."
   - q: "What is a redirect test for landing pages?"
@@ -39,7 +39,7 @@ Not all landing page elements have equal impact. Testing in the wrong order wast
 
 ### Priority 1: The Headline
 
-Your headline is the most important element on the page. It determines within 3–5 seconds whether a visitor believes the page is relevant to them. It's also the element with the highest variance in performance — a bad headline can lose 50% of potential conversions regardless of how well the rest of the page is designed.
+Your headline is the most important element on the page. It determines within 3–5 seconds whether a visitor believes the page is relevant to them. It's also the element with the highest variance in performance — a bad headline can lose a large share of potential conversions regardless of how well the rest of the page is designed.
 
 Test your headline first, before anything else. If you're running paid traffic, the headline also needs to maintain message match with your ad creative — test headline variants within that constraint.
 
@@ -117,7 +117,7 @@ Either result teaches you something.
 
 Not after you see results. Not "let's see what the data says at 80%." Before you launch.
 
-Checking results daily and stopping when you see "positive" results is the most common way to invalidate landing page tests. This practice — called "peeking" — inflates false positive rates dramatically. A test checked daily has roughly a 22% false positive rate even if the tool reports 95% confidence, because you're making multiple comparisons.
+Checking results daily and stopping when you see "positive" results is the most common way to invalidate landing page tests. This practice — called "peeking" — inflates false positive rates dramatically. A test checked daily can have a false positive rate several times higher than the 5% the tool implies, because you're making multiple comparisons.
 
 The discipline: set a minimum run time (usually two full business cycles, typically two weeks) and don't check the results until that time has passed.
 
@@ -125,7 +125,7 @@ The discipline: set a minimum run time (usually two full business cycles, typica
 
 Use a sample size calculator before launching your test. The inputs: current conversion rate, minimum detectable effect (the smallest improvement worth detecting), and desired confidence level. Our dedicated guide covers [how long to run an A/B test](https://pulsecro.com/blog/how-long-to-run-ab-test/) with worked examples for Indian and SEA traffic levels.
 
-A typical landing page with 5% conversion rate, targeting a 20% relative improvement, needs approximately 2,000 visitors per variant to reach 95% confidence. At 500 visitors/day split 50/50, that's 8 days.
+For example, a landing page with a 5% conversion rate, targeting a 20% relative improvement, needs approximately 8,000 visitors per variant (95% confidence, 80% power). At 500 visitors/day split 50/50, that's about 33 days.
 
 At 100 visitors/day: 40 days. If the test runs for 40 days, check the calculator again — seasonal effects, campaign changes, and external events that happen over 40 days can contaminate results.
 
@@ -154,15 +154,15 @@ The requirements are simple: visual editor (for quick iteration), proper statist
 
 **PulseCRO**: Purpose-built for website testing. Visual editor, no-code setup, Bayesian significance. Starting at $20/month.
 
-**VWO**: Established mid-market tool with strong visual editor. Integrated heatmaps help with post-test analysis. $199/month+.
+**VWO**: Established mid-market tool with strong visual editor. Integrated heatmaps help with post-test analysis. $199/month+ (as of April 2026).
 
-**Optimizely**: Enterprise standard. Best visual editor in the market. $1,500+/month — not justified unless you have a dedicated CRO team.
+**Optimizely**: Enterprise standard. Best visual editor in the market. $1,500+/month (as of April 2026) — not justified unless you have a dedicated CRO team.
 
 **Unbounce and Instapage**: If you're building landing pages on these platforms, they have built-in A/B testing. This is the simplest setup — test variants of the same page within the same tool. The limitation is that tests are specific to that platform; you can't test your main website with these tools.
 
 ## The ROI Calculation
 
-If landing page testing delivers a 20% improvement in conversion rate, and you're spending $10,000/month to drive traffic to that page:
+For example, if landing page testing delivers a 20% improvement in conversion rate, and you're spending $10,000/month to drive traffic to that page:
 
 - Current: 5% conversion rate → 500 leads/month at $20 CPA
 - After test win: 6% conversion rate → 600 leads/month at $16.67 CPA

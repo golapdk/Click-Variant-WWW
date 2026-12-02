@@ -10,7 +10,7 @@ faqs:
   - q: "When should a startup start A/B testing?"
     a: "Start A/B testing when you have at least 500 unique visitors per month on the page you want to test, and when you have a clear conversion goal. Earlier than most startups think — testing with low traffic using a high minimum detectable effect (25–30%) can produce actionable results faster than waiting for scale."
   - q: "How much traffic do startups need for A/B testing?"
-    a: "With 1,000 monthly visitors and a 5% conversion rate, you can detect a 25% relative improvement (to 6.25%) in about 3 weeks. At 500 monthly visitors, the same test takes 6 weeks. PulseCRO's sample size calculator shows the exact timeline for your numbers before you start."
+    a: "With a 5% conversion rate, detecting a 25% relative improvement (to 6.25%) at 95% confidence and 80% power needs roughly 5,300 visitors per variant. At 10,000 monthly visitors that is about a month; at 1,000 monthly visitors it is closer to a year — so low-traffic pages should test bigger, bolder changes. PulseCRO's sample size calculator shows the exact timeline for your numbers before you start."
   - q: "What should startups A/B test first?"
     a: "Test in this order: (1) headline and value proposition on your homepage or main landing page, (2) CTA button text and placement, (3) pricing page layout, (4) sign-up form length. These have the highest impact on conversion and produce faster, larger results than testing secondary elements."
   - q: "How much does A/B testing cost for a startup?"
@@ -91,7 +91,7 @@ This matters at the startup stage more than any other because you have limited t
 
 ## Traffic Distribution and Test Duration
 
-Most startups split traffic 50/50 (A/B, not A/B/C). This is right. Splitting traffic three ways reduces your statistical power significantly — you'd need roughly 50% more visitors per variant to reach the same confidence level.
+Most startups split traffic 50/50 (A/B, not A/B/C). This is right. Splitting traffic three ways reduces your statistical power significantly — you'd need roughly 50% more total visitors (more once you correct for multiple comparisons) to reach the same confidence level.
 
 Test duration: plan for a minimum of two business cycle lengths. If you run weekly promotions or see traffic spikes on certain days, your test should run for at least two full weeks — not two weeks of calendar time, but two full weekly traffic patterns.
 
@@ -132,13 +132,13 @@ The solution is a weekly testing cadence, not a project-based one.
 - Wednesday: Set up the test. Live by end of day.
 - Ongoing: Don't check results daily. Set a minimum run time (usually 2 weeks) and don't touch it.
 
-Within 6 weeks of running this rhythm, you'll have made 3 informed decisions about your most important pages. That compounds. A startup that runs disciplined tests for 12 months has a 15–20% conversion rate advantage over a startup that ships by intuition.
+Within 6 weeks of running this rhythm, you'll have made 3 informed decisions about your most important pages. That compounds. A startup that runs disciplined tests for 12 months builds a real conversion advantage over a startup that ships by intuition.
 
 ## What to Skip (For Now)
 
 **Multi-page funnels**: Testing across multiple pages simultaneously is complex and requires substantial traffic. Do this after you've optimized each page individually.
 
-**Personalisation**: Showing different experiences to different audience segments requires 3–5x the traffic of a standard A/B test. Not a startup play.
+**Personalisation**: Showing different experiences to different audience segments requires several times the traffic of a standard A/B test. Not a startup play.
 
 **Full design revisions**: Redesigns are not tests. A complete redesign of your homepage is a product decision, not a CRO decision. Test individual elements. Accumulate changes incrementally.
 

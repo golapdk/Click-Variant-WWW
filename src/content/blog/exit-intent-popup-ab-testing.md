@@ -10,18 +10,18 @@ faqs:
   - q: "What is an exit-intent popup?"
     a: "An exit-intent popup detects when a visitor's mouse moves toward the browser's address bar or back button (the signal that they're about to leave) and shows a popup at that moment. The goal is to capture their attention one final time — with an offer, a content upgrade, or a CTA — before they leave permanently."
   - q: "Do exit-intent popups actually work?"
-    a: "Yes. Well-designed exit-intent popups typically convert at 2–5% of triggered impressions. That means for every 100 visitors who trigger the popup, 2–5 take the intended action. For a site with 10,000 monthly visitors and a 70% bounce rate, a 3% exit popup conversion rate recovers 210 visitors per month who would otherwise leave with no further action."
+    a: "Yes. Well-designed exit-intent popups convert a small but meaningful share of triggered impressions. For example, for a site with 10,000 monthly visitors and a 70% bounce rate, a 3% exit popup conversion rate would recover 210 visitors per month who would otherwise leave with no further action."
   - q: "Is there a free exit-intent popup tool?"
-    a: "PulseCRO offers exit-intent popups free on all plans, including the free plan. You can create, design, and run exit-intent popup experiments at no cost. Competitors like VWO and AB Tasty charge for exit-intent popups as a premium feature."
+    a: "PulseCRO offers exit-intent popups free on all plans, including the free plan. You can create, design, and run exit-intent popup experiments at no cost. Some competitors, such as VWO and AB Tasty, have treated popups as part of paid plans (as of April 2026)."
   - q: "Should I A/B test my exit-intent popup?"
-    a: "Yes. The difference between a well-designed and poorly-designed exit popup can be 5x or more in conversion rate. Testing the offer (discount vs. free resource), the headline, the CTA copy, and the design (full-screen vs. modal) will show you which version actually converts your specific audience."
+    a: "Yes. The difference between a well-designed and poorly-designed exit popup can be large in conversion rate. Testing the offer (discount vs. free resource), the headline, the CTA copy, and the design (full-screen vs. modal) will show you which version actually converts your specific audience."
 ---
 
 # Exit-Intent Popup A/B Testing: Best Practices + 7 Examples That Convert
 
 Exit-intent popups are one of the highest-ROI tools in a CRO toolkit — and one of the most underutilised.
 
-The average website loses 70–90% of its visitors without any conversion. These visitors leave and never come back. An exit-intent popup is your last chance to intercept them before they go — and convert even a small fraction into subscribers, leads, or buyers.
+Most websites lose the large majority of their visitors without any conversion. These visitors leave and never come back. An exit-intent popup is your last chance to intercept them before they go — and convert even a small fraction into subscribers, leads, or buyers.
 
 But most exit-intent popups are generic. A coupon code and a "Don't miss out!" headline. Nobody converts on that.
 
@@ -92,7 +92,7 @@ The right approach depends on your audience. D2C visitors typically convert bett
 - "Start for free" vs "Try PulseCRO free"
 - "Show me the offer" vs "Yes, I want this"
 
-First-person CTA language ("Get my discount") typically outperforms third-person ("Get the discount") by 10–25%. Test this.
+First-person CTA language ("Get my discount") often outperforms third-person ("Get the discount"). Test this.
 
 ---
 
@@ -239,8 +239,8 @@ Exit-intent popup experiments typically reach statistical significance in 1–2 
 
 ## The Bottom Line
 
-Exit-intent popups are free on PulseCRO — all plans, including the free plan. Most competitors charge ₹5,000–15,000/month for this feature.
+Exit-intent popups are free on PulseCRO — all plans, including the free plan. Many competitors include it only in paid plans (as of April 2026).
 
-If you're already running an exit-intent popup, A/B test it. If you're not running one, start today — you're leaving 2–5% of your abandoning traffic on the table.
+If you're already running an exit-intent popup, A/B test it. If you're not running one, start today — you're leaving some of your abandoning traffic on the table.
 
 [Start for free →](https://app.pulsecro.com)

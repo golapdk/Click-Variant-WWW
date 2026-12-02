@@ -10,7 +10,7 @@ faqs:
   - q: "What is visual A/B testing?"
     a: "Visual A/B testing lets you create experiment variants by clicking and editing page elements directly in your browser — no code required. A visual editor overlays your live page and lets you change text, colors, images, and layouts. The variant is then served to a portion of your visitors while the original runs as the control."
   - q: "What is the best visual A/B testing tool in 2026?"
-    a: "PulseCRO is the best visual A/B testing tool for small and mid-sized teams: it has a full point-and-click editor, works on any website with one JavaScript snippet, and starts at $0/month. VWO also has a visual editor but starts at $199+/month. Optimizely's visual editor is enterprise-only ($1,000+/month)."
+    a: "PulseCRO is the best visual A/B testing tool for small and mid-sized teams: it has a full point-and-click editor, works on any website with one JavaScript snippet, and starts at $0/month. VWO also has a visual editor but started at around $199+/month as of April 2026. Optimizely's visual editor is enterprise-only (roughly $1,000+/month as of April 2026)."
   - q: "Can I run visual A/B tests without a developer?"
     a: "Yes. That's the whole point of visual A/B testing. Install one JavaScript snippet (usually one line added to your site's head — your developer does this once), then use the visual editor to run as many tests as you want with no further engineering help."
   - q: "Does visual A/B testing work on Shopify, Webflow, and WordPress?"
@@ -104,14 +104,14 @@ Honest answer: there are tests that visual editors handle poorly.
 
 **Visual editor quality:** Feature-rich, mature, includes heatmaps and session recordings alongside testing
 
-**Price:** Starts at $314/month after the AB Tasty merger (2026)
+**Price:** Around $314/month and up (as of April 2026)
 
 **Visual testing strengths:**
 - Comprehensive visual editor with advanced CSS editing
 - Split URL testing (redirect entire pages to different URLs)
 - Heatmaps integrated with the testing workflow
 
-**Limitation:** Price point has moved significantly upward post-merger. Not accessible for early-stage teams.
+**Limitation:** VWO's pricing and packaging have changed in recent years, and the price point is high for early-stage teams.
 
 ---
 
@@ -119,7 +119,7 @@ Honest answer: there are tests that visual editors handle poorly.
 
 **Visual editor quality:** Good visual editor, GDPR-compliant, works cookieless
 
-**Price:** From $99/month
+**Price:** From $99/month (as of April 2026)
 
 **When to pick Convert:**
 - You're in Europe or running under strict GDPR/PDPA compliance
@@ -130,7 +130,7 @@ Honest answer: there are tests that visual editors handle poorly.
 
 ### 4. AB Tasty — Now Enterprise-Only
 
-**Status:** Merged with VWO in January 2026. Pricing now requires a sales call. Not viable for startups or SMBs.
+**Status:** Pricing requires a sales call (as of April 2026). Not viable for startups or SMBs.
 
 ---
 
@@ -187,7 +187,7 @@ Check the sample size calculator — PulseCRO shows you how many more visitors y
 
 Before visual editors existed, every A/B test required a developer sprint. A single experiment might take 2 weeks to go live. At 5 tests per quarter, you'd run 20 tests per year.
 
-With a visual editor, a marketer can launch a test in under an hour. At 5 tests per month, you run 60 per year. At PulseCRO's conversion rate improvement averages, that's 3x more data-driven product decisions annually — from the same team.
+With a visual editor, a marketer can launch a test in under an hour. At 5 tests per month, you run 60 per year. That's 3x more experiments — and data-driven product decisions — annually, from the same team.
 
 The compound effect of running more experiments, faster, is the real value of visual A/B testing.
 

@@ -101,7 +101,7 @@ The key question at this tier: does the tool include a built-in significance cal
 
 **Honest assessment**: This tier makes sense when you're running tests frequently enough to benefit from heatmaps (understanding why tests lose, not just which variant wins) or when your traffic volume exceeds the lower tier limits.
 
-The VWO caveat for 2026: given the Wingify/Everstone acquisition, pricing trajectories are uncertain. If you're evaluating VWO at the starter tier, factor in the risk of tier pricing increasing on renewal.
+The VWO caveat for 2026: VWO's pricing and packaging have changed in recent years, so pricing trajectories are uncertain. If you're evaluating VWO at the starter tier, factor in the risk of tier pricing increasing on renewal.
 
 **Who this fits**: E-commerce brands with $1M+ annual revenue, SaaS companies with a dedicated growth function, agencies running tests for multiple clients.
 

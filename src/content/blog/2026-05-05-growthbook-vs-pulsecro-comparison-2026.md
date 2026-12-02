@@ -10,7 +10,7 @@ faqs:
   - q: "What is the main difference between GrowthBook and Pulse CRO?"
     a: "GrowthBook is a developer-first, open-source feature flagging and A/B testing framework that requires engineering support to run experiments. Pulse CRO is a no-code visual A/B testing tool where marketing teams and founders can run experiments on a website without writing code or filing engineering tickets. GrowthBook is best for product teams running server-side feature experiments; Pulse CRO is best for marketing and growth teams running front-end conversion experiments."
   - q: "Is GrowthBook free?"
-    a: "GrowthBook offers a free open-source version that you self-host. The Cloud version starts at $0 for up to 5 seats and limited features, with Growth plans from $150/month and Enterprise plans custom-priced. Self-hosting requires infrastructure and maintenance. Pulse CRO starts at $20/month with no self-hosting required."
+    a: "GrowthBook offers a free open-source version that you self-host. As of May 2026, the Cloud version started at $0 for up to 5 seats and limited features, with Growth plans from $150/month and Enterprise plans custom-priced. Self-hosting requires infrastructure and maintenance. Pulse CRO starts at $20/month with no self-hosting required."
   - q: "Does GrowthBook have a visual editor?"
     a: "GrowthBook does not have a visual editor. GrowthBook has explicitly stated they will not build one. To run visual A/B tests in GrowthBook, your development team must write code to define variations. Pulse CRO includes a visual element picker that lets you edit text, colours, and layouts directly on your page without coding."
   - q: "Can non-technical users run experiments in GrowthBook?"
@@ -71,7 +71,7 @@ It supports A/B tests, redirect tests, banner templates, exit-intent popups, pop
 | A/B test results | ✅ Full reporting | ✅ Full reporting |
 | Developer required to run tests | ✅ Yes — always | ❌ No — fully self-serve |
 | Starting price (Cloud) | $0 (limited) / $150+ per month | $20/month |
-| India/SEA pricing | $150+/month | ₹1,856/month |
+| India/SEA pricing | $150+/month (as of May 2026) | ₹1,856/month |
 
 ---
 
@@ -104,6 +104,8 @@ Pulse CRO's visual element picker lets a marketer or founder click on any elemen
 ---
 
 ## Pricing Comparison
+
+GrowthBook prices below are as of May 2026; check GrowthBook's pricing page for current plans.
 
 ### GrowthBook Cloud
 

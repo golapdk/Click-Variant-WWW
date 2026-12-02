@@ -10,7 +10,7 @@ faqs:
   - q: "Why is Kolkata an underrated CRO market for SaaS startups in 2026?"
     a: "Kolkata is the largest startup ecosystem in East India with three structural advantages — IIM Calcutta and IIT Kharagpur as talent pipelines, the lowest operational cost among India's tier-1 cities, and a deep fintech, gaming, and edtech cluster nobody outside Bengal talks about. Companies like Bajaj Allianz Life, ITC Infotech, Tata Steel, and India's largest gaming cluster (Gameskraft, Junglee Games offices, Mobile Premier League back-office) all operate from or have major Kolkata teams. The CRO market is wide open because no dedicated content has been written for it. Pulse CRO Pro at ₹1,856/month is well-aligned to Bengali startup budget discipline."
   - q: "What A/B tests should Kolkata fintech and gaming startups run first?"
-    a: "Top 4 tests by ROI for Kolkata fintech and gaming: (1) Bengali language CTA test (हिंदी + বাংলা variants on landing pages serve a much larger market — 100M+ Bengali speakers globally); (2) UPI-first vs net banking-first payment ordering on signup flow; (3) RBI/MeitY trust badge placement for fintech and gaming respectively; (4) Referral incentive landing page test (Kolkata users respond to peer-network referrals at higher rates than other metros per recent CMR consumer studies). Run each as a single-variable test, not a bundled redesign."
+    a: "Top 4 tests by ROI for Kolkata fintech and gaming: (1) Bengali language CTA test (हिंदी + বাংলা variants on landing pages serve a much larger market — 100M+ Bengali speakers globally); (2) UPI-first vs net banking-first payment ordering on signup flow; (3) RBI/MeitY trust badge placement for fintech and gaming respectively; (4) Referral incentive landing page test (peer-network referrals can carry extra weight in Kolkata — test it). Run each as a single-variable test, not a bundled redesign."
   - q: "Does Pulse CRO support Bengali language A/B testing for Kolkata-targeted landing pages?"
     a: "Yes. Pulse CRO's visual editor supports full Unicode including Bengali (বাংলা), Hindi (हिंदी), and Latin scripts. You can test Bengali headline variants against English headlines, mixed-script CTAs (e.g., 'Free demo / মুক্ত ডেমো'), or geographically target the Bengali variant only to Kolkata, Howrah, Durgapur, and Siliguri visitors using built-in audience rules. The geo targeting is included in the Pro plan at ₹1,856/month — no extra spend for regional language tests."
   - q: "How is Kolkata's startup buyer different from Bangalore or Mumbai for SaaS sales?"
@@ -43,7 +43,7 @@ Test variant A (current): English headline, English CTA.
 Test variant B: English headline, Bengali secondary tagline (বাংলায় উপলব্ধ — "Available in Bengali"), English primary CTA + Bengali secondary CTA.
 Test variant C: Full Bengali variant served only to Bengali-language browsers.
 
-Expected lift on Kolkata traffic: 12–25%. Pulse CRO's geo and language targeting makes serving the Bengali variant to Kolkata-only visitors trivial.
+Measure the lift on Kolkata traffic specifically. Pulse CRO's geo and language targeting makes serving the Bengali variant to Kolkata-only visitors trivial.
 
 ### 2. Founder-to-founder messaging on B2B SaaS landing pages
 
@@ -52,16 +52,16 @@ Kolkata's startup culture is relationship-led. Generic SaaS landing pages with c
 Test variant A: "Built for modern B2B teams" (generic).
 Test variant B: "Built by founders, for founders. ₹1,856/month. No CC required." (direct, founder-coded).
 
-The B variant typically lifts B2B SaaS demo bookings 18–32% in Kolkata and Chennai markets per Pulse CRO customer benchmarks.
+Measure demo bookings, not just clicks — the direct variant is the one worth testing first.
 
 ### 3. UPI-first payment ordering for fintech signup
 
-Indian fintech onboarding flows often default to net banking as the primary funding option. UPI has overtaken net banking by transaction volume by a factor of 30 — but most fintech landing pages still bury UPI behind a "More options" dropdown.
+Indian fintech onboarding flows often default to net banking as the primary funding option. UPI has overtaken net banking by transaction volume by a wide margin — but most fintech landing pages still bury UPI behind a "More options" dropdown.
 
 Test variant A: Net banking primary, UPI in dropdown.
 Test variant B: UPI primary, net banking secondary, dropdown for cards.
 
-For Kolkata fintech (and any India fintech), expect a 15–25% lift in signup-to-funded-account conversion.
+For Kolkata fintech (and any India fintech), measure signup-to-funded-account conversion, not just signups.
 
 ### 4. Phone/WhatsApp CTA on enterprise pages
 
@@ -70,7 +70,7 @@ Kolkata enterprise SaaS buyers want to talk to someone. The default Bangalore CT
 Test variant A: "Start free trial" (PLG default).
 Test variant B: "Book a 15-min demo" + secondary "WhatsApp +91-XXXXX-XXXXX" link.
 
-Enterprise conversion typically lifts 20–35% with a relationship-first CTA in Bengali markets.
+A relationship-first CTA is worth testing for enterprise conversion in Bengali markets.
 
 ### 5. Trust signal density for gaming and real-money apps
 
@@ -92,13 +92,13 @@ Pulse CRO's scheduled experiments (available on Pro at ₹1,856/month) make this
 
 ### 7. Mobile-first checkout for Kolkata D2C
 
-Kolkata mobile-first traffic share is 78%+ for D2C — even higher than the India average. The desktop-first checkout pattern still common on Indian D2C sites underperforms here.
+Kolkata D2C traffic is heavily mobile-first. The desktop-first checkout pattern still common on Indian D2C sites underperforms here.
 
-Test: sticky bottom-of-screen "Add to cart" button on mobile vs the default in-line CTA. For mobile traffic specifically, sticky-CTA mobile checkout lifts add-to-cart rate 15–22%.
+Test: sticky bottom-of-screen "Add to cart" button on mobile vs the default in-line CTA. For mobile traffic specifically, measure add-to-cart rate on the sticky-CTA variant.
 
 ## What about competitor tooling in Kolkata?
 
-Most Kolkata startups we speak to are either using VWO (the default Indian choice, but priced at ₹15,000+/month enterprise tier) or no CRO tool at all. The "no tool" segment is the actual opportunity — these are companies running ₹50L+ annual revenue with no formal experimentation, leaving 10–30% conversion lift on the table.
+Many Kolkata startups are either using VWO (the default Indian choice, priced at ₹15,000+/month for its enterprise tier as of May 2026) or no CRO tool at all. The "no tool" segment is the actual opportunity — these are companies running ₹50L+ annual revenue with no formal experimentation, leaving conversion gains on the table.
 
 Pulse CRO Pro at ₹1,856/month gives Kolkata teams:
 - Visual A/B test editor (no developer needed for most tests)
@@ -120,4 +120,4 @@ Kolkata startups that invest in CRO discipline in 2026 will compound for years. 
 
 The startups winning in Kolkata in 2030 will be the ones building experimentation muscle in 2026. The market is wide open. The tooling is affordable. The only thing missing is execution discipline — which is the same gap every CRO market faces.
 
-If you are running a Kolkata SaaS, fintech, gaming, or D2C startup and want to build a serious A/B testing practice without enterprise tooling spend, [start with the free A/B test significance calculator](/tools/ab-test-calculator/) and then look at Pulse CRO Pro at ₹1,856/month. You will save 5–8x compared to VWO and ship more tests faster.
+If you are running a Kolkata SaaS, fintech, gaming, or D2C startup and want to build a serious A/B testing practice without enterprise tooling spend, [start with the free A/B test significance calculator](/tools/ab-test-calculator/) and then look at Pulse CRO Pro at ₹1,856/month. It costs a fraction of VWO's list price (as of May 2026), so you can ship more tests for the same budget.

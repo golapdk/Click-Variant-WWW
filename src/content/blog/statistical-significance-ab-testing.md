@@ -10,18 +10,18 @@ faqs:
   - q: "What is statistical significance in A/B testing?"
     a: "Statistical significance means the difference between your control and variant is unlikely to be due to random chance. At 95% confidence, there is only a 5% probability that the result you're seeing is a fluke. It does NOT mean your result is large or practically important — only that it's real."
   - q: "How long should I run an A/B test to reach statistical significance?"
-    a: "Run your test for a minimum of 2 full weeks (14 days) regardless of when you hit significance. For Indian/SEA traffic with conversion rates around 1.5–2%, plan for 4–6 weeks and at least 200 conversions per variant. Stopping early because one variant looks better is the most common mistake in A/B testing."
+    a: "Run your test for a minimum of 2 full weeks (14 days) regardless of when you hit significance. For low-conversion traffic (say, around 2%), plan for 4–6 weeks and at least 200 conversions per variant. Stopping early because one variant looks better is the most common mistake in A/B testing."
   - q: "What is a good statistical significance level for A/B testing?"
     a: "95% confidence (p < 0.05) is the standard minimum. For high-stakes tests — pricing page changes, checkout flow changes — use 99% confidence. For low-stakes tests on new features, 90% is acceptable if you're willing to tolerate a higher false positive rate."
   - q: "Can I stop my A/B test early if the results look obvious?"
-    a: "No. Stopping a test early because one variant appears to be winning inflates your false positive rate from 5% to over 20%. What looks like a 'clear winner' at Day 4 is often statistical noise. The only legitimate reasons to stop early are if a variant is causing measurable harm (revenue drop, error spike) or an external event has contaminated the test."
+    a: "No. Stopping a test early because one variant appears to be winning can inflate your false positive rate well above the 5% you planned for. What looks like a 'clear winner' at Day 4 is often statistical noise. The only legitimate reasons to stop early are if a variant is causing measurable harm (revenue drop, error spike) or an external event has contaminated the test."
 ---
 
 Your redesigned CTA button is showing 18% more clicks after 4 days. Your gut says stop the test, declare the winner, and ship it. Your gut is wrong.
 
-Stopping A/B tests early because one variant looks better inflates your false positive rate from 5% to over 20%. You're not seeing a winning variant — you're catching a moment in the data where noise happened to favour one side. Ship that "winner" and you may be rolling back the change three weeks later when conversions drop back to baseline.
+Stopping A/B tests early because one variant looks better can inflate your false positive rate well above 5%. You're not seeing a winning variant — you're catching a moment in the data where noise happened to favour one side. Ship that "winner" and you may be rolling back the change three weeks later when conversions drop back to baseline.
 
-Statistical significance is the single most misunderstood concept in conversion optimisation. This guide explains exactly what it means, how to calculate it, and — critically — how the standard benchmarks misrepresent reality for teams in India and Southeast Asia with typical conversion rates of 1.5–2%.
+Statistical significance is the single most misunderstood concept in conversion optimisation. This guide explains exactly what it means, how to calculate it, and — critically — how the standard benchmarks misrepresent reality for teams in India and Southeast Asia, where conversion rates are often on the low side.
 
 ## What Statistical Significance Actually Means
 
@@ -38,7 +38,7 @@ A test can be statistically significant and commercially irrelevant. If you ran 
 
 ## Why Indian and SEA Teams Need More Data Than They Think
 
-Every statistical significance calculator you've used online was built with US/EU conversion benchmarks in mind. The global average e-commerce conversion rate is 2.86%. In India, it's 1.5–2%.
+Every statistical significance calculator you've used online was built with US/EU conversion benchmarks in mind. Conversion rates in India are often lower than those benchmarks. Suppose a global-style baseline of 2.86% versus an Indian page converting at 2%.
 
 This difference is not cosmetic. Here's the math:
 
@@ -58,7 +58,7 @@ PulseCRO's built-in sample size calculator shows you this exact number before yo
 
 ### Mistake 1: Stopping When the Dashboard Hits 95%
 
-This is the peeking problem. Every time you check your results mid-test and make a stop/continue decision based on what you see, you inflate your false positive rate. Checking daily and stopping at the first 95% reading means your actual confidence level is closer to 70–75% — not 95%.
+This is the peeking problem. Every time you check your results mid-test and make a stop/continue decision based on what you see, you inflate your false positive rate. Checking daily and stopping at the first 95% reading means your actual confidence level is much lower than 95%.
 
 **The fix:** Decide your sample size before you launch. Don't look at significance until you've hit that number. PulseCRO lets you set a target sample size; when you've hit it, the test flags for review. (For a practical guide on test timing, see [how long to run an A/B test](https://pulsecro.com/blog/how-long-to-run-ab-test/).)
 

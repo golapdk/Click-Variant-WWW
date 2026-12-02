@@ -19,7 +19,7 @@ faqs:
 
 Google Optimize shut down on September 30, 2023. The product is gone — there are no extensions, no Google Optimize 360 successor, no migration path from Google. If you're looking for it in 2026, it no longer exists.
 
-This left a large gap for startups that relied on Optimize's free tier. In India, that gap is especially acute: VWO — the most prominent alternative — now charges ₹25,000–30,000/month after its merger with AB Tasty. That's not a replacement for a free tool. That's an enterprise product change.
+This left a large gap for startups that relied on Optimize's free tier. In India, that gap is especially acute: VWO — the most prominent alternative — had entry pricing in the tens of thousands of rupees per month (as of April 2026). That's not a replacement for a free tool.
 
 This is the practical guide to what to use instead — including what's free, what's affordable, and what the trade-offs are.
 
@@ -90,17 +90,17 @@ Install both. The combined stack costs ₹0/month on free plans.
 
 ---
 
-### VWO — ₹25,000+/month
+### VWO — ₹25,000+/month (as of April 2026)
 
-The most feature-complete option. VWO has a visual editor, heatmaps, session recordings, server-side testing, and an enterprise support tier. It was built in Bangalore by Wingify.
+The most feature-complete option. VWO has a visual editor, heatmaps, session recordings, server-side testing, and an enterprise support tier. It was built in India by Wingify.
 
-**The problem:** After the Everstone PE acquisition in 2022 and merger with AB Tasty in January 2026, VWO's pricing has moved to ₹25,000–30,000/month as an entry point. That's 15–18x the price of PulseCRO Pro.
+**The problem:** VWO's pricing and packaging have changed in recent years. As of April 2026, entry pricing was around ₹25,000–30,000/month — more than 10x the price of PulseCRO Pro.
 
 If you're at Series C+ with a dedicated CRO team running 10+ concurrent tests and need enterprise SLA support, VWO is a legitimate option. For seed-to-Series-B startups that were on Google Optimize's free tier, paying ₹25,000/month for a replacement is not a practical option.
 
 ---
 
-### Optimizely — ₹50,000+/month (enterprise)
+### Optimizely — ₹50,000+/month (enterprise, as of April 2026)
 
 Full-featured enterprise experimentation platform. Powers A/B testing at companies like The New York Times, HP, and eBay. Excellent product.
 
@@ -126,9 +126,9 @@ If you were using Google Optimize and haven't switched yet (or switched but aren
 
 ## What Google Optimize's Shutdown Actually Means for India
 
-Google Optimize's free tier was the default entry point for thousands of Indian startups. When it shut down, the market fractured: teams either upgraded to enterprise tools they couldn't afford, or stopped running experiments entirely.
+Google Optimize's free tier was the default entry point for many Indian startups. When it shut down, the market fractured: teams either upgraded to enterprise tools they couldn't afford, or stopped running experiments entirely.
 
-The evidence: most Indian SaaS teams in 2024–25 had zero active experiments. Not because they didn't want to test — because the free tool they knew was gone and the next option in their head was VWO at ₹25,000/month, which made the budget conversation too hard.
+Many Indian SaaS teams in 2024–25 ended up with no active experiments. Not because they didn't want to test — because the free tool they knew was gone and the next option in their head was VWO at ₹25,000/month, which made the budget conversation too hard.
 
 That's the gap PulseCRO was built to fill. The free plan is deliberately functional — not a trial, not a 14-day sandbox. Real A/B testing, real statistical reporting, at ₹0.
 

@@ -11,9 +11,9 @@ faqs:
   - q: "What's the best CTA copy variation to test?"
     a: "Beyond 'Free Trial' vs 'Demo,' test: (1) 'Try Free for 14 Days' vs 'Start Free Trial' — specificity of the time period increases conversion. (2) 'See How It Works' vs 'Request Demo' — less commitment framing. (3) 'Get Started Free' vs 'Start Free Trial' — 'Get Started' implies less commitment. (4) 'Book a 20-Minute Demo' vs 'Request a Demo' — specific time commitment reduces perceived friction."
   - q: "How many form fields should a B2B SaaS demo request form have?"
-    a: "The data consistently shows that fewer fields produce more form completions. 3-field forms (Name, Work Email, Company) typically produce 30–50% more submissions than 5-field forms that add Phone Number and Job Title. However, fewer fields may produce lower-quality leads. Test based on your sales team's lead qualification process — if they need phone numbers to qualify, the extra field friction may be worth it."
+    a: "Fewer fields usually produce more form completions. 3-field forms (Name, Work Email, Company) often produce noticeably more submissions than 5-field forms that add Phone Number and Job Title. However, fewer fields may produce lower-quality leads. Test based on your sales team's lead qualification process — if they need phone numbers to qualify, the extra field friction may be worth it."
   - q: "What is the conversion rate for B2B SaaS demo request forms?"
-    a: "Average B2B SaaS demo page conversion rates are 3–8% of landing page visitors. High-performing demo pages with strong social proof, clear CTAs, and minimal form friction reach 10–15%. If your demo page is converting below 3%, the primary issues are usually form length, lack of trust signals, or CTA copy that doesn't match visitor intent."
+    a: "Demo page conversion rates vary widely by traffic quality and offer. High-performing demo pages have strong social proof, clear CTAs, and minimal form friction. If your demo page is converting poorly, the primary issues are usually form length, lack of trust signals, or CTA copy that doesn't match visitor intent."
   - q: "Can I test my B2B SaaS CTA without a developer?"
     a: "Yes. Pulse CRO's visual editor lets you test CTA copy, button colour, form field count, and page layout without code changes. You can run an A/B test on your homepage hero CTA (Free Trial vs Demo) in under 30 minutes using GTM installation. No engineering sprint required."
 ---
@@ -47,7 +47,7 @@ The foundational test. Run this before anything else.
 - Trial sign-up or demo request completion (downstream)
 - Trial-to-paid or demo-to-opportunity conversion (if your CRM allows)
 
-**What you'll typically find:** "Start Free Trial" drives 2–4x higher click volume. "Request a Demo" drives smaller volume but higher ACV pipeline. The right choice depends on whether your growth model is PLG (volume) or sales-led (quality).
+**What you'll typically find:** "Start Free Trial" usually drives higher click volume. "Request a Demo" drives smaller volume but higher ACV pipeline. The right choice depends on whether your growth model is PLG (volume) or sales-led (quality).
 
 **India-specific note:** Indian SaaS buyers at SMB and mid-market level often prefer free trials because they're more budget-conscious and want to prove ROI internally before engaging sales. Enterprise buyers (public sector, large enterprise) still prefer demos.
 
@@ -88,11 +88,11 @@ For the demo CTA, test how you frame the commitment:
 
 ### Test 4 — Form Field Reduction
 
-The demo request form is where most B2B SaaS companies lose interested buyers. The standard 5-field form (Name, Work Email, Company, Job Title, Phone) has a measurable drop-off at the phone number field — typically 15–25% of users who start the form abandon it here.
+The demo request form is where most B2B SaaS companies lose interested buyers. The standard 5-field form (Name, Work Email, Company, Job Title, Phone) often has a noticeable drop-off at the phone number field.
 
 **Test:** 5-field form vs 3-field form (Name, Work Email, Company only).
 
-**Expected result:** 30–50% more form completions with 3 fields. Potential tradeoff: lower average lead quality if phone number was used for qualification.
+**Expected result:** more form completions with 3 fields. Potential tradeoff: lower average lead quality if phone number was used for qualification.
 
 **Resolution:** Add a qualification step after form completion (a short survey or a scheduling link that pre-qualifies intent) rather than putting friction in the form itself.
 
@@ -108,7 +108,7 @@ What you put near your CTA changes the conversion rate. Test:
 - **Variant C:** CTA + specific metric ("15-minute setup. No developer required.")
 - **Variant D:** CTA + short testimonial (one sentence from a customer with logo)
 
-For India-specific B2B SaaS: Indian buyers respond strongly to company logos they recognise from the same industry ("Freshworks uses Pulse CRO" carries more weight with an Indian SaaS buyer than a US enterprise name).
+For India-specific B2B SaaS: Indian buyers respond strongly to company logos they recognise from the same industry ("Freshworks uses [your product]" carries more weight with an Indian SaaS buyer than a US enterprise name).
 
 ---
 

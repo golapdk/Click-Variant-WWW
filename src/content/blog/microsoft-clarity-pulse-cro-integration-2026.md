@@ -14,7 +14,7 @@ faqs:
   - q: "Is Microsoft Clarity DPDP compliant for Indian websites?"
     a: "Microsoft Clarity does not collect PII by default — it masks all form fields, redacts sensitive data, and applies session-level (not user-level) tracking. For DPDP Act 2023 compliance, you should still: (1) Mention Clarity in your privacy policy as a third-party analytics provider; (2) Honor user consent if your site uses a cookie consent banner — Clarity supports a consent-mode API where the snippet only fires after consent; (3) Use Clarity's IP-masking feature for stricter compliance. Pulse CRO follows the same DPDP-aligned defaults — no PII collection, configurable consent gating, India-region data residency available on Pro Plus."
   - q: "What is the total monthly cost of running Pulse CRO + Microsoft Clarity for an Indian startup?"
-    a: "Microsoft Clarity is free forever with no traffic limits. Pulse CRO's free plan includes A/B testing, exit-intent popups, popup template (time-delay trigger), heatmaps, full analytics, statistical significance, and declare-winner workflow — all without a credit card. Total monthly cost for the free stack: ₹0. If you upgrade Pulse CRO to Pro at ₹1,856/month, you get all popup triggers (scroll/exit/click), export/share, audience targeting, redirect tests, and banner templates. Either way, this stack is at minimum 8x cheaper than the VWO + Hotjar combination most Indian startups still default to."
+    a: "Microsoft Clarity is free forever with no traffic limits. Pulse CRO's free plan includes A/B testing, exit-intent popups, popup template (time-delay trigger), heatmaps, full analytics, statistical significance, and declare-winner workflow — all without a credit card. Total monthly cost for the free stack: ₹0. If you upgrade Pulse CRO to Pro at ₹1,856/month, you get all popup triggers (scroll/exit/click), export/share, audience targeting, redirect tests, and banner templates. Either way, this stack costs a small fraction of the VWO + Hotjar combination many Indian startups still default to."
 ---
 
 In 2026, the best CRO stack for an Indian startup is also the cheapest. Two products — Microsoft Clarity (free) and Pulse CRO (free plan available) — together cover every meaningful CRO need from session-level behaviour analytics to A/B testing to popup conversion campaigns. Total monthly cost: ₹0 for the free tier, or ₹1,856/month if you upgrade Pulse CRO to Pro.
@@ -122,18 +122,18 @@ While the Pulse CRO test runs, periodically check Clarity sessions filtered to y
 
 When statistical significance is reached, declare the winner in Pulse CRO. Mark the original Clarity insight as "resolved." Move to the next Clarity insight in your backlog.
 
-A disciplined team using this workflow ships 2–4 tested wins per month — significantly faster than teams running CRO without behaviour analytics, and at a fraction of the cost of teams paying for VWO + Hotjar.
+A disciplined team using this workflow can ship tested wins every month — typically faster than teams running CRO without behaviour analytics, and at a fraction of the cost of teams paying for VWO + Hotjar.
 
 ## What you save vs the typical paid stack
 
-| Tool stack | Monthly cost |
+| Tool stack | Monthly cost (approx., as of May 2026) |
 |------------|-------------|
 | VWO Growth + Hotjar Business | ₹40,000–₹60,000+ |
 | Optimizely Web + FullStory | ₹2,00,000+ |
 | Pulse CRO Free + Microsoft Clarity | **₹0** |
 | Pulse CRO Pro + Microsoft Clarity | **₹1,856** |
 
-For Indian startups in 2026, the maths is obvious. The Pulse CRO + Clarity stack is 20–100x cheaper than the historical paid defaults, and for early-stage and mid-market startups, it covers 90%+ of actual CRO need.
+For Indian startups in 2026, the maths is obvious. The Pulse CRO + Clarity stack costs a small fraction of the historical paid defaults, and for early-stage and mid-market startups, it covers most day-to-day CRO needs.
 
 ## Where the paid stack still wins
 

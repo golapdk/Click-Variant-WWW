@@ -33,7 +33,7 @@ Which means the highest-yield change is not adding a persuasive line. It is chan
 
 A payment-order test usually moves total conversion very little. People who were going to buy still buy.
 
-What it moves is **which kind of order you get**, and those are not equally valuable. COD return rates in India commonly run far above prepaid, and have been reported near 58% in the festive quarter. A failed COD delivery typically costs ₹300–600 in forward and reverse logistics alone, before the packaging, the handling, and the fact that the returned unit often cannot be resold at full value.
+What it moves is **which kind of order you get**, and those are not equally valuable. COD return rates in India commonly run far above prepaid, especially in the festive quarter. A failed COD delivery can cost several hundred rupees in forward and reverse logistics alone, before the packaging, the handling, and the fact that the returned unit often cannot be resold at full value.
 
 So the arithmetic on a prepaid nudge is rarely close. If a ₹50 incentive moves a meaningful share of orders from COD to prepaid, it pays for itself several times over on avoided returns — and none of that shows up in a conversion-rate dashboard. This is the same measurement blind spot that makes [COD returns look like a logistics problem rather than a conversion one](/blog/cod-returns-cro-india-2026/).
 
@@ -53,7 +53,7 @@ What not to test: removing COD. For a large share of Indian D2C, especially outs
 
 **Watch total orders, always.**
 
-If prepaid share rises 12 points and total orders fall 2%, you need to work out whether the orders you lost were worth more than the returns you avoided. Often they were not — a COD order with a 58% return probability is worth a lot less than a completed one — but sometimes they were, particularly if the lost orders were first-time customers who would have become repeat buyers.
+Suppose prepaid share rises 12 points and total orders fall 2%: you need to work out whether the orders you lost were worth more than the returns you avoided. Often they were not — a COD order with a high return probability is worth a lot less than a completed one — but sometimes they were, particularly if the lost orders were first-time customers who would have become repeat buyers.
 
 A payment-mix test with only one metric is a test you will misread confidently. Two metrics, and a written decision rule agreed *before* the test starts about what trade you would accept.
 

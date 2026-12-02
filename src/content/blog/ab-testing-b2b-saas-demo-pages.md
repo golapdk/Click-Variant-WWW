@@ -1,5 +1,5 @@
 ---
-title: "How to A/B Test Your B2B SaaS Demo Page (and Book 40% More Calls)"
+title: "How to A/B Test Your B2B SaaS Demo Page"
 description: "Your demo page is the highest-leverage page in your B2B SaaS funnel — and almost nobody A/B tests it. Here's what to test, in what order, and what works for Indian B2B SaaS specifically."
 pubDate: 2026-05-01
 author: "Pulse CRO Team"
@@ -8,7 +8,7 @@ image: /blog/images/ab-testing-b2b-saas-demo-pages.png
 imageAlt: "A/B Testing Your B2B SaaS Demo Page"
 faqs:
   - q: "What is a good conversion rate for a B2B SaaS demo page in India?"
-    a: "For Indian B2B SaaS, a 'Request a Demo' page converting at 3–8% of page visitors is healthy. Series A companies often see 2–4%, while well-optimised pages with strong social proof and clear positioning can reach 8–12%. If you're below 2%, the page has a fundamental problem — usually headline framing, form length, or missing trust signals."
+    a: "There is no reliable published benchmark for Indian B2B SaaS demo pages — rates vary widely with traffic quality and price point. Track your own baseline, and compare well-optimised pages (strong social proof, clear positioning) against your current one. If very few visitors convert, the page usually has a fundamental problem — headline framing, form length, or missing trust signals."
   - q: "What should I A/B test on my demo page first?"
     a: "Test the CTA copy and the form length first — these two variables produce the largest, fastest results. Replace 'Request a Demo' with something specific like 'Book a 20-Minute Product Walkthrough' and simultaneously test a 3-field form (name, email, company) vs. a 6-field form (adding phone, team size, use case). Most teams see meaningful improvement from these two tests alone."
   - q: "Should I use Calendly or a form on my demo page?"
@@ -28,7 +28,7 @@ Here's the testing playbook.
 
 Content teams focus on top-of-funnel pages (blog, homepage) because they drive traffic volume. But the demo page sits at the exact moment when traffic quality peaks. A visitor on your demo page has self-selected as high-intent — they're the right person, at the right time, in the right mindset.
 
-Improving your homepage hero by 20% helps everyone. Improving your demo page by 20% helps the most valuable people — the ones who actually want to talk to you.
+Improving your homepage hero helps everyone. Improving your demo page helps the most valuable people — the ones who actually want to talk to you.
 
 The math is stark: if you get 500 demo page visitors per month and convert at 4% (20 demos booked), improving to 5% means 25 demos — 5 extra sales conversations with zero additional acquisition cost.
 
@@ -62,7 +62,7 @@ For Indian B2B SaaS, test these configurations:
 **Variant B (standard):** Name, email, company, phone, team size (5 fields)
 **Variant C (qualifying):** Name, email, company, current A/B testing tool (or "none"), team size (5 fields, different intent)
 
-Most teams find that the minimal form produces 30–50% more submissions with similar qualification quality — because qualified leads who won't fill out a long form are still qualified. You just lose them unnecessarily with friction.
+The minimal form often produces noticeably more submissions with similar qualification quality — because qualified leads who won't fill out a long form are still qualified. You just lose them unnecessarily with friction.
 
 Phone number is particularly high-friction for Indian buyers. Many B2B leads don't want their phone in a form because it implies a sales call. Test removing the phone field entirely.
 
@@ -82,8 +82,8 @@ Test the embed vs. the form. Measure not just submissions but demos actually hel
 Indian enterprise buyers weight peer validation heavily. The question isn't whether to have social proof on your demo page — it's what type and where.
 
 **Test A:** Customer logos (5–8 recognisable company logos) placed above the fold near the CTA
-**Test B:** A specific testimonial from a named Indian company near the CTA ("Learnyst reduced sign-up drop-off by 34% in the first month — [Name, Title]")
-**Test C:** A stat ("Trusted by 200+ Indian SaaS teams") near the CTA
+**Test B:** A specific testimonial from a named Indian company near the CTA ("[Customer] reduced [metric] by [X]% in the first month — [Name, Title]", using a real result you can verify)
+**Test C:** A stat ("Trusted by [N]+ Indian SaaS teams", using your real number) near the CTA
 
 Logos signal category presence. Testimonials signal specific, verifiable results. Stats signal scale. These perform differently across segments — test which resonates with your specific ICP.
 
@@ -121,9 +121,9 @@ Run tests in this order of expected impact:
 5. **Calendar embed vs. form** (structural test, requires development)
 6. **India-specific variables** (INR mention, WhatsApp option)
 
-Calculate your minimum test duration before starting each test. Use the [sample size calculator](/tools/sample-size-calculator/) with your current conversion rate and expected minimum detectable effect. For a demo page converting at 4%, detecting a 25% improvement (from 4% to 5%) at 95% confidence requires approximately 1,800 visitors per variant — about 3,600 total.
+Calculate your minimum test duration before starting each test. Use the [sample size calculator](/tools/sample-size-calculator/) with your current conversion rate and expected minimum detectable effect. For a demo page converting at 4%, detecting a 25% improvement (from 4% to 5%) at 95% confidence and 80% power requires approximately 6,700 visitors per variant — about 13,400 total.
 
-If your demo page gets 200 visitors per month, that's 18 months per test at this bar. Adjust expectations: run tests that detect larger effects (30%+ improvement), or accept lower statistical confidence while being appropriately cautious about declaring winners.
+If your demo page gets 200 visitors per month, that's more than five years per test at this bar. Adjust expectations: run tests that detect larger effects (30%+ improvement), or accept lower statistical confidence while being appropriately cautious about declaring winners.
 
 ## Implementation in Pulse CRO
 
@@ -143,7 +143,7 @@ When a variation wins, ship it. Don't wait. Don't run the test again to "confirm
 
 Write down what worked and why — not just "CTA variant B won" but "the specific time commitment in the CTA ('20 minutes') reduced anxiety for our Indian enterprise buyers." This insight feeds your next hypothesis.
 
-The best B2B SaaS demo pages are built through iteration, not through design. Every test that doesn't win tells you something about what your buyers care about. Run the programme long enough and the compounding effect of individually small wins (5% here, 8% there) produces a demo page that performs significantly better than any single redesign could.
+The best B2B SaaS demo pages are built through iteration, not through design. Every test that doesn't win tells you something about what your buyers care about. Run the programme long enough and the compounding effect of individually small wins produces a demo page that performs significantly better than any single redesign could.
 
 ---
 

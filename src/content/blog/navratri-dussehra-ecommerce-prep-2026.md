@@ -77,7 +77,7 @@ You cannot change much, so collect instead. Three things, all set up before Oct 
 
 **Delivery-date interaction.** Do people check a pin-code delivery estimate before adding to cart? If they do and then leave, your delivery promise is losing the sale and you have found your top priority for next October.
 
-Pulse CRO runs the heatmaps and, when the freeze lifts, the tests from one place at ₹1,856/month on Pro — with no traffic-metered billing, which matters in the one month your traffic triples.
+Pulse CRO runs the heatmaps and, when the freeze lifts, the tests from one place at ₹1,856/month on Pro — with no traffic-metered billing, which matters in the one month your traffic spikes.
 
 ## After Dussehra
 

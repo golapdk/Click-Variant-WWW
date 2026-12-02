@@ -1,6 +1,6 @@
 ---
 title: "Your Baseline Is Lying During a Festive Sale"
-description: "Festive marketplace conversion moved 4.4% to 6.1% on the same sites. If your A/B test baseline came from September, it is measuring a different audience."
+description: "Festive conversion can jump on the same sites because the audience changes. If your A/B test baseline came from September, it is measuring a different audience."
 pubDate: 2026-09-18
 author: "Pulse CRO Team"
 tags: ["a/b testing", "heatmaps", "ecommerce", "india", "statistical significance"]
@@ -8,7 +8,7 @@ faqs:
   - q: "Can I trust an A/B test run during a festive sale?"
     a: "You can trust it as a statement about festive shoppers. You cannot carry it into a normal month. The visitor mix during a sale skews toward discount-led and first-time traffic, so a variant that wins in October may lose in January on the same page."
   - q: "Why did my conversion rate jump without any changes?"
-    a: "Because the audience changed, not the site. Marketplace conversion rates moved from roughly 4.4% to 6.1% across the 2025 festive period — the same pages converting better because the people arriving had already decided to buy. Attributing that lift to your own work is the most common festive analytics error."
+    a: "Because the audience changed, not the site. Conversion rates often rise sharply during the festive period — the same pages converting better because the people arriving had already decided to buy. Attributing that lift to your own work is the most common festive analytics error."
   - q: "Should I reset my A/B test baseline before a sale?"
     a: "Do not overwrite it — keep both. Record a pre-festive baseline and a festive baseline separately, and label every test result with which one it was measured against. A single rolling baseline that spans the sale is the one thing guaranteed to mislead you in November."
   - q: "Are heatmaps still useful during a sale?"
@@ -17,9 +17,9 @@ faqs:
     a: "A temporary lift caused by a change being new and attention-grabbing rather than better. It fades as visitors get used to it. Festive traffic amplifies it because so much of the audience is seeing your site for the first time, which makes short sale-window tests especially prone to false winners."
 ---
 
-Here is a number that should unsettle anyone planning festive experiments. Across the 2025 festive period, marketplace conversion rates moved from roughly **4.4% to 6.1%**.
+Here is a scenario that should unsettle anyone planning festive experiments. Suppose your conversion rate moves from **4.4% to 6.1%** during the festive period, on pages nobody touched.
 
-That is a 39% relative improvement. It did not come from a redesign, a test, or a CRO team. The same pages converted better because different people were visiting them.
+That would be a 39% relative improvement. It would not come from a redesign, a test, or a CRO team. The same pages convert better because different people are visiting them.
 
 Now think about what that does to every measurement you are about to take.
 
@@ -27,7 +27,7 @@ Now think about what that does to every measurement you are about to take.
 
 Indian festive traffic is not your normal traffic at higher volume. It is a different mix of intent arriving at the same URLs.
 
-Consumer behaviour in this window splits into two distinct modes. There is a **"need it now"** population, largely served by quick commerce, buying small-ticket items on immediacy — quick commerce converts **3–5x better than marketplaces for items under ₹500** and is set to take about a fifth of all festive online spend. And there is a **"planned premium"** population that has been researching for weeks and is waiting for the sale to transact on something considered.
+Consumer behaviour in this window splits into two distinct modes. There is a **"need it now"** population, largely served by quick commerce, buying small-ticket items on immediacy — quick commerce is often reported to convert better than marketplaces for low-ticket items and is taking a growing share of festive online spend. And there is a **"planned premium"** population that has been researching for weeks and is waiting for the sale to transact on something considered.
 
 Neither of those behaves like your September visitor, who arrived with mild curiosity and no deadline.
 

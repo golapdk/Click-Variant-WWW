@@ -10,7 +10,7 @@ faqs:
   - q: "How long should you run an A/B test?"
     a: "Run every test for a minimum of 14 days (2 full business cycles). Beyond that, the duration depends on your traffic and the minimum lift you want to detect. Use a sample size calculator before launch — if you need 10,000 visitors per variant and get 500 per day, your test runs 20 days. Never stop early because one variant looks better."
   - q: "What happens if I stop my A/B test too early?"
-    a: "Stopping early inflates your false positive rate. If you stop at 95% confidence before hitting your planned sample size, your actual confidence level may be as low as 70–75%. You'll ship a 'winner' that reverts to baseline or underperforms the control in the real world."
+    a: "Stopping early inflates your false positive rate. If you stop at 95% confidence before hitting your planned sample size, your actual confidence level can be far lower than the dashboard shows. You'll ship a 'winner' that reverts to baseline or underperforms the control in the real world."
   - q: "Is 2 weeks always enough for an A/B test?"
     a: "Two weeks is a floor, not a ceiling. Two weeks captures one full business cycle and accounts for day-of-week variation. But if your sample size calculation says you need 30,000 visitors per variant and your page gets 500 visitors per day, your test needs to run for 60 days — not 14."
   - q: "How do you calculate the right sample size for an A/B test in India?"
@@ -50,17 +50,17 @@ Divide by the number of visitors your page receives per day (divided by number o
 
 ## The India/SEA Adjustment: Lower Conversion Rates Mean Longer Tests
 
-This is the number most Indian teams get wrong. Every duration calculator they use online was built with US/EU e-commerce benchmarks in mind (global average: 2.86% conversion). Indian e-commerce converts at 1.5–2%. That difference significantly changes the required sample size.
+This is the number most Indian teams get wrong. Many duration examples online assume US/EU e-commerce conversion rates. Indian e-commerce often converts lower — figures around 1.5–2% are commonly cited. That difference significantly changes the required sample size.
 
-Here's the comparison:
+Here's an illustrative comparison (95% confidence, 80% power, two-sided):
 
 | Scenario | Baseline | MDE | Confidence | Visitors/Variant | Daily Traffic (50/50) | Duration |
 |----------|----------|-----|------------|------------------|-----------------------|---------|
-| Global benchmark | 2.86% | 15% lift | 95% | ~5,800 | 500/day per variant | **~12 days** |
-| India/SEA typical | 2.0% | 15% lift | 95% | ~8,200 | 500/day per variant | **~16 days** |
-| India/SEA low-traffic | 1.5% | 15% lift | 95% | ~11,000 | 200/day per variant | **~55 days** |
+| Higher-baseline example | 2.86% | 15% lift | 95% | ~25,400 | 500/day per variant | **~51 days** |
+| India/SEA typical | 2.0% | 15% lift | 95% | ~36,700 | 500/day per variant | **~73 days** |
+| India/SEA low-traffic | 1.5% | 15% lift | 95% | ~49,200 | 200/day per variant | **~246 days** |
 
-The same test, on the same page, with a lower conversion rate and lower traffic, takes 4.5x longer to reach significance. Teams that set 2-week test windows for all their tests and run on Indian traffic levels are systematically underpowering their experiments.
+The same test, on the same page, with a lower conversion rate and lower traffic, takes nearly 5x longer to reach significance. Teams that set 2-week test windows for all their tests and run on Indian traffic levels are systematically underpowering their experiments.
 
 ## Worked Example: A Bangalore SaaS Startup
 
@@ -73,11 +73,11 @@ Let's calculate the right test duration for a real scenario.
 **Confidence:** 95%
 **Power:** 80%
 
-**Sample size needed per variant:** ~15,300 visitors
+**Sample size needed per variant:** ~49,800 visitors
 **Daily traffic to pricing page:** ~800 visitors (split 50/50 = 400 per variant per day)
-**Test duration:** 15,300 ÷ 400 = **38.25 days → round to 42 days (6 weeks)**
+**Test duration:** 49,800 ÷ 400 = **124.5 days → round to 126 days (18 weeks)**
 
-They'd been planning to run the test for 2 weeks. At 2 weeks, they'd have about 5,600 visitors per variant — 37% of the required sample. Any "winner" declared at 2 weeks would have a false positive rate north of 25%.
+They'd been planning to run the test for 2 weeks. At 2 weeks, they'd have about 5,600 visitors per variant — around 11% of the required sample. Any "winner" declared at 2 weeks would be badly underpowered and likely to be noise or an exaggerated effect — which is also a signal to test a bolder change with a larger MDE.
 
 ## Common Test Duration Mistakes and How to Fix Them
 

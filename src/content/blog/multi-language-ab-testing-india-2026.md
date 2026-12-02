@@ -18,7 +18,7 @@ faqs:
     a: "The most reliable approach: use browser language settings as the first signal, then validate with geographic IP (Tier 2/3 cities have higher regional language preference). Pulse CRO supports URL parameter and cookie-based targeting, which you can populate from your analytics data about user language preference."
 ---
 
-India's internet users speak 22 official languages across 4 major language families. 600 million Indians are online — and the next 200 million coming online primarily speak languages other than English.
+India's internet users speak 22 official languages across 4 major language families. Hundreds of millions of Indians are online — and many of the next wave of users coming online primarily speak languages other than English.
 
 Most D2C brands in India have one version of their website: English. A few have added Hindi. Almost none have tested whether their regional language users convert better or worse than their English-language users.
 
@@ -26,10 +26,10 @@ This is one of the most underexplored A/B testing opportunities available to Ind
 
 ## The Language Gap in Indian Ecommerce
 
-Here's what the data shows:
+Here's the pattern many brands report:
 
-- **Hindi-speaking users** (primarily North India, Tier 2/3 cities) show 15–25% higher cart abandonment rates on English-only checkout pages compared to equivalent Tier 1 city users
-- **Tamil and Telugu speakers** represent 175+ million internet users combined — most Indian D2C brands have zero Tamil or Telugu copy on their sites
+- **Hindi-speaking users** (primarily North India, Tier 2/3 cities) can show higher cart abandonment on English-only checkout pages compared to equivalent Tier 1 city users
+- **Tamil and Telugu speakers** represent a very large share of Indian internet users — most Indian D2C brands have zero Tamil or Telugu copy on their sites
 - **Instagram and YouTube vernacular content** drives buyers who engage natively in regional languages — but are then asked to buy in English
 
 The result: brands that acquire customers via vernacular content and then send them to English-only product pages are creating an unnecessary conversion friction point at the moment of highest purchase intent.
@@ -94,7 +94,7 @@ If your acquisition runs through WhatsApp or SMS in Hindi/regional language, tes
 
 **The mismatch problem:** A WhatsApp message in Hindi ("इस साड़ी को देखें — सीमित समय की छूट!") that links to an English product page creates a language context switch at the moment of click. Test a Hindi-language version of the product page for traffic originating from Hindi WhatsApp campaigns.
 
-**Expected impact:** 10–20% improvement in landing-to-checkout rate for vernacular WhatsApp traffic when the landing page language matches the message language.
+**Expected impact:** Can improve landing-to-checkout rate for vernacular WhatsApp traffic when the landing page language matches the message language.
 
 ## Regional Language Priority for Indian Brands
 

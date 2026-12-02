@@ -22,7 +22,7 @@ A/B testing has been the foundation of conversion rate optimisation for two deca
 
 But traditional A/B testing has a flaw: while you're waiting for statistical significance, you're sending 50% of your traffic to the losing variant. If your test runs for 3 weeks and the control loses by 20%, you've spent 3 weeks giving half your visitors a worse experience.
 
-AI split testing fixes this. Machine learning algorithms dynamically adjust traffic allocation during the test itself — sending progressively more traffic to the better-performing variant as evidence accumulates. By the end of a test, you're sending 70–80% of traffic to the winner, not 50%.
+AI split testing fixes this. Machine learning algorithms dynamically adjust traffic allocation during the test itself — sending progressively more traffic to the better-performing variant as evidence accumulates. By the end of a test, you're sending most of your traffic to the winner, not 50%.
 
 This is the difference between AI split testing and traditional A/B testing — and it's available in Pulse CRO Pro Plus.
 
@@ -45,7 +45,7 @@ The core algorithm behind AI split testing is the multi-armed bandit (MAB). Unli
 1. Define control and variant(s)
 2. Start with equal split (or near-equal)
 3. Algorithm updates traffic allocation every N hours based on observed conversion rates
-4. By test end, 70–85% of traffic is on the best-performing variant
+4. By test end, most traffic is on the best-performing variant
 5. Declare winner from the algorithm's final allocation
 
 The mathematical difference: AI split testing has lower "regret" — the cumulative value lost by sending traffic to underperforming variants during the test.

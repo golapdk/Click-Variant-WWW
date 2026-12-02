@@ -6,7 +6,7 @@ author: "PulseCRO Team"
 tags: ["email capture popup", "email popup", "newsletter signup popup", "list building", "cro"]
 faqs:
   - q: "What is a good conversion rate for an email capture popup?"
-    a: "Across industries, email popups typically convert 2–5% of the visitors who see them; well-targeted ones (right page, right trigger, real incentive) reach 5–10%. More useful than the blended average is segmenting by trigger: click-triggered opt-ins can convert several times higher than time-delay popups because the visitor asked to see the form. Track dismissal rate alongside conversion — a popup converting 4% while 90%+ of viewers dismiss it is paying for those emails with everyone else's patience."
+    a: "Email popups usually convert a small share of the visitors who see them; well-targeted ones (right page, right trigger, real incentive) do noticeably better. More useful than the blended average is segmenting by trigger: click-triggered opt-ins can convert much higher than time-delay popups because the visitor asked to see the form. Track dismissal rate alongside conversion — a popup converting 4% while 90%+ of viewers dismiss it is paying for those emails with everyone else's patience."
   - q: "Do email popups still work in 2026?"
     a: "Yes — email remains the highest-ROI owned channel, and a popup is still the highest-volume way to build a list. What stopped working is the 2015 version: instant full-screen takeovers with no offer beyond 'subscribe to our newsletter.' What works now is an exchange — a discount, a checklist, a calculator result, early access — shown at an engagement moment (scroll depth, exit intent, or a click) with honest frequency caps."
   - q: "What should I offer in exchange for an email address?"
@@ -55,8 +55,8 @@ A popup report should show you **impressions, CTA clicks/conversions, and dismis
 
 What to watch:
 
-- **Conversion rate by trigger** (not blended) — 2–5% is typical, 5–10% is good targeting
-- **Dismissal rate** — creeping past ~85–90% means the moment or the offer is wrong
+- **Conversion rate by trigger** (not blended) — compare each trigger against your own baseline
+- **Dismissal rate** — if it keeps creeping up, the moment or the offer is wrong
 - **List quality 30 days later** — open/click rates of popup-sourced subscribers vs other sources; a popup that fills your list with dead addresses is optimising the wrong metric
 
 And because a popup is JavaScript layered on your page: keep it flicker-free and off the critical rendering path — the [Core Web Vitals rules for testing scripts](https://pulsecro.com/blog/ab-testing-flicker-core-web-vitals-2026) apply to popup scripts identically.

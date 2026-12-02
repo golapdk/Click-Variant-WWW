@@ -18,7 +18,7 @@ The coupon popup is the bluntest instrument in CRO — and one of the few popups
 
 ## The offer: concrete beats clever
 
-- **Flat ₹ vs %:** on Indian D2C cart values, "₹200 off your first order" consistently reads bigger than "10% off" — it's a number a buyer can spend, not a calculation. Test both; let the [significance math](https://pulsecro.com/tools/ab-test-calculator/) decide, not the brand deck.
+- **Flat ₹ vs %:** on Indian D2C cart values, "₹200 off your first order" often reads bigger than "10% off" — it's a number a buyer can spend, not a calculation. Test both; let the [significance math](https://pulsecro.com/tools/ab-test-calculator/) decide, not the brand deck.
 - **Thresholded free shipping** ("free shipping over ₹999") does double duty: discount + AOV push. It's the second variant to test.
 - **One offer at a time.** A popup with two codes converts like a menu with two prices — hesitation, then dismissal.
 

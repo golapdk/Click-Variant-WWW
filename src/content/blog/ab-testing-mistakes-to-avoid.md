@@ -11,7 +11,7 @@ faqs:
   - q: "Why do most A/B tests fail to produce valid results?"
     a: "The most common reasons A/B tests fail: stopping too early (before reaching required sample size), testing multiple changes at once (making it impossible to isolate the cause of any lift), running tests during anomalous periods (sales, outages), and ignoring novelty effects in first 48 hours."
   - q: "What is the most common A/B testing mistake?"
-    a: "Stopping a test when you see statistical significance, also called 'peeking.' Research shows that checking results daily and stopping at first 95% significance inflates your real false positive rate above 25% — meaning 1 in 4 'winners' are actually noise."
+    a: "Stopping a test when you see statistical significance, also called 'peeking.' Checking results daily and stopping at first 95% significance inflates your real false positive rate far above the nominal 5% — meaning many 'winners' are actually noise."
   - q: "How long must an A/B test run to avoid false positives?"
     a: "Run tests for a minimum of 2 full business weeks (14 days) to capture weekly traffic patterns, and until reaching the pre-calculated sample size. Never stop based solely on reaching significance — both conditions must be met."
   - q: "What is sample ratio mismatch in A/B testing?"
@@ -34,7 +34,7 @@ No. If you check results every day and stop at first significance, your actual f
 
 Testing A vs B vs C vs D vs E sounds efficient. You're testing four variants in the time it takes to test one. The problem: every comparison you make has a chance of a false positive, and those chances compound.
 
-With 4 variants vs. a control at 95% significance per comparison, the chance that *at least one* comparison is a false positive is about 23%. Add more variants and it gets worse fast.
+With 4 variants vs. a control at 95% significance per comparison, the chance that *at least one* comparison is a false positive is about 19% (1 − 0.95⁴). Add more variants and it gets worse fast.
 
 **Fix:** Use the Bonferroni correction (divide your significance threshold by the number of comparisons) or test fewer variants at once. Two to three variants maximum. If you want to test many ideas, run sequential A/B tests, not one massive multi-variant experiment.
 

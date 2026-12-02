@@ -19,7 +19,7 @@ faqs:
 
 Indian festive shopping has split into two distinct behaviours, and they arrive at the same URLs.
 
-One is **need-it-now**: immediate, low-deliberation, largely served by quick commerce, which converts 3–5x better than marketplaces below ₹500 and now takes close to a fifth of online festive spend.
+One is **need-it-now**: immediate, low-deliberation, largely served by quick commerce, which tends to convert better than marketplaces for low-ticket orders and now takes a meaningful share of online festive spend.
 
 The other is **planned premium**: researched over weeks, higher value, waiting specifically for the sale window to transact. This is the customer who has had a mattress or a gold chain or a designer outfit in a wishlist since August.
 

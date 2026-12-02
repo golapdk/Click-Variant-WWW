@@ -8,7 +8,7 @@ faqs:
   - q: "What does AI actually do in a CRO tool in 2026?"
     a: "Four real things: it plans (suggesting what to test next based on your funnel and page content), it drafts (generating variant copy and layout hypotheses in minutes instead of meetings), it allocates (bandit-style optimization that shifts traffic toward winning variants while a test runs), and it summarises (turning experiment data into plain-language readouts). What it does not do is replace the statistics — a variant still needs enough traffic to prove itself, and 'the AI picked it' is not significance. Treat AI as a very fast junior analyst with excellent output and no accountability."
   - q: "Are AI CRO features worth the enterprise price tag?"
-    a: "The features are real; the markup often isn't. Enterprise platforms bundle AI into contracts that start at lakhs per year, with MTU-based billing on top — and several have moved pricing behind sales calls entirely. For an Indian startup, the honest math: AI experiment planning and AI optimization are available in self-serve tools (Pulse CRO ships both in Pro Plus at $99/month ≈ ₹8,300) at roughly 1/10th the reported entry cost of enterprise AI tiers. Pay for AI features when you're already running 3+ experiments a month and ideation or analysis is your bottleneck — not before."
+    a: "The features are real; the markup often isn't. Enterprise platforms bundle AI into contracts that start at lakhs per year, with MTU-based billing on top — and several have moved pricing behind sales calls entirely. For an Indian startup, the honest math: AI experiment planning and AI optimization are available in self-serve tools (Pulse CRO ships both in Pro Plus at $99/month ≈ ₹8,300) at a fraction of the reported entry cost of enterprise AI tiers. Pay for AI features when you're already running 3+ experiments a month and ideation or analysis is your bottleneck — not before."
   - q: "Can AI just optimize my website automatically?"
     a: "Not honestly, not yet. Fully autonomous optimization ('agentic CRO') is the direction the industry is moving — AI agents proposing, launching and iterating tests — but in 2026 the practical, trustworthy loop still has a human gate: AI proposes hypotheses and drafts variants, a person approves what's brand- and legally-safe to show customers, statistics decide the winner. Anyone selling hands-off automatic revenue lifts today is selling you a bandit algorithm with a marketing budget."
 ---
@@ -25,7 +25,7 @@ The blank-page problem is the biggest silent killer of testing programs — team
 
 ### 2. AI variant drafting
 
-Copy and layout hypotheses in minutes: five headline variants in your brand voice, a shorter hero, a benefits-vs-features reorder. Quality is genuinely good in 2026; the discipline is editorial — you approve what customers see. The productivity math matters in India: variant ideation used to be an agency line-item at ₹25k+/month retainers; it's now a feature.
+Copy and layout hypotheses in minutes: five headline variants in your brand voice, a shorter hero, a benefits-vs-features reorder. Quality is genuinely good in 2026; the discipline is editorial — you approve what customers see. The productivity math matters in India: variant ideation used to be an agency line-item on monthly retainers; it's now a feature.
 
 ### 3. AI-driven allocation (the bandit)
 
@@ -43,9 +43,9 @@ Plain-language experiment summaries — what won, by how much, with what confide
 
 ## The India pricing reality
 
-The AI features above are increasingly table stakes — but the packaging isn't. Enterprise platforms (VWO, Optimizely, AB Tasty) bundle AI into tiers that in India reportedly start around ₹25,000–30,000/month, bill by tracked users, and have [moved pricing behind demo calls](https://pulsecro.com/blog/vwo-free-plan-discontinued-alternatives-2026). The renewal-shock pattern on [MTU billing](https://pulsecro.com/blog/vwo-mtu-billing-guide) applies to AI tiers doubly, because AI features anchor the "premium" story.
+The AI features above are increasingly table stakes — but the packaging isn't. Enterprise platforms (VWO, Optimizely, AB Tasty) bundle AI into tiers that in India reportedly start around ₹25,000–30,000/month (as of July 2026), bill by tracked users, and have [moved pricing behind demo calls](https://pulsecro.com/blog/vwo-free-plan-discontinued-alternatives-2026). The renewal-shock pattern on [MTU billing](https://pulsecro.com/blog/vwo-mtu-billing-guide) applies to AI tiers doubly, because AI features anchor the "premium" story.
 
-The self-serve math: **Pulse CRO Pro Plus is $99/month (~₹8,300)** — AI optimization plus the AI experiment planner, unlimited everything, on top of the standard stack (visual editor, popups, heatmaps, free significance reporting on all plans). That's the "AI CRO tool" line item at about a tenth of enterprise entry pricing, cancellable monthly. For the tool-by-tool landscape: [CRO tools comparison for India](https://pulsecro.com/blog/cro-tools-comparison-india-2026).
+The self-serve math: **Pulse CRO Pro Plus is $99/month (~₹8,300)** — AI optimization plus the AI experiment planner, unlimited everything, on top of the standard stack (visual editor, popups, heatmaps, free significance reporting on all plans). That's the "AI CRO tool" line item at a fraction of enterprise entry pricing, cancellable monthly. For the tool-by-tool landscape: [CRO tools comparison for India](https://pulsecro.com/blog/cro-tools-comparison-india-2026).
 
 ## When to actually pay for AI
 

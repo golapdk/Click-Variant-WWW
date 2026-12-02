@@ -8,9 +8,9 @@ image: /blog/images/exit-intent-popup-tools-2026.png
 imageAlt: "Best Exit-Intent Popup Tools in 2026 (One Is Free)"
 faqs:
   - q: "Which exit-intent popup tool is free?"
-    a: "PulseCRO offers exit-intent popups completely free on all plans — including the free plan. You can create, design, and run exit-intent popup experiments with no monthly fee, no credit card required. Competitors like VWO, AB Tasty, and Wisepops all charge for exit-intent as a premium feature."
+    a: "PulseCRO offers exit-intent popups completely free on all plans — including the free plan. You can create, design, and run exit-intent popup experiments with no monthly fee, no credit card required. Competitors like VWO, AB Tasty, and Wisepops charged for exit-intent as part of paid plans (as of April 2026)."
   - q: "How much do exit-intent popup tools cost?"
-    a: "Exit-intent popup pricing varies widely. VWO starts at ₹15,000+/month and gates exit-intent behind premium plans. Wisepops starts at $49/month. Privy moved to $30+/month after removing its free plan. PulseCRO includes exit-intent for free on all plans, including the $20/month Pro plan."
+    a: "Exit-intent popup pricing varies widely. As of April 2026, VWO started at ₹15,000+/month and gates exit-intent behind premium plans. Wisepops starts at $49/month. Privy moved to $30+/month after removing its free plan. PulseCRO includes exit-intent for free on all plans, including the $20/month Pro plan."
   - q: "Do exit-intent popups work on Shopify?"
     a: "Yes. Any exit-intent popup tool that uses a JavaScript snippet works on Shopify — you embed the script in your theme's head section. PulseCRO works on Shopify, Webflow, WordPress, and any site where you can paste a JS snippet."
   - q: "What is the difference between an exit-intent popup tool and a regular popup tool?"
@@ -19,7 +19,7 @@ faqs:
 
 # Best Exit-Intent Popup Tools in 2026 (One Is Free)
 
-Privy raised its prices. AB Tasty removed self-serve. VWO gates exit-intent behind plans that cost ₹15,000+ per month.
+Privy raised its prices. AB Tasty removed self-serve. VWO gates exit-intent behind plans that cost ₹15,000+ per month (as of April 2026).
 
 If you're running a startup or D2C brand and you want an exit-intent popup — a popup that fires when a visitor is about to leave your site — you're suddenly looking at tools that cost more per month than a junior hire's weekly salary.
 
@@ -28,6 +28,8 @@ Here's an honest comparison of the best exit-intent popup tools in 2026, with re
 ---
 
 ## TL;DR — Quick Comparison
+
+Competitor prices are list prices as of April 2026.
 
 | Tool | Exit-Intent Price | Free Plan? | Best For |
 |------|------------------|------------|----------|
@@ -44,7 +46,7 @@ Here's an honest comparison of the best exit-intent popup tools in 2026, with re
 
 **Price:** Free on all plans. Pro plan at $20/month (₹1,856/month) adds more triggers and features.
 
-PulseCRO's exit-intent popup is available on the free plan with no restrictions on impressions, experiments, or traffic volume. Once you have it set up, you can also [A/B test your exit-intent popup](/blog/exit-intent-popup-ab-testing/) against other variants — offer vs offer, headline vs headline. You get:
+PulseCRO's exit-intent popup is available on the free plan, within its 1-experiment and 10,000-events-per-month limits. Once you have it set up, you can also [A/B test your exit-intent popup](/blog/exit-intent-popup-ab-testing/) against other variants — offer vs offer, headline vs headline. You get:
 
 - Mouse-leave detection (detects when the visitor's cursor moves toward the browser chrome)
 - Visual template editor — no coding needed
@@ -62,7 +64,7 @@ The free plan includes everything you need to run a real exit-intent popup on yo
 
 ## 2. Wisepops — Best for E-Commerce Feature Depth
 
-**Price:** $49/month (Essentials), $99/month (Pro). No free plan — 14-day trial only.
+**Price:** $49/month (Essentials), $99/month (Pro) as of April 2026. No free plan — 14-day trial only.
 
 Wisepops has a polished product with strong e-commerce integrations. It connects directly to Shopify, WooCommerce, and Klaviyo. You can segment by Shopify cart value, product viewed, or returning vs new visitors.
 
@@ -76,7 +78,7 @@ The exit-intent trigger works on desktop via mouse-leave detection and on mobile
 
 ## 3. Privy — Best for Shopify (If You're Already on the Platform)
 
-**Price:** $30/month (Starter), $45/month (Growth). Removed its free plan in 2025.
+**Price:** $30/month (Starter), $45/month (Growth) as of April 2026. Removed its free plan in 2025.
 
 Privy is deeply integrated with Shopify — it syncs contact forms directly to email lists, integrates with Klaviyo and Mailchimp, and offers SMS capture natively. If you're Shopify-first and email marketing is your primary channel, Privy is well-built for the workflow.
 
@@ -84,13 +86,13 @@ The exit-intent trigger is included on all paid plans.
 
 **Who it's for:** Shopify stores with an active email marketing programme and a Klaviyo or Mailchimp workflow already set up. The Privy-Klaviyo pairing is genuinely good.
 
-**The problem:** Privy's removal of its free plan in 2025 frustrated thousands of small Shopify merchants. "Privy alternative free" is now a growing search query. PulseCRO fills this gap for teams that want exit-intent popups without committing to $30/month.
+**The problem:** Privy's removal of its free plan in 2025 frustrated many small Shopify merchants. "Privy alternative free" is now a growing search query. PulseCRO fills this gap for teams that want exit-intent popups without committing to $30/month.
 
 ---
 
 ## 4. OptinMonster — Best for WordPress + Lead Generation
 
-**Price:** $29/month (Basic), $49/month (Plus). No free plan.
+**Price:** $29/month (Basic), $49/month (Plus) as of April 2026. No free plan.
 
 OptinMonster is the most established popup and lead capture tool for WordPress. It has 400+ templates, a drag-and-drop editor, and exit-intent detection across all plans.
 
@@ -104,9 +106,9 @@ It's primarily built for lead generation — [email capture popups](https://puls
 
 ## 5. VWO — Enterprise Exit-Intent (Skip If You're a Startup)
 
-**Price:** ₹15,000+/month for SMB plans. Exit-intent popups require paid tiers.
+**Price:** ₹15,000+/month for SMB plans (as of April 2026). Exit-intent popups require paid tiers.
 
-VWO was built in Bangalore by Wingify and acquired by Everstone PE in a ₹1,600 crore deal. Post-acquisition, VWO merged with AB Tasty and repositioned as an enterprise platform. The pricing followed.
+VWO was built in Bangalore by Wingify. Its pricing and packaging have changed in recent years, with a clear tilt toward enterprise buyers.
 
 VWO's exit-intent capability is part of its "Engage" module — and it's one of the most feature-rich in the market. If you're running a Series B+ company with a dedicated CRO team and 500,000+ monthly visitors, VWO is worth evaluating.
 
@@ -139,7 +141,7 @@ If you're an Indian startup or D2C brand, USD pricing matters. $49/month is ₹4
 
 If you've never run an exit-intent popup before, the question isn't "which is the most powerful tool?" It's "what does this actually do to my metrics?"
 
-Start with PulseCRO's free exit-intent popup. Set it up in 20 minutes. Run it for 30 days. Measure the conversion rate (typically 2–5% of triggered impressions). If exit-intent adds measurable leads or sales, you now know it's worth investing in — and you can upgrade or switch to a more specialised tool with real data.
+Start with PulseCRO's free exit-intent popup. Set it up in 20 minutes. Run it for 30 days. Measure the conversion rate of triggered impressions. If exit-intent adds measurable leads or sales, you now know it's worth investing in — and you can upgrade or switch to a more specialised tool with real data.
 
 If you start with Wisepops at $49/month, you're betting ₹4,000/month on a feature you haven't validated yet.
 

@@ -9,11 +9,11 @@ image: /blog/images/ab-testing-sample-size-calculator.jpg
 imageAlt: "How to Calculate the Right Sample Size for Your A/B Test"
 faqs:
   - q: "How many visitors do I need for a valid A/B test?"
-    a: "For a baseline conversion rate of 3% with a 20% relative improvement target (detecting a lift to 3.6%) at 95% confidence, you need approximately 2,400 visitors per variant (4,800 total). Higher baseline conversion rates or larger expected lifts require fewer visitors. PulseCRO's built-in sample size calculator computes this automatically."
+    a: "For a baseline conversion rate of 3% with a 20% relative improvement target (detecting a lift to 3.6%) at 95% confidence and 80% power, you need approximately 12,700 visitors per variant (about 25,400 total). Higher baseline conversion rates or larger expected lifts require fewer visitors. PulseCRO's built-in sample size calculator computes this automatically."
   - q: "What is the minimum detectable effect (MDE) in A/B testing?"
     a: "The minimum detectable effect is the smallest conversion rate lift your test is statistically powered to find. A 20% relative MDE on a 3% baseline means detecting a change from 3% to 3.6%. Setting MDE lower requires more traffic. For most SMBs, 15–25% relative MDE is practical."
   - q: "How long should I run an A/B test?"
-    a: "Run an A/B test for at least 2 full weeks (to capture weekly traffic cycles) and until you reach your pre-calculated sample size. Never stop a test early because you see significance — research shows that 'peeking' daily can push real false positive rates above 25%."
+    a: "Run an A/B test for at least 2 full weeks (to capture weekly traffic cycles) and until you reach your pre-calculated sample size. Never stop a test early because you see significance — 'peeking' daily and stopping at the first significant result pushes your real false positive rate far above the nominal 5%."
   - q: "What is statistical significance in A/B testing?"
     a: "Statistical significance at 95% means there is only a 5% probability the observed difference is due to random chance. It does not guarantee production success. Both Bayesian (probability of being best) and frequentist (p-value) significance methods are available free in PulseCRO."
 ---
@@ -26,7 +26,7 @@ Getting your sample size right before you start is the single highest-leverage t
 
 Every A/B test is a statistical experiment. The output is a probability, not a fact. When you end a test early, you dramatically increase the chance of a false positive—declaring a winner that isn't actually better.
 
-Studies have shown that teams who call tests early are wrong more than 50% of the time, even when their data looks convincing.
+Teams who call tests early are wrong far more often than their stated confidence level suggests, even when their data looks convincing.
 
 ## The Three Inputs You Need
 
@@ -62,18 +62,18 @@ Where:
 - Baseline: 5% (p = 0.05)
 - MDE: detect a 1 percentage point increase (to 6%)
 - n = (2 × (1.96 + 0.84)² × 0.05 × 0.95) / (0.01)²
-- n ≈ **7,415 visitors per variant**
+- n ≈ **7,450 visitors per variant**
 
-So you need about 14,830 total visitors before you can call this test.
+So you need about 14,900 total visitors before you can call this test.
 
 ## Quick Reference Table
 
 | Baseline Rate | MDE (absolute) | Visitors Per Variant |
 |--------------|----------------|----------------------|
-| 2% | 0.5% | ~6,000 |
-| 5% | 1% | ~7,400 |
+| 2% | 0.5% | ~12,300 |
+| 5% | 1% | ~7,450 |
 | 5% | 0.5% | ~29,000 |
-| 10% | 1% | ~13,800 |
+| 10% | 1% | ~14,100 |
 | 10% | 2% | ~3,500 |
 
 ## Practical Rules

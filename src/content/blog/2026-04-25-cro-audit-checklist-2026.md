@@ -69,7 +69,7 @@ The homepage is rarely the highest-converting page — but it sets the frame for
    — Test this on your actual device, not a design mockup. Many sites have beautiful desktop layouts where the CTA is below the fold on a 13-inch laptop.
 
 8. **Does the page load in under 3 seconds on mobile?**
-   — Use Google PageSpeed Insights. Each additional second of mobile load time reduces conversions by 7–12% in Indian markets (high 4G latency variance).
+   — Use Google PageSpeed Insights. Slower mobile load times generally cost conversions, especially in Indian markets (high 4G latency variance).
 
 9. **Is there social proof in the hero section?**
    — Number of customers, notable logos, review ratings. Visitors decide whether to continue scrolling within seconds. Proof above the fold dramatically improves scroll depth.
@@ -110,7 +110,7 @@ The homepage is rarely the highest-converting page — but it sets the frame for
     — Most pricing pages have a "most popular" or "best value" badge. If yours does not, you are making users do extra work to figure out where to start.
 
 19. **Does the pricing page address the ROI question?**
-    — "How much will this make/save me?" is the #1 subconscious question on a pricing page. If you do not answer it, price anchoring happens to your competitors' numbers. Use a calculator, case study, or specific metric ("Users see an average 18% conversion lift in their first 90 days").
+    — "How much will this make/save me?" is the #1 subconscious question on a pricing page. If you do not answer it, price anchoring happens to your competitors' numbers. Use a calculator, case study, or a specific, verifiable metric from your own customers.
 
 20. **Are the plan differences easy to understand at a glance?**
     — Feature tables that require reading every row to understand the difference between plans create decision fatigue. Lead with the 3–4 most important differentiators per plan.
@@ -156,13 +156,13 @@ This section deserves its own checklist because mobile conversion problems are a
     — Fabricated-looking testimonials ("Amazing product! — John D.") reduce trust. Named reviews with company, city, or profile photo outperform anonymous ones.
 
 31. **Are trust badges and security certifications present near CTAs?**
-    — "Secure payment / SSL encrypted / Razorpay" near a payment CTA can increase conversion by 5–15%. Payment provider logos (Visa, Mastercard, UPI, GPay) reduce hesitation.
+    — "Secure payment / SSL encrypted / Razorpay" near a payment CTA can noticeably lift conversion. Payment provider logos (Visa, Mastercard, UPI, GPay) reduce hesitation.
 
 32. **Is the number of customers, users, or experiments processed visible?**
     — Numbers build credibility. "Trusted by 2,500+ growth teams" is more concrete than "Trusted by businesses worldwide."
 
 33. **Do case studies or results exist and are they findable?**
-    — For SaaS and B2B: a single specific case study ("How Mosaic Wellness improved PDP conversion by 23%") converts better than five vague testimonials.
+    — For SaaS and B2B: a single specific case study ("How [Customer] improved PDP conversion by [X]%") tends to convert better than five vague testimonials.
 
 34. **Is your refund policy or guarantee prominent?**
     — For D2C: return policy. For SaaS: "Cancel anytime, no credit card for trial." These reduce friction at the point of hesitation.

@@ -10,9 +10,9 @@ faqs:
   - q: "What is an MTU in VWO billing?"
     a: "MTU stands for Monthly Tracked Users. VWO counts every unique visitor who lands on a page running a VWO experiment as one MTU. If you have 100,000 monthly visitors and all pages run VWO, you are billed for 100,000 MTUs. At Series B traffic (500K–2M monthly visitors), MTU costs escalate significantly."
   - q: "How much does VWO cost for a Series B startup in India?"
-    a: "VWO's pricing scales with MTU count. At 500,000 MTUs, costs typically reach ₹40,000–₹80,000/month depending on plan and negotiated rate. Most Indian Series B startups see renewal invoices 2–5x above their initial contract value as traffic grows. The specific rate depends on your contract — VWO quotes custom pricing above their listed tiers."
+    a: "VWO's pricing scales with MTU count. At 500,000 MTUs, costs can run to tens of thousands of rupees a month depending on plan and negotiated rate (as of May 2026). Renewal invoices can be several times the initial contract value if traffic grows quickly. The specific rate depends on your contract — VWO quotes custom pricing above their listed tiers."
   - q: "Did VWO raise prices in 2026?"
-    a: "VWO raised prices approximately 14% in Q1 2026 and introduced tighter MTU enforcement. This followed the Wingify/AB Tasty merger and the subsequent PE acquisition by Everstone. Multiple Indian founders have publicly reported receiving higher-than-expected renewal quotes in Q1–Q2 2026."
+    a: "VWO's pricing and packaging have changed in recent years, and some teams report higher-than-expected renewal quotes as their traffic grows. Check VWO's current pricing page and your contract terms before renewal."
   - q: "What is a good alternative to VWO for Indian Series B startups?"
     a: "Pulse CRO at $20/month (₹1,856) is designed for the India/SEA market as a direct response to VWO's enterprise pricing. It includes visual A/B testing, exit-intent popups, heatmaps, redirect tests, and funnel analysis. No MTU billing — flat monthly pricing regardless of traffic volume."
   - q: "Can I migrate from VWO to Pulse CRO?"
@@ -44,31 +44,29 @@ But here is where it gets complicated:
 
 **What this means at Series B scale:**
 
-| Monthly Visitors | MTU Count (site-wide script) | Approx. VWO Cost |
+| Monthly Visitors | MTU Count (site-wide script) | Approx. VWO Cost (as of May 2026) |
 |-----------------|-------------------------------|-------------------|
 | 100,000 | 100,000 | ₹15,000–₹25,000/month |
 | 500,000 | 500,000 | ₹40,000–₹80,000/month |
 | 1,000,000 | 1,000,000 | ₹80,000–₹1,50,000/month |
 | 2,000,000 | 2,000,000 | Custom pricing (₹2,00,000+/month) |
 
-*Estimates based on publicly available pricing tiers and reported renewal quotes from Indian founders. Actual prices vary by contract.*
+*Rough estimates only, as of May 2026. Actual prices vary by contract — check VWO's pricing page for current figures.*
 
-For an Indian Series B startup that has grown from 200K to 1M+ monthly visitors in 12 months — typical for funded D2C, fintech, or SaaS growth — the VWO bill at renewal can be 3–5x the original contract value.
+For an Indian Series B startup that has grown from 200K to 1M+ monthly visitors in 12 months — typical for funded D2C, fintech, or SaaS growth — the VWO bill at renewal can be several times the original contract value.
 
 ---
 
-## The 2026 Price Increase
+## The 2026 Pricing Picture
 
-VWO (Wingify) completed its acquisition by Everstone PE and its merger with AB Tasty in late 2025. In Q1 2026, multiple Indian founders reported:
+VWO's pricing and packaging have changed in recent years. Things worth checking at renewal:
 
-- **14% headline price increase** on existing tiers
-- **Tighter MTU enforcement** — previously some teams had soft overages; post-merger, strict hard caps and overage fees were introduced
-- **Minimum contract values** increased for Indian market quotes
-- **Self-serve cancellation** removed in some markets (following the AB Tasty pattern)
+- **Headline price changes** on your existing tier
+- **MTU enforcement** — how overages are handled and billed
+- **Minimum contract values** for your market
+- **Cancellation terms** — whether self-serve cancellation is available on your plan
 
-A Bangalore Series A founder posted on Twitter in March 2026: "VWO renewal came in at ₹25,000/month. We have 800K monthly visitors. We're getting punished for growing."
-
-A G2 reviewer from an Indian company wrote in April 2026: "VWO was fine when we were small. Now that we've grown, the MTU model has become a trap. Every month we have to calculate whether we can afford to A/B test."
+The common complaint from growing teams is simple: the MTU model means the bill rises with traffic, so success makes testing more expensive.
 
 ---
 
@@ -78,7 +76,7 @@ Seed and early Series A startups often fly under the MTU threshold — 50K–150
 
 Series B is where it breaks:
 - **Traffic scale:** Series B startups in India often have 500K–3M+ monthly visitors post-fundraise
-- **Growth rate:** Traffic growing 3–5x/year means each renewal is against a significantly higher base
+- **Growth rate:** Fast traffic growth means each renewal is against a significantly higher base
 - **Investment appetite:** Series B founders are under pressure to grow faster, not to rein in tool costs
 - **Multiple pages:** Series B products have checkout flows, feature pages, landing pages, onboarding funnels — all with VWO scripts, all counting MTUs
 
@@ -92,7 +90,7 @@ The combination of rapid growth and per-visitor billing creates a compounding co
 
 **Option 2: Hard cap experiments.** Limit how many concurrent experiments run at once to stay within a lower MTU tier. This is the opposite of what a growth team should be doing — you end up optimising tool cost instead of product performance.
 
-**Option 3: Switch tools.** An increasing number of Indian Series B founders are evaluating VWO alternatives that do not use MTU-based billing.
+**Option 3: Switch tools.** Some teams evaluate VWO alternatives that do not use MTU-based billing.
 
 ---
 
@@ -100,12 +98,12 @@ The combination of rapid growth and per-visitor billing creates a compounding co
 
 Pulse CRO is priced on a flat monthly model. Pro plan at $20/month (₹1,856). No MTU tiers. No overage fees. No renewal surprise.
 
-Whether you have 10,000 monthly visitors or 2,000,000 monthly visitors, the price is the same.
+Pro includes 200,000 events a month (Pro Plus has no event cap). If you go over, your site keeps working and recording simply pauses until the next month — there is no overage bill.
 
 This is a deliberate positioning decision. The India/SEA market has rapidly growing startups — penalising growth through usage-based billing is the wrong model for this segment.
 
 **What Pulse CRO Pro includes for ₹1,856/month:**
-- Unlimited A/B tests
+- Up to 20 live A/B tests
 - Redirect URL tests
 - Popup templates (9 designs, 4 trigger types)
 - Exit-intent experiments (free on all plans)

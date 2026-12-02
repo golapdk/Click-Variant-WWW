@@ -75,7 +75,7 @@ Ship these now, without a test:
 - **A visible, working search bar.** During a sale, search intent spikes and a bad search experience is pure loss.
 - **Payment-method logos above the fold on mobile.** Trust signals for UPI, cards and COD.
 - **A cutoff-date countdown for delivery before the festival.** Time-bound, factually true, and it stops working the moment the date passes, so there is nothing to learn from testing it.
-- **Structured address fields with pin-code validation.** Worth doing before the freeze for its own reason: [COD returns run near 58% in the festive quarter](/blog/cod-returns-cro-india-2026/), and bad address data is one of the biggest causes.
+- **Structured address fields with pin-code validation.** Worth doing before the freeze for its own reason: [COD returns spike in the festive quarter](/blog/cod-returns-cro-india-2026/), and bad address data is one of the biggest causes.
 
 Ship them, instrument them, and leave them alone.
 

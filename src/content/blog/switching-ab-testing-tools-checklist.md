@@ -85,7 +85,7 @@ Once goals reconcile and the throwaway test behaved:
 
 ## Why so many teams are doing this right now
 
-The category has changed hands repeatedly. Google Optimize shut down, Hotjar became three Contentsquare modules, VWO and AB Tasty merged under Everstone with [VWO's free plan discontinued](/blog/vwo-free-plan-discontinued-alternatives-2026/), and Statsig's brand and customers moved to Amplitude while its engineering team stayed at OpenAI.
+The category has changed hands repeatedly. Google Optimize shut down, Hotjar is now part of Contentsquare, [VWO's pricing and packaging have changed](/blog/vwo-free-plan-discontinued-alternatives-2026/), and Statsig's brand and customers moved to Amplitude while its engineering team stayed at OpenAI.
 
 Most of these migrations were not chosen. That matters for planning, because a forced migration usually arrives with a deadline attached — often around 30 days — which is less than the three weeks this checklist wants plus any slack. If you are inside a notice period, **do the export first and the evaluation second.** The export has a hard deadline; the tool choice does not.
 

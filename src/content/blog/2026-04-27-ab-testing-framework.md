@@ -173,7 +173,7 @@ Most Indian SaaS teams at seed to Series B can realistically run **2–3 new tes
 
 **Testing too many things at once:** If two things change in the same test, you don't know which one caused the result. One variable, one test.
 
-**Running tests on low-traffic pages:** A page with 200 visitors/month needs ~6 months to hit significance on a 5% conversion improvement. Prioritise traffic.
+**Running tests on low-traffic pages:** A page with 200 visitors/month can take years to hit significance on a 5% conversion improvement. Prioritise traffic.
 
 **No hypothesis:** "Let's test a red button vs. a blue button" is not a hypothesis. It's a guess. Without a hypothesis, you can't learn from the result even if it wins.
 

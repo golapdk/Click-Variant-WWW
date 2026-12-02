@@ -45,7 +45,7 @@ Five questions, in writing, before money changes hands. A vendor that answers al
 4. **How long is my data retained after the contract ends, and can I retrieve it during that window?**
 5. **If the product is discontinued, merged or repackaged, what happens to historical data?**
 
-That fifth question felt paranoid three years ago. It does not now. Google Optimize shut down entirely, Hotjar was absorbed into Contentsquare and split across three modules, VWO and AB Tasty merged, and Statsig's brand and customer base moved to Amplitude while its engineering team stayed at OpenAI. [Four vendors, four mechanisms, eighteen months.](/blog/experimentation-platform-consolidation-2026/)
+That fifth question felt paranoid three years ago. It does not now. Google Optimize shut down entirely, Hotjar was absorbed into Contentsquare and split across three modules, the ownership and packaging around VWO and AB Tasty changed, and Statsig's brand and customer base moved to Amplitude while its engineering team stayed at OpenAI. [Four vendors, four mechanisms, eighteen months.](/blog/experimentation-platform-consolidation-2026/)
 
 ## The log that makes the question moot
 

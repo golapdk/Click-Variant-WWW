@@ -7,19 +7,19 @@ tags: ["cro", "indonesia", "jakarta", "southeast asia", "a/b testing", "ecommerc
 image: /blog/images/jakarta-indonesia-cro-guide-2026.png
 faqs:
   - q: "What makes CRO for Indonesian ecommerce different?"
-    a: "Indonesian ecommerce is mobile-first (85%+ of transactions), COD-heavy (60–70% of orders in tier 2/3 cities), and heavily influenced by local payment trust signals (GoPay, OVO, QRIS, Mandiri ClickPay). Indonesian buyers also respond strongly to social proof in Bahasa Indonesia, even on English-language brands. Trust signals from local logistics partners (JNE, J&T, SiCepat) significantly impact purchase decisions. A/B testing that works on Western ecommerce doesn't map directly to the Jakarta consumer."
+    a: "Indonesian ecommerce is mobile-first, COD-heavy in tier 2/3 cities, and heavily influenced by local payment trust signals (GoPay, OVO, QRIS, Mandiri ClickPay). Indonesian buyers also respond strongly to social proof in Bahasa Indonesia, even on English-language brands. Trust signals from local logistics partners (JNE, J&T, SiCepat) significantly impact purchase decisions. A/B testing that works on Western ecommerce doesn't map directly to the Jakarta consumer."
   - q: "Which A/B testing tools work in Indonesia?"
-    a: "Pulse CRO works on any website via a single JS snippet — no infrastructure change required. It supports English and Bahasa Indonesia content testing, works with all Indonesian payment gateways (GoPay, OVO, QRIS, LinkAja), and is priced at $20/month (suitable for Indonesian Series A–B teams). VWO and Optimizely are available but priced at enterprise levels (10–30x more expensive). GrowthBook is free but requires developer setup."
+    a: "Pulse CRO works on any website via a single JS snippet — no infrastructure change required. It supports English and Bahasa Indonesia content testing, works with all Indonesian payment gateways (GoPay, OVO, QRIS, LinkAja), and is priced at $20/month (suitable for Indonesian Series A–B teams). VWO and Optimizely are available but priced at enterprise levels (as of May 2026). GrowthBook is free but requires developer setup."
   - q: "What is the average ecommerce conversion rate in Indonesia?"
-    a: "Indonesian ecommerce converts at 1.5–2.5% on average, with mobile-specific rates often lower (1–1.8%) due to payment friction. The highest conversion rates are on Tokopedia/Shopee where the payment infrastructure is already trusted. Independent brand stores (D2C) typically convert at 0.8–1.5% — significantly below the platform-dependent rate, indicating a large CRO opportunity for brands building direct channels."
+    a: "Indonesian ecommerce conversion rates are generally modest, with mobile-specific rates often lower due to payment friction. The highest conversion rates are on Tokopedia/Shopee where the payment infrastructure is already trusted. Independent brand stores (D2C) typically convert below the marketplaces, indicating a large CRO opportunity for brands building direct channels."
   - q: "How does Pulse CRO handle Bahasa Indonesia testing?"
     a: "Pulse CRO's visual editor works on any page content — you can create Bahasa Indonesia variants of headlines, CTA buttons, and body copy without any developer involvement. The targeting rules also let you segment by browser language (bahasa Indonesia vs English) to serve the right variant to the right audience."
 seoTitle: "Jakarta CRO Guide: A/B Testing in Indonesia"
 ---
 
-Indonesia is Southeast Asia's largest economy and its fastest-growing ecommerce market. In 2026, Indonesian digital commerce is projected to hit $82 billion — surpassing Malaysia and the Philippines combined. Jakarta is the epicenter.
+Indonesia is Southeast Asia's largest economy and one of its fastest-growing ecommerce markets. Jakarta is the epicenter.
 
-But Indonesian ecommerce has a conversion problem. Despite massive traffic volumes on Tokopedia, Shopee, and direct D2C brands, conversion rates hover at 1.5–2.5% — well below the 2.86% global average. For Jakarta-based brands building direct digital channels, every percentage point of conversion improvement is worth millions of rupiah at scale.
+But Indonesian ecommerce has a conversion problem. Despite massive traffic volumes on Tokopedia, Shopee, and direct D2C brands, conversion rates are widely seen as lagging the traffic. For Jakarta-based brands building direct digital channels, every percentage point of conversion improvement is worth millions of rupiah at scale.
 
 This guide covers A/B testing for Jakarta-based companies across D2C, fintech, and SaaS — with specific guidance on Indonesian consumer behavior, local payment trust signals, and mobile-first test design.
 
@@ -29,7 +29,7 @@ This guide covers A/B testing for Jakarta-based companies across D2C, fintech, a
 
 Before testing, understand what you're testing against:
 
-**Mobile-first, not mobile-friendly.** 85%+ of Indonesian ecommerce transactions happen on mobile. Desktop CRO optimisation is secondary — if your mobile checkout has friction, no amount of desktop testing will fix it.
+**Mobile-first, not mobile-friendly.** The large majority of Indonesian ecommerce transactions happen on mobile. Desktop CRO optimisation is secondary — if your mobile checkout has friction, no amount of desktop testing will fix it.
 
 **COD as a trust signal.** Cash on Delivery (COD) acceptance is a trust signal in Indonesia, especially in tier 2/3 cities. Prominently displaying COD availability reduces purchase anxiety. Testing: COD badge in product page header vs footer vs checkout only.
 
@@ -47,12 +47,12 @@ Before testing, understand what you're testing against:
 
 This is the single highest-impact test for Indonesian ecommerce.
 
-| Variant | Payment Method Order | Expected Conversion |
+| Variant | Payment Method Order | What to Measure |
 |---------|---------------------|---------------------|
 | A (control) | Bank transfer first | Baseline |
-| B | GoPay/OVO first | +8–15% for mobile buyers |
-| C | QRIS first | +5–10% for multi-bank users |
-| D | COD first (if applicable) | +12–20% for tier 2/3 |
+| B | GoPay/OVO first | Conversion for mobile buyers |
+| C | QRIS first | Conversion for multi-bank users |
+| D | COD first (if applicable) | Conversion for tier 2/3 |
 
 The rule of thumb: show the payment method your buyer already trusts most. For Jakarta tech-savvy consumers, GoPay or OVO first. For tier 2/3 cities, COD first.
 
@@ -67,7 +67,7 @@ Most Indonesian D2C brands run English CTA buttons on their websites. This is a 
 | C | "Dapatkan Sekarang" | More aspirational Bahasa |
 | D | "Order Sekarang" | Hybrid (common in Indonesian SMS marketing) |
 
-In testing across Indonesian D2C brands, Bahasa Indonesia CTAs show 10–20% higher click-through rates for buyers with Bahasa Indonesia set as their browser language — and no significant drop for English-language users.
+Bahasa Indonesia CTAs can lift click-through for buyers with Bahasa Indonesia set as their browser language — test it, and check that English-language users don't drop.
 
 ### Test 3: Social Proof Format for Indonesian Buyers
 
@@ -83,25 +83,25 @@ Indonesian buyers distrust international social proof that doesn't resonate loca
 
 ### Test 4: Shipping Cost Display Format
 
-| Variant | Shipping Display | Expected Impact |
+| Variant | Shipping Display | What to Measure |
 |---------|-----------------|-----------------|
 | A | Shipping cost shown at checkout | High cart abandonment (surprise cost) |
-| B | "Gratis ongkir via GoPay" at product level | +15–25% |
-| C | Shipping cost shown at product level (no surprise) | +8–12% |
-| D | Free shipping threshold ("Gratis ongkir belanja ≥ Rp 200rb") | +20% AOV uplift |
+| B | "Gratis ongkir via GoPay" at product level | Cart abandonment and conversion |
+| C | Shipping cost shown at product level (no surprise) | Cart abandonment and conversion |
+| D | Free shipping threshold ("Gratis ongkir belanja ≥ Rp 200rb") | AOV |
 
-Surprise shipping costs are the #1 cart abandonment cause in Indonesian ecommerce. Surface the shipping cost (or free shipping offer) as early as possible.
+Surprise shipping costs are a major cart abandonment cause in Indonesian ecommerce. Surface the shipping cost (or free shipping offer) as early as possible.
 
 ### Test 5: COD Availability Display
 
 If you offer COD, this is your biggest trust lever for reaching beyond Jakarta:
 
-| Variant | COD Display | Expected Impact |
+| Variant | COD Display | What to Measure |
 |---------|------------|-----------------|
 | A | No mention on product page | Baseline |
-| B | COD badge in header | +10–18% for tier 2/3 buyers |
-| C | "Bayar di tempat tersedia" (COD available) in product description | +8–12% |
-| D | COD as first payment option at checkout | +15–22% for COD-intent buyers |
+| B | COD badge in header | Conversion for tier 2/3 buyers |
+| C | "Bayar di tempat tersedia" (COD available) in product description | Product-page conversion |
+| D | COD as first payment option at checkout | Conversion for COD-intent buyers |
 
 ---
 
@@ -109,7 +109,7 @@ If you offer COD, this is your biggest trust lever for reaching beyond Jakarta:
 
 Jakarta is home to Indonesia's most valuable fintech companies — GoTo Financial, OVO, Dana, Bank Jago, Kredivo, Akulaku, and dozens of Series A–B startups. Fintech CRO has specific constraints:
 
-**QRIS adoption testing:** Indonesia's national QR standard (QRIS) has >90% penetration across formal merchants but is still being adopted by consumers for recurring payments. Testing QRIS display format and trust-building copy ("Scan dengan aplikasi bank apapun") can increase QRIS payment completion.
+**QRIS adoption testing:** Indonesia's national QR standard (QRIS) is widely accepted by merchants but is still being adopted by consumers for recurring payments. Testing QRIS display format and trust-building copy ("Scan dengan aplikasi bank apapun") can increase QRIS payment completion.
 
 **KYC drop-off optimization:** Indonesian fintech KYC flows face unique friction points — NIK (Nomor Induk Kependudukan) verification, selfie liveness detection, and bank account linking. Each step loses users. Testing: step sequencing (which step first), progress indicator format (numbered steps vs percentage bar), and "Why we need this" tooltip placement.
 
@@ -123,7 +123,7 @@ Jakarta's B2B SaaS ecosystem has specific conversion patterns:
 
 **Decision-maker access:** Indonesian B2B purchasing decisions often require Director/VP-level approval. The sign-up funnel for Indonesian B2B SaaS should make "Request demo" accessible without a free trial commitment.
 
-**Local case studies convert better:** An Indonesian B2B buyer who sees "GoJek uses our platform" responds more strongly than a US customer logo. Test: Indonesian logo wall vs global logo wall.
+**Local case studies convert better:** An Indonesian B2B buyer who sees a familiar local logo ("GoJek uses our platform") responds more strongly than a US customer logo. Test: Indonesian logo wall vs global logo wall.
 
 **WhatsApp as support channel signal:** Displaying "Chat via WhatsApp" as a support option increases conversion for Indonesian B2B buyers who know that WhatsApp will get a faster response than email. Test: email-only support vs WhatsApp + email support signal.
 
@@ -140,7 +140,7 @@ Pulse CRO installation for any Jakarta-based website:
 
 At $20/month, Pulse CRO is priced for Jakarta Series A–B teams. No MTU caps, no enterprise contract required.
 
-The Indonesian ecommerce market is large enough that even small conversion improvements at scale have significant rupiah impact. A 1% improvement on ₹1 billion/month in GMV is ₹10 billion per year — the CRO tool cost is irrelevant at that scale.
+The Indonesian ecommerce market is large enough that even small conversion improvements at scale have significant rupiah impact. For example, a 1% improvement on Rp 1 trillion/month in GMV is Rp 10 billion a month — the CRO tool cost is irrelevant at that scale.
 
 [Try Pulse CRO free →](https://app.pulsecro.com) · [Calculate your conversion uplift →](/tools/revenue-uplift-calculator/)
 

@@ -12,7 +12,7 @@ faqs:
   - q: "How do you A/B test a subscription page on Shopify?"
     a: "Install PulseCRO's script tag on your Shopify store (one-time, 5 minutes). Open the visual editor, select your subscription plan page, and use the element picker to edit the headline, CTA, or pricing display. Set your conversion goal to 'subscription add to cart' click. Launch and read results with statistical significance."
   - q: "What is a good conversion rate for a D2C subscription trial page?"
-    a: "For Indian health and wellness D2C subscription brands, a 3–5% trial conversion rate from organic or paid traffic is strong. Brands using active A/B testing typically achieve 5–8% trial conversion rates over 6–12 months of systematic testing."
+    a: "There is no reliable published benchmark — trial conversion varies widely by offer, price and traffic source. Measure your own baseline; brands that test systematically for 6–12 months usually move it meaningfully."
 ---
 
 # A/B Testing for Subscription D2C Brands: The Conversion and Retention Playbook
@@ -72,7 +72,7 @@ Brands offering multiple subscription tiers (1 month, 3 months, 6 months) see si
 
 **Test:** Pre-select 3-month plan vs 1-month plan by default.
 
-Most subscription D2C brands see 15–25% higher initial 3-month plan selection when it's pre-selected. The key metric to watch: does higher initial plan selection offset the lower conversion rate (because 3 months has a higher price barrier)?
+Pre-selecting the 3-month plan often increases how many visitors choose it. The key metric to watch: does higher initial plan selection offset the lower conversion rate (because 3 months has a higher price barrier)?
 
 ---
 
@@ -94,7 +94,7 @@ Loss-aversion framing ("Don't lose your progress") consistently outperforms prog
 
 ### Test 5 — Cancel Flow Intervention
 
-For subscription brands, the cancel flow is the most under-tested page. A/B testing the cancel flow typically produces 10–20% save rates.
+For subscription brands, the cancel flow is the most under-tested page. A well-tested cancel flow can save a meaningful share of cancelling subscribers.
 
 **Test these interventions before confirming cancellation:**
 

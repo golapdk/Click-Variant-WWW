@@ -8,7 +8,7 @@ image: /blog/images/popup-template-shopify-india.png
 imageAlt: "Popup Templates for Shopify India"
 faqs:
   - q: "What is the best popup template for Shopify India stores?"
-    a: "For Indian D2C Shopify stores, the email capture popup (with a first-order discount) and the exit-intent popup (with a COD trust signal or urgency message) consistently perform best. The key is mobile optimisation — over 70% of Indian D2C traffic is mobile, so popups must be compact, fast-loading, and easy to dismiss on small screens."
+    a: "For Indian D2C Shopify stores, the email capture popup (with a first-order discount) and the exit-intent popup (with a COD trust signal or urgency message) consistently perform best. The key is mobile optimisation — most Indian D2C traffic is mobile, so popups must be compact, fast-loading, and easy to dismiss on small screens."
   - q: "How do I add a popup to my Shopify India store without an app?"
     a: "Install the Pulse CRO JavaScript snippet in your Shopify theme's theme.liquid file (inside the <head> tag). Then create a popup experiment in your Pulse CRO dashboard — no Shopify app required, no app store fees. You get 9 popup templates, 4 trigger options, and full analytics including impressions, CTR, and dismissals."
   - q: "Are popup templates free on Pulse CRO?"
@@ -17,7 +17,7 @@ faqs:
 
 If you run a Shopify store in India and you're not using popups, you're leaving two things on the table: email subscribers and cart recoveries.
 
-The average Indian D2C Shopify store converts at 1.5–2% — about half the global average. Over 70% of Indian ecommerce traffic is mobile. Cart abandonment rates hover near 70%. Every one of these numbers points to the same conclusion: Indian D2C brands need tools that engage visitors in the moment, before they leave.
+Many Indian D2C Shopify stores convert in the low single digits. Most Indian ecommerce traffic is mobile. Most carts are abandoned. Every one of these numbers points to the same conclusion: Indian D2C brands need tools that engage visitors in the moment, before they leave.
 
 Popups are that tool — but only when they're set up correctly. A poorly timed, unoptimised popup on a mobile-first Indian store makes things worse, not better. Here's how to do it right.
 
@@ -76,11 +76,11 @@ Pulse CRO offers 4 popup trigger types:
 **Free triggers (all plans):** Time delay. Exit-intent.
 **Pro triggers (₹1,856/month):** Scroll %, Click.
 
-For most Indian Shopify D2C stores, time delay + exit-intent covers 80% of popup use cases. Start with these two. The scroll and click triggers become valuable once you've confirmed your popup content works and you want to optimise the timing.
+For most Indian Shopify D2C stores, time delay + exit-intent covers most popup use cases. Start with these two. The scroll and click triggers become valuable once you've confirmed your popup content works and you want to optimise the timing.
 
 ## Building for Mobile-First Indian Traffic
 
-Indian D2C traffic is predominantly mobile — 70%+ across most categories. Your popup must work perfectly on mobile before you worry about desktop.
+Indian D2C traffic is predominantly mobile across most categories. Your popup must work perfectly on mobile before you worry about desktop.
 
 Mobile popup rules for Indian stores:
 
@@ -143,7 +143,7 @@ Track these metrics for every popup:
 
 **Impressions:** How many times was the popup shown? If this is very low, your trigger timing is off — visitors are leaving before the trigger fires.
 
-**CTR (Click-through rate):** What % of impressions resulted in a click/submission? For email capture popups, 3–8% is typical for Indian D2C. Exit-intent popups typically see 5–12%.
+**CTR (Click-through rate):** What % of impressions resulted in a click/submission? Compare each popup against your own baseline; exit-intent popups with a clear offer often see higher CTR than email capture.
 
 **Dismissal rate:** What % of impressions were dismissed without action? High dismissal (70%+) means your offer isn't compelling or the timing is wrong.
 

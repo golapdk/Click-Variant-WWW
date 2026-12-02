@@ -98,6 +98,6 @@ While the reasoning is fresh, put three dates in next year's calendar:
 
 Working backwards from the sale is the entire discipline, and it is [what makes the September deadline non-negotiable](/blog/festive-sale-ab-test-deadline-2026/). The teams that win the festive season are not the ones working hardest in November. They are the ones whose funnel was decided in September and whose measurement was switched on in October.
 
-Pulse CRO runs the heatmaps through the frozen month and the tests once it lifts, from one place at ₹1,856/month flat — A/B testing, exit-intent popups, inline forms and click heatmaps, no developer needed, and no traffic-metered bill in the month your traffic triples.
+Pulse CRO runs the heatmaps through the frozen month and the tests once it lifts, from one place at ₹1,856/month flat — A/B testing, exit-intent popups, inline forms and click heatmaps, no developer needed, and no traffic-metered bill in the month your traffic spikes.
 
 The frozen month was not lost time. It was the only controlled experiment you will run all year. November is where you cash it in.

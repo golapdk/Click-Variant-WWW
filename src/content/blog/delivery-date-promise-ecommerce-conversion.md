@@ -34,7 +34,7 @@ A specific date does two separate jobs, and only one of them is visible in your 
 
 **Job two: it filters.** The shopper whose deadline you genuinely cannot meet now finds out before ordering instead of at the door. This shows up as *fewer orders*, which looks like a loss — and it is the single most valuable thing the change does.
 
-That second job is why teams optimising for conversion alone keep removing the feature that was helping them. A Rakhi gift arriving on 29 August is worthless. The customer refuses it, you pay forward and reverse logistics, and three weeks later it lands in an operations dashboard as an RTO that nobody connects to a product page. [58% festive COD returns is the aggregate version of this](/blog/cod-returns-cro-india-2026/), and vague delivery copy is one of its four main causes.
+That second job is why teams optimising for conversion alone keep removing the feature that was helping them. A Rakhi gift arriving on 29 August is worthless. The customer refuses it, you pay forward and reverse logistics, and three weeks later it lands in an operations dashboard as an RTO that nobody connects to a product page. [High festive COD return rates are the aggregate version of this](/blog/cod-returns-cro-india-2026/), and vague delivery copy is one of its four main causes.
 
 ## Move it earlier than you think
 

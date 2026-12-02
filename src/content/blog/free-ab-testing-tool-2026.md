@@ -10,7 +10,7 @@ faqs:
   - q: "Is there a truly free A/B testing tool in 2026?"
     a: "Yes. PulseCRO offers a permanent free plan with 1 active experiment, 10,000 monthly events, visual editor, and real-time analytics. No credit card required, no trial expiry. GrowthBook is also free but requires self-hosting and developer setup."
   - q: "What happened to VWO's free plan?"
-    a: "VWO discontinued its free plan in January 2026 following the Wingify acquisition by Everstone Capital and merger with AB Tasty. The combined entity is enterprise-focused. VWO's SMB pricing now starts at ~$199/month."
+    a: "VWO no longer offers a free plan (as of April 2026). Its pricing and packaging have changed in recent years with an enterprise focus, and its SMB pricing started at ~$199/month as of April 2026."
   - q: "What can I do with PulseCRO's free plan?"
     a: "PulseCRO's free plan includes: 1 workspace, 1 container (website), 1 active experiment at a time, 10,000 events per month, visual editor, A/B tests, real-time analytics, and exit-intent popups. It's sufficient for teams running one experiment at a time on a single site."
   - q: "When should I upgrade from a free A/B testing plan?"
@@ -20,7 +20,7 @@ seoTitle: "Best Free A/B Testing Tools in 2026"
 
 "Free" is the most searched word in the A/B testing tool category — and the most misleading.
 
-Google Optimize was free. It's gone. VWO had a free plan. They killed it in January 2026 after the AB Tasty merger. The "free" tier is the first thing that disappears when a tool gets acquired or raises prices.
+Google Optimize was free. It's gone. VWO had a free plan. As of April 2026, it no longer does. The "free" tier is the first thing that disappears when a tool gets acquired or raises prices.
 
 That said, genuinely useful free A/B testing tools exist in 2026. This guide covers what's actually free, what the limitations are, and when free stops working.
 
@@ -44,10 +44,10 @@ Each model has different trade-offs. Know which type you're looking at before si
 
 ### 1. PulseCRO — Best Freemium with Full Analytics
 
-**Free tier:** Yes — unlimited experiments, full analytics, statistical significance (Bayesian + frequentist), sample size calculator
+**Free tier:** Yes — 1 active experiment at a time, full analytics, statistical significance (Bayesian + frequentist), sample size calculator
 
 **What's included for free:**
-- Run unlimited A/B tests
+- Run A/B tests (one active experiment at a time)
 - Visual editor to create variants without code
 - Full conversion tracking and reports
 - Real-time statistical significance calculations
@@ -81,7 +81,7 @@ This is intentional: "See everything for free. Export, share, and automate on Pr
 **What you actually pay:**
 - Infrastructure costs (AWS/GCP server to host it)
 - Developer time to set it up and maintain it
-- GrowthBook Cloud (hosted version) starts at $29/month
+- GrowthBook Cloud (hosted version) starts at $29/month (as of April 2026)
 
 **Best for:** Developer-led teams who want full control and have a data warehouse. Not for marketing teams who need a visual editor — GrowthBook is code-first.
 
@@ -112,13 +112,13 @@ This is intentional: "See everything for free. Export, share, and automate on Pr
 
 **Why it's on this list:** Many teams use Clarity as a free complement to A/B testing. You use Clarity to identify what to test, then use an A/B testing tool to test it.
 
-**Use together:** Clarity shows you that 70% of users abandon your form at the third field. PulseCRO's free plan tests removing that field. Combined, you have a diagnosis + treatment for free.
+**Use together:** Clarity shows you, say, that most users abandon your form at the third field. PulseCRO's free plan tests removing that field. Combined, you have a diagnosis + treatment for free.
 
 ---
 
 ### 5. Optimizely / VWO — No Longer Free
 
-**Status:** Both discontinued free tiers in 2024–2026. Optimizely is enterprise-only ($50k+/year). VWO's free plan was killed after the AB Tasty merger.
+**Status:** Both discontinued free tiers in 2024–2026. Optimizely is enterprise-only ($50k+/year as of April 2026). VWO's free plan is gone.
 
 Mentioning these because many "best free A/B testing tools" articles still list them with outdated information. Do not waste time on Optimizely or VWO if you need a free option.
 
@@ -159,7 +159,7 @@ Read our [full guide to Google Optimize alternatives](https://pulsecro.com/blog/
 → GrowthBook (free, open source, full control)
 
 **Do you need a visual editor (no code)?**
-→ PulseCRO free tier (unlimited tests, full analytics free)
+→ PulseCRO free tier (1 active experiment, full analytics free)
 
 **Do you need heatmaps + session recordings?**
 → Microsoft Clarity (free) for recordings + PulseCRO Pro ($20/mo) for testing — costs $20/month total

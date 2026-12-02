@@ -8,7 +8,7 @@ image: /blog/images/webflow-ab-testing.png
 imageAlt: "Webflow A/B Testing: Run Split Tests Without Webflow Optimize"
 faqs:
   - q: "Does Webflow have built-in A/B testing?"
-    a: "Webflow has Webflow Optimize, a built-in personalisation and A/B testing feature — but it's only available on Business and Enterprise plans starting at $200+/month. For teams on Starter, Basic, CMS, or lower Business tiers, Webflow has no native A/B testing. You need a third-party tool."
+    a: "Webflow has Webflow Optimize, a built-in personalisation and A/B testing feature — but it's only available on Business and Enterprise plans, which started at around $200+/month as of April 2026. For teams on Starter, Basic, CMS, or lower Business tiers, Webflow has no native A/B testing. You need a third-party tool."
   - q: "How do I add A/B testing to a Webflow site?"
     a: "Add a third-party A/B testing script to your Webflow site's custom code section. In Webflow, go to Project Settings → Custom Code → Head Code, and paste the script. Tools like PulseCRO work with any website including Webflow — install is a single 2-line script and no code changes to your Webflow design are required."
   - q: "Can I use PulseCRO with Webflow?"
@@ -28,7 +28,7 @@ This guide shows you exactly how to run A/B tests on your Webflow site using Pul
 
 Webflow Optimize is real: it's built into Webflow and supports A/B testing, personalisation, and visual variant editing. But it's gated behind:
 
-- **Business plan or higher** — starting at $200/month for a single site
+- **Business plan or higher** — starting at around $200/month for a single site (as of April 2026)
 - **Enterprise plan** for more advanced personalisation features
 
 For the majority of Webflow users — agencies running client sites, SaaS companies on Starter or CMS plans, Indian startups building marketing sites — Webflow Optimize is either too expensive as an add-on or unavailable at their current plan tier.
@@ -147,7 +147,7 @@ If you want to test two completely different Webflow page designs (not just elem
 
 | | PulseCRO | Webflow Optimize |
 |---|---|---|
-| Price | Free (full features) / $20/month Pro | Included in Webflow Business ($200+/month) |
+| Price | Free (full features) / $20/month Pro | Included in Webflow Business ($200+/month, as of April 2026) |
 | Visual editor | ✅ Yes | ✅ Yes |
 | A/B testing | ✅ Yes | ✅ Yes |
 | Heatmaps | ✅ Yes (Pro) | ❌ No |
@@ -156,7 +156,7 @@ If you want to test two completely different Webflow page designs (not just elem
 | Statistical significance | ✅ Bayesian + Frequentist | Limited |
 | India/SEA pricing | ₹1,856/month | N/A (Webflow billed in USD) |
 
-If you're an Indian startup or agency running client sites on Webflow, PulseCRO at ₹1,856/month is 8x cheaper than upgrading to a Webflow Business plan ($200/month) just for Optimize access.
+If you're an Indian startup or agency running client sites on Webflow, PulseCRO at ₹1,856/month ($20) costs a fraction of upgrading to a Webflow Business plan (around $200/month as of April 2026) just for Optimize access.
 
 And PulseCRO works on your non-Webflow sites too — if you have a Shopify store, a WordPress blog, or a React app alongside your Webflow marketing site, the same PulseCRO account covers all of them.
 

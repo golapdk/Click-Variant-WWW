@@ -82,7 +82,7 @@ Use your actual conversion rate for the specific goal you are measuring. Not you
 
 If you are testing a CTA button on your homepage, the conversion rate is the percentage of homepage visitors who click that button. If you are testing checkout copy, it is the percentage of cart page visitors who complete the purchase.
 
-**India/SEA note:** Indian e-commerce conversion rates (1.5–2%) are significantly lower than the global average (~2.86%). Using a global benchmark in your calculator will underestimate how long your test needs to run. Use your actual site data.
+**India/SEA note:** Indian e-commerce conversion rates are often lower than commonly quoted global averages. Using a global benchmark in your calculator will underestimate how long your test needs to run. Use your actual site data.
 
 ---
 
@@ -118,7 +118,7 @@ The calculator is a planning tool. It tells you how long to run the test before 
 
 The mistake teams make is this: they check their dashboard after three days, see a 20% lift, run the numbers through the calculator to justify stopping, and ship.
 
-This is called **peeking**, and it inflates your false positive rate from 5% to over 20%. Every time you look at your results mid-test and make a stop/continue decision, you are implicitly running a hypothesis test — and each peek adds error.
+This is called **peeking**, and it inflates your false positive rate well above the 5% you planned for. Every time you look at your results mid-test and make a stop/continue decision, you are implicitly running a hypothesis test — and each peek adds error.
 
 The correct workflow:
 1. Before launching, calculate your required sample size

@@ -10,16 +10,16 @@ faqs:
   - q: "How is A/B testing for mobile apps different from web A/B testing?"
     a: "Mobile app A/B testing requires SDK integration in the app binary and a release cycle — you can't push changes instantly like you can on the web. Web-based mobile testing (mobile browsers and PWAs) uses the same JavaScript approach as desktop but requires mobile-specific design considerations: thumb zones, viewport sizing, and touch interaction patterns."
   - q: "What are thumb zones in A/B testing?"
-    a: "Thumb zones are the areas of a mobile screen that users can comfortably reach with one thumb. The bottom third of the screen is the most reachable zone; the top corners are the hardest. A/B testing CTA placement using thumb zone theory — moving primary buttons from top-center to bottom-center — frequently produces 10–20% lift on mobile conversion rates."
+    a: "Thumb zones are the areas of a mobile screen that users can comfortably reach with one thumb. The bottom third of the screen is the most reachable zone; the top corners are the hardest. A/B testing CTA placement using thumb zone theory — moving primary buttons from top-center to bottom-center — is often one of the more productive mobile tests to run."
   - q: "Does PulseCRO work for mobile A/B testing?"
     a: "Yes. PulseCRO works on mobile browsers and mobile-first websites. You can target tests to mobile-only visitors using the audience targeting feature (device type: mobile). The visual editor lets you reposition, resize, and modify elements specifically for mobile viewports. Native app A/B testing (iOS/Android binaries) requires a mobile SDK, which PulseCRO doesn't provide."
   - q: "What is the minimum traffic needed to run A/B tests on a mobile-first site in India?"
-    a: "With India's average mobile conversion rate of 1–1.5%, you need more traffic to reach significance than a Western site at 3–4%. To detect a 20% relative lift (1.2% → 1.44%): approximately 10,000 visitors total across variants. At 500 daily mobile visitors, that's a 20-day test. Focus on higher-effect-size tests (30%+ expected lift) if you have under 200 daily mobile visitors."
+    a: "If your mobile conversion rate is around 1–1.5% (common for many Indian sites), you need more traffic to reach significance than a Western site at 3–4%. To detect a 20% relative lift (1.2% → 1.44%): approximately 10,000 visitors total across variants. At 500 daily mobile visitors, that's a 20-day test. Focus on higher-effect-size tests (30%+ expected lift) if you have under 200 daily mobile visitors."
 ---
 
 **A/B testing for mobile apps** and mobile-first websites requires a different approach than desktop testing. The mistakes mobile teams make aren't about bad ideas — they're about applying desktop testing logic to a medium where the user's physical context, attention pattern, and interaction model are fundamentally different.
 
-Mobile accounts for 70%+ of web traffic in India, 65% in Southeast Asia, and over 60% globally for most consumer-facing products. If you're running A/B tests designed for a 1440px desktop viewport, you're optimising for a minority of your actual users.
+Mobile accounts for the majority of web traffic in India, Southeast Asia, and globally for most consumer-facing products. If you're running A/B tests designed for a 1440px desktop viewport, you're optimising for a minority of your actual users.
 
 This guide covers mobile-specific testing strategy — from thumb zone theory to page speed variants — with the frameworks growth teams at mobile-first companies actually use.
 
@@ -37,15 +37,15 @@ On a smartphone, most users hold the phone with one hand and operate it with the
 - **Natural zone (middle third):** Easiest, most accurate thumb interactions
 - **Awkward zone (top corners):** Requires repositioning the hand or using the other thumb
 
-For your CTA button, this means: placement in the middle-bottom third of the screen is typically the highest-converting position for one-hand mobile users. A/B tests on CTA placement frequently show 15–30% improvement when buttons move from top-right to centre-bottom.
+For your CTA button, this means: placement in the middle-bottom third of the screen is typically the highest-converting position for one-hand mobile users. Moving buttons from top-right to centre-bottom is a CTA placement test worth running early.
 
 ### 2. Attention and Scroll Patterns
 
-Desktop users read in F-patterns. Mobile users scroll faster, read less, and reach decisions sooner. Eye-tracking studies of mobile users show:
+Desktop users read in F-patterns. Mobile users scroll faster, read less, and reach decisions sooner. In practice that means:
 
-- Average time before first scroll: 1.2 seconds (vs. 3.5s on desktop)
+- Users start scrolling almost immediately on mobile
 - Most users make a bounce/stay decision before the first fold on mobile
-- Headlines are read 3–4× more times than body copy on mobile
+- Headlines get far more attention than body copy on mobile
 
 **Testing implication:** Headline and above-fold layout tests have higher impact on mobile. Long-form body copy tests have lower impact — because less of it gets read.
 
@@ -53,7 +53,7 @@ Desktop users read in F-patterns. Mobile users scroll faster, read less, and rea
 
 Every field in a form is more painful on mobile than desktop. Switching between text fields with a touch keyboard, remembering passwords, handling autocomplete — all have higher friction on mobile.
 
-**Testing finding:** Reducing form fields from 5 to 3 typically improves mobile form completion by 20–35%. The same reduction on desktop is 10–15%. Mobile amplifies friction.
+**Testing implication:** Reducing form fields (say, from 5 to 3) tends to matter more on mobile than on desktop. Mobile amplifies friction.
 
 ---
 
@@ -77,7 +77,7 @@ Mobile networks are slower and more variable than desktop broadband. A page that
 
 **What to measure:** Google's Core Web Vitals — Largest Contentful Paint (LCP), First Input Delay (FID), Cumulative Layout Shift (CLS) — correlated with conversion rate.
 
-**Common result:** Every 1-second improvement in LCP corresponds to approximately 7% improvement in conversion rate on mobile. This is often the highest-impact test available for any mobile-first product.
+**Common result:** Faster LCP is generally associated with better mobile conversion rates. This is often the highest-impact test available for any mobile-first product.
 
 ### Test 3: Short Form vs. Progressive Disclosure
 
@@ -98,7 +98,7 @@ On mobile, visitors can't see your hero image and your testimonials at the same 
 
 **Test:** Inline social proof (3 short testimonials scattered throughout the page) vs. a consolidated proof section below the fold.
 
-**Test variant 2:** Metric-based proof ("37% average conversion lift") vs. quote-based proof ("This changed how we test") at mobile-visible positions.
+**Test variant 2:** Metric-based proof (a specific, verifiable number) vs. quote-based proof ("This changed how we test") at mobile-visible positions.
 
 **Common result:** Short metric-based proof points (3–5 words, one number) embedded near CTAs consistently outperform full testimonial blocks on mobile.
 
@@ -148,7 +148,7 @@ This distinction matters because the tools and implementation are different:
 
 Mobile tests require more traffic to reach statistical significance than desktop tests for one reason: mobile traffic is more variable. More variables affect conversion (network speed, device type, OS version, app interruptions) — requiring larger samples to isolate the test variable.
 
-**Rule of thumb:** Plan for 20–30% more sample size on mobile than you would for the equivalent desktop test.
+**Rule of thumb:** Plan for a larger sample on mobile than you would for the equivalent desktop test.
 
 **Minimum viable mobile test:**
 - Baseline conversion rate: 3%
@@ -183,14 +183,14 @@ This is particularly useful when testing mobile-specific changes (CTA placement,
 For growth teams in India and Southeast Asia, mobile-specific testing is not optional — it's the primary testing surface.
 
 **India market specifics:**
-- 70%+ of ecommerce traffic is mobile
-- Average 4G speed: 12–15 Mbps (vs. 30–40 Mbps in developed markets) — page speed tests matter more
+- The large majority of ecommerce traffic is mobile
+- Mobile network speeds are often slower than in developed markets — page speed tests matter more
 - COD (cash on delivery) checkout flows behave differently from prepaid — test them separately
 - Hindi/regional language variants of key elements (trust signals, CTAs) frequently outperform English for tier 2/3 traffic
 
 **SEA market specifics:**
-- Indonesia: 95% of internet usage is mobile
-- Philippines: 80% mobile internet users
+- Indonesia: internet usage is overwhelmingly mobile
+- Philippines: most internet users are mobile-first
 - Thailand: Mobile-first adoption rate exceeds desktop
 - WhatsApp as a conversion channel — test CTA that redirects to WhatsApp vs. standard form
 

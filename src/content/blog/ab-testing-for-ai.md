@@ -50,7 +50,7 @@ If you're still optimizing for clicks in 2026, you're losing. In the AI SaaS clu
 The percentage of agent interactions that result in a successfully completed task. For a BPO-replacement agent in an Indian fintech, this might be "percentage of KYC queries resolved without human intervention."
 
 ### Cost Per Successful Resolution
-Efficiency matters. If Version A uses a high-end model and Version B uses a smaller, faster model, you need to know if the slight drop in accuracy is worth the 10x savings in API costs.
+Efficiency matters. If Version A uses a high-end model and Version B uses a smaller, faster model, you need to know if the slight drop in accuracy is worth the (often large) savings in API costs.
 
 ### Agentic Conversion Rate
 This is the percentage of users who, after interacting with the agent, perform a high-value action on your site. This links the AI interaction directly to your bottom line.

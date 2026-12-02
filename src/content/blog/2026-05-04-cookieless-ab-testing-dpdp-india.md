@@ -53,13 +53,13 @@ The practical conclusion: **you can run A/B tests compliantly under DPDP using f
 
 Before discussing the DPDP-compliant approach, it is worth understanding why the third-party cookie approach was already producing poor data — even before compliance became a concern.
 
-**Safari's Intelligent Tracking Prevention (ITP)** deletes third-party cookies after 24 hours, or immediately in certain cases. For a 3-week A/B test, ~30% of Safari users (iOS is the dominant smartphone platform in urban India) may be re-assigned to a different variant mid-experiment.
+**Safari's Intelligent Tracking Prevention (ITP)** blocks or restricts third-party cookies. For a 3-week A/B test, a meaningful share of Safari users (iOS has a significant share among urban Indian users) may be re-assigned to a different variant mid-experiment.
 
 **Firefox's Enhanced Tracking Protection (ETP)** blocks most third-party cookies by default.
 
 **Chrome's CHIPS proposal** (Cookies Having Independent Partitioned State) will partition third-party cookies, preventing cross-site tracking — rolling out through 2025–2026.
 
-The result: third-party cookie-based A/B tests are already broken for 30–40% of your Indian users. The data quality problem preceded the compliance problem.
+The result: third-party cookie-based A/B tests are already unreliable for a significant share of your Indian users. The data quality problem preceded the compliance problem.
 
 ---
 
@@ -180,7 +180,7 @@ Use this checklist before running your next experiment:
 
 Paradoxically, removing third-party cookie dependency improves your A/B test data quality:
 
-**Consistent variant assignment.** Third-party cookie deletion causes ~30% of users to be reassigned mid-experiment. First-party cookies are not affected by ITP/ETP. Your variant groups stay clean.
+**Consistent variant assignment.** Third-party cookie deletion can cause a noticeable share of users to be reassigned mid-experiment. First-party cookies are not affected by ITP/ETP. Your variant groups stay clean.
 
 **No bot inflation.** Third-party tracking cookies inflate impressions with crawler traffic. First-party functional cookies are not set on crawler sessions (crawlers typically do not execute JavaScript). Your conversion rates reflect real user behaviour.
 

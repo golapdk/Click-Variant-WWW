@@ -74,7 +74,7 @@ Being honest: some things still need code.
 
 **Mobile apps**: Testing changes inside iOS or Android apps requires SDK integration by your mobile team. Visual editors only work on websites.
 
-For 80% of the tests that actually matter — headline, CTA, layout, trust signals — you don't need a developer.
+For most of the tests that actually matter — headline, CTA, layout, trust signals — you don't need a developer.
 
 ---
 
@@ -171,7 +171,7 @@ Address each:
 
 ## The Real ROI of Developer-Free Testing
 
-Let's do the maths on what developer-free testing is actually worth.
+Let's do the maths on what developer-free testing is actually worth, using illustrative numbers.
 
 **With developer queue:**
 - 3 weeks per test → 17 tests/year

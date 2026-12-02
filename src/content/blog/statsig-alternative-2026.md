@@ -99,13 +99,13 @@ PulseCRO is purpose-built for the use case that Statsig handles poorly: visual, 
 
 **Best for:** Developer-led teams who want a self-hosted Statsig alternative
 
-GrowthBook was the original open-source Statsig alternative. It's self-hostable, free, and has excellent warehouse integration. The tradeoff: no visual editor. Every experiment requires developer implementation.
+GrowthBook was the original open-source Statsig alternative. It's self-hostable, free, and has excellent warehouse integration. The tradeoff: it is developer-first, so most experiments require developer implementation.
 
 If Statsig's post-acquisition direction bothers you but you still need developer-grade feature flagging, GrowthBook is the most direct replacement.
 
 ---
 
-### 3. LaunchDarkly — From $10/month per seat
+### 3. LaunchDarkly — From $10/month per seat (as of April 2026)
 
 **Best for:** Engineering teams who need enterprise-grade feature flags
 
@@ -113,7 +113,7 @@ LaunchDarkly is the market-leading feature flag platform. It's more focused on f
 
 ---
 
-### 4. Amplitude Experiment — From $995/month
+### 4. Amplitude Experiment — From $995/month (as of April 2026)
 
 **Best for:** Companies already using Amplitude for product analytics
 
@@ -189,7 +189,7 @@ For 2026, the right approach is still: humans form hypotheses, tools measure res
 
 Statsig was a good developer tool and the product itself is not the problem. The problem is that it has changed owner twice in eight months, the team that built it is no longer with it, and a convergence migration into Amplitude analytics is planned. For marketing teams and growth managers running web A/B tests, it was never the right shape of tool — and it is now carrying roadmap risk on top of that.
 
-Worth noting how common this has become. Google Optimize shut down. VWO and AB Tasty merged under Everstone and discontinued VWO's free plan. Hotjar was absorbed into Contentsquare and split into three separately-billed modules. Statsig has been sold twice. Of the commercial experimentation tools serving this end of the market, the only one whose ownership has not changed is GrowthBook — which is open-source. That is not a coincidence, and it is worth weighing when you pick the replacement.
+Worth noting how common this has become. Google Optimize shut down. VWO's pricing and packaging have changed in recent years. Hotjar is now part of Contentsquare, and its packaging has changed too. Statsig has been sold twice. Open-source tools like GrowthBook are less exposed to this kind of change — worth weighing when you pick the replacement.
 
 PulseCRO fills the specific gap: visual editor, no-code implementation, full stats on all plans, at ₹1,856/month — built for growth teams who need to run experiments without SDK integrations and release cycles.
 

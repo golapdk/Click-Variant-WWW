@@ -12,7 +12,7 @@ faqs:
   - q: "What is the best GrowthBook alternative for marketing teams?"
     a: "PulseCRO is the best GrowthBook alternative for marketing and growth teams who want to run A/B tests without developer dependencies. It has a visual editor (point-and-click, no CSS selectors needed), installs with a 2-line script, and runs on $20/month with full analytics on all plans including free."
   - q: "Is GrowthBook free?"
-    a: "GrowthBook is free for self-hosted deployment, but the self-hosted version requires a server, database, SDK integration, and ongoing engineering maintenance. The cloud version has a free tier but paid plans start at $200/month for teams. The total cost of GrowthBook for a non-technical team includes significant engineering time."
+    a: "GrowthBook is free for self-hosted deployment, but the self-hosted version requires a server, database, SDK integration, and ongoing engineering maintenance. The cloud version has a free tier but paid plans started at $200/month for teams (as of April 2026). The total cost of GrowthBook for a non-technical team includes significant engineering time."
   - q: "Can non-technical teams use GrowthBook?"
     a: "With difficulty. GrowthBook requires setting up an SDK in your codebase, connecting a data warehouse for results analysis, and typically writing feature flag code to define experiment variants. There is no visual editor. Marketing or growth managers without engineering support will find basic tasks (creating a variant, adding a new test) blocked by technical dependencies."
 ---
@@ -61,11 +61,13 @@ GrowthBook's free self-hosted tier has no dedicated customer support — you rel
 
 ## GrowthBook Alternative Comparison
 
+Competitor prices as of April 2026.
+
 | | PulseCRO | PostHog | Optimizely | Humblytics |
 |---|---|---|---|---|
 | Visual editor | ✅ Yes | ❌ No | ✅ Yes | ✅ Limited |
 | Developer setup required | ❌ No (2-line script) | ✅ Yes | ✅ Yes | ❌ No |
-| Free plan | ✅ Full features | ✅ 1M events | ❌ No | ❌ 14-day trial |
+| Free plan | ✅ 1 experiment, full analytics | ✅ 1M events | ❌ No | ❌ 14-day trial |
 | Price (paid) | $20/month | From $0 (usage-based) | $50k+/year | $19/month |
 | India/SEA pricing | ₹1,856/month | US pricing only | US pricing only | US pricing only |
 | Heatmaps | ✅ Yes | ✅ Yes (session replay) | ❌ No | ❌ No |
@@ -97,7 +99,7 @@ PostHog has a generous free tier (1 million events per month). For early-stage s
 
 ### Optimizely — for enterprise teams with budget
 
-Optimizely was the original web A/B testing tool. It has a full visual editor, feature flag experiments, server-side testing, and enterprise governance features. Pricing starts at $50,000+/year.
+Optimizely was the original web A/B testing tool. It has a full visual editor, feature flag experiments, server-side testing, and enterprise governance features. Pricing starts at $50,000+/year (as of April 2026).
 
 GrowthBook users moving upmarket because their testing programme has outgrown developer tooling may find Optimizely appropriate if they have the budget. For Indian SaaS startups or D2C brands, Optimizely is not a realistic option — it's priced for the Fortune 500.
 
@@ -107,7 +109,7 @@ GrowthBook users moving upmarket because their testing programme has outgrown de
 
 ### Humblytics — for budget-conscious SMBs
 
-Humblytics is a lightweight A/B testing tool starting at $19/month with a 14-day free trial. It has a simple visual editor and basic analytics. It doesn't match PulseCRO's India/SEA pricing, doesn't have heatmaps or exit-intent popups, and has a smaller feature set overall.
+Humblytics is a lightweight A/B testing tool starting at $19/month (as of April 2026) with a 14-day free trial. It has a simple visual editor and basic analytics. It doesn't match PulseCRO's India/SEA pricing, doesn't have heatmaps or exit-intent popups, and has a smaller feature set overall.
 
 Humblytics is a reasonable option for very small teams wanting the lowest possible cost. PulseCRO at $20/month provides significantly more features (heatmaps, exit-intent popups, popup templates, redirect tests) for $1 more.
 
@@ -133,7 +135,7 @@ GrowthBook is genuinely the right tool for:
 - **Companies with warehouse-native infrastructure** who want experiments as a layer on top of existing event data
 - **Open-source-first organisations** with engineers who can maintain a self-hosted deployment
 
-If your team fits this profile, GrowthBook is excellent and the free self-hosted tier provides capabilities that would cost $500+/month on commercial alternatives.
+If your team fits this profile, GrowthBook is excellent and the free self-hosted tier provides capabilities that would cost hundreds of dollars a month on commercial alternatives.
 
 But if you're a growth manager at an Indian SaaS startup trying to test a landing page without a GitHub account — use PulseCRO.
 

@@ -26,7 +26,7 @@ Your pricing page is the most sensitive part of your funnel. A small change here
 ### 1. Testing Pricing Models: Flat-rate vs. Usage-based
 One of the most effective [pricing page A/B tests](/blog/saas-pricing-page-ab-test) you can run is comparing different billing models. Does your audience prefer a predictable flat fee, or do they want to pay only for what they use?
 
-We’ve seen SaaS startups in the developer tool space increase expansion revenue by 30% simply by switching from a seat-based model to a credit-based model.
+For some SaaS products, especially developer tools, switching from a seat-based model to a credit-based model can meaningfully change expansion revenue — which is why the model itself is worth testing.
 
 ### 2. The Annual vs. Monthly Default Flip
 Most pricing pages default to monthly billing. Try testing a version where the annual toggle is on by default. While this might slightly lower the total number of signups, it often dramatically increases your cash flow and reduces long-term churn.
@@ -39,7 +39,7 @@ If you are a global SaaS company, you cannot treat the Indian market as an after
 
 In 2026, testing regional pricing (Purchasing Power Parity) is no longer optional. A $49/month plan might be a "no-brainer" in San Francisco, but it’s a significant investment for a startup in Pune.
 
-**The Test:** Show 50% of your Indian traffic prices in USD ($) and the other 50% in INR (₹) with a localized price point (e.g., ₹1,856/mo instead of $20). We frequently see conversion lifts of 40%+ when users see their local currency.
+**The Test:** Show 50% of your Indian traffic prices in USD ($) and the other 50% in INR (₹) with a localized price point (e.g., ₹1,856/mo instead of $20). Showing prices in the local currency can produce a noticeable conversion lift — test it on your own traffic.
 
 ## How to Run Safe Pricing Tests Without Customer Backlash
 

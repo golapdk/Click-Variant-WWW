@@ -101,25 +101,25 @@ PulseCRO is built from the ground up for non-technical experimenters. The visual
 
 ---
 
-### 2. VWO — ₹25,000+/month (post-merger)
+### 2. VWO — ₹25,000+/month (as of April 2026)
 
 **Best for:** Enterprise marketing teams with large budgets
 
-VWO was the standard recommendation for marketers wanting a PostHog alternative — a visual editor with no-code implementation and good conversion tracking. Post-merger with AB Tasty in January 2026, pricing for Indian companies now starts at ₹25,000–30,000/month.
+VWO was the standard recommendation for marketers wanting a PostHog alternative — a visual editor with no-code implementation and good conversion tracking. VWO's pricing and packaging have changed in recent years; as of April 2026, pricing for Indian companies started at roughly ₹25,000–30,000/month.
 
 For most Indian startups and SMBs, this pricing eliminates VWO as a viable option. The product is strong; the price point is not startup-compatible.
 
 ---
 
-### 3. Optimizely Web Experimentation — $50,000+/year
+### 3. Optimizely Web Experimentation — Enterprise pricing
 
 **Best for:** Large enterprises with dedicated CRO teams
 
-Optimizely has pivoted to enterprise-only. Their Web Experimentation product has an excellent visual editor and sophisticated targeting, but pricing starts at $50,000/year with mandatory annual contracts. Not for startups.
+Optimizely is focused on enterprise customers. Their Web Experimentation product has an excellent visual editor and sophisticated targeting, but pricing is sales-led, typically on annual contracts, and commonly quoted in the tens of thousands of dollars a year. Not for startups.
 
 ---
 
-### 4. Convertize — From $49/month
+### 4. Convertize — From $49/month (as of April 2026)
 
 **Best for:** Agencies managing CRO for multiple clients
 
@@ -127,7 +127,7 @@ Convertize has a visual editor and is positioned as a mid-market tool. Good for 
 
 ---
 
-### 5. Unbounce Smart Traffic — From $99/month
+### 5. Unbounce Smart Traffic — From $99/month (as of April 2026)
 
 **Best for:** Marketers who primarily build landing pages in Unbounce
 

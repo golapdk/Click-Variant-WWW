@@ -66,7 +66,7 @@ If you keep a proper test log — and you should — bandit results are noticeab
 
 **Pulse CRO does not do multi-armed bandit allocation.** We run fixed-split A/B and multivariate tests.
 
-If automatic traffic allocation is a requirement for you, the options are real and worth naming: Mida's Growth plan includes smart optimisation at $299/month billed annually, and VWO and Optimizely both offer it at enterprise pricing. [Our Mida comparison](/blog/mida-alternative-2026/) is specific about the four capabilities they have that we do not, and this is one of them.
+If automatic traffic allocation is a requirement for you, the options are real and worth naming: Mida's Growth plan includes smart optimisation at $299/month billed annually (as of September 2026), and VWO and Optimizely both offer it at enterprise pricing. [Our Mida comparison](/blog/mida-alternative-2026/) is specific about the four capabilities they have that we do not, and this is one of them.
 
 We are writing the category explainer anyway because the question comes up constantly and the honest answer — "it depends what you are optimising, and here is how to tell" — is more useful than a feature list. Pretending we had it would be the easy version and it would be checkable in about a minute.
 

@@ -1,6 +1,6 @@
 ---
-title: "The ₹500 Line: Why Quick Commerce Converts 3-5x Below It"
-description: "Quick commerce converts 3-5x better than marketplaces under ₹500 and loses that edge above it. What the threshold means for your basket strategy."
+title: "The ₹500 Line: Why Quick Commerce Wins Below It"
+description: "Quick commerce tends to out-convert marketplaces under ₹500 and loses that edge above it. What the threshold means for your basket strategy."
 pubDate: 2026-09-23
 author: "Pulse CRO Team"
 tags: ["quick commerce", "ecommerce", "d2c", "india", "cro"]
@@ -8,18 +8,18 @@ faqs:
   - q: "Why does quick commerce convert better for cheap items?"
     a: "Because below roughly ₹500 the effort of deliberating costs more than the item is worth. Comparison shopping, reading reviews and waiting for delivery are all overheads that a small purchase cannot justify, so whichever channel removes them fastest wins. Quick commerce removes all three at once."
   - q: "What is the ₹500 threshold in Indian ecommerce?"
-    a: "It is the approximate price point where quick commerce converts 3-5x better than traditional marketplaces. Above it the advantage narrows sharply, because higher-value purchases justify deliberation and the customer starts wanting comparison, reviews and choice rather than speed."
+    a: "It is the approximate price point below which quick commerce tends to convert noticeably better than traditional marketplaces. Above it the advantage narrows sharply, because higher-value purchases justify deliberation and the customer starts wanting comparison, reviews and choice rather than speed."
   - q: "Should D2C brands price above or below ₹500?"
     a: "Neither as a rule. What matters is knowing which side of the line your catalogue sits on and designing for that. Below it, optimise for speed and repeat frequency. Above it, optimise for confidence and comparison. Brands that straddle the line usually serve both badly with one experience."
   - q: "Can I A/B test on a quick commerce listing?"
     a: "No. On a Blinkit, Zepto or Instamart product page you control your image, title and price and nothing else — the layout, checkout, upsells and recommendations belong to the platform. Your own site is the only funnel where every element is testable."
   - q: "How much of festive spending goes through quick commerce?"
-    a: "Quick commerce is expected to take close to a fifth of total online festive spending, growing around 25% year on year, and it dominates festive discovery for impulse and instant-need categories."
+    a: "Quick commerce is taking a growing share of online festive spending, and it dominates festive discovery for impulse and instant-need categories."
 ---
 
 There is a price point in Indian e-commerce where customer behaviour changes shape, and most brands have never identified which side of it they are on.
 
-Below roughly **₹500**, quick commerce converts **3–5x better** than traditional marketplaces. Above it, that advantage narrows sharply. Same customers, same products, same phones — a different decision process entirely.
+Below roughly **₹500**, quick commerce tends to convert **noticeably better** than traditional marketplaces. Above it, that advantage narrows sharply. Same customers, same products, same phones — a different decision process entirely.
 
 ## Why the line exists
 
@@ -29,7 +29,7 @@ Comparing three brands of the same item, reading reviews, checking delivery date
 
 Above ₹500 the arithmetic flips. Getting it wrong now costs enough to justify thinking, so the customer starts wanting exactly the things quick commerce strips out: selection, comparison, reviews, detail imagery, a returns policy they can read.
 
-This is why "quick commerce is eating e-commerce" is the wrong frame. Quick commerce is eating the **low-deliberation** segment of e-commerce, which happens to be enormous — near a fifth of all online festive spending, growing around 25% year on year.
+This is why "quick commerce is eating e-commerce" is the wrong frame. Quick commerce is eating the **low-deliberation** segment of e-commerce, which happens to be enormous — a large and growing share of online festive spending.
 
 ## Find your side of the line
 
@@ -52,7 +52,7 @@ Most Indian D2C brands find one of three shapes, and each has a different correc
 
 ## What the festive window does to this
 
-Festive demand splits along the same line, which is why [festive conversion lifts are mostly composition rather than optimisation](/blog/festive-traffic-test-baseline-2026/). Marketplace conversion moved from roughly 4.4% to 6.1% across the 2025 festive period on unchanged pages — more of the arriving audience had already decided.
+Festive demand splits along the same line, which is why [festive conversion lifts are mostly composition rather than optimisation](/blog/festive-traffic-test-baseline-2026/). Marketplace conversion typically rises across the festive period even on unchanged pages — more of the arriving audience has already decided.
 
 During Big Billion Days and Diwali you get both populations at once: impulse buyers who would have used quick commerce, and planned buyers researching a considered purchase. Blending them into one conversion number tells you nothing, and optimising against the blend optimises for a customer who does not exist. That two-economy split deserves its own treatment, and [it has one](/blog/need-it-now-vs-planned-premium-shopper/).
 

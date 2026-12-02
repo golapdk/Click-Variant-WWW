@@ -1,22 +1,22 @@
 ---
 title: "EdTech Subscription Conversion: 6 A/B Tests for Indian Online Learning Platforms"
-description: "Indian EdTech platforms have 5M+ free users and 2–5% paid conversion. Here are six A/B tests that move the needle on subscription sign-ups — optimised for Indian audiences."
+description: "Indian EdTech platforms have huge free user bases and low paid conversion. Here are six A/B tests that move the needle on subscription sign-ups — optimised for Indian audiences."
 pubDate: 2026-04-30
 author: "PulseCRO Team"
 tags: ["edtech", "subscription conversion", "a/b testing india"]
 image: /blog/images/edtech-subscription-conversion-india.png
 faqs:
   - q: "What is a good subscription conversion rate for Indian EdTech?"
-    a: "Most Indian EdTech platforms convert 2–5% of free users to paid. Niche exam prep platforms (UPSC, CA, GMAT) often see 8–12% because the audience self-selects with high intent. If you're below 2%, the issue is usually trust signals or price framing — both testable in 2 weeks."
+    a: "Most Indian EdTech platforms convert only a small share of free users to paid. Niche exam prep platforms (UPSC, CA, GMAT) often do better because the audience self-selects with high intent. If your conversion is low, the issue is usually trust signals or price framing — both testable in 2 weeks."
   - q: "Should I show annual or monthly pricing on my EdTech subscription page?"
     a: "Test it. In India, monthly pricing with an EMI option (₹333/month × 3) typically outperforms annual pricing shown as a lump sum. However, for high-income metropolitan audiences, the annual price framed as 'less than one offline tuition session' can win. Run the test for at least 14 days to see which framing your specific audience responds to."
   - q: "How do I run A/B tests on my EdTech platform without slowing the page?"
-    a: "PulseCRO's JavaScript snippet is under 5KB and is designed to be non-blocking. The anti-flicker snippet fires before page render to prevent content flash. Install it in the <head> as early as possible — ideally as the first script — and page performance impact is typically under 50ms."
+    a: "PulseCRO's JavaScript snippet is lightweight and designed to be non-blocking. The anti-flicker snippet fires before page render to prevent content flash. Install it in the <head> as early as possible — ideally as the first script — to keep any page performance impact minimal."
 ---
 
 # EdTech Subscription Conversion: 6 A/B Tests for Indian Online Learning Platforms
 
-India's online learning market hit $6 billion in 2025. Platforms have accumulated tens of millions of registered users. Yet free-to-paid conversion — the metric that determines whether a platform survives — remains the stubborn unsolved problem.
+India's online learning market is large and growing. Platforms have accumulated tens of millions of registered users. Yet free-to-paid conversion — the metric that determines whether a platform survives — remains the stubborn unsolved problem.
 
 The pattern repeats across every scale: platforms attract massive free audiences, see strong engagement metrics, and then hit a wall converting engaged free users to paying subscribers.
 
@@ -68,7 +68,7 @@ For general-interest courses, time-based gating (7-day free trial) with a countd
 
 ## Test 4: Mobile UPI Checkout Flow
 
-80% of Indian online purchases happen on mobile. EdTech subscription checkouts are no different.
+Most Indian online purchases happen on mobile. EdTech subscription checkouts are no different.
 
 The checkout flow on mobile has two variables worth testing:
 
@@ -95,7 +95,7 @@ The location-specific variant works particularly well when you can match it to t
 
 ## Test 6: Renewal Prompt Timing
 
-Free-to-paid conversion is one problem. Subscription renewal is another. Indian EdTech platforms see 30–50% annual renewal rates — significantly below global benchmarks.
+Free-to-paid conversion is one problem. Subscription renewal is another. Many Indian EdTech platforms struggle with annual renewals.
 
 The renewal prompt timing is highly testable:
 

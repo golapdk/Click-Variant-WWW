@@ -17,7 +17,7 @@ faqs:
 
 Your sister lives in Bengaluru. You live in Pune. It is August 20, you are on your phone during a chai break, and you have eight days to get a Rakhi gift to her doorstep. You add a ₹1,499 gift hamper to cart, reach checkout — and nowhere on the page does it say whether the box will arrive by August 28. You close the tab and open Amazon.
 
-That abandoned checkout is the Raksha Bandhan ecommerce conversion problem in one scene. Rakhi is not a discount festival like Diwali; it is a **deadline festival**. Every purchase is a gift, every gift has a hard delivery date, and every ounce of doubt about that date kills the sale. Most Indian D2C stores run their normal funnel with a festive banner slapped on top — and then wonder why conversion barely moves off the typical 1.5–2% baseline while ad costs spike.
+That abandoned checkout is the Raksha Bandhan ecommerce conversion problem in one scene. Rakhi is not a discount festival like Diwali; it is a **deadline festival**. Every purchase is a gift, every gift has a hard delivery date, and every ounce of doubt about that date kills the sale. Most Indian D2C stores run their normal funnel with a festive banner slapped on top — and then wonder why conversion barely moves off its usual baseline while ad costs spike.
 
 Raksha Bandhan 2026 falls on **Thursday, August 28**. It opens India's first festive window of the year — Rakhi into Independence Day on August 15's long tail — well before the October–November Diwali crush (Diwali 2026 is November 8). That makes Rakhi the cheapest full-dress rehearsal you will get: lower ad CPMs than Diwali, real festive buying intent, and enough time to test properly.
 
@@ -39,7 +39,7 @@ What to test between now and August 10:
 
 - **Variant A vs B on the address step:** a standard single form versus a gifting-first form that asks "Who is this Rakhi gift for?" and puts recipient name, address, and *recipient's* phone number first, with billing collapsed behind "Same as mine? No."
 - **A "Sending to a sibling in another city?" microcopy line** above the pin-code field. It sounds trivial; it reassures the buyer that cross-city delivery is normal for you, not an edge case.
-- **Address-form field count.** Indian address forms average 9–11 fields. Test cutting to 6–7 (merge address lines, auto-fill city/state from pin code). On a store doing ₹10 lakh/month, a 10% relative lift on the checkout step alone is roughly ₹1 lakh of additional Rakhi-window revenue.
+- **Address-form field count.** Many Indian address forms have a long list of fields. Test cutting several (merge address lines, auto-fill city/state from pin code). On a store doing ₹10 lakh/month, a 10% relative lift on the checkout step alone is roughly ₹1 lakh of additional Rakhi-window revenue.
 
 Track step-level drop-off, not just overall conversion — the address step is where gifting funnels quietly bleed.
 
@@ -75,7 +75,7 @@ Fixes to test in the Rakhi window:
 
 - **A dedicated "Sending Rakhi from abroad?" entry point** in your header or hero. Route it to a landing page that promises international cards / PayPal accepted, prices shown optionally in USD/AED, and the same guaranteed-delivery-date checker.
 - **Payment method ordering by context.** If the shipping and billing addresses differ, test suppressing COD or moving it below prepaid options with the microcopy "Sending a gift? Prepaid means your sister never sees a bill."
-- **Prepaid nudge for cross-city orders.** COD on gift orders drives both awkwardness and RTO (return-to-origin) losses; a "5% off on prepaid Rakhi orders" test can pay for itself in saved RTO alone at typical festive RTO rates of 20%+ on COD.
+- **Prepaid nudge for cross-city orders.** COD on gift orders drives both awkwardness and RTO (return-to-origin) losses; a "5% off on prepaid Rakhi orders" test can pay for itself in saved RTO alone given how high festive RTO rates on COD can run.
 
 Even capturing an extra 50 NRI orders at a ₹2,000 gifting AOV is ₹1 lakh of revenue most stores never knew they were losing.
 

@@ -13,7 +13,7 @@ faqs:
   - q: "How many pricing tiers should Indian SaaS show?"
     a: "Three tiers (Free/Starter, Pro, Pro Plus or Enterprise) is the standard. Test showing vs hiding the enterprise tier — for SMB-focused products, hiding enterprise and showing only 2 clearly positioned tiers sometimes improves conversion on the Pro tier by removing complexity. The Goldilocks tier (the middle option positioned as 'most popular') is a standard pricing page pattern worth testing explicitly."
   - q: "What social proof works best on Indian SaaS pricing pages?"
-    a: "Indian buyer social proof hierarchy: (1) Logos of Indian companies they recognise (Freshworks, Razorpay, Zepto) carry more weight than US enterprise logos. (2) Specific metrics ('300 Indian SaaS teams use Pulse CRO') outperform generic claims. (3) Named testimonials from Indian founders or growth leads carry high credibility. G2/Capterra badges perform well as trust anchors for buyers who are comparison-shopping."
+    a: "Indian buyer social proof hierarchy: (1) Logos of Indian companies they recognise (Freshworks, Razorpay, Zepto) carry more weight than US enterprise logos. (2) Specific, true metrics ('[N] Indian SaaS teams use [your product]') tend to outperform generic claims. (3) Named testimonials from Indian founders or growth leads carry high credibility. G2/Capterra badges perform well as trust anchors for buyers who are comparison-shopping."
   - q: "How do I test my pricing page without a developer?"
     a: "Pulse CRO's visual editor lets you modify pricing page text, toggle defaults, button copy, social proof display, and feature list formatting without code changes. You can run a complete pricing page A/B test in under an hour using GTM installation. No engineering sprint required."
 ---
@@ -32,7 +32,7 @@ Standard pricing page CRO advice comes from US SaaS companies with US buyer psyc
 
 **2. Annual contract scepticism.** Indian SMB buyers have been burned by annual contracts from enterprise vendors who delivered less than promised. Defaulting to annual billing (even at a discount) creates friction for buyers who want a "try before you fully commit" experience.
 
-**3. Social proof geography.** An Indian founder evaluating a CRO tool responds differently to "Used by 500+ teams including Shopify, HubSpot, and Stripe" vs "Used by 300+ Indian growth teams including Ola, boAt, and Sprinto." The Indian brand logos are more credible decision anchors for the specific evaluation being made.
+**3. Social proof geography.** An Indian founder evaluating a CRO tool responds differently to "Used by teams at [well-known US companies]" vs "Used by Indian growth teams at [well-known Indian brands]." Recognisable Indian brand logos are more credible decision anchors for the specific evaluation being made.
 
 ## The 8 Tests for Indian SaaS Pricing Pages
 
@@ -42,7 +42,7 @@ Standard pricing page CRO advice comes from US SaaS companies with US buyer psyc
 
 **Setup:** Segment your pricing page traffic by geographic IP (India vs non-India). Show INR to Indian visitors by default as the test variant.
 
-**Expected finding:** For Indian SMB and mid-market buyers, INR display typically increases pricing page-to-trial conversion by 8–15%. The psychological barrier of "this is priced for India, not against me" is meaningful.
+**Expected finding:** For Indian SMB and mid-market buyers, INR display can noticeably increase pricing page-to-trial conversion. The psychological barrier of "this is priced for India, not against me" is meaningful.
 
 **Caveat:** If you're selling to enterprises that pay in USD and hold USD accounts, test with those specific segments separately — they may prefer USD for accounting simplicity.
 
@@ -73,7 +73,7 @@ Standard pricing page CRO advice comes from US SaaS companies with US buyer psyc
 | Variant B | 3 tiers: Free, Growth, Scale | Alternative naming |
 | Variant C | 3 tiers with "Most Popular" badge on middle tier | Standard + social proof anchor |
 
-**Expected finding:** The "Most Popular" badge on the middle tier consistently increases middle-tier conversion by 15–25%. It's the Goldilocks effect — the middle tier feels like the safe, validated choice.
+**Expected finding:** The "Most Popular" badge on the middle tier often increases middle-tier conversion. It's the Goldilocks effect — the middle tier feels like the safe, validated choice.
 
 ---
 
@@ -85,11 +85,11 @@ Standard pricing page CRO advice comes from US SaaS companies with US buyer psyc
 |---------|--------|
 | Control | No social proof on pricing page |
 | Variant A | Logo strip: 5 Indian company logos |
-| Variant B | Metric: "300+ Indian growth teams. ₹1,856/month." |
+| Variant B | Metric: "[N]+ Indian growth teams. [Your price]/month." |
 | Variant C | Named testimonial: one Indian founder, one sentence, photo + logo |
-| Variant D | G2 badge: "4.8/5 on G2" with star rating |
+| Variant D | G2 badge: "[Your rating] on G2" with star rating |
 
-**India-specific insight:** A single sentence from a recognisable Indian founder outperforms a 5-logo strip of international companies. "Anu, VP Growth at Sprinto: 'First test live in 45 minutes. 23% improvement on our signup page.'" — this is a stronger conversion driver than "Used by 500 companies worldwide."
+**India-specific insight:** A single, genuine sentence from a recognisable Indian founder often outperforms a 5-logo strip of international companies. "[Name], [Role] at [Company]: '[one specific result they actually saw]'" — this tends to be a stronger conversion driver than "Used by companies worldwide."
 
 ---
 
@@ -145,7 +145,7 @@ Standard pricing page CRO advice comes from US SaaS companies with US buyer psyc
 - Variant B: "Still comparing options? Book a 15-minute call — we'll show you exactly what Pulse CRO can do for your team." + Calendly link
 - Variant C: "Want to see our pricing in INR?" (for visitors who saw USD pricing)
 
-**Expected finding:** Exit-intent on pricing pages typically converts 2–5% of abandoning visitors into trial starts. This is high-intent traffic — they were considering a purchase. A single question ("What's holding you back?") can reveal the most common objection and inform your next priority test.
+**Expected finding:** Exit-intent on pricing pages can convert a small share of abandoning visitors into trial starts. This is high-intent traffic — they were considering a purchase. A single question ("What's holding you back?") can reveal the most common objection and inform your next priority test.
 
 ---
 
@@ -157,7 +157,7 @@ For an Indian SaaS pricing page starting from scratch on CRO:
 
 **Week 2:** Run Test 1 (INR vs USD) — fastest to implement, highest signal value for Indian traffic.
 
-**Week 3:** Run Test 3 (Plan count + "Most Popular" badge) — predictable win with quantified expected lift.
+**Week 3:** Run Test 3 (Plan count + "Most Popular" badge) — a common win and quick to set up.
 
 **Week 4:** Run Test 4 (Social proof) — test Indian vs international logos side by side.
 

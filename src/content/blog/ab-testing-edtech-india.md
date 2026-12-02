@@ -8,11 +8,11 @@ image: /blog/images/ab-testing-edtech-india.png
 imageAlt: "A/B Testing for EdTech: How Online Learning Platforms Improve Course Enrolment"
 faqs:
   - q: "What should EdTech brands test first?"
-    a: "Start with the course landing page CTA — specifically the button copy and placement. 'Enrol now' vs 'Start learning today' vs 'Watch a free lesson' can produce 20–35% differences in click rate. The second highest-impact test is social proof type: employer logos vs student outcomes vs testimonials."
+    a: "Start with the course landing page CTA — specifically the button copy and placement. 'Enrol now' vs 'Start learning today' vs 'Watch a free lesson' can produce meaningful differences in click rate. The second highest-impact test is social proof type: employer logos vs student outcomes vs testimonials."
   - q: "How do EdTech platforms A/B test without a developer?"
     a: "PulseCRO's visual editor lets your marketing team test any element on a course page — headline, CTA copy, social proof, price display, or curriculum section — without writing code. You install the script tag once (5 minutes) and run experiments from the dashboard."
   - q: "What conversion rate should EdTech course pages aim for?"
-    a: "For high-ticket courses (₹5,000+), a 1.5–3% conversion rate from paid traffic is strong. For free course sign-ups or webinar registrations, 5–15% is achievable. The highest-impact improvement for most EdTech brands is not the course page itself but the post-click activation sequence."
+    a: "For high-ticket courses (₹5,000+), even a low single-digit conversion rate from paid traffic can be strong. Free course sign-ups and webinar registrations convert considerably higher. The highest-impact improvement for most EdTech brands is not the course page itself but the post-click activation sequence."
 seoTitle: "A/B Testing for EdTech: Improve Course Enrolment"
 ---
 
@@ -54,7 +54,7 @@ The enrolment button is the most-tested element in EdTech — and the most often
 | D | "Reserve your spot" | Cohort courses with limited seats — scarcity framing |
 | E | "Get certified in 8 weeks" | Outcome-first — works when the outcome (certificate) is the key ICP motivator |
 
-**Expected lift:** 15–30% improvement in CTA click rate when you find the right variant for your audience.
+**Expected lift:** A noticeable improvement in CTA click rate is possible when you find the right variant for your audience.
 
 ### Test 2 — Social Proof Type
 

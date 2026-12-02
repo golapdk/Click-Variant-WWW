@@ -20,7 +20,7 @@ India's Unified Payments Interface processed 18.3 billion transactions in March 
 
 Yet most teams treat the UPI checkout as a fixed UI — something handed down from the payment gateway (Razorpay, PayU, Cashfree, Juspay) and left unchanged. That's a mistake.
 
-The UPI checkout has multiple testable decision points. Teams that run structured A/B tests on these flows see consistent improvements of 8–18% in payment completion rates. Here's how to do it.
+The UPI checkout has multiple testable decision points. Structured A/B tests on these flows can meaningfully improve payment completion rates. Here's how to do it.
 
 ## Why UPI Checkout Has Unusually High Drop-off
 
@@ -48,7 +48,7 @@ After completing payment in their UPI app, the user is redirected back to your s
 - Variant A: Three app logos displayed (PhonePe, GPay, Paytm) with "or scan QR" option
 - Variant B: Six app logos displayed with scroll
 
-**Expected outcome**: Variant A typically outperforms. Too many logos (Variant B) creates choice paralysis. Too few (Control) feels ambiguous. Three specific apps — PhonePe, GPay, and Paytm together covering ~85% of UPI market share — is the sweet spot.
+**Expected outcome**: Variant A often outperforms. Too many logos (Variant B) creates choice paralysis. Too few (Control) feels ambiguous. Three specific apps — PhonePe, GPay, and Paytm, which together handle the large majority of UPI transactions — is likely the sweet spot.
 
 **Set up this test in PulseCRO**: Use the visual editor to modify the payment method selection screen. Set your goal as "page visit: /order-confirmation" or the equivalent success URL in your payment gateway's callback.
 
@@ -111,16 +111,16 @@ PulseCRO sets no cookies and only sends data to tools you connect yourself. For 
 
 ## Benchmark Metrics for Indian Fintech UPI Flows
 
-Based on publicly available data from Indian payment gateway reports and RBI transaction analytics:
+Reliable public benchmarks for these metrics are scarce and vary by gateway and category, so treat your own current numbers as the baseline and track which direction they move:
 
-| Metric | Industry Average | Well-Optimised |
+| Metric | What it tells you | Direction to aim for |
 |--------|-----------------|----------------|
-| UPI checkout start-to-complete | 72–76% | 84–88% |
-| QR scan rate (desktop) | 35–45% | 55–65% |
-| UPI ID entry rate | 15–20% | 10–12% (lower is better — apps preferred) |
-| Error recovery rate | 40–55% | 70–80% |
+| UPI checkout start-to-complete | Overall flow health | Higher |
+| QR scan rate (desktop) | Whether desktop users find the QR path | Higher |
+| UPI ID entry rate | How often users fall back to typing an ID | Lower (apps preferred) |
+| Error recovery rate | Whether failed payments get retried | Higher |
 
-If your UPI checkout completion rate is below 75%, there's meaningful optimisation opportunity. Use PulseCRO's [conversion rate calculator](/tools/conversion-rate-calculator/) to model the revenue impact of a 5% improvement in your payment completion rate.
+If a large share of users who start UPI checkout don't complete it, there's meaningful optimisation opportunity. Use PulseCRO's [conversion rate calculator](/tools/conversion-rate-calculator/) to model the revenue impact of a 5% improvement in your payment completion rate.
 
 ## Setting Up Your First UPI A/B Test
 

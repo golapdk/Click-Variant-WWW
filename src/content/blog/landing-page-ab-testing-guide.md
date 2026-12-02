@@ -10,11 +10,11 @@ faqs:
   - q: "What should I test first on my landing page?"
     a: "Test your headline first. It's seen by 100% of visitors, produces the largest effect sizes, and takes 30 minutes to implement. After a headline winner, test your primary CTA copy, then social proof placement. This order maximises learnings per test while minimising implementation effort."
   - q: "How much traffic do I need to run a landing page A/B test?"
-    a: "To detect a 20% relative lift (e.g., 3% to 3.6% conversion) at 95% confidence, you need approximately 770 visitors total (385 per variant). At 100 daily visitors, that's about 8 days. To detect a smaller 10% lift, you need ~3,000 total visitors. Most landing pages with 50+ daily visitors can run meaningful tests."
+    a: "To detect a 20% relative lift (e.g., 3% to 3.6% conversion) at 95% confidence and 80% power, you need approximately 14,000 visitors per variant (about 28,000 total). At 1,000 daily visitors, that's about four weeks. To detect a smaller 10% lift, you need roughly four times as much traffic. Low-traffic pages should test bolder changes."
   - q: "How do I know when my landing page A/B test is done?"
-    a: "Stop when you have (1) reached 95% statistical confidence or higher, (2) completed at least one full week to account for day-of-week variation, and (3) met your minimum sample size target. Do not stop based on early results — peeking at results before sample size is reached is the #1 cause of false positives in A/B testing."
+    a: "Stop when you have (1) reached 95% statistical confidence or higher, (2) completed at least one full week to account for day-of-week variation, and (3) met your minimum sample size target. Do not stop based on early results — peeking at results before sample size is reached is one of the most common causes of false positives in A/B testing."
   - q: "Can I A/B test a landing page without a developer?"
-    a: "Yes. PulseCRO's visual editor lets you test any landing page element — headline, CTA copy, images, form fields, layout — without writing code. Install one JavaScript snippet once (takes 5 minutes with developer help or via CMS custom code field), then run unlimited tests from the visual dashboard."
+    a: "Yes. PulseCRO's visual editor lets you test any landing page element — headline, CTA copy, images, form fields, layout — without writing code. Install one JavaScript snippet once (takes 5 minutes with developer help or via CMS custom code field), then create and run tests from the visual dashboard."
 seoTitle: "Landing Page A/B Testing: The Complete Guide"
 ---
 
@@ -113,9 +113,9 @@ Most landing pages bury their strongest social proof at the bottom. This is a mi
 Every field in a form is a conversion tax. Each field you add reduces form completions. The test: remove a field and measure whether lead quality decreases more or less than volume increases.
 
 **Common findings:**
-- Removing "Phone number" field: +15–25% form completions with minimal quality decrease (most leads don't want calls)
+- Removing "Phone number" field: often more form completions, usually with a modest quality trade-off (many leads don't want calls)
 - Removing "Company size": minimal quality impact for SMB-focused SaaS
-- Removing email validation requirement: near-zero impact on valid submissions, +5–10% form starts
+- Removing email validation requirement: test whether form starts rise without hurting valid submissions
 
 **Exception:** High-intent B2B where lead qualification is expensive. In that case, longer forms self-select — the signal of completing a long form is itself qualifying.
 
@@ -131,7 +131,7 @@ Your hero visual communicates before any copy is read. The test most commonly wo
 
 For landing pages that show pricing, the test is often: one plan prominently vs. comparison table vs. "most popular" framing.
 
-**Common finding:** Highlighting a middle-tier plan as "Most Popular" increases conversion to that tier by 20–35% while reducing conversion to the cheapest plan. Net revenue impact is almost always positive.
+**Common finding:** Highlighting a middle-tier plan as "Most Popular" often shifts conversion toward that tier and away from the cheapest plan. Check net revenue, not just tier mix.
 
 ---
 
@@ -206,11 +206,11 @@ Visual editor, no-code implementation, full statistical significance on all plan
 
 → [Start free at pulsecro.com](https://pulsecro.com)
 
-**Optimizely** — $50,000+/year
+**Optimizely** — $50,000+/year (as of April 2026)
 Enterprise-grade multivariate testing with advanced targeting. Not suitable for most startups or SMBs.
 
 **VWO** — ₹25,000+/month
-Post-merger pricing makes this impractical for most Indian startups. Was the dominant India tool pre-2026.
+As of April 2026, this pricing makes it impractical for most Indian startups, though it has long been a popular India tool.
 
 **GrowthBook** — Free (open source)
 Excellent for developer-led teams. No visual editor.

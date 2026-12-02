@@ -49,7 +49,7 @@ For statistical significance, each variant in your test needs roughly **250–30
 
 **16-combination MVT (4 elements, 2 variants each):** 144,000 monthly visitors.
 
-Indian SaaS landing pages typically convert at 2–4%. If your page gets 20,000 monthly visitors, you can run a clean A/B test. You cannot run a meaningful 8-combination MVT — you'll wait 6+ months for significance, and your market may have changed by then.
+Suppose your SaaS landing page converts at around 3% and gets 20,000 monthly visitors: you can run a clean A/B test. You cannot run a meaningful 8-combination MVT — you'll wait 6+ months for significance, and your market may have changed by then.
 
 Use our [A/B test sample size calculator](https://pulsecro.com/tools/sample-size-calculator/) to determine the exact traffic you need before choosing your test type.
 

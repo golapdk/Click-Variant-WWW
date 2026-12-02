@@ -6,14 +6,14 @@ author: "PulseCRO Team"
 tags: ["hotjar pricing", "hotjar alternative", "heatmap tool cost", "contentsquare", "cro tool cost"]
 faqs:
   - q: "Did Hotjar raise its prices in 2026?"
-    a: "Not as a single sticker hike — as a structural change. Since Hotjar merged into Contentsquare on July 1, 2025, the product has been split into three modules — Experience Analytics, Voice of Customer, and Product Analytics — each with its own Free, Growth, Pro, and Enterprise tiers, and each billed separately. Paid entry still starts at €39/month for one module, but the published range now runs from €0 to €9,500+/month depending on modules and volume. Teams that used the old all-in-one Hotjar often need two or three subscriptions to cover the same feature set, which is where the effective increase actually lives."
+    a: "Not as a single sticker hike — as a structural change. Since Hotjar was folded into Contentsquare, the product has been split into three modules — Experience Analytics, Voice of Customer, and Product Analytics — each with its own Free, Growth, Pro, and Enterprise tiers, and each billed separately. Paid entry still starts at €39/month for one module, but the published range (as of July 2026) runs from €0 to €9,500+/month depending on modules and volume. Teams that used the old all-in-one Hotjar often need two or three subscriptions to cover the same feature set, which is where the effective increase actually lives."
   - q: "Is Hotjar's free plan still enough in 2026?"
     a: "It depends on traffic. The free plan is now capped at 35 session recordings per day — roughly 1,050 a month — which suits low-traffic sites but forces sampling the moment a store or SaaS site does a few hundred sessions daily. If you want unlimited free recordings and heatmaps, Microsoft Clarity has no caps; its trade-off is roughly 30-day data retention against Hotjar's 365 days. And if what you actually need is click heatmaps tied to conversion work, heatmap experiments are free on Pulse CRO, with results that stay in your account rather than expiring on a retention clock."
   - q: "What's the cheapest Hotjar replacement for Indian and SEA teams?"
     a: "The free-first stack: Microsoft Clarity for passive behavior analytics — free, unlimited recordings and heatmaps, with a roughly 30-day retention caveat — plus Pulse CRO for active experimentation. Pulse CRO's free plan includes visual A/B tests, click-heatmap experiments, exit-intent popups, and full significance reporting; Pro is $20/month flat (₹1,856/month) with no traffic metering, and adds heatmap overlays on A/B results. Together the stack runs ₹0–1,856/month and separates the two jobs Hotjar bundles: watching behavior and testing changes. Export or screenshot anything you need from Clarity before its window closes; your Pulse CRO experiment history persists."
 ---
 
-If your Hotjar renewal quote looks nothing like last year's invoice, you're not misreading it. The 2026 Hotjar pricing increase isn't a sticker bump on one plan — it's the whole product changing shape. Since Hotjar's merger into Contentsquare completed on July 1, 2025, "Hotjar" is really three separately billed modules, the free plan is capped at 35 session recordings a day, and the published range stretches from €0 to €9,500+ per month. Here's what changed, what it actually costs now, and what a startup-sized team in India or SEA should do about it.
+If your Hotjar renewal quote looks nothing like last year's invoice, you're not misreading it. The 2026 Hotjar pricing increase isn't a sticker bump on one plan — it's the whole product changing shape. Since Hotjar was folded into Contentsquare, "Hotjar" is really three separately billed modules; as of July 2026 the free plan is capped at 35 session recordings a day, and the published range stretches from €0 to €9,500+ per month. Here's what changed, what it actually costs now, and what a startup-sized team in India or SEA should do about it.
 
 ## What actually changed in Hotjar pricing
 
@@ -31,7 +31,7 @@ Three consequences fall out of that table:
 2. **The free plan got a hard cap:** 35 session recordings per day. Cross it and you're sampling your visitors, not seeing them.
 3. **The ceiling moved to enterprise altitude.** The published range runs €0 to €9,500+/month — €0 to €114,000+ a year — depending on modules and usage.
 
-If the pattern feels familiar, it should. It's the same modular unbundling we documented in VWO's pricing, where Testing, Insights, Personalize, and Rollouts bill separately and growing teams land at $7K–21K/year around 100K tracked users. Unbundle, meter each piece, let the modules multiply — that's the 2026 CRO-suite playbook.
+If the pattern feels familiar, it should. It's the same modular unbundling we documented in VWO's pricing, where Testing, Insights, Personalize, and Rollouts bill separately and growing teams can land in the five figures a year (as of July 2026). Unbundle, meter each piece, let the modules multiply — that's the 2026 CRO-suite playbook.
 
 ## The module math: how €39 becomes €300+
 

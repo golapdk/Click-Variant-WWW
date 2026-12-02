@@ -33,7 +33,7 @@ A heatmap aggregates behaviour from hundreds or thousands of visitor sessions in
 
 Heatmaps answer the question: **"Where is the problem on this page?"**
 
-For Indian D2C brands with Shopify stores, heatmaps consistently reveal two patterns: visitors cluster around the product images but ignore the specifications below, and mobile visitors (60%+ of Indian ecommerce traffic) barely touch the desktop-designed elements. A single heatmap session can surface these problems faster than weeks of analytics data interpretation.
+For Indian D2C brands with Shopify stores, heatmaps often reveal two patterns: visitors cluster around the product images but ignore the specifications below, and mobile visitors (the majority of Indian ecommerce traffic) barely touch the desktop-designed elements. A single heatmap session can surface these problems faster than weeks of analytics data interpretation.
 
 ## What Session Recordings Tell You
 

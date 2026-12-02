@@ -1,6 +1,6 @@
 ---
 title: "A/B Testing for Indian Healthtech: How MedTech Startups Improve Patient Acquisition"
-description: "Indian healthtech is growing 39% annually but most brands leave conversion rate gains on the table. Here's how to A/B test doctor acquisition, patient onboarding, and telehealth flows."
+description: "Indian healthtech is growing fast but most brands leave conversion rate gains on the table. Here's how to A/B test doctor acquisition, patient onboarding, and telehealth flows."
 pubDate: 2026-04-28
 author: "PulseCRO Team"
 tags: ["healthtech", "india", "patient acquisition", "medtech"]
@@ -16,7 +16,7 @@ faqs:
 
 # A/B Testing for Indian Healthtech: How MedTech Startups Improve Patient Acquisition
 
-India's digital health sector attracted $2.1 billion in funding in 2025 and is growing at 39% annually. Platforms like Practo, 1mg, PharmEasy, and a cohort of newer entrants — Healthplix (EMR for doctors), Portea (home care), Innovaccer (health data), MediBuddy (corporate health) — are competing for the same patients, doctors, and hospitals.
+India's digital health sector has attracted significant investment and is growing fast. Platforms like Practo, 1mg, PharmEasy, and a cohort of newer entrants — Healthplix (EMR for doctors), Portea (home care), Innovaccer (health data), MediBuddy (corporate health) — are competing for the same patients, doctors, and hospitals.
 
 But most Indian healthtech brands run almost no structured A/B testing on their acquisition or onboarding flows.
 
@@ -54,7 +54,7 @@ If you're a platform recruiting doctors or clinics, your doctor acquisition land
 - Variant A: Two-step form (mobile number only, then full form after phone verification)
 - Variant B: "Call me back" CTA instead of a form
 
-Expected result: The two-step form typically outperforms by 30–45% for doctor acquisition because it removes the commitment barrier. Doctors are busy — a 6-field form that appears to take 10 minutes gets abandoned.
+Expected result: The two-step form often outperforms for doctor acquisition because it removes the commitment barrier. Doctors are busy — a 6-field form that appears to take 10 minutes gets abandoned.
 
 **Test 1b: Value proposition headline**
 - Control: "Join India's Largest Doctor Network"
@@ -79,7 +79,7 @@ The appointment booking flow is typically where Indian telehealth and clinic pla
 - Variant A: Sticky "Book Now" bar at the bottom of every doctor profile page
 - Variant B: Persistent booking widget in the right sidebar on desktop (left-side for mobile)
 
-Expected result: Sticky bottom bar (Variant A) outperforms for mobile users. Sidebar widget (Variant B) outperforms for desktop. Since Indian healthtech is approximately 65% mobile traffic, Variant A is the priority test.
+Expected result: Sticky bottom bar (Variant A) outperforms for mobile users. Sidebar widget (Variant B) outperforms for desktop. Since most Indian healthtech traffic is mobile, Variant A is the priority test.
 
 **Test 2b: Payment timing**
 - Control: Pay in full at booking time
@@ -111,7 +111,7 @@ Expected result: Outcome-based naming performs best for D2C health subscription 
 - Variant A: Annual plan displayed as "recommended" with monthly shown as strikethrough comparison
 - Variant B: Annual displayed as default with monthly as a toggle
 
-Expected result: Showing annual as recommended with monthly strike-through consistently increases annual plan selection rate by 20–40% — without reducing total subscriber volume, because users who specifically want monthly still take it.
+Expected result: Showing annual as recommended with monthly strike-through often increases annual plan selection rate — without necessarily reducing total subscriber volume, because users who specifically want monthly still take it.
 
 ## Special Considerations for Healthcare A/B Testing in India
 
@@ -137,7 +137,7 @@ Many Indian healthtech startups — especially in Tier 2 and Tier 3 city markets
 
 - **Focus on high-volume pages**: The home page and the primary doctor listing page are usually the highest-traffic pages. Start tests there.
 - **Run tests on high-traffic channels**: If you drive significant traffic through Google Ads, use the ad landing page (not the full site) as your test surface — it's easier to get statistical significance on a single high-traffic page.
-- **Accept longer test windows**: At 100 daily visitors and a 3% conversion rate, a meaningful A/B test needs ~5,000 visitors per variant — that's 7 weeks. That's fine. A 7-week test that produces a 15% conversion improvement is worth running.
+- **Accept longer test windows**: At 100 daily visitors and a 3% conversion rate, a test sized to detect a one-third relative lift (3% to 4%) needs ~5,300 visitors per variant — that's around 15 weeks. That's fine. A long test that produces a real conversion improvement is worth running.
 
 Use PulseCRO's [sample size calculator](/tools/sample-size-calculator/) and [A/B test duration calculator](/tools/ab-test-duration-calculator/) to plan your test windows accurately.
 

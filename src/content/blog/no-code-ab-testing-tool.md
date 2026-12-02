@@ -125,7 +125,7 @@ Look for tools with a JS SDK under 10KB that uses asynchronous loading (it loads
 
 ## Tools That Offer No-Code A/B Testing
 
-| Tool | Price | Visual Editor | Best For |
+| Tool | Price (as of April 2026) | Visual Editor | Best For |
 |------|-------|---------------|----------|
 | **PulseCRO** | Free / $20/month | ✅ | Startups, D2C brands, SMBs |
 | VWO | $199+/month | ✅ | Mid-market, enterprise |

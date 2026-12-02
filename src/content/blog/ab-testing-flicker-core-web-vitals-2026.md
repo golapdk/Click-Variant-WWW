@@ -65,9 +65,9 @@ That reframing matters, because it tells you where to spend effort: not on avoid
 
 Most anti-flicker guidance is written on fast Western connections, where a 4MB page and a 100ms script fetch make the whole debate feel theoretical. Now run the same setup where your traffic actually is.
 
-Over 80% of Indian ecommerce and SaaS traffic is mobile, much of it on 4G connections in Tier 2 and Tier 3 cities where effective throughput swings wildly through the day. On those connections, three things compound:
+Most Indian ecommerce and SaaS traffic is mobile, much of it on 4G connections in Tier 2 and Tier 3 cities where effective throughput swings wildly through the day. On those connections, three things compound:
 
-1. **Script fetch takes 2–3x longer.** A 150KB testing tag that costs 120ms on fibre can cost 400–900ms on a loaded 4G cell. That is added directly to your flicker window — or to your blank-screen window if you're hiding the page.
+1. **Script fetch takes much longer.** For example, a 150KB testing tag that costs around 120ms on fibre can take several times as long on a loaded 4G cell. That is added directly to your flicker window — or to your blank-screen window if you're hiding the page.
 2. **The anti-flicker timeout becomes the experience.** A 3-second timeout on a slow connection isn't a safety net; it's a 3-second white screen on a mid-range Android. A meaningful share of visitors will hit back before your page ever appears.
 3. **The organic channel takes the hit.** Indian D2C brands and bootstrapped SaaS teams lean on organic search precisely because paid CAC is brutal. Degrading Core Web Vitals to hide flicker taxes the channel you can least afford to tax. Our [mobile-first CRO in India](https://pulsecro.com/blog/mobile-first-cro-india-2026) guide covers the wider version of this argument: in this market, performance *is* conversion optimisation.
 

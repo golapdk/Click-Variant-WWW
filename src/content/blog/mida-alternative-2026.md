@@ -8,7 +8,7 @@ faqs:
   - q: "Is Mida really free for 100,000 monthly tested users?"
     a: "Yes, and that part is genuinely generous. But the free Sandbox plan caps almost everything else: 2 projects, 2 active experiences, 2 goals, 2 variants (control plus one), 2 concurrent tests, 60 days of data retention and 30 AI credits a month. The traffic allowance is large; the testing allowance is small."
   - q: "How much does Mida cost?"
-    a: "The Growth plan is $299 per month billed annually, or around $399 billed monthly, starting at 100,000 monthly tested users and configurable upward. Enterprise is custom-priced and adds SAML SSO, an SLA, priority support and dedicated CRO, success and developer resources."
+    a: "As of September 2026, the Growth plan is $299 per month billed annually, or around $399 billed monthly, starting at 100,000 monthly tested users and configurable upward. Enterprise is custom-priced and adds SAML SSO, an SLA, priority support and dedicated CRO, success and developer resources."
   - q: "Does Mida have heatmaps or popups?"
     a: "Not on mida.so, the A/B testing platform. Its pricing page lists no heatmaps, session recording, popup builder or form analytics — it is an experimentation tool. Note there is a separate, unrelated Shopify app at mida-app.io that does heatmaps and replays; the two are easy to confuse by name."
   - q: "What is the best Mida alternative for a small team in India?"
@@ -47,7 +47,7 @@ So the honest read on Mida's free plan is that it is traffic-generous and capabi
 
 ## What $299 a month gets you
 
-The Growth plan is **$299/month billed annually**, or roughly **$399 billed monthly**. It starts at 100,000 monthly tested users and scales up to 2 million.
+As of September 2026, the Growth plan is **$299/month billed annually**, or roughly **$399 billed monthly**. It starts at 100,000 monthly tested users and scales up to 2 million.
 
 What you get for it is substantial, and it is worth being specific because this is where Mida is genuinely strong:
 
@@ -95,7 +95,7 @@ We have three tools it does not have at all, at roughly **one-fifteenth of the p
 
 $299/month is about ₹27,000/month. Pulse CRO Pro is **₹1,856/month**.
 
-For an Indian D2C brand or a seed-stage SaaS company, that is not a comparison between two line items. It is the difference between a tool you approve yourself and a tool that needs a conversation. And it sits inside a market where the alternatives have been moving the other way — VWO's free Starter plan has been discontinued, its Growth plan runs $665–798/month at 100K MTU, and AB Tasty starts near $40,000 a year.
+For an Indian D2C brand or a seed-stage SaaS company, that is not a comparison between two line items. It is the difference between a tool you approve yourself and a tool that needs a conversation. And it sits inside a market where the alternatives have been moving the other way — VWO's free Starter plan has been discontinued, its Growth plan ran roughly $665–798/month at 100K MTU as of September 2026, and AB Tasty is generally quoted in the tens of thousands of dollars a year.
 
 There is also the billing detail that only matters if you are here: we bill in INR and produce a GST-compliant invoice. Mida, VWO and AB Tasty bill in USD. If you have ever had a finance team reject a foreign invoice in a month you needed the tool working, you know what that is worth.
 

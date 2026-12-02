@@ -11,7 +11,7 @@ faqs:
   - q: "What triggers are available for popup templates?"
     a: "Four triggers are available: Time delay (fires after N seconds on page — Free plan), Scroll % (fires when user scrolls past X% of the page — Pro), Exit-intent (fires when mouse moves toward browser chrome on desktop — Pro), Click (fires when a specific CSS selector is clicked — Pro). You can combine templates and triggers freely — a Coupon template with an exit-intent trigger, or a Survey template with a scroll trigger. Time delay is the most used starting point because it requires no Pro plan and works immediately."
   - q: "Which popup template converts best for Indian D2C brands?"
-    a: "For Indian D2C brands, the Coupon template (with exit-intent trigger) and Social Proof template (with scroll trigger) consistently show the highest lift. The Coupon template works because Indian buyers are price-sensitive — a 10% discount popup at cart exit recovers 5–12% of abandoning carts. The Social Proof popup works because Indian buyers need trust signals — showing '4,200 orders shipped this week' or '★★★★★ 2,400 reviews' at the 60% scroll point anchors confidence before checkout."
+    a: "For Indian D2C brands, the Coupon template (with exit-intent trigger) and Social Proof template (with scroll trigger) are usually the strongest starting points. The Coupon template works because Indian buyers are price-sensitive — a 10% discount popup at cart exit can recover a share of abandoning carts. The Social Proof popup works because Indian buyers need trust signals — showing your real numbers — e.g. '[N] orders shipped this week' or '★★★★★ [N] reviews' — at the 60% scroll point anchors confidence before checkout."
   - q: "How do I track popup performance?"
     a: "Pulse CRO tracks every popup with three metrics: Impressions (how many times the popup was shown), CTR (percentage who clicked the primary CTA button), and Dismissals (percentage who closed it). Each popup experiment has its own performance report accessible from the dashboard. For the exit-intent popup specifically, you can also see Conversion Rate — the percentage of popup impressions that resulted in the defined conversion goal (purchase, sign-up, email submit). All analytics are available on the Free plan."
 seoTitle: "Popup Templates: 9 Designs and the Right Trigger"
@@ -40,7 +40,7 @@ This guide covers how to pick the right template for your goal, how to pick the 
 - Subheadline: How often ("Weekly. No spam.")
 - CTA: "Send me the tips" (beats "Subscribe")
 
-**Expected CTR:** 3–8% of impressions for blog content. If below 3%, test the headline.
+**Expected CTR:** Varies widely for blog content. If it's low compared with your other popups, test the headline.
 
 ---
 
@@ -52,9 +52,9 @@ This guide covers how to pick the right template for your goal, how to pick the 
 
 **Recommended trigger:** Exit-intent or scroll (70–80%). High-intent users who have read your content are more likely to fill a multi-field form.
 
-**Keep it short:** Every additional field reduces completion rate by approximately 10–15%. For most B2B use cases, name + work email + company is sufficient. Phone and company size should be optional fields.
+**Keep it short:** Every additional field tends to reduce completion rate. For most B2B use cases, name + work email + company is sufficient. Phone and company size should be optional fields.
 
-**Expected CTR:** 2–5% for well-targeted B2B content. Higher for specific intent pages (demo request page, pricing page).
+**Expected CTR:** Usually lower than email capture for well-targeted B2B content. Higher for specific intent pages (demo request page, pricing page).
 
 ---
 
@@ -68,9 +68,9 @@ This guide covers how to pick the right template for your goal, how to pick the 
 
 **The one-line formula:** "[SAVE15] — 15% off your first order. Applies at checkout." Then your CTA: "Shop now."
 
-**Why click-to-copy matters:** Users who copy a coupon code are 3x more likely to complete a purchase than users who just see the code. The copy action commits them.
+**Why click-to-copy matters:** Users who copy a coupon code are more likely to complete a purchase than users who just see the code. The copy action commits them.
 
-**Expected CTR:** 8–20% of exit-intent impressions for ecommerce. Cart page exit-intent performs higher than homepage exit-intent.
+**Expected CTR:** Often among the highest of any template for ecommerce exit-intent. Cart page exit-intent performs higher than homepage exit-intent.
 
 ---
 
@@ -105,13 +105,13 @@ This guide covers how to pick the right template for your goal, how to pick the 
 **Best for:** Product pages, landing pages, checkout — anywhere a trust boost increases conversion. Works especially well mid-scroll when the user has engaged with content but hasn't converted.
 
 **High-performing formats for India:**
-- "★★★★★ 4.8/5 — 2,400+ verified reviews on G2"
-- "12,000 A/B tests run this month by Pulse CRO users"
-- "Used by 340+ Indian startups — from seed to Series C"
+- "★★★★★ [your rating] — [N]+ verified reviews"
+- "[N] orders shipped this week"
+- "Used by [N]+ customers across India" (only with real numbers you can back up)
 
 **Recommended trigger:** Scroll (40–60%) — shows when the user is engaged but before they've reached the CTA.
 
-**Expected CTR:** 5–12%. Lower CTR but higher conversion quality — users who click after seeing social proof are higher intent.
+**Expected CTR:** Often lower CTR but higher conversion quality — users who click after seeing social proof are higher intent.
 
 ---
 
@@ -194,7 +194,7 @@ For coupon and announcement popups: "once per session" lets you re-engage on eac
 Track these three numbers for every popup:
 
 1. **Impression rate** — What % of page visitors see the popup? (If your scroll trigger is at 80%, users who bounce at 40% never see it — this is expected.)
-2. **CTR** — What % of impressions result in a CTA click? Benchmark: 5–15% is healthy. Below 3% means your offer or copy needs testing.
+2. **CTR** — What % of impressions result in a CTA click? Compare against your own other popups; a low CTR means your offer or copy needs testing.
 3. **Dismissal rate** — What % close immediately? Above 60% suggests the popup is poorly timed or the offer isn't relevant. Below 30% is a good signal.
 
 These metrics are available in real time in the Pulse CRO dashboard. No setup required — all popup experiments track automatically.

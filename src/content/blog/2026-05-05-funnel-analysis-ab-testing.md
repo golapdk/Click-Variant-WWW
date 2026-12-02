@@ -16,7 +16,7 @@ faqs:
   - q: "How does Pulse CRO's funnel analysis work?"
     a: "Pulse CRO's funnel analysis (available on Pro plans) lets you define a sequence of pages or events and measures conversion rates at each step. You can run A/B tests directly on the pages where drop-off is highest and measure whether your variations improve the funnel conversion rate, not just page-level metrics."
   - q: "What are the most common funnel drop-off points for SaaS and D2C teams?"
-    a: "For SaaS: landing page → pricing page (30–60% drop), pricing page → sign-up (40–70% drop), sign-up → first meaningful action (50–80% drop in 7 days). For D2C: product page → add to cart (70–90% abandon), cart → checkout (60–80% abandon), checkout → payment (20–40% abandon). The highest-leverage A/B tests target the step with the largest absolute drop-off, not just the worst percentage."
+    a: "For SaaS, the big drops are usually landing page → pricing page, pricing page → sign-up, and sign-up → first meaningful action. For D2C, most visitors leave between product page and add to cart, and many more abandon between cart, checkout and payment. Exact rates vary widely, so measure your own funnel. The highest-leverage A/B tests target the step with the largest absolute drop-off, not just the worst percentage."
 seoTitle: "Funnel Analysis with A/B Testing: The Right Order"
 ---
 
@@ -24,7 +24,7 @@ Most teams run A/B tests in the wrong order.
 
 They test the homepage headline because it is visible and the CEO mentioned it. They test a CTA button colour because it is quick. They run experiments on the blog because it is easy to access in the CMS.
 
-Meanwhile, 65% of their sign-up flow visitors are leaving at the pricing page and nobody has run a single test there.
+Meanwhile, most of their sign-up flow visitors are leaving at the pricing page and nobody has run a single test there.
 
 Funnel analysis exists to prevent this. It is the diagnostic tool that tells you where to point A/B testing — which is the prescription tool. When you use them in the wrong order, you get precise measurements of the wrong thing.
 

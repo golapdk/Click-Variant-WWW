@@ -1,6 +1,6 @@
 ---
 title: "The 25-Point CRO Checklist Every Landing Page Needs"
-description: "Before you run a single A/B test, audit your landing page against these 25 conversion rate optimisation fundamentals. Most sites are leaving 20–40% of conversions on the table."
+description: "Before you run a single A/B test, audit your landing page against these 25 conversion rate optimisation fundamentals. Most sites are leaving conversions on the table."
 pubDate: 2026-04-09
 author: "PulseCRO Team"
 tags: ["cro", "landing pages", "a/b testing"]
@@ -11,9 +11,9 @@ faqs:
   - q: "What is conversion rate optimization (CRO)?"
     a: "Conversion rate optimization is the process of improving a website or landing page to increase the percentage of visitors who complete a desired action (sign up, purchase, request demo). CRO combines analytics, user research, and A/B testing to systematically raise conversion rates."
   - q: "What is a good conversion rate for a landing page?"
-    a: "The global average landing page conversion rate is 2.35%, but top-performing pages convert at 5–11%. Indian e-commerce sites average 1.5–2%. SaaS free trial sign-up pages typically convert at 3–8% when properly optimized. A/B testing individual elements can lift rates by 10–30%."
+    a: "It depends heavily on industry, traffic source and offer — top-performing pages often convert several times better than the average page in their category. Indian e-commerce sites often convert below global averages. Rather than chase a universal benchmark, measure your own baseline and use A/B testing to improve on it."
   - q: "What should I fix before running A/B tests?"
-    a: "Fix these first: (1) page load time over 3 seconds — every 1-second delay reduces conversion by 7%, (2) unclear headline — visitors need to understand your value proposition in 5 seconds, (3) broken or missing CTA, (4) no social proof. Tests on broken pages produce misleading results."
+    a: "Fix these first: (1) page load time over 3 seconds — slower pages tend to convert worse, (2) unclear headline — visitors need to understand your value proposition in 5 seconds, (3) broken or missing CTA, (4) no social proof. Tests on broken pages produce misleading results."
   - q: "How do I start conversion rate optimization for my website?"
     a: "Start with PulseCRO's free plan: install the snippet, audit your page against the 25-point CRO checklist, identify the highest-impact change, create a variant in the visual editor, and run your first A/B test. You need no developer and can start in under 30 minutes."
 ---
@@ -25,7 +25,7 @@ Use this checklist before you write your first hypothesis.
 ## Above the Fold (First Screen)
 
 **1. Is your headline outcome-focused?**
-"Increase conversions by 30%" beats "Welcome to our platform." Visitors need to understand what they get—not what you do.
+"Book more demos from the same traffic" beats "Welcome to our platform." Visitors need to understand what they get—not what you do.
 
 **2. Does the subheadline explain how?**
 The headline promises an outcome. The subheadline clarifies the mechanism. "Run A/B tests without writing code" supports a headline about conversion growth.
@@ -37,7 +37,7 @@ One button. One action. If you have three CTAs above the fold fighting for atten
 Images of your actual product, real customers, or the outcome you deliver convert better than stock photography of happy people shaking hands.
 
 **5. Is the page load time under 3 seconds on mobile?**
-Check with Google PageSpeed Insights. Every second of load time costs you roughly 7% in conversions. This isn't a test—it's a prerequisite.
+Check with Google PageSpeed Insights. Every extra second of load time costs you conversions. This isn't a test—it's a prerequisite.
 
 ## Value Proposition
 

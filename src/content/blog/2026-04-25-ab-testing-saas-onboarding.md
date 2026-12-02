@@ -8,7 +8,7 @@ image: /blog/images/ab-testing-saas-onboarding.png
 imageAlt: "A/B Testing for SaaS Onboarding: How to Improve Activation Without a Full Redesign"
 faqs:
   - q: "What is a good SaaS activation rate?"
-    a: "There is no universal benchmark, but for most SaaS products, an activation rate above 40% is considered healthy. Below 20% is a clear signal that the onboarding flow has friction that needs addressing. 'Activation' should be defined as the specific action that correlates with a user staying — not just completing account setup."
+    a: "There is no universal benchmark. Compare against your own history and similar products: if most signups never activate, that is a clear signal that the onboarding flow has friction that needs addressing. 'Activation' should be defined as the specific action that correlates with a user staying — not just completing account setup."
   - q: "What should I A/B test first in SaaS onboarding?"
     a: "Start with the step where most users drop off — check your funnel analytics for the highest exit point. Common high-impact tests: reducing required fields in the signup form, adding social proof at the activation step, changing the first screen the user sees after signup."
   - q: "Can I A/B test SaaS onboarding with low user numbers?"
@@ -69,7 +69,7 @@ Check your analytics for where the steepest drops occur. Most SaaS products lose
 
 **What to measure:** Signup completion rate (not just form views — measure completions relative to form starts).
 
-**Indian context:** Indian SaaS users are particularly sensitive to phone number collection at signup — it signals marketing calls, which are common. A/B testing the removal of phone number on the signup page often shows 15–25% improvement in Indian markets specifically.
+**Indian context:** Indian SaaS users are particularly sensitive to phone number collection at signup — it signals marketing calls, which are common. A/B testing the removal of phone number on the signup page is often worth running in Indian markets specifically.
 
 ---
 
@@ -141,6 +141,6 @@ Most SaaS onboarding A/B tests live inside the product (app.yourproduct.com) rat
 
 If your onboarding flow runs at `app.pulsecro.com/onboarding` or similar, install the PulseCRO snippet in your app's head, and run experiments on those pages the same way you would on your marketing site. The same A/B test engine, same statistical significance calculation, same variant reporting.
 
-**For SaaS teams in India and SEA**, the highest-priority onboarding experiment is usually the installation step. Most Indian SaaS products target non-technical buyers but have installation flows written by engineers. That gap is where activation rates collapse — and where a well-framed A/B test can produce a 20–40% improvement without any product rearchitecture.
+**For SaaS teams in India and SEA**, the highest-priority onboarding experiment is usually the installation step. Most Indian SaaS products target non-technical buyers but have installation flows written by engineers. That gap is where activation rates collapse — and where a well-framed A/B test can produce a noticeable improvement without any product rearchitecture.
 
 Use PulseCRO's [A/B test duration calculator](https://pulsecro.com/tools/ab-test-duration-calculator/) to estimate how long your onboarding tests will take based on your daily active user numbers. Low daily signups mean longer tests — set your MDE accordingly and focus on big structural changes first.

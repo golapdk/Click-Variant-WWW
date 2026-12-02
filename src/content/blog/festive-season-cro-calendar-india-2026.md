@@ -48,7 +48,7 @@ Pin this next to the marketing calendar. The pattern is deliberate: structural t
 | Phase | Test | Why it works |
 |---|---|---|
 | July | COD versus prepaid nudge at checkout | Payment trust is the biggest Indian checkout lever |
-| July | Trust badges and shipping transparency on product pages | Attacks the ~70% cart abandonment baseline |
+| July | Trust badges and shipping transparency on product pages | Attacks the high cart abandonment baseline |
 | August | "Rakhi delivery by August 27" banner versus none | Deadline urgency, rehearsed on a real festival |
 | August | Gift-wrap option: product page versus cart | Gifting seasons reward early placement |
 | September | Sale landing page versus discounted category page | Decides where October ad money lands |
@@ -60,7 +60,7 @@ One caution: a cheat sheet is not a strategy. Every row still needs a written hy
 
 ## The quick-commerce reality check
 
-Around 78% of online festive search conversations now revolve around quick commerce, and q-commerce order volumes grew roughly 120% during recent festive peaks. That is where your customers' attention is going — and it is a funnel you cannot touch. On Blinkit, Zepto, Instamart, or a marketplace listing, you control a thumbnail, a price, and little else. No banner tests, no popup, no checkout experiment. Your own site is the only funnel where every element is yours to test, which makes its conversion rate the most valuable number you control this festive season. The math is blunt: moving a site from 1.5% to 1.8% conversion is a 20% revenue lift on identical traffic — for a store doing ₹10 lakh a month in festive sales, that is ₹2 lakh you did not have to buy with ads. Marketplaces will take their commission and q-commerce will take the impulse orders either way; the owned funnel is where the margin lives. The brands that win Diwali 2026 will not be the ones working hardest in November — they will be the ones whose funnels were already decided by September.
+A growing share of festive shopping attention now goes to quick commerce, and q-commerce order volumes have surged during recent festive peaks. That is where your customers' attention is going — and it is a funnel you cannot touch. On Blinkit, Zepto, Instamart, or a marketplace listing, you control a thumbnail, a price, and little else. No banner tests, no popup, no checkout experiment. Your own site is the only funnel where every element is yours to test, which makes its conversion rate the most valuable number you control this festive season. The math is blunt: moving a site from 1.5% to 1.8% conversion is a 20% revenue lift on identical traffic — for example, for a store doing ₹10 lakh a month in festive sales, that is ₹2 lakh you did not have to buy with ads. Marketplaces will take their commission and q-commerce will take the impulse orders either way; the owned funnel is where the margin lives. The brands that win Diwali 2026 will not be the ones working hardest in November — they will be the ones whose funnels were already decided by September.
 
 **Updated for the confirmed 2026 dates:** Big Billion Days opens early access Oct 8 and goes public Oct 9, Navratri runs Oct 11–19, Dussehra is Oct 20, and Diwali's five-day festival is Nov 6–10. Read this calendar alongside [the festive test-freeze deadline](/blog/festive-sale-ab-test-deadline-2026/), which does the test-lead-time arithmetic against those dates and tells you what to stop doing.
 

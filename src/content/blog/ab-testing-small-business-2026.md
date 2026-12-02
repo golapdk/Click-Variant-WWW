@@ -67,11 +67,11 @@ PulseCRO was built with the small business and startup use case in mind. The fre
 
 ### 2. Mida.so — Best for Google Optimize Replacement
 
-**Price:** Free tier (limited), paid from $29/month
+**Price:** Free tier (limited), paid from $29/month (as of April 2026)
 
 If you were on Google Optimize and need a direct replacement, Mida was built for exactly that migration. Lightweight script, visual editor, simple setup.
 
-**Limitation:** The free tier has a 50-session/month limit — only useful for testing the product, not for running real experiments. Paid tier starts at $29/month.
+**Limitation:** The free tier is heavily limited (around 50 sessions/month as of April 2026) — only useful for testing the product, not for running real experiments. Paid tier starts at $29/month.
 
 **Best for:** Small businesses that were on Google Optimize and want the closest equivalent.
 
@@ -95,7 +95,7 @@ Together, you have a free diagnosis + treatment workflow:
 
 ### 4. Convert.com — For Small Businesses with Privacy Requirements
 
-**Price:** From $99/month
+**Price:** From $99/month (as of April 2026)
 
 Convert is a good choice if you're in the EU or need documented GDPR compliance — for example, if you're selling B2B to European companies who will ask about your data practices.
 

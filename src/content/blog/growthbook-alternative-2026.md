@@ -14,7 +14,7 @@ faqs:
   - q: "Can I use both GrowthBook and PulseCRO together?"
     a: "Yes — they're complementary. Use GrowthBook for SDK-level feature flags and code-based product experiments (managed by your engineering team). Use PulseCRO for visual experiments on your marketing site and landing pages (managed by your marketing or growth team). The two tools serve different use cases and different audiences within the same organisation."
   - q: "Is GrowthBook actually free?"
-    a: "GrowthBook is free to self-host, but the total cost of ownership includes server setup, database configuration, SDK integration into your codebase, and ongoing engineering maintenance. For teams without a dedicated DevOps or data engineering function, this overhead is significant. The GrowthBook cloud tier starts at $200+/month for team features. PulseCRO's free plan has no setup overhead — sign up, paste one script tag, run tests."
+    a: "GrowthBook is free to self-host, but the total cost of ownership includes server setup, database configuration, SDK integration into your codebase, and ongoing engineering maintenance. For teams without a dedicated DevOps or data engineering function, this overhead is significant. The GrowthBook cloud tier started at $200+/month for team features (as of April 2026). PulseCRO's free plan has no setup overhead — sign up, paste one script tag, run tests."
 ---
 
 # GrowthBook Alternative 2026: When Open Source A/B Testing Isn't Enough
@@ -28,7 +28,7 @@ It's also, for many teams, the wrong tool.
 ## What GrowthBook Does Well
 
 - **SDK-first approach:** Experiments run in the code, not via visual overlay.
-- **Open source:** Self-host for free. Cloud tier starts at $200+/month.
+- **Open source:** Self-host for free. Cloud tier starts at $200+/month (as of April 2026).
 - **Feature flags:** Strong feature flag management alongside A/B testing.
 - **Statistical rigor:** Both Bayesian and frequentist analysis.
 - **Warehouse-native:** Uses your data warehouse (Snowflake, BigQuery, Redshift) as the metrics source.
@@ -94,15 +94,17 @@ Strong statistical engine. Developer-first. No visual editor. Pricing scales sig
 
 ### 4. Optimizely — Best for enterprise
 
-$1,000+/month. Most comprehensive feature set. Not suitable for startups or SMBs.
+$1,000+/month (as of April 2026). Most comprehensive feature set. Not suitable for startups or SMBs.
 
 ### 5. VWO — Best if budget isn't a constraint (India)
 
-Indian-built, strong visual editor. Post-merger pricing starts at ₹25,000+/month.
+Indian-built, strong visual editor. Pricing starts at ₹25,000+/month (as of April 2026).
 
 ---
 
 ## Summary Table
+
+Competitor prices as of April 2026.
 
 | Tool | Price | Visual Editor | Non-Technical Teams | Exit-Intent | India Billing |
 |------|-------|---------------|---------------------|-------------|---------------|

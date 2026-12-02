@@ -14,7 +14,7 @@ faqs:
   - q: "What tools can I use for first click testing?"
     a: "Common tools for first click testing include Optimal Workshop (Chalkmark), Maze, and UserTesting. For A/B testing and ongoing conversion optimisation after your UX is validated, Pulse CRO lets you run experiments visually without engineering support."
   - q: "How many participants do I need for first click testing?"
-    a: "Research suggests 8–15 participants can surface 80–85% of major usability issues. First click tests are qualitative and directional — they do not require statistical significance the way A/B tests do. Five participants is enough to catch obvious navigation problems; 15 gives you reliable confidence for design decisions."
+    a: "A small group of participants from your target segment can surface most major usability issues. First click tests are qualitative and directional — they do not require statistical significance the way A/B tests do. Five participants is enough to catch obvious navigation problems; 15 gives you reliable confidence for design decisions."
 seoTitle: "First Click Testing: What It Is and When to Use It"
 ---
 
@@ -131,7 +131,7 @@ Indian users browse on mobile first. The first click test results you get on des
 
 Two specific things to check for the Indian context:
 
-**Above-the-fold clarity on mobile.** On mobile, the fold is 600–700px. Your CTA may be crystal-clear on a 1440px desktop prototype and invisible on the first screen of a mobile browser. Run first click tests on mobile-viewport screenshots if more than 60% of your traffic is mobile (it probably is — Indian ecommerce sees 70–80% mobile share).
+**Above-the-fold clarity on mobile.** On mobile, the fold is 600–700px. Your CTA may be crystal-clear on a 1440px desktop prototype and invisible on the first screen of a mobile browser. Run first click tests on mobile-viewport screenshots if more than 60% of your traffic is mobile (it probably is — Indian ecommerce traffic is overwhelmingly mobile).
 
 **Language and terminology.** If your audience includes users in Tier 2 or Tier 3 cities, English-only CTAs may create confusion. "Start your free trial" versus "Try for free" versus "Start free" can have meaningfully different first click rates when the audience has varying English fluency. Test the task framing, not just the button.
 

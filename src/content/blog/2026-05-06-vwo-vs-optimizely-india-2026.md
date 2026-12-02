@@ -8,11 +8,11 @@ image: /blog/images/vwo-vs-optimizely-india-2026.png
 imageAlt: "VWO vs Optimizely comparison for Indian startups 2026"
 faqs:
   - q: "Is VWO better than Optimizely for Indian startups?"
-    a: "VWO is generally more accessible than Optimizely for Indian startups — it has lower entry pricing, India-based support, and was originally built in India (Wingify/Delhi). However, VWO's post-acquisition price increases in 2026 and MTU-based billing have made it significantly more expensive at Series A/B scale. Optimizely starts at $15,000/year and is enterprise-only. Neither is designed for early-stage or growth-stage Indian startups on a tight tool budget."
+    a: "VWO is generally more accessible than Optimizely for Indian startups — it has lower entry pricing, India-based support, and was originally built in India (Wingify/Delhi). However, VWO's MTU-based billing can make it significantly more expensive at Series A/B scale. Optimizely is enterprise-focused, with entry contracts that have been quoted around $15,000/year (as of May 2026). Neither is designed for early-stage or growth-stage Indian startups on a tight tool budget."
   - q: "How much does Optimizely cost in India?"
-    a: "Optimizely's Starter plan begins at approximately $15,000/year (₹12,50,000+/year). Enterprise plans are custom-priced and typically range from $30,000–$200,000+/year. There is no monthly billing option. For Indian startups, this puts Optimizely firmly in the unreachable tier for most pre-Series C teams."
+    a: "As of May 2026, Optimizely's entry-level plans were quoted at around $15,000/year (₹12,50,000+/year). Enterprise plans are custom-priced and can run well beyond that. There is no monthly billing option. For Indian startups, this puts Optimizely firmly in the unreachable tier for most pre-Series C teams."
   - q: "What happened to VWO pricing in 2026?"
-    a: "VWO (Wingify) raised prices approximately 14% in Q1 2026 following its acquisition by Everstone PE and merger with AB Tasty. MTU billing enforcement was tightened, and self-serve downgrade options were reduced. Indian founders at Series B scale are now reporting renewal quotes of ₹25,000–₹80,000/month depending on traffic volume."
+    a: "VWO's pricing and packaging have changed in recent years. Because billing is MTU-based, teams at Series B scale can see renewal quotes of tens of thousands of rupees a month depending on traffic volume. Check VWO's current pricing page for up-to-date figures."
   - q: "What is a good alternative to both VWO and Optimizely for Indian startups?"
     a: "Pulse CRO is built specifically for Indian and SEA startups that need visual A/B testing without enterprise pricing. At ₹1,856/month (Pro plan), it includes visual experiments, exit-intent popups, popup templates, heatmaps, redirect tests, funnel analysis, and full statistical significance reporting. No MTU billing, no annual contract required."
   - q: "Can I use Pulse CRO instead of Optimizely?"
@@ -31,17 +31,19 @@ Understanding what each tool actually does — and what you are actually paying 
 
 VWO (Visual Website Optimizer) is built by Wingify, a Delhi-based company. It covers the broadest feature set of the two for front-end web experimentation: visual editor, A/B tests, multivariate tests, redirect URL tests, heatmaps, session recordings, form analytics, funnel analysis, and a personalisation layer.
 
-It was designed for mid-market and enterprise CRO teams and digital agencies. Post-acquisition by Everstone PE and merger with AB Tasty in 2025–2026, it is positioning itself further upmarket.
+It was designed for mid-market and enterprise CRO teams and digital agencies. VWO's pricing and packaging have changed in recent years, and it increasingly targets larger teams.
 
 ### Optimizely
 
 Optimizely is a US-based enterprise experimentation platform. It covers both front-end and full-stack (server-side) experimentation, plus feature flagging, content management, and a commerce platform. It is purpose-built for large organisations running mature experimentation programmes with dedicated engineering and analytics teams.
 
-Optimizely's Starter plan launched in 2025 at $15,000/year — a deliberate attempt to address the mid-market, though still enterprise-priced by most startup definitions.
+Optimizely's entry-level packaging (around $15,000/year as of May 2026) addresses the mid-market, though it is still enterprise-priced by most startup definitions.
 
 ---
 
 ## Pricing Comparison: The Real Numbers
+
+*Competitor figures are approximate, as of May 2026 — check vendor pricing pages for current numbers.*
 
 | Tool | Entry Price | India Pricing at Series B Scale |
 |------|------------|--------------------------------|
@@ -53,7 +55,7 @@ VWO's pricing is MTU-based (Monthly Tracked Users). As your traffic grows, your 
 
 ### The Series B problem with VWO
 
-An Indian startup growing from 200K to 1M monthly visitors in 12 months (typical for a well-funded D2C or SaaS company) will see VWO renewal pricing increase 3–5x against their original contract. This is by design — VWO's billing model captures a percentage of your traffic growth. The 14% Q1 2026 price increase compounds this further. For a detailed breakdown of how VWO MTU billing affects Indian Series B startups at different traffic levels, see [VWO MTU Billing: Why Indian Series B Startups Are Getting Surprised at Renewal](/blog/vwo-mtu-series-b-india/).
+An Indian startup growing from 200K to 1M monthly visitors in 12 months (typical for a well-funded D2C or SaaS company) can see VWO renewal pricing rise several-fold against their original contract. This is by design — VWO's billing model captures a percentage of your traffic growth. For a detailed breakdown of how VWO MTU billing affects Indian Series B startups at different traffic levels, see [VWO MTU Billing: Why Indian Series B Startups Are Getting Surprised at Renewal](/blog/vwo-mtu-series-b-india/).
 
 ---
 

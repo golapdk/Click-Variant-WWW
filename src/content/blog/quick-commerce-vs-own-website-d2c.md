@@ -6,7 +6,7 @@ author: "Pulse CRO Team"
 tags: ["ecommerce", "d2c", "india", "cro"]
 faqs:
   - q: "Should D2C brands list on Blinkit, Zepto, or Instamart during the festive season?"
-    a: "Yes, if your product fits impulse or instant-need buying in metros — low AOV, high repeat, easy to understand from a thumbnail. Quick commerce is where festive discovery demand lives, with roughly 78% of festive search conversations revolving around it. But treat it as a discovery channel, not your primary funnel: commissions and lower AOVs compress margins, and you get no customer data."
+    a: "Yes, if your product fits impulse or instant-need buying in metros — low AOV, high repeat, easy to understand from a thumbnail. Quick commerce is where much of festive discovery demand lives. But treat it as a discovery channel, not your primary funnel: commissions and lower AOVs compress margins, and you get no customer data."
   - q: "Why can't I run A/B tests on my Blinkit or Zepto listing?"
     a: "Because you don't control the page. On a quick-commerce PDP you control only your product image, title, and price — the layout, checkout, upsells, and recommendations belong to the platform. A/B testing, exit-intent offers, heatmaps, and checkout experiments are only possible on a site you own."
   - q: "How should a D2C brand split festive budget between quick commerce and its own website?"
@@ -17,7 +17,7 @@ faqs:
 
 Your Zepto account manager wants a festive inventory commitment by Friday. Your performance marketer wants the same money for Diwali landing pages. Both of them are pointing at the same July–November window, and you can only fund one of them properly.
 
-This is the quick commerce vs own website D2C question, and in 2026 it is no longer hypothetical. Quick commerce closed 2025 at roughly $11.5 billion, grew around 120% during recent festive peaks, and now dominates festive buying intent — about 78% of festive search conversations revolve around quick commerce. If you sell snacks, personal care, small electronics, or gifting SKUs, your customers are already searching Blinkit and Instamart before they think of your brand.
+This is the quick commerce vs own website D2C question, and in 2026 it is no longer hypothetical. Quick commerce has grown rapidly, spiked hard during recent festive peaks, and now dominates a large share of festive buying intent. If you sell snacks, personal care, small electronics, or gifting SKUs, your customers are already searching Blinkit and Instamart before they think of your brand.
 
 So the honest answer is not "skip quick commerce." It's this: **quick commerce is a rented funnel you should be present on; your own website is the only funnel you own — and the only one you can optimise.** The brands that win the festive quarter run both, but they invest very differently in each.
 
@@ -99,7 +99,7 @@ A simple way to decide: score each SKU on AOV, impulse fit, metro skew, and repe
 
 This is where festive budget turns into festive advantage. On your own site — and nowhere else — you can:
 
-**1. A/B test the moments that decide the sale.** Headline framing ("Diwali Gift Hampers" vs "Gifts That Reach Before Diwali"), delivery-date messaging, COD vs prepaid emphasis, price anchoring on bundles. Frido, the ergonomics D2C brand, drove **+18% conversions during the festive period versus pre-festive** by systematically testing rather than redesigning on instinct. If checkout is your leak, start with our guide to [checkout A/B testing for D2C brands in India](https://pulsecro.com/blog/checkout-ab-testing-d2c-india/).
+**1. A/B test the moments that decide the sale.** Headline framing ("Diwali Gift Hampers" vs "Gifts That Reach Before Diwali"), delivery-date messaging, COD vs prepaid emphasis, price anchoring on bundles. Brands that test systematically, rather than redesigning on instinct, are the ones that learn what actually moves festive conversions. If checkout is your leak, start with our guide to [checkout A/B testing for D2C brands in India](https://pulsecro.com/blog/checkout-ab-testing-d2c-india/).
 
 **2. Recover the abandoners.** Festive traffic is jumpy — shoppers compare three tabs at once. An exit-intent offer ("Your hamper's reserved for 15 minutes" or a festive shipping nudge) recovers buyers a Blinkit listing silently loses. This is rented-funnel leakage you can only fix on your own domain.
 

@@ -53,7 +53,7 @@ Score each idea 1–10 on all three dimensions. Multiply or average them. Test t
 After auditing hundreds of landing pages, these elements consistently produce the biggest conversion moves:
 
 ### 1. Headlines (Highest leverage)
-Your headline is read by nearly every visitor. A 20% improvement in headline relevance can lift page conversions by double digits. Test: outcome-focused vs. feature-focused, specific vs. general, short vs. long.
+Your headline is read by nearly every visitor. A more relevant headline can noticeably lift page conversions. Test: outcome-focused vs. feature-focused, specific vs. general, short vs. long.
 
 ### 2. Primary CTA Copy
 "Get Started" vs. "Start Free Trial" vs. "See How It Works" — button copy tests are fast to run and frequently produce significant winners. The best performing CTAs describe what the visitor gets, not what they do.

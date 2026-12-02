@@ -9,7 +9,7 @@ faqs:
   - q: "Does the DPDP Act affect A/B testing in India?"
     a: "The Digital Personal Data Protection Act (DPDP) 2023 requires explicit consent for personal data collection. A/B testing tools that store user identifiers or behaviour data need a compliant consent flow. PulseCRO uses a lightweight, anonymised tracking approach — we do not store personally identifiable information by default. For regulated fintech platforms, consult your legal team about which data elements your testing tool collects."
   - q: "What is the typical KYC drop-off rate for Indian fintech apps?"
-    a: "Indian fintech KYC drop-off rates typically run 40–65%. The highest drop-off points are: Aadhaar OTP verification (network + trust issues), PAN upload step (users don't have the document ready), and the video KYC step (camera permission friction on Android). Each of these is a testable conversion surface."
+    a: "Indian fintech KYC drop-off rates are often high. The highest drop-off points are: Aadhaar OTP verification (network + trust issues), PAN upload step (users don't have the document ready), and the video KYC step (camera permission friction on Android). Each of these is a testable conversion surface."
   - q: "How do I A/B test a KYC flow without violating data protection regulations?"
     a: "Test the UI presentation — form layout, field order, progress indicators, copy — not the data you collect. A/B testing which screen shows Aadhaar first vs PAN first is testing UX, not data handling. You are not changing what data you collect; you are changing how you ask for it. This is compliant A/B testing under DPDP as long as your consent mechanism for the test itself is in order."
 seoTitle: "CRO for Indian Fintech: KYC Flows Under DPDP"
@@ -27,13 +27,13 @@ This guide covers the intersection of CRO and DPDP compliance for Indian fintech
 
 A typical Indian fintech KYC flow (personal loans, wallets, investing apps) looks like this:
 
-1. Mobile number entry + OTP (95%+ completion — low friction)
-2. PAN card number entry (drop-off: 15–25%)
-3. Aadhaar-linked OTP (drop-off: 20–35%)
-4. Selfie / video KYC (drop-off: 30–50%)
-5. Bank account linking (drop-off: 10–20%)
+1. Mobile number entry + OTP (usually high completion — low friction)
+2. PAN card number entry (drop-off: moderate)
+3. Aadhaar-linked OTP (drop-off: significant)
+4. Selfie / video KYC (drop-off: often the highest)
+5. Bank account linking (drop-off: moderate)
 
-Total funnel: a user who completes mobile OTP has roughly a 30–45% chance of completing the full KYC without drop-off.
+Total funnel: losses compound, so a large share of users who complete mobile OTP never finish the full KYC.
 
 Each step is a testable conversion surface. And under DPDP, each data collection step is also a consent surface.
 
@@ -150,7 +150,7 @@ The plain language summary variant consistently outperforms full legal text for 
 
 ## Getting Started
 
-Indian fintech KYC flows are among the most complex conversion funnels to optimise — but also among the highest-leverage. A 10% improvement in KYC completion at a fintech platform with 100,000 monthly signups = 10,000 additional activated users.
+Indian fintech KYC flows are among the most complex conversion funnels to optimise — but also among the highest-leverage. For example, a 10-percentage-point improvement in KYC completion at a fintech platform with 100,000 monthly signups = 10,000 additional activated users.
 
 Start with the progress indicator test (Test 2) — it's the lowest-risk, highest-confidence experiment you can run on a KYC flow. No legal review needed, no data architecture changes, and the impact on completion rates is measurable within 2 weeks.
 

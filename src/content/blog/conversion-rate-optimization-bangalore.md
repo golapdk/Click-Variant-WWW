@@ -8,11 +8,11 @@ image: /blog/images/conversion-rate-optimization-bangalore.png
 imageAlt: "Conversion Rate Optimisation in Bangalore: A 2026 Startup Playbook"
 faqs:
   - q: "What is a good conversion rate for Bangalore SaaS companies?"
-    a: "For B2B SaaS in India, a homepage-to-trial conversion rate of 2–5% is typical at early stage. Demo request pages converting at 3–8% are considered healthy. These benchmarks are lower than US SaaS norms because Indian buyers are more research-heavy before committing. A/B testing can meaningfully close this gap within 3–6 months."
+    a: "For B2B SaaS in India, homepage-to-trial and demo request conversion rates vary widely by traffic source and price point, and are often lower than US SaaS norms because Indian buyers are more research-heavy before committing. A/B testing can meaningfully close this gap within 3–6 months."
   - q: "Which pages should a Bangalore startup A/B test first?"
     a: "Prioritise in this order: (1) your trial sign-up or demo request page — this is where revenue begins; (2) your homepage hero — it sets the frame for everything below; (3) your pricing page — unclear pricing is the #1 reason Indian B2B buyers bounce. These three pages, optimised systematically, produce the highest ROI on CRO investment."
   - q: "How much does CRO tooling cost for an Indian startup?"
-    a: "Pulse CRO starts at ₹1,856/month (Pro plan). VWO — the most used CRO tool in India historically — starts at ₹25,000+/month after the AB Tasty merger. For most Bangalore seed-to-Series-B startups, a dedicated A/B testing tool at ₹1,856/month delivers strong ROI if you're running at least 2 tests per month."
+    a: "Pulse CRO starts at ₹1,856/month (Pro plan). VWO — the most used CRO tool in India historically — starts at around ₹25,000+/month (as of May 2026). For most Bangalore seed-to-Series-B startups, a dedicated A/B testing tool at ₹1,856/month delivers strong ROI if you're running at least 2 tests per month."
 ---
 
 Bangalore has produced some of Asia's fastest-growing SaaS companies. But ask any Bangalore SaaS founder whether they're systematically running conversion rate tests on their website, and most will say some version of "we're planning to."
@@ -42,7 +42,7 @@ Before you test anything, find out where visitors are dropping off.
 Set up heatmaps on your three highest-traffic pages. Use the Pulse CRO heatmap experiment or Microsoft Clarity (free). Look for:
 
 - **Cold CTAs:** Your "Start Free Trial" or "Book a Demo" button is getting fewer clicks than it should relative to the traffic on that page.
-- **Scroll dropoff:** 70% of visitors never reach the section you think is your strongest selling point.
+- **Scroll dropoff:** Many visitors never reach the section you think is your strongest selling point.
 - **Mobile layout problems:** Your mobile CTA is buried below the fold or obscured by a sticky navigation bar.
 
 Check your analytics for pages with:
@@ -114,7 +114,7 @@ Beyond the generic CRO playbook, Bangalore SaaS companies have specific high-val
 | Microsoft Clarity | Session recordings, heatmaps | Free |
 | Calendly | Demo booking (for demo form tests) | ₹1,500–3,000/month |
 
-Total CRO stack: under ₹5,000/month. For a Bangalore SaaS company with a ₹50+ lakh monthly paid acquisition budget, optimising conversion even by 20% is worth significantly more than the tooling cost.
+Total CRO stack: under ₹5,000/month. For a Bangalore SaaS company with a ₹50+ lakh monthly paid acquisition budget, even a modest conversion improvement is worth significantly more than the tooling cost.
 
 ## A Realistic 90-Day Plan
 
@@ -124,7 +124,7 @@ Total CRO stack: under ₹5,000/month. For a Bangalore SaaS company with a ₹50
 
 **Month 3:** Compound the learnings — the insights from Month 2 tests surface Month 3 hypotheses. By Month 3, you have a rhythm: test → learn → ship → test again.
 
-By the end of 90 days, most Bangalore SaaS teams see a 15–30% improvement in conversion rate on their primary acquisition pages. At ₹1,856/month for Pulse CRO, the payback period is typically the revenue from 1–2 additional trial conversions.
+By the end of 90 days, you should have a few shipped winners and a clear picture of what moves conversion on your primary acquisition pages. At ₹1,856/month for Pulse CRO, the payback period can be as little as the revenue from 1–2 additional trial conversions.
 
 The Bangalore ecosystem is full of teams that are excellent at building product. The ones that add systematic conversion rate optimisation to that strength grow meaningfully faster. Start with one test. Measure it properly. Ship the winner. Do it again.
 

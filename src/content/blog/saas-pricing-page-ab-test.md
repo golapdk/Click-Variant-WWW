@@ -8,11 +8,11 @@ image: /blog/images/saas-pricing-page-ab-test.png
 imageAlt: "SaaS Pricing Page A/B Test: The Founder's Playbook"
 faqs:
   - q: "What should I A/B test on my SaaS pricing page?"
-    a: "Start with plan names (Starter/Pro vs Basic/Growth), pricing anchoring (show annual savings prominently vs not), feature list format (checkmarks vs icons vs comparison table), and which plan is highlighted. CTA button copy ('Start free trial' vs 'Get started') is the fastest test and often produces 10–20% lift."
+    a: "Start with plan names (Starter/Pro vs Basic/Growth), pricing anchoring (show annual savings prominently vs not), feature list format (checkmarks vs icons vs comparison table), and which plan is highlighted. CTA button copy ('Start free trial' vs 'Get started') is the fastest test and can produce a noticeable lift."
   - q: "How long should a SaaS pricing page A/B test run?"
     a: "Pricing page tests typically need 3–6 weeks because pricing pages get less traffic than homepages but have much higher intent. For most SaaS companies, expect 2,000–5,000 visitors per variant to detect a 10% lift at 95% confidence."
   - q: "What is the highest-ROI pricing page A/B test for a SaaS startup?"
-    a: "For most SaaS startups, the highest-ROI test is plan positioning: which plan is highlighted as 'most popular' and whether the annual plan is shown by default vs monthly. Annual-default pricing pages consistently show 20–35% higher revenue per visitor."
+    a: "For most SaaS startups, the highest-ROI test is plan positioning: which plan is highlighted as 'most popular' and whether the annual plan is shown by default vs monthly. Annual-default pricing pages can noticeably raise revenue per visitor, so it is worth testing early."
   - q: "Does A/B testing my pricing page affect SEO?"
     a: "No. PulseCRO's JavaScript-based variant injection only affects the rendered page for test participants, not the source HTML that search engines crawl. Your pricing page URL and content remain unchanged for Google."
 ---
@@ -120,18 +120,18 @@ What you should not do: run a test for 4 days, see a "winner" at 68% confidence,
 
 ---
 
-## Real-World Pricing Page Test Results
+## Pricing Page Tests Worth Running First
 
-**1. Removing a pricing tier lifted revenue per visitor by 22%**
-Moving from three pricing tiers to two — reframing around customer job-to-be-done rather than feature lists — lifted RPV by 22%. The mechanism: decision paralysis. Three options created comparison friction. Two forced a simpler choice.
+**1. Removing a pricing tier to lift revenue per visitor**
+Moving from three pricing tiers to two — reframing around customer job-to-be-done rather than feature lists — can lift RPV. The mechanism: decision paralysis. Three options created comparison friction. Two forced a simpler choice.
 
-**2. Changing "Most Popular" to "Best Value" shifted plan mix by 18%**
-For a budget-conscious SMB audience, "Best Value" outperformed "Most Popular" on the recommended plan badge. Badge copy is not decoration — it frames the decision.
+**2. Changing "Most Popular" to "Best Value" to shift plan mix**
+For a budget-conscious SMB audience, "Best Value" may outperform "Most Popular" on the recommended plan badge. Badge copy is not decoration — it frames the decision.
 
-**3. Defaulting to annual billing increased annual plan uptake by 34%**
-Switching the billing toggle default from monthly to annual, with a per-month savings callout, drove a 34% lift in annual conversions. No pricing change. No design work. A different default.
+**3. Defaulting to annual billing to increase annual plan uptake**
+Switching the billing toggle default from monthly to annual, with a per-month savings callout, can meaningfully lift annual conversions. No pricing change. No design work. A different default.
 
-What unites these: none required a developer. All were simple, isolated changes, tested against a control.
+What unites these: none requires a developer. All were simple, isolated changes, tested against a control.
 
 ---
 

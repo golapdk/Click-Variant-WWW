@@ -23,7 +23,7 @@ This is an honest breakdown for teams in India and Southeast Asia who want to *s
 
 | | Microsoft Clarity | Hotjar |
 |---|---|---|
-| Price | Free forever, no caps | Free (capped) → ~$39–$213/month |
+| Price (as of June 2026) | Free forever, no caps | Free (capped) → ~$39–$213/month |
 | Session recordings | Unlimited | ~35 sessions/day on free plan |
 | Click + scroll heatmaps | Yes, unlimited | Yes, limited on free plan |
 | Frustration signals (rage/dead clicks) | Yes, automatic | Partial (newer feature) |
@@ -56,13 +56,13 @@ Who should genuinely pick Hotjar: a funded growth team that wants surveys plus r
 
 ## The pricing reality for Indian and SEA teams
 
-Here is the maths that decides most of these searches. Hotjar's paid plans start around $39/month (~₹3,250) for Plus and climb to $213/month (~₹17,700) for Pro-tier session volumes. That is real money for a seed-stage Indian startup — comparable to the VWO pricing shock founders keep complaining about. Clarity costs ₹0 at any traffic level.
+Here is the maths that decides most of these searches. As of June 2026, Hotjar's paid plans start around $39/month (~₹3,250) for Plus and climb to $213/month (~₹17,700) for Pro-tier session volumes. That is real money for a seed-stage Indian startup — comparable to the VWO pricing shock founders keep complaining about. Clarity costs ₹0 at any traffic level.
 
 So the cost comparison is not "₹0 vs ₹3,250." It is: with the ₹3,250/month you would have spent on Hotjar, what else could move conversions? Behaviour analytics tells you *where* the problem is. It does not fix anything. The budget is better spent — or saved entirely — on the layer that actually changes the page and measures the lift.
 
 ## Heatmaps tell you where to look — they do not fix anything
 
-This is the part both Clarity and Hotjar leave out of their marketing. A heatmap is a diagnosis, not a cure. It shows you that 70% of mobile visitors never scroll to your pricing table, or that everyone rage-clicks a non-clickable badge. Knowing that changes nothing until you *test* a fix and measure whether conversions actually improve.
+This is the part both Clarity and Hotjar leave out of their marketing. A heatmap is a diagnosis, not a cure. It might show you that most mobile visitors never scroll to your pricing table, or that everyone rage-clicks a non-clickable badge. Knowing that changes nothing until you *test* a fix and measure whether conversions actually improve.
 
 That is the role of a CRO platform. [Pulse CRO](https://pulsecro.com) runs A/B tests with a visual editor — no developer needed — and ships exit-intent popups free on every plan. The 2026 workflow that works:
 
@@ -75,7 +75,7 @@ Clarity sees the problem. Pulse CRO fixes it and proves the fix worked. They are
 
 ## The honest recommendation
 
-For 90% of Indian and SEA startups in 2026: **use Microsoft Clarity.** It is free, uncapped, DPDP-friendly, and its frustration signals hand you a ready-made fix list. Save the Hotjar money.
+For most Indian and SEA startups in 2026: **use Microsoft Clarity.** It is free, uncapped, DPDP-friendly, and its frustration signals hand you a ready-made fix list. Save the Hotjar money.
 
 Pick Hotjar only if you specifically need on-page surveys plus recordings in one paid tool and you have the budget for it.
 

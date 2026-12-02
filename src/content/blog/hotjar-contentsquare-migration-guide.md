@@ -29,7 +29,7 @@ Hotjar was acquired by Contentsquare back in 2021, but for years it kept running
 
 The practical consequence: features you paid for as one bundle are now priced as up to three line items. If you used heatmaps, surveys, and funnels on a single Hotjar plan, replicating that setup means stacking three module subscriptions — each with its own tier and its own renewal.
 
-The community reaction has been blunt. Forum threads describe it as a decision nobody asked for, and searches for "Hotjar alternatives 2026" are spiking. This isn't happening in isolation, either — VWO and AB Tasty merged under Everstone Capital in January 2026, and their roadmaps are expected to converge. We covered that wave in our [experimentation platform consolidation breakdown](https://pulsecro.com/blog/experimentation-platform-consolidation-2026/); the Hotjar-Contentsquare fold-in is the same story hitting the analytics side of the stack.
+The community reaction has been blunt. Forum threads describe it as a decision nobody asked for, and searches for "Hotjar alternatives 2026" are spiking. This isn't happening in isolation, either — VWO's pricing and packaging have also changed in recent years. We covered that wave in our [experimentation platform consolidation breakdown](https://pulsecro.com/blog/experimentation-platform-consolidation-2026/); the Hotjar-Contentsquare fold-in is the same story hitting the analytics side of the stack.
 
 You can't stop the migration. What you control is the next 30 days. Here's how to spend them.
 
@@ -86,7 +86,7 @@ With your audit and your quote in hand, you have three honest options.
 
 **Switch** if the quote stings and your usage is concentrated. This is where the 30-day window is actually an opportunity: you were going to have to rebuild tracking anyway (see step five), so the marginal cost of rebuilding on a different tool is near zero. Two switches worth knowing:
 
-- **Microsoft Clarity** — free session recordings and heatmaps with no traffic cap. If recordings are your must-keep feature, Clarity is the escape hatch, full stop. It's what we recommend for recordings even to our own customers, because we don't do session recording ourselves and we'd rather tell you that than pretend. (Clarity has its own quirks — see our note on [Clarity's data retention limits](https://pulsecro.com/blog/microsoft-clarity-data-retention-limit/) before you rely on it for historical analysis.)
+- **Microsoft Clarity** — free session recordings and heatmaps with no traffic cap. If recordings are your must-keep feature, Clarity is the escape hatch, full stop. It's what we recommend for recordings even to people evaluating us, because we don't do session recording ourselves and we'd rather tell you that than pretend. (Clarity has its own quirks — see our note on [Clarity's data retention limits](https://pulsecro.com/blog/microsoft-clarity-data-retention-limit/) before you rely on it for historical analysis.)
 - **Pulse CRO** — if your reason for watching heatmaps was to find and fix conversion problems, you eventually need to *test* the fixes. It combines click heatmaps with no-code A/B testing at ₹1,856/month ($20), one bill, no modules. Pair it with Clarity for free recordings and you've replaced a three-module stack with one paid tool and one free one.
 
 ## The India and SEA angle: module stacking vs rupee budgets
@@ -98,7 +98,7 @@ Run the math for a typical Indian D2C or SaaS team that used Hotjar's mid-tier b
 Three moves that fit regional budgets:
 
 1. **Take the free tier where it's genuinely good.** Microsoft Clarity's $0 recordings + heatmaps is the best free deal in this category, and it doesn't cap sessions.
-2. **Pay in one predictable bill, not modules.** Pulse CRO's Pro plan is ₹1,856/month — about 1.5% of that ₹1,56,000 annual stack — and covers the heatmap-to-test loop that actually moves conversion rates.
+2. **Pay in one predictable bill, not modules.** Pulse CRO's Pro plan is ₹1,856/month — about ₹22,300 a year, a fraction of that ₹1,56,000 annual stack — and covers the heatmap-to-test loop that actually moves conversion rates.
 3. **Redirect the difference into traffic or testing velocity.** ₹10,000/month saved on analytics tooling buys real ad spend in Indian CPCs.
 
 This is also the third forced repricing event to hit India/SEA teams in eighteen months, after Hotjar's own price hikes — which we unpacked in our [Hotjar pricing increase guide](https://pulsecro.com/blog/hotjar-pricing-increase-2026/) — and VWO's pricing restructure. The pattern is clear: consolidated Western martech reprices for enterprise, and lean teams in growth markets get squeezed first. Owning a stack of cheap, single-purpose tools is increasingly the resilient position.

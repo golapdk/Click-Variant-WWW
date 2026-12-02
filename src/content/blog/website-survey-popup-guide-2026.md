@@ -8,7 +8,7 @@ faqs:
   - q: "What's the best question for a website survey popup?"
     a: "One question, matched to the page's moment of truth. On exit from pricing: 'What almost stopped you today?' (options: price, missing feature, need approval, just researching). On checkout abandonment: 'What's holding you back?' (shipping cost, payment options, delivery time, changed my mind). Post-signup: 'What are you hoping to improve first?' Single-select with 4–5 options plus an open 'other' converts far better than open text alone — taps are cheap, typing is expensive, especially on mobile."
   - q: "What response rate should a survey popup get?"
-    a: "Well-timed one-question popups typically see 5–15% response — dramatically higher than emailed surveys (1–3%) because the context is live. Below 3%, your trigger is firing at the wrong moment or the question reads like homework. Response volume matters less than you'd think: 100 answers to 'what almost stopped you' will surface the top two objections with complete clarity, and those two objections are your next two A/B tests."
+    a: "Well-timed one-question popups usually get a much higher response rate than emailed surveys because the context is live. If almost nobody answers, your trigger is probably firing at the wrong moment or the question reads like homework. Response volume matters less than you'd think: 100 answers to 'what almost stopped you' will surface the top two objections with complete clarity, and those two objections are your next two A/B tests."
   - q: "How do I turn survey answers into A/B tests?"
     a: "Treat each dominant answer as a hypothesis about page failure. 'Shipping cost surprised me' → test showing delivery cost on the product page. 'Not sure it works for my platform' → test a compatibility badge row above the fold. 'Price' → test annual-default pricing or a scaled-down tier presentation. Run the survey until one answer clearly leads (usually 1–2 weeks), ship the test it implies, then re-run the same survey after — falling objection share is the cleanest proof your fix actually fixed the thing."
 seoTitle: "Survey Popups That Feed Your Testing Backlog"
@@ -29,7 +29,7 @@ A one-question survey popup, fired at the right moment, is a hypothesis machine.
 
 Single-select, 4–5 options, one optional "other" field. Pulse CRO's Survey/Poll template (single or multi-select, submit + success state, full response tracking) is one of the 9 built-in popup templates — pick the trigger per the [trigger guide](https://pulsecro.com/blog/popup-trigger-types-guide-2026/) and it's a 15-minute launch.
 
-**2. Hypothesize from the distribution.** You don't need statistical elegance here — you need the top answer. When 40% of pricing-page leavers pick "need approval," the hypothesis writes itself: this page is missing the artifact a champion sends their boss.
+**2. Hypothesize from the distribution.** You don't need statistical elegance here — you need the top answer. If, say, 40% of pricing-page leavers pick "need approval," the hypothesis writes itself: this page is missing the artifact a champion sends their boss.
 
 **3. Test the implied fix.** Each dominant answer maps to an experiment:
 

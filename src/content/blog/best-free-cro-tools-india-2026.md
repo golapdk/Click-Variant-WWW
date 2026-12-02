@@ -10,7 +10,7 @@ faqs:
   - q: "What is the best free A/B testing tool for an Indian startup?"
     a: "Pulse CRO's free plan is the strongest fit for most Indian startups because it does not gate insights. You get A/B tests with a visual editor, full Bayesian and frequentist significance, the declare-winner workflow, exit-intent popups, and heatmaps — all free, with no developer required for each test. Export, share links, and audience targeting come in on the Pro plan at ₹1,856/month, but you can see everything and run real experiments before you ever pay."
   - q: "Are free exit-intent popups available for Indian D2C stores?"
-    a: "Yes. Pulse CRO ships exit-intent popups free on every plan, and the snippet works on Shopify, WooCommerce and custom Indian D2C stacks. Given that Indian D2C cart abandonment runs around 70%, a free exit-intent popup that offers a coupon or captures an email is one of the highest-ROI free CRO moves available. Most competitors charge for popups; Pulse CRO does not, which makes it a strong free acquisition layer for budget-conscious stores."
+    a: "Yes. Pulse CRO ships exit-intent popups free on every plan, and the snippet works on Shopify, WooCommerce and custom Indian D2C stacks. Given how high Indian D2C cart abandonment tends to be, a free exit-intent popup that offers a coupon or captures an email is one of the highest-ROI free CRO moves available. Most competitors charge for popups; Pulse CRO does not, which makes it a strong free acquisition layer for budget-conscious stores."
   - q: "Is free CRO tooling DPDP compliant in India?"
     a: "It can be, if configured correctly. Microsoft Clarity masks form fields and tracks at session level by default. Pulse CRO uses event-only tracking with no PII collection and supports consent gating. For DPDP Act 2023 compliance, name each tool in your privacy policy, fire analytics only after consent if you run a cookie banner, and enable IP masking where offered. None of the free tools in this list force you into non-compliant data collection."
 ---
@@ -50,11 +50,11 @@ This is the honest list. We weighted four things: whether it is truly free (not 
 
 ### 6. Hotjar (free Basic) — capped, but usable for tiny sites
 
-**Best for:** very small sites that also want surveys. Hotjar's free plan adds on-page surveys to recordings and heatmaps, which Clarity lacks. But it caps daily sessions (around 35), so any growing Indian D2C store hits the ceiling fast and either loses data or gets pushed to pay. Use it only if surveys matter more than unlimited recording.
+**Best for:** very small sites that also want surveys. Hotjar's free plan adds on-page surveys to recordings and heatmaps, which Clarity lacks. But it caps daily sessions (around 35 as of June 2026), so any growing Indian D2C store hits the ceiling fast and either loses data or gets pushed to pay. Use it only if surveys matter more than unlimited recording.
 
 ### 7. Pulse CRO exit-intent popups — free lead and cart recovery
 
-**Best for:** Indian D2C stores fighting ~70% cart abandonment. Pulse CRO's exit-intent popup is free on every plan and works on Shopify and custom Indian stacks — offer a coupon or capture an email exactly when a visitor is about to leave. Most tools charge for this; here it is part of the free layer, making it one of the highest-ROI zero-cost moves a D2C brand can make.
+**Best for:** Indian D2C stores fighting high cart abandonment. Pulse CRO's exit-intent popup is free on every plan and works on Shopify and custom Indian stacks — offer a coupon or capture an email exactly when a visitor is about to leave. Most tools charge for this; here it is part of the free layer, making it one of the highest-ROI zero-cost moves a D2C brand can make.
 
 ## The free CRO stack that actually works in India
 

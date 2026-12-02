@@ -8,7 +8,7 @@ image: /blog/images/b2b-saas-landing-page-ab-testing.png
 imageAlt: "CRM and B2B SaaS Landing Page A/B Testing: The Playbook for Indian SaaS Founders"
 faqs:
   - q: "What is a good conversion rate for a B2B SaaS demo request page?"
-    a: "For Indian B2B SaaS targeting SMBs and mid-market companies, a 2–5% demo request conversion rate from paid or organic traffic is strong. Enterprise SaaS targeting large companies typically sees 1–3%. The biggest variable is traffic quality — branded search converts 5–15%, cold paid social converts 0.5–2%."
+    a: "For Indian B2B SaaS targeting SMBs and mid-market companies, there is no single benchmark — enterprise SaaS targeting large companies typically converts lower than SMB-focused products. The biggest variable is traffic quality — branded search usually converts far better than cold paid social."
   - q: "Should B2B SaaS companies A/B test their pricing page or their homepage first?"
     a: "Test your demo/trial page first — it has the clearest conversion goal and is the highest-revenue-impact page. Pricing page tests are second priority. Homepage tests are the lowest-priority because homepage visitors have the most varied intent and smallest conversion surface."
   - q: "How do HR tech companies A/B test without involving the product team?"
@@ -17,7 +17,7 @@ faqs:
 
 # CRM and B2B SaaS Landing Page A/B Testing: The Playbook for Indian SaaS Founders
 
-B2B SaaS in India is growing at 40%+ year over year. The companies that win aren't necessarily the ones with the best product — they're the ones with the highest-converting demo and trial flows.
+B2B SaaS in India is growing fast. The companies that win aren't necessarily the ones with the best product — they're the ones with the highest-converting demo and trial flows.
 
 This guide covers the highest-impact A/B tests for Indian B2B SaaS: CRM tools, HR tech, sales enablement, compliance SaaS, and similar vertical software.
 
@@ -63,7 +63,7 @@ B2B buyers use different trust signals than B2C buyers.
 | Customer logos | Row of recognisable company logos | Highest trust signal if logos are recognisable |
 | G2/Capterra badges | "4.8/5 on G2 — 200+ reviews" | Strong for software buyers who research on review sites |
 | Outcome statistics | "Saved 12 hours/week per HR manager" | Highest impact when outcome is specific and believable |
-| Case study preview | "How Darwinbox reduced hiring time by 40%" | High credibility, works for high-ACV deals |
+| Case study preview | "How [Customer] reduced hiring time by [X]%" | High credibility, works for high-ACV deals |
 
 **For Indian SaaS targeting SMBs:** G2 badges perform strongly — Indian B2B buyers research heavily on G2 and Capterra before any demo request.
 
@@ -86,11 +86,11 @@ B2B SaaS pricing page tests consistently produce large conversion lifts.
 
 **Test these pricing display elements:**
 
-1. **Price visibility:** Show pricing vs "Contact for pricing" — for self-serve tools under ₹5,000/month, showing pricing increases qualified demo requests by 20–40%. Hiding pricing increases unqualified demo requests.
+1. **Price visibility:** Show pricing vs "Contact for pricing" — for self-serve tools under ₹5,000/month, showing pricing often increases qualified demo requests. Hiding pricing increases unqualified demo requests.
 
-2. **Plan framing:** "Most popular" badge on the middle plan vs no badge — the "most popular" label increases selection of the marked plan by 15–25%
+2. **Plan framing:** "Most popular" badge on the middle plan vs no badge — the "most popular" label tends to increase selection of the marked plan
 
-3. **Annual vs monthly toggle:** Which is pre-selected? Annual pre-selection increases annual plan adoption by 20–30% among buyers who would have chosen monthly.
+3. **Annual vs monthly toggle:** Which is pre-selected? Annual pre-selection often increases annual plan adoption among buyers who would have chosen monthly.
 
 4. **INR vs USD display:** For Indian buyers, showing ₹1,856/month instead of $20/month reduces price anxiety. Always A/B test currency display if your product serves India.
 
@@ -101,7 +101,7 @@ Long demo request forms kill conversion. Test:
 | Variant | Fields | Effect |
 |---------|--------|--------|
 | A | Name, email, company | Minimum viable — highest completion rate |
-| B | + phone number | 15–25% lower completion, higher lead quality |
+| B | + phone number | Lower completion, higher lead quality |
 | C | + company size + role | Qualification at cost — lower volume, better sales efficiency |
 | D | + use case dropdown | Strongest for routing leads to the right sales rep |
 
@@ -113,9 +113,9 @@ The elements near your demo request form significantly affect conversion.
 
 **Test these near-form trust elements:**
 
-- "No credit card required" (for trial forms) — adds 10–20% conversion lift
+- "No credit card required" (for trial forms) — often lifts conversion
 - "30-minute demo, no sales pressure" (reduces anxiety about being sold to)
-- "Used by 500+ teams in India" (social proof anchor)
+- "Used by [N]+ teams in India" (social proof anchor — only if true)
 - Testimonial with photo and company logo (human trust signal)
 - Security badges (SOC2, ISO27001, GDPR — critical for compliance SaaS)
 
@@ -132,7 +132,7 @@ A "Chat on WhatsApp" button with a pre-filled "I want to learn more about [produ
 
 ### Test 8 — Competitor Comparison Page
 
-If you have an established competitor (VWO, Hotjar, Salesforce, Zoho), a dedicated comparison page converts at 2–3x the rate of your homepage for visitors who are already evaluating alternatives.
+If you have an established competitor (VWO, Hotjar, Salesforce, Zoho), a dedicated comparison page often converts much better than your homepage for visitors who are already evaluating alternatives.
 
 **Test these comparison page elements:**
 

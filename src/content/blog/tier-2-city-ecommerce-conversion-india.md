@@ -6,7 +6,7 @@ author: "PulseCRO Team"
 tags: ["tier 2 city ecommerce conversion india", "tier 2 3 cro", "cod conversion india", "d2c india", "ecommerce cro india"]
 faqs:
   - q: "Why is Tier-2/3 ecommerce conversion lower than metro conversion in India?"
-    a: "Tier-2 and Tier-3 buyers hit a different set of frictions than metro shoppers. They lean cash-on-delivery — roughly 60% of Indian orders are COD, and higher outside metros — so a prepaid-first checkout filters out your biggest segment. They usually see your brand for the first time, so trust signals like reviews, delivery dates and return clarity carry more weight. Their networks are slower, so page weight becomes a visible wait. And English-only copy reads as 'not for me' to vernacular-leaning buyers. Serving all of them a metro-designed experience is why the same site converts at half the rate."
+    a: "Tier-2 and Tier-3 buyers hit a different set of frictions than metro shoppers. They lean cash-on-delivery — COD is a large share of Indian orders, and larger outside metros — so a prepaid-first checkout filters out your biggest segment. They usually see your brand for the first time, so trust signals like reviews, delivery dates and return clarity carry more weight. Their networks are slower, so page weight becomes a visible wait. And English-only copy reads as 'not for me' to vernacular-leaning buyers. Serving all of them a metro-designed experience is why the same site often converts noticeably worse."
   - q: "What should I test first for Tier-2/3 traffic?"
     a: "Start with payment and page weight, because they gate the largest share of lost orders. Make cash-on-delivery clearly visible on the product page for Tier-2/3 pincodes and test whether that alone lifts add-to-cart. In parallel, ship a lighter landing-page variant — lazy-loaded images, deferred scripts — to slow-network sessions and watch the bounce rate. Once those run, layer in a prepaid nudge (a small online-payment incentive that keeps COD available) and a delivery-date promise near the buy button. Test each element on its own so you know which one moved the number, not the bundle."
   - q: "How do I separate Tier-2/3 buyers from metro buyers in an A/B test?"
@@ -17,15 +17,15 @@ Say your Shopify store converts at 2.4% for visitors in Bangalore and Mumbai. Th
 
 ## Why Tier 2 city ecommerce conversion in India works differently
 
-Tier-2 and Tier-3 India now drives the majority of festive-season order volume for most D2C categories. But the visitor behaves differently at almost every step of the funnel:
+Tier-2 and Tier-3 India now drives a large share of festive-season order volume for many D2C categories. But the visitor behaves differently at almost every step of the funnel:
 
-- **COD-heavy.** Roughly 60% of Indian ecommerce orders are cash on delivery, and that share skews higher outside the metros. A checkout that pushes prepaid-first can quietly filter out your largest buyer segment.
+- **COD-heavy.** A large share of Indian ecommerce orders are cash on delivery, and that share skews higher outside the metros. A checkout that pushes prepaid-first can quietly filter out your largest buyer segment.
 - **Price-sensitive.** Discounts, shipping thresholds and total landed cost matter more here. A ₹99 shipping fee that a metro buyer ignores can end a Tier-3 session.
 - **Trust-deficit for unknown brands.** No prior exposure to your brand means every trust signal — reviews, returns, delivery dates — has to work harder.
 - **Variable networks.** Page weight that a metro fibre connection hides becomes a visible multi-second wait on a congested small-town cell.
 - **Vernacular-leaning.** English-only copy reads as "not written for me" to a meaningful slice of these buyers.
 
-The Indian D2C average sits around 1.5–2% conversion against a roughly 2.86% global benchmark, and a large part of that gap is Tier-2/3 traffic being served a metro-designed experience. The full picture is in the [India ecommerce conversion rate benchmark](https://pulsecro.com/blog/ecommerce-conversion-rate-india-benchmark/).
+Indian D2C conversion rates often trail global benchmarks, and part of that gap is likely Tier-2/3 traffic being served a metro-designed experience. The full picture is in the [India ecommerce conversion rate benchmark](https://pulsecro.com/blog/ecommerce-conversion-rate-india-benchmark/).
 
 | Behaviour | Metro buyer | Tier-2/3 buyer |
 |---|---|---|

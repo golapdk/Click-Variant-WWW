@@ -6,7 +6,7 @@ author: "PulseCRO Team"
 tags: ["vwo pricing", "vwo cost", "vwo modules", "cro tool cost", "saas pricing"]
 faqs:
   - q: "How is VWO priced in 2026?"
-    a: "VWO no longer publishes prices — plans are quoted through sales and billed by monthly tracked users (MTU). The platform is modular: Testing, Insights (heatmaps/recordings), Personalize, and Rollouts (feature flags) are separate products, each with its own MTU-based cost. Buyer-side procurement data puts growing-team plans in the $7,000–21,000/year range at around 100K MTUs, scaling higher with traffic and module count; renewal discounts of 15–40% off list are common, which tells you the list numbers are soft anchors."
+    a: "VWO no longer publishes prices — plans are quoted through sales and billed by monthly tracked users (MTU). The platform is modular: Testing, Insights (heatmaps/recordings), Personalize, and Rollouts (feature flags) are separate products, each with its own MTU-based cost. As of July 2026, buyer-side reports put growing-team plans in the thousands to tens of thousands of dollars per year at around 100K MTUs, scaling higher with traffic and module count; renewal discounts off list are reportedly common, which tells you the list numbers are soft anchors."
   - q: "What does MTU-based billing actually meter?"
     a: "Monthly tracked users — unique visitors your VWO snippet processes, whether or not they're in an experiment. That's the structural catch: the meter runs on traffic, not on testing activity. A traffic spike from a campaign, a viral post, or festive-season sales raises your CRO bill even if you ran the same three experiments all quarter. Modular pricing compounds this because each product you've licensed meters the same traffic separately."
   - q: "How do I audit whether VWO's modules are worth it?"
@@ -23,8 +23,8 @@ Four properties of that equation matter:
 
 1. **Every module meters the same traffic.** License Testing and Insights, and one visitor is counted by both. Traffic growth multiplies across every module you hold.
 2. **The meter runs on traffic, not usage.** MTUs count visitors your snippet processes — not experiments run. Same three tests + 60% traffic growth = 60% cost growth. Festive-season spikes (hello, Indian D2C in October) bill like product launches.
-3. **The anchors are soft.** Procurement data shows 15–40% off list at signature. Good news for [negotiation](https://pulsecro.com/blog/vwo-renewal-negotiation-guide-2026/); bad news for anyone who paid list.
-4. **Buyer-side benchmarks put growing teams at $7K–21K/year around 100K MTU** — before Personalize, before add-ons, before growth.
+3. **The anchors are soft.** Buyer reports suggest sizeable discounts off list at signature are common. Good news for [negotiation](https://pulsecro.com/blog/vwo-renewal-negotiation-guide-2026/); bad news for anyone who paid list.
+4. **Buyer-side reports (as of July 2026) put growing teams in the thousands to tens of thousands of dollars a year around 100K MTU** — before Personalize, before add-ons, before growth.
 
 ## The four-invoices audit (do this before any renewal)
 
@@ -52,7 +52,7 @@ The counter-architecture for startup-sized teams in 2026:
 - **Feature flags:** your existing engineering tooling.
 - **The math:** the [conversion rate](https://pulsecro.com/tools/conversion-rate-calculator/) and [revenue uplift](https://pulsecro.com/tools/revenue-uplift-calculator/) calculators, free, for making the budget case in rupees rather than adjectives.
 
-Total: under ₹2,000–8,300/month depending on tier, with the pricing printed on a public page — the [full comparison](https://pulsecro.com/blog/cro-tools-comparison-india-2026/) has the side-by-side.
+Total: ₹0–9,188/month depending on tier, with the pricing printed on a public page — the [full comparison](https://pulsecro.com/blog/cro-tools-comparison-india-2026/) has the side-by-side.
 
 ## The takeaway
 
