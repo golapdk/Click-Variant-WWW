@@ -8,13 +8,13 @@ image: /blog/images/cookieless-ab-testing-2026.png
 imageAlt: "Cookieless A/B Testing: How to Run Experiments Without Third-Party Cookies"
 faqs:
   - q: "Can I run A/B tests without third-party cookies?"
-    a: "Yes. Modern A/B testing tools including PulseCRO use first-party JavaScript to assign and track experiment variants without relying on third-party cookies. Visitor assignment is stored in localStorage or a first-party cookie scoped to your domain — this is privacy-compliant under GDPR, India DPDP Act, and CCPA."
+    a: "Yes. Modern A/B testing tools including PulseCRO use first-party JavaScript to assign and track experiment variants without relying on third-party cookies. Visitor assignment is stored in localStorage or a first-party cookie scoped to your domain. Under GDPR, ePrivacy and India's DPDP Act, storing it for analytics still needs the visitor's consent, so pair your tool with a consent banner."
   - q: "Does India's DPDP Act affect A/B testing?"
     a: "India's Digital Personal Data Protection Act 2023 covers personally identifiable data. Anonymous A/B testing that tracks conversion events without collecting user identity is generally compliant. However, if your experiments collect personal data (forms, sign-ups), you need appropriate consent mechanisms in place. PulseCRO's tracking is event-based and does not collect personal data by default."
   - q: "What is cookieless A/B testing?"
     a: "Cookieless A/B testing uses first-party storage (localStorage or first-party cookies) instead of third-party tracking cookies to maintain consistent variant assignment for a visitor. This is not the same as no-cookie testing — it means no third-party (cross-site) cookies, which is what privacy regulations restrict."
   - q: "Does PulseCRO support cookieless A/B testing?"
-    a: "Yes. PulseCRO uses first-party JavaScript and does not depend on third-party cookies. Variant assignments are stored in first-party scope, making PulseCRO compatible with ITP (Safari), ETP (Firefox), and ad-blocking environments. All experiment tracking is cookieless by default."
+    a: "Yes. PulseCRO uses first-party JavaScript and does not depend on third-party cookies. Variant assignments are kept in your site's own browser storage (localStorage), so Safari ITP and Firefox ETP cookie limits do not apply. The PulseCRO script sets no cookies."
 ---
 
 Third-party cookies are disappearing — and your A/B testing setup might not survive the transition.
@@ -59,7 +59,7 @@ First-party cookies are set by the domain the user is actually visiting. They ar
 
 **Limitation:** Doesn't work across domains (if your testing involves subdomains or cross-domain journeys). Users who block all cookies won't be tracked.
 
-PulseCRO uses first-party cookie assignment by default. This means your experiments are unaffected by third-party cookie deprecation without any code changes on your end.
+PulseCRO sets no cookies: it keeps a random visitor ID and the variant assignment in your site's own browser storage (localStorage). Your experiments are unaffected by third-party cookie deprecation without any code changes.
 
 ---
 
@@ -152,7 +152,7 @@ If a user sees variant B on Monday and variant A on Wednesday, your data is cont
 
 ## Quick Setup: Running a Cookieless A/B Test in PulseCRO
 
-PulseCRO uses first-party cookies by default. Here's how to run your first cookieless experiment:
+PulseCRO sets no cookies: it keeps a random visitor ID and the variant assignment in your site's own browser storage (localStorage). Here's how to run your first cookieless experiment:
 
 1. **Install the PulseCRO snippet** on your page — one line of JavaScript
 2. **Create your experiment** in the dashboard — visual editor, no code
@@ -176,7 +176,7 @@ That's it. PulseCRO starts tracking only after the user has consented.
 
 Cookieless A/B testing is not a theoretical future problem. Under India's DPDP Act, GDPR, and Chrome's Privacy Sandbox, it's a present requirement for any serious testing program.
 
-The good news: the transition is manageable. First-party cookies cover most use cases. Server-side testing covers the rest. And for teams who want to move fast without a developer, PulseCRO handles first-party cookie assignment automatically.
+The good news: the transition is manageable. First-party cookies cover most use cases. Server-side testing covers the rest. And for teams who want to move fast without a developer, PulseCRO handles variant assignment in first-party browser storage automatically, with no cookies.
 
 Privacy regulations are tightening. Start building your consent-first experimentation setup now — before a compliance issue forces you to pause your testing program entirely. New to A/B testing? Read our [guide for startups running their first experiments](https://pulsecro.com/blog/ab-testing-for-startups-2026/).
 

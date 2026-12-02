@@ -120,7 +120,7 @@ Expected result: Showing annual as recommended with monthly strike-through consi
 The Telemedicine Practice Guidelines (2020) and DPDP Act have specific requirements for healthcare platforms. When designing A/B tests:
 
 - **Never test changes to clinical advice content** — what symptoms require immediate care, medication dosages, or treatment recommendations. These are regulated.
-- **Patient data privacy**: Consent for A/B test tracking should be included in your overall DPDP consent framework. PulseCRO's tracking is first-party cookie-based and does not share patient data with third parties.
+- **Patient data privacy**: Consent for A/B test tracking should be included in your overall DPDP consent framework. PulseCRO sets no cookies, does not store visitor IP addresses and only sends data to tools you connect yourself; never collect health details through test forms.
 - **ABDM compliance**: If you're storing or processing Ayushman Bharat Health Account data, A/B tests that affect ABDM-linked flows require additional compliance review.
 
 ### The Appointment Timing Problem

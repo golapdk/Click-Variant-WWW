@@ -172,7 +172,7 @@ Not a conversion test, but critical for user experience. Test these frequency se
 ### Example 3 — The Social Proof Popup
 
 **Offer:** Free trial or demo  
-**Headline:** "12,000 growth teams use PulseCRO to test smarter."  
+**Headline:** "12,000 growth teams use [your product] to test smarter." (only with a real, current number)  
 **Subtext:** "Start free — no credit card required. First test takes 30 minutes to set up."  
 **CTA:** "Start for free"  
 **Why it works:** Social proof anchors the offer — the [social proof popup guide](https://pulsecro.com/blog/social-proof-popup-guide-2026/) covers more variants of this pattern. Frictionless CTA (no demo request, no form beyond email).

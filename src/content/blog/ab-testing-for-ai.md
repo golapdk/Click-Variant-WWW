@@ -76,7 +76,7 @@ Local teams are finding that generic prompts often fail with regional nuances. A
 
 PulseCRO makes it easy to run these tests without writing complex backend logic. Using our visual editor, you can test different agent entry points, or use our API to split-test the actual model logic.
 
-For example, many teams use PulseCRO to test if an "Exit-Intent AI Assistant" performs better than a standard lead magnet. By showing a personalized AI offer when a user is about to leave, you can often recover 15-20% of lost sessions.
+For example, you can use PulseCRO to test whether an "Exit-Intent AI Assistant" performs better than a standard lead magnet, by showing a personalized AI offer when a visitor is about to leave.
 
 **Definition of "Agentic CRO":** The systematic process of measuring and improving the business impact of autonomous AI workflows through controlled experimentation. It moves beyond simple UI changes to optimize the logic and outcomes of AI-driven interactions.
 

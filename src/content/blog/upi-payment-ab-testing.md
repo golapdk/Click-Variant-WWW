@@ -107,7 +107,7 @@ If your A/B test involves storing any user data (session IDs, transaction identi
 - Conversion tracking (did this specific user complete a payment) requires careful review of your DPDP consent framework
 - Heatmap data on payment pages is particularly sensitive — limit heatmap experiments to anonymous click aggregates, not session recordings
 
-PulseCRO's tracking is first-party cookie based and does not require third-party data sharing. For payment pages, use click goals (button clicks) rather than session recording to stay within a conservative DPDP compliance posture.
+PulseCRO sets no cookies and only sends data to tools you connect yourself. For payment pages, use click goals (button clicks) rather than session recording to stay within a conservative DPDP compliance posture.
 
 ## Benchmark Metrics for Indian Fintech UPI Flows
 

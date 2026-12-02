@@ -54,7 +54,7 @@ PulseCRO was built for startups and growth teams in emerging markets. The $20/mo
 - **Geo-targeting**: Run different variants for Singapore vs. Malaysia vs. Indonesia visitors on the same page — test whether a Singapore-specific value prop outperforms a regional generic one
 - **No developer needed**: Visual editor works with any website stack — most Singapore SaaS teams can launch experiments without pulling an engineer
 - **Statistical significance on all plans**: Bayesian + frequentist methods — you get the confidence intervals, not just the raw numbers
-- **PDPA-compatible**: First-party cookie assignment, consent management platform integration — see our [cookieless A/B testing guide](https://pulsecro.com/blog/cookieless-ab-testing-2026/) for setup details
+- **PDPA-friendly**: no cookies (first-party browser storage), consent-mode integration with Cookiebot, OneTrust and Google Consent Mode — see our [cookieless A/B testing guide](https://pulsecro.com/blog/cookieless-ab-testing-2026/) for setup details
 
 **Best for:** Singapore SaaS startups (seed–Series B), SEA-focused D2C brands, regional teams testing localisation of landing pages.
 
