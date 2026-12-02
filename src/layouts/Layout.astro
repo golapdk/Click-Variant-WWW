@@ -111,6 +111,47 @@ const schemas = [
     <!-- Fonts: self-hosted, preloaded for zero render-blocking -->
     <link rel="preload" as="font" type="font/woff2" href={interLatinUrl} crossorigin />
 
+    <!-- Consent: Google tags and the PulseCRO snippet start "denied". Outside the EU/EEA, UK and Switzerland
+         analytics are granted automatically; there, a banner asks first. The choice is kept in
+         localStorage.pulsecro_consent (the key the PulseCRO snippet reads; container consent mode = on). -->
+    <script is:inline>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){ dataLayer.push(arguments); }
+      gtag('consent', 'default', { analytics_storage: 'denied', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', wait_for_update: 2000 });
+      (function () {
+        var KEY = 'pulsecro_consent';
+        var ASK = ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH'];
+        function set(on) {
+          var v = on ? 'granted' : 'denied';
+          gtag('consent', 'update', { analytics_storage: v, ad_storage: v, ad_user_data: v, ad_personalization: v });
+          try { localStorage.setItem(KEY, v); } catch (e) {}
+          if (window.pulsecro && window.pulsecro.consent) window.pulsecro.consent(on);
+        }
+        function banner() {
+          var show = function () {
+            if (document.getElementById('cookie-banner')) return;
+            var b = document.createElement('div');
+            b.id = 'cookie-banner';
+            b.setAttribute('role', 'dialog');
+            b.setAttribute('aria-label', 'Cookie consent');
+            b.style.cssText = 'position:fixed;left:16px;right:16px;bottom:16px;z-index:2147483000;max-width:560px;margin:0 auto;background:#fff;color:#1f2937;border:1px solid #e5e7eb;border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.15);padding:16px;font:14px/1.5 Inter,system-ui,sans-serif';
+            b.innerHTML = '<p style="margin:0 0 12px">We use analytics to see how pulsecro.com is used and to improve it. <a href="/privacy/" style="color:#7f56d9;text-decoration:underline">Privacy policy</a></p>'
+              + '<div style="display:flex;gap:8px;justify-content:flex-end"><button type="button" data-c="0" style="padding:8px 14px;border:1px solid #d1d5db;border-radius:10px;background:#fff;cursor:pointer">Decline</button>'
+              + '<button type="button" data-c="1" style="padding:8px 14px;border:0;border-radius:10px;background:#7f56d9;color:#fff;font-weight:600;cursor:pointer">Accept</button></div>';
+            b.addEventListener('click', function (e) { var c = e.target && e.target.getAttribute && e.target.getAttribute('data-c'); if (c === null) return; set(c === '1'); b.remove(); });
+            document.body.appendChild(b);
+          };
+          if (document.body) show(); else document.addEventListener('DOMContentLoaded', show);
+        }
+        window.pulsecroCookieSettings = function () { try { localStorage.removeItem(KEY); } catch (e) {} banner(); };
+        var saved = null;
+        try { saved = localStorage.getItem(KEY); } catch (e) {}
+        if (saved === 'granted' || saved === 'denied') { set(saved === 'granted'); return; }
+        fetch('https://app.pulsecro.com/api/ab-tool/geo').then(function (r) { return r.json(); })
+          .then(function (d) { if (d && d.country && ASK.indexOf(String(d.country).toUpperCase()) === -1) set(true); else banner(); })
+          .catch(banner);
+      })();
+    </script>
     <!-- Google Tag Manager -->
     <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
     new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
