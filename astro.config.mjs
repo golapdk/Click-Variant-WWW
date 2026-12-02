@@ -8,8 +8,9 @@ export default defineConfig({
   integrations: [
     tailwind(),
     sitemap({
-      // Exclude 404 page; tag pages are included but ranked low
-      filter: (page) => !page.includes('/404'),
+      // Not listed: 404, the /pricing redirect, and tag pages (500+, most are thin and noindex; the strong ones
+      // are still linked from the blog). Listing noindex pages in a sitemap sends Google mixed signals.
+      filter: (page) => !page.includes('/404') && !page.includes('/blog/tag/') && !/\/pricing\/?$/.test(page),
       serialize(item) {
         const url = item.url;
         let priority = 0.7;
@@ -26,7 +27,8 @@ export default defineConfig({
         else if (url.includes('/privacy/') || url.includes('/terms/'))
                                                           { priority = 0.3;  changefreq = 'monthly'; }
 
-        return { ...item, changefreq, priority, lastmod: new Date().toISOString() };
+        // No lastmod: it was the build time for every page, which teaches Google to ignore it.
+        return { ...item, changefreq, priority };
       },
     }),
   ],
