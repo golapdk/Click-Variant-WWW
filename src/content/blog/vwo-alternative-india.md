@@ -217,4 +217,4 @@ The good news: you have real options. If you want a no-code visual editor, INR b
 
 ---
 
-*Looking for more on A/B testing for Indian startups? Read our guides on [testing your pricing page](/blog/ab-test-your-pricing-page) and [the cheapest A/B testing tools in 2026](/blog/cheapest-ab-testing-tool-2026).*
+*Looking for more on A/B testing for Indian startups? Read our guides on [testing your pricing page](/blog/ab-test-pricing-page-best-practices) and [the cheapest A/B testing tools in 2026](/blog/2026-04-13-cheapest-ab-testing-tool-2026).*

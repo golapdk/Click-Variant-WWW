@@ -209,4 +209,4 @@ Analytics show impressions, clicks (CTR), and dismissals in real-time. You can a
 
 To run A/B tests on popup variants with statistical significance tracking, you will need the PulseCRO free plan with the popup A/B test experiment type — same free plan, no upgrade required for popup experimentation.
 
-For a deeper breakdown of exit intent popup design by objection type — including mobile-specific trigger strategies and 15 categorised examples for Indian D2C, SaaS, and EdTech — see [Exit Intent Popup Examples 2026: 15 High-Converting Designs by Objection Type](/blog/exit-intent-popup-examples-2026/).
+For a deeper breakdown of exit intent popup design by objection type — including mobile-specific trigger strategies and 15 categorised examples for Indian D2C, SaaS, and EdTech — see [Exit Intent Popup Examples 2026: 15 High-Converting Designs by Objection Type](/blog/2026-04-25-exit-intent-popup-examples/).

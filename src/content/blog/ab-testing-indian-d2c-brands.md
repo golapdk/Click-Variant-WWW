@@ -153,6 +153,6 @@ PulseCRO is free to start. No credit card required. The Pro plan (₹1,856/month
 
 For Indian D2C brands on Shopify: install the PulseCRO script, pick your highest-traffic product page, and run your first test this week.
 
-For a deeper guide covering the 10 highest-impact tests specifically for Indian D2C brands — including COD badge placement, exit-intent with COD messaging, and Hindi product descriptions — see [CRO for D2C Brands India 2026: 10 A/B Tests to Break the 2% Barrier](/blog/cro-d2c-brands-india-2026/). To reduce cart abandonment specifically, see [How to Reduce Cart Abandonment in India: 8 A/B Tests for D2C Brands](/blog/reduce-cart-abandonment-india-2026/).
+For a deeper guide covering the 10 highest-impact tests specifically for Indian D2C brands — including COD badge placement, exit-intent with COD messaging, and Hindi product descriptions — see [CRO for D2C Brands India 2026: 10 A/B Tests to Break the 2% Barrier](/blog/best-cro-practices-indian-d2c/). To reduce cart abandonment specifically, see [How to Reduce Cart Abandonment in India: 8 A/B Tests for D2C Brands](/blog/cart-abandonment-recovery-india-2026/).
 
 [Start for free →](https://app.pulsecro.com)

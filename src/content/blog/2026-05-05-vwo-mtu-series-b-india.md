@@ -139,6 +139,6 @@ At Series B, your experiments are moving from "does this button colour matter?" 
 
 A tool that bills you more as you run more experiments is misaligned with a high-velocity testing culture. A tool that charges a flat ₹1,856/month removes cost as a variable.
 
-If you are receiving a VWO renewal quote that does not match your growth budget, that is a reasonable time to evaluate the market. For a full comparison of VWO vs Optimizely vs the alternatives built for Indian startups, see [VWO vs Optimizely in 2026: Which Is Better for Indian Startups?](/blog/vwo-vs-optimizely-india-2026/)
+If you are receiving a VWO renewal quote that does not match your growth budget, that is a reasonable time to evaluate the market. For a full comparison of VWO vs Optimizely vs the alternatives built for Indian startups, see [VWO vs Optimizely in 2026: Which Is Better for Indian Startups?](/blog/2026-05-06-vwo-vs-optimizely-india-2026/)
 
 [See how Pulse CRO pricing compares to VWO](https://app.pulsecro.com/auth/sign-up) — flat $20/month, no MTU billing, no surprises.

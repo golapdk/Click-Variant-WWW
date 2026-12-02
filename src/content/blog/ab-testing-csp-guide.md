@@ -34,7 +34,7 @@ Four directives decide whether a testing tool works. If a specific one isn't set
 | `connect-src` | `fetch`, `XHR`, WebSocket and `sendBeacon` endpoints | Your tool's data / API domain |
 | `img-src` | Image and tracking-pixel sources | Any asset or pixel domain the tool loads |
 
-The two that catch teams off guard are `style-src` and `connect-src`. Variants are mostly CSS, so a policy that allows the script but forbids inline styles will load the tool and still show the wrong page. And `connect-src` is what lets the tool send exposure and conversion events back to its API — block it and the test appears to run while quietly recording nothing, the same data-integrity trap you hit with a mis-scoped [cookieless setup under India's DPDP Act](https://pulsecro.com/blog/cookieless-ab-testing-dpdp-india/).
+The two that catch teams off guard are `style-src` and `connect-src`. Variants are mostly CSS, so a policy that allows the script but forbids inline styles will load the tool and still show the wrong page. And `connect-src` is what lets the tool send exposure and conversion events back to its API — block it and the test appears to run while quietly recording nothing, the same data-integrity trap you hit with a mis-scoped [cookieless setup under India's DPDP Act](https://pulsecro.com/blog/2026-05-04-cookieless-ab-testing-dpdp-india/).
 
 ## nonce vs hash vs 'unsafe-inline': the honest security trade-off
 
@@ -44,7 +44,7 @@ Because variants rely on inline styles, you have three ways to permit them — a
 - **Nonce** — a random token you generate fresh on every response and attach both to the policy (`style-src 'nonce-abc123'`) and to each allowed inline block. Attackers can't guess the next request's token, so their injection is refused while your tool's is allowed. It's the standard modern approach.
 - **Hash** — a `sha256` fingerprint of a specific inline block's exact contents. Ideal for static, unchanging snippets; awkward for a visual editor that generates styles on the fly, since any change breaks the hash.
 
-The honest catch: nonces and hashes are safer, but a visual editor injects styles dynamically, so the tool itself has to support nonce propagation for them to work — and not every tool does. This is why framework teams doing [A/B testing on React apps](https://pulsecro.com/blog/ab-testing-react-apps-2026/), where a strict nonce-based CSP is common, should confirm nonce support before committing. One accurate detail worth knowing: when a nonce or hash is present, modern browsers ignore `'unsafe-inline'` entirely, so you can't quietly rely on both at once.
+The honest catch: nonces and hashes are safer, but a visual editor injects styles dynamically, so the tool itself has to support nonce propagation for them to work — and not every tool does. This is why framework teams doing [A/B testing on React apps](https://pulsecro.com/blog/2026-05-04-ab-testing-react-apps-2026/), where a strict nonce-based CSP is common, should confirm nonce support before committing. One accurate detail worth knowing: when a nonce or hash is present, modern browsers ignore `'unsafe-inline'` entirely, so you can't quietly rely on both at once.
 
 ## Debugging with Report-Only mode and the console
 
@@ -67,6 +67,6 @@ Before you publish a test on any CSP-protected site, confirm all six:
 
 ## Where Pulse CRO fits — and why CSP is a 2026 selection criterion
 
-CSP-friendliness has quietly become a genuine tool-selection test, right alongside anti-flicker behaviour. A [no-code testing tool](https://pulsecro.com/blog/no-code-ab-testing-guide/) is only no-code if a developer doesn't have to fight the security layer for a week first. Pulse CRO ships a lightweight JS SDK built to work behind a strict policy: you allowlist the Pulse CRO script domain in `script-src` and its API domain in `connect-src`, and you're testing — from the free plan, with Pro at $20/month (₹1,856). This matters more in India and SEA, where 80%+ of traffic is mobile on variable networks: a blocked variant and a flickering one both cost you conversions you can least afford to lose, and both are configuration problems, not reasons to stop testing.
+CSP-friendliness has quietly become a genuine tool-selection test, right alongside anti-flicker behaviour. A [no-code testing tool](https://pulsecro.com/blog/2026-05-04-no-code-ab-testing-guide/) is only no-code if a developer doesn't have to fight the security layer for a week first. Pulse CRO ships a lightweight JS SDK built to work behind a strict policy: you allowlist the Pulse CRO script domain in `script-src` and its API domain in `connect-src`, and you're testing — from the free plan, with Pro at $20/month (₹1,856). This matters more in India and SEA, where 80%+ of traffic is mobile on variable networks: a blocked variant and a flickering one both cost you conversions you can least afford to lose, and both are configuration problems, not reasons to stop testing.
 
 Ship your next test behind a strict CSP without the guesswork — start free at [pulsecro.com](https://pulsecro.com).

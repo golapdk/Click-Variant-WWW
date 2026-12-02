@@ -144,4 +144,4 @@ The Indonesian ecommerce market is large enough that even small conversion impro
 
 [Try Pulse CRO free →](https://app.pulsecro.com) · [Calculate your conversion uplift →](/tools/revenue-uplift-calculator/)
 
-*Related reading: [CRO Tool Southeast Asia](/blog/cro-tool-southeast-asia/) · [Philippines CRO Guide 2026](/blog/cro-tool-philippines-2026/) · [Singapore CRO Guide](/blog/ab-testing-singapore-cro-guide-2026/) · [A/B Test Sample Size Calculator](/tools/sample-size-calculator/)*
+*Related reading: [CRO Tool Southeast Asia](/blog/cro-tool-southeast-asia-2026/) · [Philippines CRO Guide 2026](/blog/2026-05-06-cro-tool-philippines-2026/) · [Singapore CRO Guide](/blog/ab-testing-singapore-2026/) · [A/B Test Sample Size Calculator](/tools/sample-size-calculator/)*

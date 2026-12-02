@@ -21,7 +21,7 @@ A generic CRO checklist will tell you to test your hero headline, try a new CTA 
 
 This checklist is built for Indian conditions. Every test on this list is structured around how Indian buyers actually behave — not how US conversion research says they should behave.
 
-For Mumbai-specific tests (KYC flow, EMI display, SEBI trust signals), see [Conversion Rate Optimisation for Mumbai Startups](/blog/conversion-rate-optimization-mumbai/). For InsurTech-specific tests and IRDAI compliance, see [A/B Testing for Indian InsurTech Platforms](/blog/ab-testing-insurance-india/).
+For Mumbai-specific tests (KYC flow, EMI display, SEBI trust signals), see [Conversion Rate Optimisation for Mumbai Startups](/blog/2026-05-06-conversion-rate-optimization-mumbai/). For InsurTech-specific tests and IRDAI compliance, see [A/B Testing for Indian InsurTech Platforms](/blog/2026-05-06-ab-testing-insurance-india/).
 
 ---
 

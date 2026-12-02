@@ -78,7 +78,7 @@ You can't predict the next acquisition — nobody had "Statsig inside OpenAI" on
 - **Independence.** No acquirer's roadmap to serve, no fund's exit clock to beat.
 - **A tested export path.** A standing option to leave is your negotiating position at every renewal.
 
-Pulse CRO is built to pass its own screen: independent, with flat pricing printed on a public page — a free plan with visual A/B tests, exit-intent popups, heatmaps, and full significance reporting; Pro at $20/month (₹1,856); Pro Plus at $99 — and no traffic metering on any tier. That's consolidation-proof by construction: if the price is public, it can't quietly change; if there's no meter, it can't be redefined. For teams re-shortlisting after the shake-out, the [Statsig-for-marketing-teams comparison](https://pulsecro.com/blog/statsig-vs-pulsecro-marketing-2026/) covers what changes when your platform's owner isn't in the experimentation business.
+Pulse CRO is built to pass its own screen: independent, with flat pricing printed on a public page — a free plan with visual A/B tests, exit-intent popups, heatmaps, and full significance reporting; Pro at $20/month (₹1,856); Pro Plus at $99 — and no traffic metering on any tier. That's consolidation-proof by construction: if the price is public, it can't quietly change; if there's no meter, it can't be redefined. For teams re-shortlisting after the shake-out, the [Statsig-for-marketing-teams comparison](https://pulsecro.com/blog/2026-05-05-statsig-vs-pulsecro-marketing-2026/) covers what changes when your platform's owner isn't in the experimentation business.
 
 The wave isn't over — platforms with private-equity majorities eventually need exits of their own. Buy like the scoreboard will get longer.
 

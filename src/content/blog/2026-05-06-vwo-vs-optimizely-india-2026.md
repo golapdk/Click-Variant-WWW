@@ -55,7 +55,7 @@ VWO's pricing is MTU-based (Monthly Tracked Users). As your traffic grows, your 
 
 ### The Series B problem with VWO
 
-An Indian startup growing from 200K to 1M monthly visitors in 12 months (typical for a well-funded D2C or SaaS company) can see VWO renewal pricing rise several-fold against their original contract. This is by design — VWO's billing model captures a percentage of your traffic growth. For a detailed breakdown of how VWO MTU billing affects Indian Series B startups at different traffic levels, see [VWO MTU Billing: Why Indian Series B Startups Are Getting Surprised at Renewal](/blog/vwo-mtu-series-b-india/).
+An Indian startup growing from 200K to 1M monthly visitors in 12 months (typical for a well-funded D2C or SaaS company) can see VWO renewal pricing rise several-fold against their original contract. This is by design — VWO's billing model captures a percentage of your traffic growth. For a detailed breakdown of how VWO MTU billing affects Indian Series B startups at different traffic levels, see [VWO MTU Billing: Why Indian Series B Startups Are Getting Surprised at Renewal](/blog/2026-05-05-vwo-mtu-series-b-india/).
 
 ---
 

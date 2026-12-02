@@ -158,4 +158,4 @@ Each test takes 2–3 weeks at typical Indian D2C traffic volumes. At ₹1,856/m
 
 [Start testing BNPL checkout →](https://app.pulsecro.com) · [Calculate BNPL conversion impact →](/tools/revenue-uplift-calculator/)
 
-*Related reading: [Cart Abandonment India 2026](/blog/reduce-cart-abandonment-india-2026/) · [D2C CRO India 2026](/blog/cro-d2c-brands-india-2026/) · [Cookieless A/B Testing + DPDP India](/blog/cookieless-ab-testing-dpdp-india/) · [Conversion Rate Calculator](/tools/conversion-rate-calculator/)*
+*Related reading: [Cart Abandonment India 2026](/blog/cart-abandonment-recovery-india-2026/) · [D2C CRO India 2026](/blog/best-cro-practices-indian-d2c/) · [Cookieless A/B Testing + DPDP India](/blog/2026-05-04-cookieless-ab-testing-dpdp-india/) · [Conversion Rate Calculator](/tools/conversion-rate-calculator/)*

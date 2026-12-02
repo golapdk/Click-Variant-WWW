@@ -256,6 +256,6 @@ For Indian companies running on Tata-owned or Reliance infrastructure (JioSaavn,
 
 The GTM + Pulse CRO combination gives marketing teams the freedom to run tests without waiting for engineering bandwidth. In Indian B2B SaaS and D2C companies where engineering queues are long and sprint cycles are 2 weeks, GTM-managed testing snippets are the fastest path to a continuous experimentation program.
 
-[Install Pulse CRO via GTM →](https://app.pulsecro.com) · [Read the full implementation guide →](https://pulsecro.com/docs)
+[Install Pulse CRO via GTM →](https://app.pulsecro.com) · [Read the full implementation guide →](/help/install-with-google-tag-manager/)
 
-*Related reading: [A/B Testing React Apps 2026](/blog/ab-testing-react-apps-2026/) · [No-Code A/B Testing Guide](/blog/no-code-ab-testing-guide/) · [Cookieless A/B Testing India](/blog/cookieless-ab-testing-dpdp-india/) · [A/B Test Duration Calculator](/tools/ab-test-duration-calculator/)*
+*Related reading: [A/B Testing React Apps 2026](/blog/2026-05-04-ab-testing-react-apps-2026/) · [No-Code A/B Testing Guide](/blog/2026-05-04-no-code-ab-testing-guide/) · [Cookieless A/B Testing India](/blog/2026-05-04-cookieless-ab-testing-dpdp-india/) · [A/B Test Duration Calculator](/tools/ab-test-duration-calculator/)*

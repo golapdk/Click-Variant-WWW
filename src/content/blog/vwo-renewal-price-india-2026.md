@@ -153,4 +153,4 @@ The VWO renewal problem in India is real and getting worse as more companies hit
 
 [Start a free Pulse CRO trial →](https://app.pulsecro.com) · [Calculate your CRO ROI →](/tools/revenue-uplift-calculator/)
 
-*Related reading: [VWO Alternative India 2026](/blog/vwo-alternative-india-2026/) · [Cheapest A/B Testing Tool 2026](/blog/cheapest-ab-testing-tool-2026/) · [GrowthBook vs Pulse CRO](/blog/growthbook-vs-pulsecro-comparison-2026/)*
+*Related reading: [VWO Alternative India 2026](/blog/vwo-alternative-india-2026/) · [Cheapest A/B Testing Tool 2026](/blog/2026-04-13-cheapest-ab-testing-tool-2026/) · [GrowthBook vs Pulse CRO](/blog/2026-05-05-growthbook-vs-pulsecro-comparison-2026/)*
