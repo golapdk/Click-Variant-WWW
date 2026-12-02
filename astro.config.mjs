@@ -4,6 +4,7 @@ import sitemap from '@astrojs/sitemap';
 
 export default defineConfig({
   site: 'https://pulsecro.com',
+  redirects: { '/pricing': '/plans-and-pricing/' },
   integrations: [
     tailwind(),
     sitemap({
