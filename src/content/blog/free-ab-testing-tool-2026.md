@@ -1,184 +1,192 @@
 ---
-title: "Best Free A/B Testing Tools in 2026 (And What You Actually Get for Free)"
-description: "Looking for a free A/B testing tool? Here's what's actually free in 2026 — and what the real trade-offs are before you commit."
+title: "Best Free A/B Testing Tools for 2027: An Honest List"
+seoTitle: "Best Free A/B Testing Tools for 2027 (Honest List)"
+description: "Which A/B testing tools are really free going into 2027? GrowthBook, PostHog, PulseCRO and Microsoft Clarity compared, plus which big names have no free plan."
 pubDate: 2026-04-16
+updatedDate: 2026-12-03
 author: "PulseCRO Team"
 tags: ["a/b testing", "free", "cro", "tools", "comparison"]
 image: /blog/images/free-ab-testing-tool-2026.webp
 imageAlt: "Best Free A/B Testing Tools in 2026 (And What You Actually Get for Free)"
 faqs:
-  - q: "Is there a truly free A/B testing tool in 2026?"
-    a: "Yes. PulseCRO offers a permanent free plan with 1 active experiment, 10,000 monthly events, visual editor, and real-time analytics. No credit card required, no trial expiry. GrowthBook is also free but requires self-hosting and developer setup."
-  - q: "What happened to VWO's free plan?"
-    a: "VWO no longer offers a free plan (as of April 2026). Its pricing and packaging have changed in recent years with an enterprise focus, and its SMB pricing started at ~$199/month as of April 2026."
-  - q: "What can I do with PulseCRO's free plan?"
-    a: "PulseCRO's free plan includes: 1 workspace, 1 container (website), 1 active experiment at a time, 10,000 events per month, visual editor, A/B tests, real-time analytics, and exit-intent popups. It's sufficient for teams running one experiment at a time on a single site."
-  - q: "When should I upgrade from a free A/B testing plan?"
-    a: "Upgrade when you need to run more than 1 experiment simultaneously, exceed 10,000 monthly events, or test across multiple websites. PulseCRO's Pro plan at $20/month supports 20 simultaneous experiments, 200,000 events, and 5 workspaces."
-seoTitle: "Best Free A/B Testing Tools in 2026"
+  - q: "What is the best free A/B testing tool for 2027?"
+    a: "It depends on who will run the tests. If developers will set up tests in code, GrowthBook (open source, self-hosted or cloud free tier) and PostHog (free monthly allowance) are strong choices. If marketers want to change pages without code, PulseCRO's free plan gives you 1 live experiment plus 1 heatmap and 10,000 events a month with a visual editor."
+  - q: "Is Microsoft Clarity an A/B testing tool?"
+    a: "No. Clarity is a free heatmap and session recording tool. It shows where people click and where they get stuck, but it cannot split traffic between two versions of a page. Many teams use it alongside a separate A/B testing tool."
+  - q: "Do Optimizely or VWO have a free plan for A/B testing?"
+    a: "Optimizely is sold on custom quotes and has no free plan for web experimentation. VWO's packaging has changed several times, so check its pricing page for what, if anything, is free today. Neither is a realistic free option for a small team that wants to run ongoing tests."
+  - q: "What do I get on PulseCRO's free plan?"
+    a: "1 live experiment plus 1 heatmap, 10,000 events a month, 10,000 heatmap clicks a month, 1 website, the visual editor, exit-intent popups, an inline form builder (up to 3 fields), and full analytics and reports. No credit card is needed."
+  - q: "When should I move off a free plan?"
+    a: "When you want to run several tests at once, when your traffic goes past the free event limit, or when you need things like audience targeting, redirect tests or report exports. PulseCRO Pro is $20 a month (₹1,856) for 20 live experiments and 200,000 events a month."
 ---
 
-"Free" is the most searched word in the A/B testing tool category — and the most misleading.
+Most "free A/B testing tool" lists are out of date. Google Optimize, the tool many of them were written around, shut down in September 2023. Others list enterprise tools that have never had a usable free plan.
 
-Google Optimize was free. It's gone. VWO had a free plan. As of April 2026, it no longer does. The "free" tier is the first thing that disappears when a tool gets acquired or raises prices.
+This list sticks to what you can actually use for free going into 2027, including tools that compete with us. Where a detail could change, we say "as of late 2026". Always check the vendor's pricing page before you commit.
 
-That said, genuinely useful free A/B testing tools exist in 2026. This guide covers what's actually free, what the limitations are, and when free stops working.
+## The short answer
 
----
+| Tool | Free option | Who it suits | Main catch |
+|---|---|---|---|
+| GrowthBook | Open source, self-hosted. Cloud free tier. | Developer-led teams | Tests are mostly set up in code |
+| PostHog | Free monthly usage allowance | Product teams already tracking events | Usage-based, needs SDK set-up |
+| PulseCRO | Free plan: 1 live experiment + 1 heatmap, 10,000 events/month | Marketers and founders who want no-code tests, popups and heatmaps | One live test at a time on Free |
+| Microsoft Clarity | Completely free | Anyone who wants heatmaps and recordings | Not an A/B testing tool |
+| Optimizely | No free plan | Large companies | Custom enterprise pricing |
+| VWO | Check current pricing | Mid-size and larger teams | Free options have changed over time |
 
-## What "Free" Actually Means for A/B Testing Tools
+## What "free" can mean
 
-Before getting into specific tools, understand the three ways "free" is structured:
+Before you compare tools, know which kind of free you are looking at.
 
-**1. Freemium** — The core product is free. Advanced features cost money. You can get real value without paying, but there's a ceiling.
+- **Free plan (freemium).** You can use the product for as long as you like within limits. You pay when you need more.
+- **Free trial.** The full product for a fixed number of days. After that, you pay or lose access. This is not a free tool.
+- **Open source.** The code is free to run on your own servers. You pay in server costs and the time it takes to set up and maintain.
 
-**2. Free trial** — Full product for 14–30 days. After that, pay or lose access.
+All three can be fine. The mistake is picking a free trial and building your testing routine on it.
 
-**3. Open source** — The software is free to download and self-host. You pay for infrastructure, setup time, and maintenance.
+## 1. GrowthBook: best free option for developers
 
-Each model has different trade-offs. Know which type you're looking at before signing up.
+GrowthBook is an open-source feature flagging and experimentation platform. You can run it on your own servers at no licence cost, or use GrowthBook Cloud, which has a free tier with limits on seats and features (as of late 2026).
 
----
+**What you get for free**
 
-## The Best Free A/B Testing Tools in 2026
+- Feature flags and A/B tests through SDKs for most popular languages and frameworks
+- Analysis that can run on top of your own data warehouse
+- Full control of your data if you self-host
 
-### 1. PulseCRO — Best Freemium with Full Analytics
+**What it really costs**
 
-**Free tier:** Yes — 1 active experiment at a time, full analytics, statistical significance (Bayesian + frequentist), sample size calculator
+- If you self-host: server costs and developer time for set-up, upgrades and monitoring
+- If you use the cloud free tier: the limits of that tier, and a paid plan once you outgrow it
 
-**What's included for free:**
-- Run A/B tests (one active experiment at a time)
-- Visual editor to create variants without code
-- Full conversion tracking and reports
-- Real-time statistical significance calculations
-- Sample size calculator to know when to stop
+**Best for:** teams where engineers own experimentation and already have event data in a warehouse.
 
-**What's paid (Pro at $20/month):**
-- CSV/PDF export of results
-- Shareable report links
-- Funnel analysis
-- Heatmaps
-- Audience rules and redirect experiments
+**Not ideal for:** a marketer who wants to change a headline and start a test the same afternoon. GrowthBook is built around code and feature flags first.
 
-**The key angle:** PulseCRO's free plan doesn't hide your results. You can see everything — statistical significance, confidence intervals, conversion rates — for free. The paid features are about sharing, exporting, and advanced targeting. Not about seeing whether your test worked.
+## 2. PostHog: best free option if you already use product analytics
 
-This is intentional: "See everything for free. Export, share, and automate on Pro."
+PostHog is an open-source product analytics suite that includes feature flags and experiments. Its cloud version has a free monthly allowance, and you pay for usage above it (as of late 2026).
 
-[Start free at pulsecro.com](https://pulsecro.com)
+**What you get for free**
 
----
+- Experiments built on PostHog feature flags
+- Results measured against events you already track in PostHog
+- Product analytics, session replay and other tools in the same place, each with its own allowance
 
-### 2. GrowthBook — Best Free for Developers
+**What to watch**
 
-**Free tier:** Yes — fully open source, self-hosted
+- Pricing is usage-based. Check how experiments and flags are counted before you add them to a high-traffic site.
+- Tests are usually set up by developers through the SDK.
 
-**What's included for free:**
-- Feature flagging and A/B testing
-- Warehouse-native analytics (BigQuery, Redshift, Snowflake)
-- Bayesian and frequentist statistics
-- SDK for all major languages
+**Best for:** product and engineering teams who already use PostHog for analytics and want tests measured on the same events.
 
-**What you actually pay:**
-- Infrastructure costs (AWS/GCP server to host it)
-- Developer time to set it up and maintain it
-- GrowthBook Cloud (hosted version) starts at $29/month (as of April 2026)
+## 3. PulseCRO: best free option for no-code tests, popups and heatmaps
 
-**Best for:** Developer-led teams who want full control and have a data warehouse. Not for marketing teams who need a visual editor — GrowthBook is code-first.
+This is our product, so read this section with that in mind. Here is exactly what the free plan includes, taken from our [pricing page](/plans-and-pricing/).
 
-**Limitation:** No visual editor. Every test requires SDK implementation by a developer.
+**What you get for free**
 
----
+- 1 live experiment plus 1 heatmap at the same time
+- 10,000 events a month and 10,000 heatmap clicks a month
+- 1 website and 1 workspace
+- A/B tests built in the visual editor, with no code
+- Exit-intent popups
+- Standalone heatmaps (click and scroll maps)
+- Inline lead forms (up to 3 fields, 1,000 submissions per form)
+- Full analytics and reports, and you can declare a winner
 
-### 3. Mida.so — Best Free for Google Optimize Refugees
+**What needs Pro ($20 a month, or ₹1,856)**
 
-**Free tier:** Yes — 50 sessions/month limit on the free plan
+- Up to 20 live experiments and 200,000 events a month
+- Redirect (split URL) tests and scheduled experiments
+- Audience targeting rules
+- Funnel analysis, report export and sharing
+- Heatmap overlay on A/B test results
+- All four popup triggers on popup templates (Free has time delay only on templates)
 
-**What's included for free:**
-- Visual A/B testing
-- Basic conversion tracking
-- Lightweight script (fast)
+Pro has a 14-day free trial with no credit card. Pro Plus is $99 a month (₹9,188) for unlimited experiments and events.
 
-**Limitation:** 50 sessions/month is extremely low — a medium-traffic page can hit that in hours. The free tier is essentially a trial to test the product, not a sustainable free tier for real tests.
+**Best for:** founders, marketers and small teams who want to test page changes, add an exit popup and see a heatmap from one snippet, without waiting on a developer.
 
-**Best for:** Getting a feel for the tool before committing. Not for running meaningful experiments.
+**Not ideal for:** teams who need to test deep inside app logic or on the server. A flag-based tool like GrowthBook or PostHog fits that better.
 
----
+To see how the two approaches differ, read our [GrowthBook vs PulseCRO comparison](/blog/2026-05-05-growthbook-vs-pulsecro-comparison-2026/).
 
-### 4. Microsoft Clarity — Free, but Not an A/B Testing Tool
+## 4. Microsoft Clarity: free heatmaps, but no A/B testing
 
-**Free tier:** Yes — entirely free
+Clarity is a free heatmap and session recording tool from Microsoft. It is genuinely free, with no paid tier to upgrade to (as of late 2026).
 
-**What it does:** Session recordings, heatmaps, scroll maps. Tells you WHERE users click and drop off — but doesn't let you test changes.
+**What it does well**
 
-**Why it's on this list:** Many teams use Clarity as a free complement to A/B testing. You use Clarity to identify what to test, then use an A/B testing tool to test it.
+- Click heatmaps and scroll maps
+- Session recordings
+- Signals for frustrated behaviour, such as repeated clicks on something that does not respond
 
-**Use together:** Clarity shows you, say, that most users abandon your form at the third field. PulseCRO's free plan tests removing that field. Combined, you have a diagnosis + treatment for free.
+**What it does not do:** it cannot split traffic or test one version of a page against another. It tells you where the problem might be. You still need a testing tool to check whether your fix works.
 
----
+A common free setup is Clarity for recordings plus a free A/B testing plan for the test itself. Our post on [using Microsoft Clarity with PulseCRO](/blog/microsoft-clarity-pulse-cro-integration-2026/) walks through that.
 
-### 5. Optimizely / VWO — No Longer Free
+## 5. Optimizely and VWO: no realistic free option
 
-**Status:** Both discontinued free tiers in 2024–2026. Optimizely is enterprise-only ($50k+/year as of April 2026). VWO's free plan is gone.
+These two come up in almost every list, so it is worth being clear.
 
-Mentioning these because many "best free A/B testing tools" articles still list them with outdated information. Do not waste time on Optimizely or VWO if you need a free option.
+- **Optimizely** sells its web experimentation product on custom quotes aimed at large companies. There is no free plan for A/B testing.
+- **VWO** has changed its plans and packaging several times. Check its pricing page for what, if anything, is free when you read this, and what limits apply.
 
----
+Both are capable tools. They are just not the answer if your budget is zero. If you are weighing them for later, see [VWO vs Optimizely](/blog/2026-05-06-vwo-vs-optimizely-india-2026/).
 
-## The Real Question: Is a Free A/B Testing Tool Enough?
+## What about Google Optimize?
 
-Depends on your situation.
+Google Optimize shut down in September 2023. Google has not released a free A/B testing tool to replace it. If you still have old Optimize snippets on your site, remove them. Our [Google Optimize alternatives guide](/blog/google-optimize-alternative-2026/) covers the options.
 
-**Free is enough if:**
-- You're a startup or early-stage product validating whether A/B testing is worth your time
-- You have a small team and low traffic — paid features like CSV export or heatmaps aren't essential yet
-- You want to prove ROI to your team before budgeting for a tool
+## How to choose in two minutes
 
-**Free isn't enough when:**
-- You need to share results with stakeholders (requires export or shareable links)
-- You want heatmaps to understand where to run tests (heatmaps are paid on most tools)
-- You need funnel-level analysis (which step in a multi-step flow is converting worst)
-- You're running more complex audience-targeted experiments
+**Will a developer set up every test?**
+Choose GrowthBook if you want open source and your own warehouse. Choose PostHog if you already use it for analytics.
 
-For most teams, the moment the tool proves its value — by showing you that a variant improved your conversion rate — the $20/month Pro tier pays for itself within the first month.
+**Will a marketer or founder run the tests without code?**
+Choose a tool with a visual editor and a free plan, such as PulseCRO.
 
----
+**Do you only want to see what visitors do, not test changes yet?**
+Start with Microsoft Clarity, or the free standalone heatmap in PulseCRO.
 
-## What Happened to Google Optimize (Free)?
+**Do you need SSO, contracts and a named account manager?**
+Free plans will not cover that. Budget for an enterprise tool.
 
-Google Optimize shut down in September 2023 after 6 years. It was the most widely used free A/B testing tool globally and its shutdown created the market that alternatives like PulseCRO, Mida, and GrowthBook are filling.
+## Is a free plan enough?
 
-If you were on Google Optimize: PulseCRO's free plan is the closest direct replacement. Same visual editor approach, full analytics, works on any website.
+For many small sites, yes. Free plans are enough when:
 
-Read our [full guide to Google Optimize alternatives](https://pulsecro.com/blog/google-optimize-alternative-2026/) for a detailed comparison.
+- You run one test at a time, which is often the right pace anyway
+- Your traffic fits within the usage limits
+- You are still proving to yourself or your team that testing is worth the effort
 
----
+You will outgrow free when:
 
-## How to Pick: The Quick Decision Tree
+- You want several tests running on different pages at once
+- You need to target tests at certain visitors, such as mobile only or returning visitors
+- You need to share or export results for other people
+- Your traffic goes past the free usage limits
 
-**Do you have a developer who will set up the tool?**
-→ GrowthBook (free, open source, full control)
+One more point: a free tool does not fix a traffic problem. If your page gets a few hundred visitors a month, no tool can make a small test finish quickly. Read [how to A/B test with low traffic](/blog/ab-testing-low-traffic-startups/) before you start, and use the [sample size calculator](/tools/sample-size-calculator/) to check whether a test can finish in a sensible time.
 
-**Do you need a visual editor (no code)?**
-→ PulseCRO free tier (1 active experiment, full analytics free)
+## Before you sign up for any free tool
 
-**Do you need heatmaps + session recordings?**
-→ Microsoft Clarity (free) for recordings + PulseCRO Pro ($20/mo) for testing — costs $20/month total
+Check these five things on the vendor's pricing page:
 
-**Are you migrating from Google Optimize?**
-→ PulseCRO (closest equivalent to Optimize's visual editor approach)
+1. **Is it a plan or a trial?** Look for an end date.
+2. **What is the usage limit?** Events, visitors, sessions or flag requests, and what happens when you hit it.
+3. **Who can set up a test?** Code only, or a visual editor too.
+4. **Can you see full results?** Some free plans hide statistics or reports.
+5. **How do you leave?** Can you export your data, and how hard is the snippet or SDK to remove?
 
-**Do you need enterprise features (SSO, dedicated support, SLA)?**
-→ Budget for VWO or Convert.com — free options won't meet enterprise requirements
+## Bottom line
 
----
+- **Developers with a warehouse:** GrowthBook, self-hosted or cloud free tier.
+- **Teams already on PostHog:** PostHog experiments within the free allowance.
+- **Marketers and founders who want no-code tests, popups and heatmaps:** PulseCRO's free plan.
+- **Heatmaps and recordings only:** Microsoft Clarity.
 
-## The Bottom Line on Free A/B Testing
-
-In 2026, the best free A/B testing tools are:
-1. **PulseCRO free tier** — full analytics, no hidden results, visual editor
-2. **GrowthBook open source** — for developer teams who want self-hosted control
-3. **Microsoft Clarity** — for session recordings alongside A/B testing
-
-"Free" is a valid starting point. Use it to prove value, then upgrade when you need to share results, run more sophisticated targeting, or scale your testing programme.
-
-[Start free at pulsecro.com — no credit card required](https://pulsecro.com)
+If you want to try the no-code route, you can [start PulseCRO free](https://app.pulsecro.com/auth/sign-up) with no credit card. The [first 10 minutes guide](/help/first-10-minutes/) shows how to install the snippet and start your first test.
