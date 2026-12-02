@@ -19,7 +19,7 @@ Your account, websites, experiences, results, heatmap clicks and leads are store
 | Razorpay | Payments in Indian rupees | Billing details you enter at checkout (we never see card numbers) |
 | Google Analytics / Tag Manager | Visit statistics on pulsecro.com (the marketing site only, after consent) | Pages visited on pulsecro.com |
 
-The snippet on **your** website sends events to PulseCRO. It only sends experiment data to Google Analytics 4 or Segment if you connect them yourself in the website's Settings → Analytics Integrations.
+The snippet on **your** website sends events to PulseCRO. If your page already runs Google Tag Manager or Google Analytics, the snippet also adds experiment events to them, so they land in your own Google account (see [Google Analytics 4](/help/google-analytics-4/)). Server-side forwarding to GA4 or Segment only happens if you connect them in the website's Settings → Analytics Integrations.
 
 ## Your visitors' data
 
