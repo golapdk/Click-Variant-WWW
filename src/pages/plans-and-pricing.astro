@@ -160,7 +160,7 @@ const faqItems = [
   },
   {
     q: 'What counts as an "event"?',
-    a: 'An event is recorded each time a visitor loads a page where one of your active experiments is running. Visitors on pages with no active experiment are not counted. Form submissions and heatmap clicks are counted separately under their own limits.',
+    a: 'An event is one tracking message from a page where an experiment is running: a page view, a goal (a click, form or scroll), or a popup being shown or clicked. Most page views create about 1–3. Pages with nothing running send nothing. Form and popup submissions are always saved, even over the limit, and heatmap clicks have their own limit.',
   },
   {
     q: 'What is the inline form builder?',
@@ -307,7 +307,7 @@ const productSchema = {
             <div class={`relative rounded-2xl bg-white border-2 flex flex-col ${plan.cardBorder} ${plan.cardShadow} ${plan.popular ? 'lg:scale-[1.02]' : ''}`}>
               {plan.popular && (
                 <div class="absolute -top-4 left-1/2 -translate-x-1/2">
-                  <span class="text-white text-xs font-bold px-5 py-1.5 rounded-full shadow-lg" style="background: linear-gradient(to right, #943ff0, #7c3aed)">⭐ Most Popular</span>
+                  <span class="text-white text-xs font-bold px-5 py-1.5 rounded-full shadow-lg" style="background: linear-gradient(to right, #943ff0, #7c3aed)">⭐ Best for most sites</span>
                 </div>
               )}
 
@@ -366,6 +366,35 @@ const productSchema = {
         </div>
       </div>
     </section>
+
+    <!-- Which plan fits: rough events estimate -->
+    <section class="py-14 bg-white">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="rounded-2xl border border-gray-200 p-6 sm:p-8">
+          <h2 class="text-2xl font-extrabold text-[#29294c] mb-2">Which plan fits your traffic?</h2>
+          <p class="text-sm text-gray-600 mb-5">Page views per month on the pages where you'll run tests or popups (not your whole site).</p>
+          <div class="flex flex-wrap items-center gap-3">
+            <input id="pv" type="number" min="0" step="500" value="3000" inputmode="numeric"
+                   class="w-40 rounded-xl border border-gray-300 px-4 py-2.5 text-base" aria-label="Page views per month" />
+            <span class="text-sm text-gray-500">page views / month</span>
+          </div>
+          <p id="pv-out" class="mt-5 text-base text-gray-800" aria-live="polite"></p>
+          <p class="mt-2 text-xs text-gray-500">Rough guide: about 2 events per page view. Over the limit your site keeps working; we just stop recording until next month.</p>
+          <p class="mt-4 text-sm text-gray-600">Have a founder or promo code? Sign up free, then redeem it in <strong>Settings → Billing</strong>.</p>
+        </div>
+      </div>
+    </section>
+    <script is:inline>
+      (function () {
+        var input = document.getElementById('pv'), out = document.getElementById('pv-out');
+        function show() {
+          var ev = Math.max(0, Number(input.value) || 0) * 2;
+          var plan = ev <= 10000 ? 'Free ($0)' : ev <= 200000 ? 'Pro ($20/month)' : 'Pro Plus ($99/month)';
+          out.innerHTML = 'About <strong>' + ev.toLocaleString('en-US') + ' events</strong> a month → <strong>' + plan + '</strong> fits.';
+        }
+        input.addEventListener('input', show); show();
+      })();
+    </script>
 
     <!-- Visual "What you can do" section -->
     <section class="py-20 bg-white">
