@@ -26,7 +26,18 @@
         <p class="text-lg text-gray-300 leading-relaxed mb-8 max-w-lg">
           Heatmaps, exit-intent popups, lead forms and A/B tests for any website. Paste one line of code, or add it with WordPress, Shopify or Google Tag Manager.
         </p>
-        <p class="text-sm font-medium text-gray-200 -mt-5 mb-8">For founders, marketers and agencies without a developer.</p>
+        <p id="hero-for" class="text-sm font-medium text-gray-200 -mt-5 mb-8">For founders, marketers and agencies without a developer.</p>
+        <script is:inline>
+          // Match the "who it's for" line to where the visitor came from (UTM or our blog); default text stays for everyone else.
+          (function () {
+            var el = document.getElementById('hero-for'); if (!el) return;
+            var q = new URLSearchParams(location.search), tag = [q.get('utm_campaign'), q.get('utm_content'), q.get('utm_term')].join(' ').toLowerCase();
+            var fromBlog = /pulsecro\.com\/blog\//.test(document.referrer);
+            if (/shop|store|ecom|d2c|commerce/.test(tag)) el.textContent = 'Built for online stores: find what stops people buying on your product and cart pages.';
+            else if (/saas|b2b|startup/.test(tag)) el.textContent = 'Built for SaaS: see why visitors leave your pricing and sign-up pages.';
+            else if (fromBlog) el.textContent = 'You read about it on our blog. Now try it on your own site, free.';
+          })();
+        </script>
 
         <!-- Quick value props -->
         <div class="flex flex-wrap gap-3 mb-8">
