@@ -12,6 +12,7 @@ const plans = [
     name: 'Free',
     icon: '🌱',
     price: '$0',
+    inr: '₹0',
     period: 'forever',
     tagline: 'Try it out, no commitment',
     color: 'from-slate-500 to-gray-600',
@@ -19,19 +20,19 @@ const plans = [
     cardShadow: 'shadow-sm',
     popular: false,
     includes: [
-      { label: '1 workspace', ok: true },
-      { label: '1 container (website)', ok: true },
       { label: '1 live experiment + 1 heatmap', ok: true },
-      { label: '1 team member', ok: true },
       { label: '10,000 events / month', ok: true },
       { label: '10,000 heatmap clicks / month', ok: true },
+      { label: '1 workspace', ok: true },
+      { label: '1 container (website)', ok: true },
+      { label: '1 team member', ok: true },
       { label: 'Visual editor', ok: true },
       { label: 'A/B test type', ok: true },
       { label: 'Exit-intent popup', ok: true },
       { label: 'Popup template (time trigger)', ok: true },
       { label: 'Heatmap experiments (standalone)', ok: true },
       { label: 'Inline form builder (up to 3 fields)', ok: true },
-      { label: '1,000 form submissions / month', ok: true },
+      { label: '1,000 form submissions per form', ok: true },
       { label: 'Full analytics & reports', ok: true },
       { label: 'Declare winner', ok: true },
       { label: 'Popup template (all 4 triggers)', ok: false },
@@ -53,6 +54,7 @@ const plans = [
     name: 'Pro',
     icon: '🚀',
     price: '$20',
+    inr: '₹1,856',
     period: 'per month',
     tagline: 'For growing teams',
     color: 'from-[#943ff0] to-[#7c3aed]',
@@ -60,17 +62,17 @@ const plans = [
     cardShadow: 'shadow-xl shadow-purple-200',
     popular: true,
     includes: [
-      { label: '5 workspaces', ok: true },
-      { label: '5 containers (websites)', ok: true },
       { label: '20 live experiments + 1 heatmap', ok: true },
-      { label: '5 team members', ok: true },
       { label: '200,000 events / month', ok: true },
       { label: '200,000 heatmap clicks / month', ok: true },
+      { label: '5 workspaces', ok: true },
+      { label: '5 containers (websites)', ok: true },
+      { label: '5 team members', ok: true },
       { label: 'Visual editor + HTML editor', ok: true },
       { label: 'All experiment types', ok: true },
       { label: 'Popup template (all 4 triggers)', ok: true },
       { label: 'Inline forms (unlimited fields)', ok: true },
-      { label: '10,000 form submissions / month', ok: true },
+      { label: '10,000 form submissions per form', ok: true },
       { label: 'Multi-step forms', ok: true },
       { label: 'Form CAPTCHA protection', ok: true },
       { label: 'Form webhooks & email notifications', ok: true },
@@ -93,6 +95,7 @@ const plans = [
     name: 'Pro Plus',
     icon: '✨',
     price: '$99',
+    inr: '₹9,188',
     period: 'per month',
     tagline: 'Unlimited power + AI',
     color: 'from-[#f15162] to-[#f4705a]',
@@ -100,12 +103,12 @@ const plans = [
     cardShadow: 'shadow-sm',
     popular: false,
     includes: [
-      { label: 'Unlimited workspaces', ok: true },
-      { label: 'Unlimited containers', ok: true },
       { label: 'Unlimited active experiments', ok: true },
-      { label: 'Unlimited team members', ok: true },
       { label: 'Unlimited events / month', ok: true },
       { label: 'Unlimited heatmap clicks / month', ok: true },
+      { label: 'Unlimited workspaces', ok: true },
+      { label: 'Unlimited containers', ok: true },
+      { label: 'Unlimited team members', ok: true },
       { label: 'Everything in Pro', ok: true },
       { label: 'Unlimited form submissions', ok: true },
       { label: 'Progressive profiling on forms', ok: true },
@@ -134,7 +137,7 @@ const comparison = [
   { feature: 'Heatmap (standalone)',            free: '✓ Free',               pro: '✓',                      plus: '✓' },
   { feature: 'Heatmap overlay on A/B results',  free: '—',                    pro: '✓',                      plus: '✓' },
   { feature: 'Inline form builder',             free: '✓ (3 fields max)',      pro: '✓ Unlimited fields',     plus: '✓ Unlimited' },
-  { feature: 'Form submissions / month',        free: '1,000',                pro: '10,000',                 plus: 'Unlimited' },
+  { feature: 'Form submissions (per form)',     free: '1,000',                pro: '10,000',                 plus: 'Unlimited' },
   { feature: 'Multi-step forms',                free: '—',                    pro: '✓',                      plus: '✓' },
   { feature: 'Form CAPTCHA protection',         free: '—',                    pro: '✓',                      plus: '✓' },
   { feature: 'Webhooks & email notifications',  free: '—',                    pro: '✓',                      plus: '✓' },
@@ -160,6 +163,10 @@ const faqItems = [
   {
     q: 'What counts as an "event"?',
     a: 'An event is one tracking message from a page where an experiment is running: a page view, a goal (a click, form or scroll), or a popup being shown or clicked. Most page views create about 1–3. Pages with nothing running send nothing. Form and popup submissions are always saved, even over the limit, and heatmap clicks have their own limit.',
+  },
+  {
+    q: 'What happens when I reach my monthly limit?',
+    a: 'Your website keeps working normally and everything you have running keeps showing to visitors. PulseCRO just stops recording new events (or heatmap clicks) until the next month starts, or until you upgrade. Form and popup leads are always saved, even over the limit.',
   },
   {
     q: 'What is the inline form builder?',
@@ -303,6 +310,12 @@ import CompareTable from '../components/CompareTable.astro';
     <!-- Pricing cards -->
     <section class="py-20 bg-gray-50">
       <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-center mb-10" role="group" aria-label="Currency">
+          <div class="inline-flex rounded-xl bg-white border border-gray-200 p-1 text-sm font-semibold">
+            <button type="button" data-cur="usd" class="cur-btn px-4 py-1.5 rounded-lg">USD $</button>
+            <button type="button" data-cur="inr" class="cur-btn px-4 py-1.5 rounded-lg">INR ₹</button>
+          </div>
+        </div>
         <div class="grid md:grid-cols-3 gap-6 lg:gap-8 items-start">
           {plans.map(plan => (
             <div class={`relative rounded-2xl bg-white border-2 flex flex-col ${plan.cardBorder} ${plan.cardShadow} ${plan.popular ? 'lg:scale-[1.02]' : ''}`}>
@@ -324,7 +337,7 @@ import CompareTable from '../components/CompareTable.astro';
 
                 <!-- Price -->
                 <div class="flex items-baseline gap-1.5 mb-1">
-                  <span class="text-5xl font-black text-[#29294c]">{plan.price}</span>
+                  <span class="text-5xl font-black text-[#29294c]" data-usd={plan.price} data-inr={plan.inr}>{plan.price}</span>
                   {plan.period !== 'forever' && <span class="text-sm text-gray-500">/{plan.period}</span>}
                   {plan.period === 'forever' && <span class="text-sm text-gray-500">/ forever</span>}
                 </div>
@@ -365,8 +378,22 @@ import CompareTable from '../components/CompareTable.astro';
             </div>
           ))}
         </div>
+        <p class="text-center text-sm text-gray-600 mt-10">Agency or need more than Pro Plus? <a href="/request-demo/" class="font-semibold text-[#943ff0] hover:underline">Talk to us</a> about many client websites and custom terms.</p>
+        <p class="text-center text-xs text-gray-500 mt-2">Payments are processed securely by Razorpay. Indian customers are billed in rupees.</p>
       </div>
     </section>
+    <script is:inline>
+      // Currency toggle: rupees by default for visitors whose browser time zone is India, dollars otherwise.
+      (function () {
+        var tz = ''; try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
+        function set(cur) {
+          document.querySelectorAll('[data-usd]').forEach(function (el) { el.textContent = el.getAttribute('data-' + cur); });
+          document.querySelectorAll('.cur-btn').forEach(function (b) { var on = b.getAttribute('data-cur') === cur; b.classList.toggle('bg-[#943ff0]', on); b.classList.toggle('text-white', on); b.setAttribute('aria-pressed', on); });
+        }
+        document.querySelectorAll('.cur-btn').forEach(function (b) { b.addEventListener('click', function () { set(b.getAttribute('data-cur')); }); });
+        set(/^Asia\/(Kolkata|Calcutta)$/.test(tz) ? 'inr' : 'usd');
+      })();
+    </script>
 
     <!-- Which plan fits: rough events estimate -->
     <section class="py-14 bg-white">
