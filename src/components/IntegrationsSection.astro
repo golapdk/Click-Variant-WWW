@@ -62,6 +62,16 @@ const integrations = [
   },
 ];
 
+// Install steps: same wording as the dashboard setup wizard (ab-tool-angular setup-wizard platformSteps).
+const guides = [
+  { name: 'Any HTML site', steps: ['Open your site\'s HTML template.', 'Paste the snippet just before </head> on every page.', 'Publish, then press Verify in PulseCRO.'] },
+  { name: 'WordPress', steps: ['Install the free "WPCode" (Insert Headers and Footers) plugin.', 'Code Snippets → Header & Footer: paste the snippet into Header.', 'Save, then press Verify in PulseCRO.'] },
+  { name: 'Shopify', steps: ['Online Store → Themes → … → Edit code.', 'Open layout/theme.liquid and paste the snippet just before </head>.', 'Save, then press Verify in PulseCRO.'] },
+  { name: 'Google Tag Manager', steps: ['Tags → New → Custom HTML, paste the snippet.', 'Trigger: All Pages. Save and Submit (publish) the container.', 'Press Verify in PulseCRO.'] },
+  { name: 'Webflow', steps: ['Site settings → Custom code → Head code (paid site plan).', 'Paste the snippet, save, and publish the site.', 'Press Verify in PulseCRO.'] },
+  { name: 'Wix', steps: ['Settings → Custom code → Add custom code (Premium plan with a connected domain).', 'Paste the snippet, place it in Head, load on All pages.', 'Apply, then press Verify in PulseCRO.'] },
+  { name: 'React, Next.js, Vue', steps: ['Add the snippet to the <head> of your root HTML (index.html, _document or app.html).', 'Deploy. Page changes inside the app are picked up automatically.', 'Press Verify in PulseCRO.'] },
+];
 ---
 
 <section id="integrations" class="py-20 lg:py-28 bg-gray-50 overflow-hidden">
@@ -77,8 +87,16 @@ const integrations = [
           One snippet. <span class="gradient-text">Any website.</span>
         </h2>
         <p class="text-gray-600 leading-relaxed mb-8">
-          One snippet. Any framework. PulseCRO works on any website — WordPress, Shopify, custom-built React apps — whatever you're running.
+          PulseCRO works on any website: WordPress, Shopify, website builders and custom apps. Pick yours for the exact steps.
         </p>
+        <div class="space-y-2">
+          {guides.map(g => (
+            <details class="group bg-white rounded-xl border border-gray-200 px-4 py-3">
+              <summary class="cursor-pointer font-semibold text-brand-navy text-sm list-none flex justify-between items-center">{g.name}<span class="text-gray-400 group-open:rotate-180 transition-transform" aria-hidden="true">▾</span></summary>
+              <ol class="mt-2 ml-4 list-decimal text-sm text-gray-600 space-y-1">{g.steps.map(st => <li>{st}</li>)}</ol>
+            </details>
+          ))}
+        </div>
 
       </div>
       <!-- Right: Platform logos -->
@@ -86,7 +104,7 @@ const integrations = [
         <div class="bg-gradient-to-br from-brand-coral/5 to-brand-purple/5 rounded-3xl p-4">
           <div class="grid grid-cols-2 sm:grid-cols-3 gap-3">
             {integrations.map(({ name, color, path }) => (
-              <div class="bg-white rounded-xl p-4 shadow-sm border border-gray-100 flex flex-col items-center justify-center gap-2 hover:shadow-md transition-shadow aspect-square">
+              <div class="bg-white rounded-xl p-4 shadow-sm border border-gray-100 flex flex-col items-center justify-center gap-2 hover:shadow-md transition-shadow py-5">
                 <svg
                   viewBox="0 0 24 24"
                   width="32"
