@@ -65,7 +65,7 @@ const integrations = [
 // Install steps: same wording as the dashboard setup wizard (ab-tool-angular setup-wizard platformSteps).
 const guides = [
   { name: 'Any HTML site', steps: ['Open your site\'s HTML template.', 'Paste the snippet just before </head> on every page.', 'Publish, then press Verify in PulseCRO.'] },
-  { name: 'WordPress', steps: ['Install the free "WPCode" (Insert Headers and Footers) plugin.', 'Code Snippets → Header & Footer: paste the snippet into Header.', 'Save, then press Verify in PulseCRO.'] },
+  { name: 'WordPress', steps: ['Download the PulseCRO plugin (pulsecro.com/downloads/pulsecro-wordpress.zip) and upload it under Plugins → Add New → Upload.', 'Settings → PulseCRO: paste your site ID (looks like AB-123-C4-D5) and save.', 'Press Verify in PulseCRO. (Prefer WPCode? Paste the snippet into its Header box instead.)'] },
   { name: 'Shopify', steps: ['Online Store → Themes → … → Edit code.', 'Open layout/theme.liquid and paste the snippet just before </head>.', 'Save, then press Verify in PulseCRO.'] },
   { name: 'Google Tag Manager', steps: ['Tags → New → Custom HTML, paste the snippet.', 'Trigger: All Pages. Save and Submit (publish) the container.', 'Press Verify in PulseCRO.'] },
   { name: 'Webflow', steps: ['Site settings → Custom code → Head code (paid site plan).', 'Paste the snippet, save, and publish the site.', 'Press Verify in PulseCRO.'] },
