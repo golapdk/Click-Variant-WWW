@@ -12,7 +12,7 @@ Founded 2022. Based in India. Serving startups and SMBs in India, Southeast Asia
 
 | Plan | Price (USD) | Price (INR) | Key Limits |
 |------|-------------|-------------|------------|
-| Free | $0/month | ₹0/month | 1 workspace, 1 container, 1 experiment, 10K events/mo |
+| Free | $0/month | ₹0/month | 1 website, 1 live experiment + 1 heatmap, 10K events/mo |
 | Pro | $20/month | ₹1,856/month | 5 workspaces, 5 containers, 20 experiments, 200K events |
 | Pro Plus | $99/month | ₹9,188/month | Unlimited everything + all AI features |
 
