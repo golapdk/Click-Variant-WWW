@@ -9,7 +9,10 @@ import { tagToSlug } from '../../utils/tags';
 const allPosts = await getCollection('blog', ({ data }) => !data.draft);
 const posts = allPosts.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 
-const allTags = [...new Set(posts.flatMap(p => p.data.tags))].sort();
+// Only the 10 most-used topics in the filter bar (there are 500+ tags, most used once).
+const tagCounts = new Map<string, number>();
+posts.flatMap(p => p.data.tags).forEach(t => tagCounts.set(t, (tagCounts.get(t) ?? 0) + 1));
+const allTags = [...tagCounts.entries()].sort((a, b) => b[1] - a[1]).slice(0, 10).map(([t]) => t);
 
 const SITE = 'https://pulsecro.com';
 
