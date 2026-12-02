@@ -1,0 +1,26 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Navbar from '../components/Navbar.astro';
+import Footer from '../components/Footer.astro';
+import { Content } from '../legal/dpa.md';
+// Text lives in src/legal/dpa.md (source of truth: AI-Context/projects/AB-Tools/legal/, checked against the code).
+---
+
+<Layout
+  title="Data Processing Agreement — PulseCRO"
+  description="The PulseCRO Data Processing Agreement for customers whose website visitors are covered by the GDPR or similar laws."
+  canonicalPath="/dpa/"
+>
+  <Navbar />
+  <main id="main-content">
+    <section class="py-16 lg:py-24">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h1 class="text-3xl sm:text-4xl font-extrabold text-brand-navy mb-8">Data Processing Agreement</h1>
+        <div class="prose prose-gray max-w-none prose-headings:text-brand-navy prose-a:text-brand-purple prose-table:text-sm">
+          <Content />
+        </div>
+      </div>
+    </section>
+  </main>
+  <Footer />
+</Layout>
