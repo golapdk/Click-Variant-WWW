@@ -1,0 +1,69 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Navbar from '../components/Navbar.astro';
+import Footer from '../components/Footer.astro';
+// Every statement here must stay true to the product (see AI-Context legal/DATA-INVENTORY.md). Do not add claims
+// about backups, uptime guarantees or encryption at rest until they exist.
+const sections = [
+  {
+    h: 'Your website and your visitors',
+    items: [
+      'The PulseCRO script loads asynchronously, so your page renders first. Only pages with a live A/B or redirect test are hidden for a moment until the test is applied.',
+      'The script sets no cookies. It keeps a random visitor ID and test assignments in the browser’s local storage.',
+      'Consent mode: PulseCRO can wait for Cookiebot, OneTrust, Google Consent Mode or your own banner before it stores a visitor ID or sends tracking data.',
+      'Visitors’ IP addresses are not stored. Country is derived by our CDN and kept as a country code only.',
+      'Search crawlers, headless browsers and monitoring bots are filtered out, so they never count in your results.',
+    ],
+  },
+  {
+    h: 'Your account',
+    items: [
+      'All traffic uses HTTPS. Passwords are stored only as bcrypt hashes.',
+      'Two-factor sign-in (authenticator apps, backup codes) is available for every account and required for PulseCRO staff with admin access.',
+      'Sign-in sessions use httpOnly cookies. Changing your password signs you out everywhere.',
+      'Every request is checked against your workspace and role (Owner, Admin, Editor, Viewer); one workspace can never read another’s data.',
+      'You can delete experiments, websites, workspaces, leads, or your whole account yourself from the dashboard.',
+    ],
+  },
+  {
+    h: 'Our infrastructure',
+    items: [
+      'PulseCRO runs on DigitalOcean behind Cloudflare. The origin server only accepts traffic through Cloudflare.',
+      'Only the ports needed to serve the app are open; internal services listen on the private interface only.',
+      'Administrative actions in our own admin console are written to an audit log.',
+      'We never sell your data or your visitors’ data.',
+    ],
+  },
+];
+---
+
+<Layout
+  title="Security — PulseCRO"
+  description="How PulseCRO protects your website, your visitors and your account: no cookies, consent mode, bot filtering, 2FA, tenant isolation and HTTPS."
+  canonicalPath="/security/"
+>
+  <Navbar />
+  <main id="main-content">
+    <section class="py-16 lg:py-24">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h1 class="text-3xl sm:text-4xl font-extrabold text-brand-navy mb-4">Security</h1>
+        <p class="text-gray-600 mb-10">What PulseCRO does to keep your website fast and safe, your visitors’ data minimal, and your account protected.</p>
+        {sections.map(s => (
+          <div class="mb-10">
+            <h2 class="text-xl font-bold text-brand-navy mb-4">{s.h}</h2>
+            <ul class="space-y-3">
+              {s.items.map(i => (
+                <li class="flex gap-3 text-gray-700 leading-relaxed"><span class="text-green-500 mt-0.5" aria-hidden="true">✓</span><span>{i}</span></li>
+              ))}
+            </ul>
+          </div>
+        ))}
+        <div class="rounded-2xl bg-gray-50 border border-gray-200 p-6">
+          <h2 class="text-lg font-bold text-brand-navy mb-2">Found a security issue?</h2>
+          <p class="text-gray-700">Please email <a class="text-brand-purple underline" href="mailto:support@pulsecro.com">support@pulsecro.com</a> with the details. We will reply, keep you updated while we fix it, and credit you if you wish. Please do not test against other customers’ data.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <Footer />
+</Layout>
