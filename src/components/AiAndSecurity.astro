@@ -1,0 +1,30 @@
+---
+// AI kept small and clearly Pro Plus; security facts only as stated on /security/.
+const security = [
+  'Data stored on servers in India',
+  'Two-factor sign-in available on every account',
+  'HTTPS everywhere, no cookies on your visitors',
+  'Consent mode for EU/UK visitors',
+  'We never sell your data',
+];
+---
+<section id="ai" class="py-16 lg:py-20 bg-gray-50 scroll-mt-24">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-6">
+    <div class="rounded-2xl bg-white border border-gray-200 p-7">
+      <span class="text-xs font-semibold px-2 py-0.5 rounded-full bg-orange-100 text-orange-800">Pro Plus · $99/month</span>
+      <h2 class="text-2xl font-extrabold text-brand-navy mt-3 mb-3">AI that plans your tests</h2>
+      <ul class="space-y-2 text-sm text-gray-600 mb-5">
+        <li><strong class="text-brand-navy">AI experiment planner:</strong> describe your goal, get test ideas for your page and why they matter.</li>
+        <li><strong class="text-brand-navy">Auto-optimization:</strong> every hour more visitors go to the leading version; a winner is declared at a 95% chance to be best, after 7+ days and 100+ conversions.</li>
+      </ul>
+      <a href="/plans-and-pricing/" class="text-sm font-semibold text-brand-purple hover:underline">Compare plans →</a>
+    </div>
+    <div id="security" class="rounded-2xl bg-white border border-gray-200 p-7">
+      <h2 class="text-2xl font-extrabold text-brand-navy mb-3">Security and privacy, built in</h2>
+      <ul class="space-y-2 text-sm text-gray-600 mb-5">
+        {security.map(s => <li class="flex gap-2"><span class="text-green-600" aria-hidden="true">✓</span>{s}</li>)}
+      </ul>
+      <a href="/security/" class="text-sm font-semibold text-brand-purple hover:underline">How we protect your data →</a>
+    </div>
+  </div>
+</section>

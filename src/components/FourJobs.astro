@@ -1,0 +1,25 @@
+---
+// Four jobs instead of a long feature list. Plan notes match the pricing page.
+const jobs = [
+  { name: 'Understand', text: 'Click and scroll heatmaps show what visitors use, ignore and never reach.', plan: 'Free: 1 heatmap', href: '#feature-heatmaps' },
+  { name: 'Capture', text: 'Exit-intent popups, banners and inline lead forms catch people before they leave.', plan: 'Free: 1 live at a time', href: '#feature-popups' },
+  { name: 'Test', text: 'A/B and redirect tests split your traffic and tell you which version really wins.', plan: 'Free: 1 live at a time', href: '#feature-ab-testing' },
+  { name: 'Automate', text: 'Auto-optimization sends more visitors to the leading version; the AI planner suggests what to test.', plan: 'Pro Plus', href: '#ai' },
+];
+---
+<section id="what-you-can-do" class="py-16 lg:py-20 bg-white">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-navy mb-10 text-center">Four jobs, one snippet</h2>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+      {jobs.map(j => (
+        <a href={j.href} class="block rounded-2xl border border-gray-200 p-6 hover:shadow-md transition-shadow">
+          <div class="flex items-center justify-between mb-3">
+            <h3 class="text-lg font-bold text-brand-navy">{j.name}</h3>
+            <span class={`text-xs font-semibold px-2 py-0.5 rounded-full ${j.plan === 'Pro Plus' ? 'bg-orange-100 text-orange-800' : 'bg-green-100 text-green-800'}`}>{j.plan}</span>
+          </div>
+          <p class="text-sm text-gray-600 leading-relaxed">{j.text}</p>
+        </a>
+      ))}
+    </div>
+  </div>
+</section>

@@ -218,5 +218,14 @@ const schemas = [
     height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <!-- End Google Tag Manager (noscript) -->
     <slot />
+    <script is:inline>
+      // One event for every sign-up / sign-in click, tagged with the section it came from (GTM: event "cta_click").
+      document.addEventListener('click', function (e) {
+        var a = e.target.closest && e.target.closest('a[href*="app.pulsecro.com/auth/"]'); if (!a) return;
+        var sec = a.closest('section[id], header, footer, [id="mobile-cta"]');
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push({ event: 'cta_click', cta_section: sec ? (sec.id || sec.tagName.toLowerCase()) : 'other', cta_text: (a.textContent || '').trim().slice(0, 60), cta_page: location.pathname });
+      }, true);
+    </script>
   </body>
 </html>

@@ -3,11 +3,13 @@ import Layout from '../layouts/Layout.astro';
 import Navbar from '../components/Navbar.astro';
 import Hero from '../components/Hero.astro';
 import ProductsSection from '../components/ProductsSection.astro';
-import StatsSection from '../components/StatsSection.astro';
 import IntegrationsSection from '../components/IntegrationsSection.astro';
 import CTASection from '../components/CTASection.astro';
 import PricingFaqSection from '../components/PricingFaqSection.astro';
 import FirstWeekSection from '../components/FirstWeekSection.astro';
+import ProblemSection from '../components/ProblemSection.astro';
+import FourJobs from '../components/FourJobs.astro';
+import AiAndSecurity from '../components/AiAndSecurity.astro';
 import { faqs } from '../data/home-faq';
 import Footer from '../components/Footer.astro';
 
@@ -94,6 +96,7 @@ const faqSchema = {
   <Navbar />
   <main id="main-content">
     <Hero />
+    <ProblemSection />
 
     <!-- How it works -->
     <section id="how-it-works" class="py-20 lg:py-28 bg-brand-navy text-white scroll-mt-20">
@@ -103,7 +106,7 @@ const faqSchema = {
             <span class="text-xs font-semibold text-gray-300 uppercase tracking-wider">How it works</span>
           </div>
           <h2 class="text-3xl sm:text-4xl font-extrabold mb-4">
-            From install to <span class="gradient-text">first insight</span> in minutes
+            Install to <span class="gradient-text">first insight</span> in minutes
           </h2>
           <p class="text-gray-300 max-w-xl mx-auto">Three steps. No engineers. No waiting.</p>
         </div>
@@ -206,7 +209,7 @@ const faqSchema = {
         </div>
         <div class="text-center mt-12">
           <a href="https://app.pulsecro.com/auth/sign-up" class="inline-flex items-center gap-2 px-7 py-3.5 text-base font-semibold text-white rounded-xl bg-brand-gradient hover:opacity-90 transition-opacity shadow-lg shadow-brand-coral/30">
-            Start your first test free
+            Start free
             <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/></svg>
           </a>
           <p class="text-xs text-gray-500 mt-3">No credit card · Free plan available · Live in 2 minutes</p>
@@ -214,218 +217,12 @@ const faqSchema = {
       </div>
     </section>
 
-    <FirstWeekSection />
+    <FourJobs />
     <ProductsSection />
+    <FirstWeekSection />
 
-    <!-- AI Section -->
-    <section class="py-20 lg:py-28 relative overflow-hidden bg-hero-gradient">
-      <!-- Glowing orbs -->
-      <div class="absolute -top-32 -left-32 w-96 h-96 rounded-full pointer-events-none" style="background: radial-gradient(circle, rgba(148,63,240,0.3), transparent 70%)"></div>
-      <div class="absolute -bottom-32 -right-32 w-96 h-96 rounded-full pointer-events-none" style="background: radial-gradient(circle, rgba(241,81,98,0.2), transparent 70%)"></div>
-
-      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
-
-          <!-- Left: Copy -->
-          <div>
-            <div class="inline-flex items-center gap-2 border rounded-full px-4 py-1.5 mb-6" style="background: rgba(148,63,240,0.15); border-color: rgba(148,63,240,0.4)">
-              <span class="text-xs font-bold uppercase tracking-wider" style="color: #bf82ff">✦ AI-Powered · Pro Plus</span>
-            </div>
-            <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white mb-6 leading-tight">
-              Let AI plan<br/>and <span class="gradient-text">optimize your tests</span>
-            </h2>
-            <p class="text-gray-400 leading-relaxed mb-8 text-lg">
-              Stop guessing what to test next. PulseCRO's AI reads your site, suggests high-impact experiments, and automatically shifts traffic to winning variants — no manual intervention needed.
-            </p>
-
-            <!-- AI features list -->
-            <div class="space-y-4 mb-10">
-              {[
-                {
-                  icon: '🧠',
-                  title: 'AI Experiment Planner',
-                  desc: 'Describe your goal — AI recommends exactly which elements to test and why, based on your page content.',
-                },
-                {
-                  icon: '⚡',
-                  title: 'Auto traffic shifting',
-                  desc: 'Every hour, more visitors go to the variant that is doing best. A winner is declared only once the data is solid.',
-                },
-              ].map(f => (
-                <div class="flex items-start gap-4 p-4 rounded-2xl border" style="background: rgba(255,255,255,0.03); border-color: rgba(255,255,255,0.08)">
-                  <div class="text-2xl flex-shrink-0">{f.icon}</div>
-                  <div>
-                    <div class="text-sm font-bold text-white mb-0.5">{f.title}</div>
-                    <div class="text-xs text-gray-400 leading-relaxed">{f.desc}</div>
-                  </div>
-                </div>
-              ))}
-            </div>
-
-            <div class="flex flex-wrap gap-4 items-center">
-              <a href="/plans-and-pricing" class="inline-flex items-center gap-2 px-6 py-3.5 text-sm font-semibold text-white rounded-xl bg-brand-gradient hover:opacity-90 transition-opacity shadow-lg shadow-brand-coral/30">
-                Get Pro Plus — $99/mo
-                <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/></svg>
-              </a>
-              <a href="https://app.pulsecro.com/auth/sign-up" class="text-sm font-medium text-gray-400 hover:text-white transition-colors">Try free first →</a>
-            </div>
-          </div>
-
-          <!-- Right: AI UI mockup -->
-          <div class="hidden md:block relative">
-            <!-- Main panel -->
-            <div class="rounded-2xl overflow-hidden shadow-2xl border" style="background: #12101f; border-color: rgba(148,63,240,0.3)">
-              <!-- Header bar -->
-              <div class="px-5 py-3 flex items-center gap-3 border-b" style="background: rgba(148,63,240,0.1); border-color: rgba(148,63,240,0.2)">
-                <div class="flex gap-1.5">
-                  <div class="w-2.5 h-2.5 rounded-full bg-red-500/70"></div>
-                  <div class="w-2.5 h-2.5 rounded-full bg-yellow-500/70"></div>
-                  <div class="w-2.5 h-2.5 rounded-full bg-green-500/70"></div>
-                </div>
-                <div class="flex items-center gap-2 text-xs" style="color: #bf82ff">
-                  <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm1 17.93V18a1 1 0 0 0-2 0v1.93A8 8 0 0 1 4.07 13H6a1 1 0 0 0 0-2H4.07A8 8 0 0 1 11 4.07V6a1 1 0 0 0 2 0V4.07A8 8 0 0 1 19.93 11H18a1 1 0 0 0 0 2h1.93A8 8 0 0 1 13 19.93z"/></svg>
-                  AI Assistant · Pro Plus
-                </div>
-              </div>
-
-              <div class="p-5 space-y-4">
-                <!-- User prompt -->
-                <div class="flex items-start gap-3">
-                  <div class="w-7 h-7 rounded-full bg-gradient-to-br from-gray-600 to-gray-700 flex items-center justify-center text-xs font-bold text-white flex-shrink-0">U</div>
-                  <div class="rounded-2xl rounded-tl-sm px-4 py-3 text-sm text-gray-300 max-w-xs" style="background: rgba(255,255,255,0.06)">
-                    My pricing page has a 2.1% conversion rate. What should I test to improve it?
-                  </div>
-                </div>
-
-                <!-- AI response -->
-                <div class="flex items-start gap-3">
-                  <div class="w-7 h-7 rounded-full flex items-center justify-center flex-shrink-0 text-lg" style="background: linear-gradient(135deg, #943ff0, #f15162)">✦</div>
-                  <div class="flex-1 space-y-3">
-                    <div class="rounded-2xl rounded-tl-sm px-4 py-3 text-sm text-gray-200 max-w-sm" style="background: rgba(148,63,240,0.15); border: 1px solid rgba(148,63,240,0.25)">
-                      I analyzed your pricing page. Here are 3 high-impact experiments to run:
-                    </div>
-                    <!-- Suggestions -->
-                    <div class="space-y-2">
-                      {[
-                        { n: '1', label: 'CTA button copy', impact: 'High', tag: 'Text change', color: 'rgba(34,197,94,0.15)', border: 'rgba(34,197,94,0.3)', badge: 'text-green-400' },
-                        { n: '2', label: 'Pricing card layout', impact: 'Medium', tag: 'Layout test', color: 'rgba(148,63,240,0.12)', border: 'rgba(148,63,240,0.3)', badge: 'text-purple-400' },
-                        { n: '3', label: 'Social proof placement', impact: 'Medium', tag: 'Reorder', color: 'rgba(148,63,240,0.08)', border: 'rgba(148,63,240,0.2)', badge: 'text-purple-400' },
-                      ].map(s => (
-                        <div class="flex items-center gap-3 rounded-xl px-3 py-2.5" style={`background: ${s.color}; border: 1px solid ${s.border}`}>
-                          <div class="w-5 h-5 rounded-full flex items-center justify-center text-xs font-bold text-white flex-shrink-0" style="background: rgba(148,63,240,0.5)">{s.n}</div>
-                          <div class="flex-1">
-                            <div class="text-xs font-semibold text-white">{s.label}</div>
-                            <div class="text-xs text-gray-500">{s.tag}</div>
-                          </div>
-                          <div class={`text-xs font-bold ${s.badge}`}>{s.impact} impact</div>
-                        </div>
-                      ))}
-                    </div>
-                  </div>
-                </div>
-
-                <!-- Auto-stop indicator -->
-                <div class="flex items-center gap-3 rounded-xl px-4 py-3 border" style="background: rgba(34,197,94,0.08); border-color: rgba(34,197,94,0.25)">
-                  <div class="text-green-400 text-lg">⚡</div>
-                  <div>
-                    <div class="text-xs font-bold text-green-400">Auto-stop enabled</div>
-                    <div class="text-xs text-gray-500">Ends the test when one version has a 95% chance to be best</div>
-                  </div>
-                  <div class="ml-auto w-8 h-4 rounded-full bg-green-500 flex items-center justify-end px-0.5">
-                    <div class="w-3 h-3 rounded-full bg-white shadow"></div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <!-- Floating badges -->
-            <div class="hidden sm:flex absolute -top-5 -right-5 bg-white rounded-2xl px-4 py-2.5 shadow-2xl items-center gap-2.5">
-              <div class="text-xl">🧠</div>
-              <div>
-                <div class="text-xs font-bold text-brand-navy">AI Planner</div>
-                <div class="text-xs text-gray-600">Tells you what to test</div>
-              </div>
-            </div>
-            <div class="hidden sm:flex absolute -bottom-5 -left-5 bg-white rounded-2xl px-4 py-2.5 shadow-2xl items-center gap-2.5">
-              <div class="text-xl">🏆</div>
-              <div>
-                <div class="text-xs font-bold text-brand-navy">Auto-stop</div>
-                <div class="text-xs text-gray-600">After 7+ days and 100+ conversions</div>
-              </div>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <StatsSection />
     <IntegrationsSection />
-
-    <!-- Experiment types section -->
-    <section class="hidden md:block py-20 lg:py-28 bg-white">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="text-center mb-14">
-          <div class="inline-flex items-center gap-2 bg-brand-navy/5 rounded-full px-4 py-1.5 mb-4">
-            <span class="text-xs font-semibold text-brand-navy uppercase tracking-wider">Experiment Types</span>
-          </div>
-          <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-navy mb-4">
-            Every CRO tool you need, <span class="gradient-text">one platform</span>
-          </h2>
-          <p class="text-gray-600 max-w-xl mx-auto">A/B tests, popups, lead forms, heatmaps — pick whatever fits your goal. No switching tools, no extra subscriptions.</p>
-        </div>
-        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
-          {[
-            { icon: '🔀', name: 'A/B Test', desc: 'Split traffic between two or more page variants. Measure conversion lift with statistical confidence.', badge: null },
-            { icon: '↗️', name: 'Redirect URL Test', desc: 'Test entirely different page designs by redirecting traffic to separate URLs — zero flicker.', badge: 'Pro' },
-            { icon: '🎯', name: 'Banner Template', desc: 'Display announcement bars, sticky banners, side panels, and full-width overlays to targeted visitors.', badge: 'Pro' },
-            { icon: '🚪', name: 'Exit-Intent Popup', desc: 'Trigger a targeted popup the moment a visitor is about to leave your page. Recover bounces.', badge: 'Free' },
-            { icon: '💬', name: 'Popup Template', desc: 'Deploy popups on time delay, scroll depth, click, or exit. Test designs and copy for maximum conversions.', badge: null },
-            { icon: '📋', name: 'Inline Lead Form', desc: 'Embed lead capture forms anywhere on your site. Track submissions, field completion, and run A/B tests on form copy.', badge: 'Free' },
-            { icon: '🔥', name: 'Heatmap', desc: 'Record every click on any page. Visualise where visitors click, what they ignore, and where they drop off.', badge: 'Free' },
-            { icon: '🤖', name: 'AI Optimization', desc: 'Auto-shift traffic to winning variants and get AI-suggested experiments.', badge: 'Pro+' },
-          ].map(t => (
-            <div class="bg-gray-50 rounded-2xl p-6 border border-gray-100 hover:shadow-md transition-shadow">
-              <div class="flex items-start justify-between mb-3">
-                <div class="text-3xl">{t.icon}</div>
-                {t.badge && (
-                  <span class={`text-xs font-bold px-2 py-0.5 rounded-full ${t.badge === 'Free' ? 'bg-green-100 text-green-700' : t.badge === 'Pro+' ? 'bg-orange-100 text-orange-700' : 'bg-violet-100 text-violet-700'}`}>{t.badge}</span>
-                )}
-              </div>
-              <h3 class="text-base font-bold text-brand-navy mb-2">{t.name}</h3>
-              <p class="text-sm text-gray-600 leading-relaxed">{t.desc}</p>
-            </div>
-          ))}
-        </div>
-      </div>
-    </section>
-
-    <!-- Trust strip -->
-    <section class="py-12 bg-gray-50 border-y border-gray-100">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="flex flex-col md:flex-row items-center justify-between gap-6">
-          <div>
-            <h3 class="text-lg font-bold text-brand-navy mb-1">Built for speed, privacy, and reliability</h3>
-            <p class="text-sm text-gray-500">Your visitors experience zero lag. Your data stays yours.</p>
-          </div>
-          <div class="flex flex-wrap gap-4">
-            {[
-              { label: 'Consent mode built in', icon: '🇪🇺' },
-              { label: 'No data selling', icon: '🔒' },
-              { label: 'Two-factor sign-in (2FA)', icon: '🟢' },
-              { label: 'Anti-flicker script', icon: '⚡' },
-            ].map(b => (
-              <div class="flex items-center gap-2 bg-white rounded-xl px-4 py-2.5 border border-gray-100 shadow-sm">
-                <span class="text-base">{b.icon}</span>
-                <span class="text-sm font-semibold text-gray-700">{b.label}</span>
-              </div>
-            ))}
-          </div>
-        </div>
-      </div>
-    </section>
-
-
+    <AiAndSecurity />
 
     <PricingFaqSection />
     <CTASection />

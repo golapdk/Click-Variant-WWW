@@ -1,0 +1,25 @@
+---
+// The problem, in the visitor's words, before the "how it works" answer.
+const points = [
+  { title: 'You can’t see where they get stuck', text: 'Analytics says people left. It doesn’t say which button they missed or how far they scrolled.' },
+  { title: 'Every fix waits for a developer', text: 'Changing a headline or adding an offer turns into a ticket, a sprint and a week of waiting.' },
+  { title: 'Big CRO tools cost more than your ads', text: 'Enterprise testing tools are priced for enterprise traffic and budgets, not for a growing site.' },
+];
+---
+<section id="problem" class="py-16 lg:py-20 bg-white">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-10">
+      <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-navy mb-3">You pay for visitors. Most leave.</h2>
+      <p class="text-gray-600 max-w-2xl mx-auto">Ads, SEO and social bring people to your site. Most of them leave without buying or signing up, and you don’t know why.</p>
+    </div>
+    <div class="grid md:grid-cols-3 gap-5">
+      {points.map(p => (
+        <div class="rounded-2xl border border-gray-200 p-6">
+          <h3 class="font-bold text-brand-navy mb-2">{p.title}</h3>
+          <p class="text-sm text-gray-600 leading-relaxed">{p.text}</p>
+        </div>
+      ))}
+    </div>
+    <p class="text-center text-brand-navy font-semibold mt-8">PulseCRO shows you why, and lets you fix it yourself.</p>
+  </div>
+</section>
