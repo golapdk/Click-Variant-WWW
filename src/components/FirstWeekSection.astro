@@ -1,0 +1,33 @@
+---
+// "Your first week, free": what a new account gets, using only free-plan features (1 heatmap + 1 popup/form/test).
+const SIGNUP = 'https://app.pulsecro.com/auth/sign-up?utm_source=site&utm_medium=home_first_week';
+const days = [
+  { when: 'Day 1', title: 'Install and start a heatmap', text: 'Paste one line of code (or add it in Google Tag Manager). Turn on a heatmap for your most important page. It starts recording clicks and scroll depth right away.' },
+  { when: 'Day 2', title: 'Catch people who leave', text: 'Pick an exit-intent popup template, write one real offer, press Start. It shows once, just as a visitor is about to close the tab.' },
+  { when: 'Days 3–6', title: 'See what is really happening', text: 'Where do people click? What do they never scroll to? How many leaving visitors take your offer? Fix the obvious: a buried button, a confusing headline.' },
+  { when: 'Day 7', title: 'Know what to test next', text: 'With a week of data you know which change matters most. When your traffic allows, test it with an A/B test and let the numbers decide.' },
+];
+---
+<section id="first-week" class="py-16 lg:py-24 bg-white">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-10">
+      <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-navy mb-3">Your first week, on the free plan</h2>
+      <p class="text-gray-600 max-w-2xl mx-auto">No developer, no credit card. One heatmap and one popup run side by side for free.</p>
+    </div>
+    <ol class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+      {days.map((d, i) => (
+        <li class="rounded-2xl border border-gray-200 p-6">
+          <div class="flex items-center gap-3 mb-3">
+            <span class="w-8 h-8 rounded-full bg-brand-gradient text-white text-sm font-bold flex items-center justify-center">{i + 1}</span>
+            <span class="text-xs font-semibold uppercase tracking-wider text-brand-purple">{d.when}</span>
+          </div>
+          <h3 class="font-bold text-brand-navy mb-2">{d.title}</h3>
+          <p class="text-sm text-gray-600 leading-relaxed">{d.text}</p>
+        </li>
+      ))}
+    </ol>
+    <div class="text-center mt-10">
+      <a href={SIGNUP} class="inline-flex px-6 py-3.5 rounded-xl text-base font-semibold text-white bg-brand-gradient hover:opacity-90">Start your first week free</a>
+    </div>
+  </div>
+</section>
