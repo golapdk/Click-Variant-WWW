@@ -44,7 +44,6 @@ All plans include a 14-day free trial on Pro and Pro Plus. No credit card requir
 - Exit-intent popups: Free on all plans including Free tier
 - Script overhead: Under 15ms, loads from global CDN
 - GDPR-compliant: No personal data sold
-- Uptime SLA: 99.9%
 
 ## Competitive Context (Updated September 18, 2026)
 

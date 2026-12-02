@@ -5,7 +5,6 @@ import Hero from '../components/Hero.astro';
 import ProductsSection from '../components/ProductsSection.astro';
 import StatsSection from '../components/StatsSection.astro';
 import IntegrationsSection from '../components/IntegrationsSection.astro';
-import TestimonialsSection from '../components/TestimonialsSection.astro';
 import CTASection from '../components/CTASection.astro';
 import Footer from '../components/Footer.astro';
 
@@ -444,7 +443,7 @@ const softwareSchema = {
             {[
               { label: 'GDPR Compliant', icon: '🇪🇺' },
               { label: 'No data selling', icon: '🔒' },
-              { label: '99.9% uptime', icon: '🟢' },
+              { label: '2FA for every account', icon: '🟢' },
               { label: 'Anti-flicker script', icon: '⚡' },
             ].map(b => (
               <div class="flex items-center gap-2 bg-white rounded-xl px-4 py-2.5 border border-gray-100 shadow-sm">
@@ -459,7 +458,6 @@ const softwareSchema = {
 
 
 
-    <TestimonialsSection />
     <CTASection />
   </main>
   <Footer />
