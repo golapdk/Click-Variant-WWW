@@ -4,7 +4,7 @@ description: "VWO's paid plans start at around ₹25,000/month (as of April 2026
 pubDate: 2026-04-22
 author: "PulseCRO Team"
 tags: ["affordable CRO tool India", "cheap CRO tool India", "VWO alternative India", "conversion rate optimization India", "CRO tool India"]
-image: /blog/images/affordable-cro-tool-india-2026.png
+image: /blog/images/affordable-cro-tool-india-2026.webp
 imageAlt: "Affordable CRO Tool India 2026: Best Options Under ₹2,000/Month"
 faqs:
   - q: "What is the most affordable CRO tool in India?"

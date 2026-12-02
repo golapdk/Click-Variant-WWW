@@ -6,7 +6,7 @@ pubDate: 2026-04-24
 author: PulseCRO Team
 tags: [cro, checklist, experimentation, conversion optimization]
 keywords: [conversion rate optimization checklist, cro checklist, website testing checklist]
-image: /blog/images/conversion-optimization-test-checklist.png
+image: /blog/images/conversion-optimization-test-checklist.webp
 imageAlt: "Conversion Optimization Test Checklist: 25 Tests for Every Page Type"
 faqs:
   - q: "Where should I start with my CRO checklist?"

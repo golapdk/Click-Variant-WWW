@@ -4,7 +4,7 @@ description: "Thailand ecommerce is growing fast. Here's the Bangkok CRO playboo
 pubDate: 2026-05-11
 author: "PulseCRO Team"
 tags: ["cro", "thailand", "bangkok", "southeast asia", "ecommerce", "a/b testing"]
-image: /blog/images/bangkok-thailand-cro-guide-2026.png
+image: /blog/images/bangkok-thailand-cro-guide-2026.webp
 faqs:
   - q: "What are the most important A/B tests for Thai ecommerce companies?"
     a: "1. PromptPay vs credit card payment order — PromptPay (Thailand's real-time payment rail) is preferred by many Thai online buyers. Test whether showing PromptPay first increases checkout completion. 2. LINE Shopping vs website checkout — many Thai D2C brands run parallel channels. Test driving LINE OA followers to the website vs. keeping them in LINE. 3. Thai vs English CTA copy — Thai-language CTAs often outperform English on mobile-first campaigns even when the site is bilingual. 4. COD availability badge — Cash on Delivery still accounts for a meaningful share of Thai ecommerce orders. Showing COD availability at the cart stage reduces abandonment. 5. Mobile-first hero layout — most Thai ecommerce traffic is mobile. Test vertical vs horizontal product image layouts on mobile."

@@ -4,7 +4,7 @@ description: "Webflow has no built-in A/B testing unless you're on Enterprise. H
 pubDate: 2026-04-20
 author: "PulseCRO Team"
 tags: ["a/b testing", "webflow", "cro", "no-code testing", "conversion optimization"]
-image: /blog/images/webflow-ab-testing.png
+image: /blog/images/webflow-ab-testing.webp
 imageAlt: "Webflow A/B Testing: Run Split Tests Without Webflow Optimize"
 faqs:
   - q: "Does Webflow have built-in A/B testing?"

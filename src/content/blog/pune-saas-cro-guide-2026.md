@@ -4,7 +4,7 @@ description: "Pune is home to Persistent Systems and hundreds of B2B SaaS compan
 pubDate: 2026-05-11
 author: "PulseCRO Team"
 tags: ["cro", "india", "pune", "saas", "a/b testing", "b2b saas"]
-image: /blog/images/pune-saas-cro-guide-2026.png
+image: /blog/images/pune-saas-cro-guide-2026.webp
 faqs:
   - q: "What is the Pune SaaS ecosystem known for?"
     a: "Pune is one of India's major SaaS hubs. Key names in the ecosystem: BrowserStack (developer testing tools), Persistent Systems (publicly listed, IT services + products), Icertis (contract intelligence, unicorn), Zensar, eClerx, and a growing fintech ecosystem including Credit Saison India and Faircent. Pune's SaaS is characterised by enterprise B2B (longer sales cycles, higher ACVs) and developer tools (BrowserStack-category). CRO for Pune SaaS focuses on free trial funnels, enterprise demo booking, and developer documentation as acquisition surfaces."

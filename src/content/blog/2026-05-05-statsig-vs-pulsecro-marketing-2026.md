@@ -5,7 +5,7 @@ pubDate: 2026-05-05
 updatedDate: 2026-09-18
 author: "PulseCRO Team"
 tags: ["statsig alternative", "statsig for marketing", "a/b testing for marketers", "no-code ab testing", "conversion rate optimisation"]
-image: /blog/images/statsig-vs-pulsecro-marketing-2026.png
+image: /blog/images/statsig-vs-pulsecro-marketing-2026.webp
 imageAlt: "Statsig for Marketing vs Pulse CRO comparison for non-technical teams"
 faqs:
   - q: "What is Statsig for Marketing?"

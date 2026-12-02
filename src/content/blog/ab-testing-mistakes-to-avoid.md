@@ -5,7 +5,7 @@ pubDate: 2026-04-08
 author: "PulseCRO Team"
 tags: ["a/b testing", "statistics", "cro"]
 draft: false
-image: /blog/images/ab-testing-mistakes-to-avoid.jpg
+image: /blog/images/ab-testing-mistakes-to-avoid.webp
 imageAlt: "7 A/B Testing Mistakes That Invalidate Your Results"
 faqs:
   - q: "Why do most A/B tests fail to produce valid results?"

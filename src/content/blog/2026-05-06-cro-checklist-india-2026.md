@@ -4,7 +4,7 @@ description: "A conversion rate optimisation checklist built for Indian market c
 pubDate: 2026-05-06
 author: "PulseCRO Team"
 tags: ["cro checklist india", "conversion rate optimisation india", "a/b testing checklist", "d2c cro india", "saas cro india 2026"]
-image: /blog/images/cro-checklist-india-2026.png
+image: /blog/images/cro-checklist-india-2026.webp
 imageAlt: "India CRO checklist 2026 — 25 tests for D2C and SaaS teams"
 faqs:
   - q: "What is the average conversion rate for Indian D2C ecommerce?"

@@ -4,7 +4,7 @@ description: "VWO's pricing moved up in early 2026 and now includes MTU caps. He
 pubDate: 2026-04-28
 author: "PulseCRO Team"
 tags: ["vwo alternative", "pricing", "india"]
-image: /blog/images/vwo-pricing-2026-mtu-cap.png
+image: /blog/images/vwo-pricing-2026-mtu-cap.webp
 faqs:
   - q: "What is an MTU cap in VWO pricing?"
     a: "MTU stands for Monthly Tracked Users. VWO's plans (as of April 2026) cap the number of unique visitors tracked per month. If you exceed the cap, you're billed overage fees or moved to a higher tier automatically."

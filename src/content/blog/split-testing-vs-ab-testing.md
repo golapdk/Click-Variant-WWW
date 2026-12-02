@@ -4,7 +4,7 @@ description: "Split testing and A/B testing are often used interchangeably — b
 pubDate: 2026-05-01
 author: "Pulse CRO Team"
 tags: ["split testing", "a/b testing", "split testing vs a/b testing", "conversion rate optimization"]
-image: /blog/images/split-testing-vs-ab-testing.png
+image: /blog/images/split-testing-vs-ab-testing.webp
 imageAlt: "Split Testing vs A/B Testing: Is There Actually a Difference?"
 faqs:
   - q: "Is split testing the same as A/B testing?"

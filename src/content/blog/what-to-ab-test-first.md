@@ -5,7 +5,7 @@ pubDate: 2026-04-07
 author: "PulseCRO Team"
 tags: ["a/b testing", "cro", "strategy"]
 draft: false
-image: /blog/images/what-to-ab-test-first.jpg
+image: /blog/images/what-to-ab-test-first.webp
 imageAlt: "What to A/B Test First: Prioritising Your Testing Roadmap"
 faqs:
   - q: "What should I A/B test first on my website?"

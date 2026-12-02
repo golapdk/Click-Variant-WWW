@@ -4,7 +4,7 @@ description: "Real exit intent popup examples that convert — for D2C brands, S
 pubDate: 2026-04-25
 author: "PulseCRO Team"
 tags: ["exit intent popup", "exit intent popup examples", "popup examples", "conversion rate optimization", "d2c", "saas"]
-image: /blog/images/exit-intent-popup-examples.png
+image: /blog/images/exit-intent-popup-examples.webp
 imageAlt: "7 Exit Intent Popup Examples That Actually Convert (2026)"
 faqs:
   - q: "What makes an exit intent popup convert well?"

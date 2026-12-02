@@ -4,7 +4,7 @@ description: "How subscription D2C brands in India use A/B testing to improve tr
 pubDate: 2026-04-19
 author: "PulseCRO Team"
 tags: ["ab testing subscription d2c", "d2c subscription conversion", "subscription trial conversion", "a/b testing d2c india", "crm retention testing"]
-image: /blog/images/ab-testing-subscription-d2c-brands.png
+image: /blog/images/ab-testing-subscription-d2c-brands.webp
 imageAlt: "A/B Testing for Subscription D2C Brands: The Conversion and Retention Playbook"
 faqs:
   - q: "What should subscription D2C brands test first?"

@@ -4,7 +4,7 @@ description: "Running a small business and want to improve your website conversi
 pubDate: 2026-04-16
 author: "PulseCRO Team"
 tags: ["a/b testing", "small business", "cro", "tools", "affordable"]
-image: /blog/images/ab-testing-small-business-2026.png
+image: /blog/images/ab-testing-small-business-2026.webp
 imageAlt: "Best A/B Testing Tools for Small Businesses in 2026"
 faqs:
   - q: "What is the best A/B testing tool for small businesses?"

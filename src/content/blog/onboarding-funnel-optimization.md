@@ -4,7 +4,7 @@ description: "Most SaaS founders spend money on ads before fixing onboarding. He
 pubDate: 2026-04-15
 author: "PulseCRO Team"
 tags: ["a/b testing", "onboarding", "saas", "activation rate", "cro", "plg"]
-image: /blog/images/onboarding-funnel-optimization.png
+image: /blog/images/onboarding-funnel-optimization.webp
 imageAlt: "Fix Your Onboarding Funnel Before You Touch Your Ads"
 faqs:
   - q: "What is onboarding funnel optimization?"

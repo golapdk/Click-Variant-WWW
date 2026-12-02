@@ -4,7 +4,7 @@ description: "Indian SaaS buyers are more price-sensitive, more sceptical of ann
 pubDate: 2026-05-13
 author: "PulseCRO Team"
 tags: ["saas pricing page ab testing india", "pricing page cro", "inr pricing", "b2b saas india", "a/b testing saas"]
-image: /blog/images/saas-pricing-page-ab-testing-india-2026.png
+image: /blog/images/saas-pricing-page-ab-testing-india-2026.webp
 faqs:
   - q: "Should Indian SaaS companies show pricing in INR or USD?"
     a: "Test it. The common assumption is 'INR for India-focused sales, USD for international credibility.' But many Indian SaaS buyers — especially at SMB and mid-market — perceive USD pricing as inaccessible or enterprise-priced, even for the same number. Showing ₹1,856/month can outperform $20/month for Indian buyers because it feels like a decision they can make independently."

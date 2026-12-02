@@ -4,7 +4,7 @@ description: "Google Optimize shut down in 2023. Here are the best website testi
 pubDate: 2026-04-27
 author: "PulseCRO Team"
 tags: ["website testing tool India", "best cro tools india 2026", "a/b testing tool india", "website optimization india", "conversion rate optimization"]
-image: /blog/images/website-testing-tool-india.png
+image: /blog/images/website-testing-tool-india.webp
 imageAlt: "The Best Website Testing Tools for Indian Startups in 2026"
 faqs:
   - q: "Is Google Optimize still available in 2026?"

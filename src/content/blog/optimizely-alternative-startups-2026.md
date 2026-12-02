@@ -4,7 +4,7 @@ description: "Optimizely is now enterprise-priced. Here are the best Optimizely 
 pubDate: 2026-04-15
 author: "PulseCRO Team"
 tags: ["a/b testing", "optimizely alternative", "cro", "startups", "experimentation"]
-image: /blog/images/optimizely-alternative-startups-2026.png
+image: /blog/images/optimizely-alternative-startups-2026.webp
 imageAlt: "Best Optimizely Alternative for Startups in 2026 (After the Enterprise Pivot)"
 faqs:
   - q: "What is the best Optimizely alternative for startups?"

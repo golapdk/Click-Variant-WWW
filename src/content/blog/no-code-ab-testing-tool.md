@@ -4,7 +4,7 @@ pubDate: 2026-04-18
 author: "PulseCRO Team"
 description: "No-code A/B testing lets your marketing team run experiments independently — no developer sprints, no waiting, no bottlenecks. Here's how it works and what to look for in a no-code testing tool."
 tags: ["no-code A/B testing tool", "A/B testing without developer", "visual A/B testing no code", "no code CRO tool", "run A/B tests without developer"]
-image: /blog/images/no-code-ab-testing-tool.png
+image: /blog/images/no-code-ab-testing-tool.webp
 imageAlt: "No-Code A/B Testing: Run Experiments Without a Developer"
 faqs:
   - q: "Can you run A/B tests without a developer?"

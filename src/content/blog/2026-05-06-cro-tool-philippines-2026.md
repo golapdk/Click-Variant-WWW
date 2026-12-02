@@ -4,7 +4,7 @@ description: "The Philippines has one of SEA's fastest-growing ecommerce and fin
 pubDate: 2026-05-06
 author: "PulseCRO Team"
 tags: ["cro tool philippines", "a/b testing philippines", "conversion rate optimisation sea", "philippine startups", "ecommerce cro philippines"]
-image: /blog/images/cro-tool-philippines-2026.png
+image: /blog/images/cro-tool-philippines-2026.webp
 imageAlt: "Best CRO and A/B testing tools for the Philippines 2026"
 faqs:
   - q: "What is the average ecommerce conversion rate in the Philippines?"

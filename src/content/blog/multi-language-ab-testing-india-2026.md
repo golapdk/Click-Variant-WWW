@@ -4,7 +4,7 @@ description: "India has 22 official languages and 700+ dialects. A/B testing you
 pubDate: 2026-05-13
 author: "PulseCRO Team"
 tags: ["multi-language ab testing india", "hindi cta testing", "regional language cro", "india d2c localisation", "a/b testing india"]
-image: /blog/images/multi-language-ab-testing-india-2026.png
+image: /blog/images/multi-language-ab-testing-india-2026.webp
 faqs:
   - q: "Should Indian brands test Hindi vs English CTAs?"
     a: "Yes — but the answer depends on your traffic source. Instagram and YouTube vernacular content drives buyers who engage better with Hindi or regional language CTAs. Google Search-driven buyers, especially in Tier 1 cities, often convert equally well in English. Run the test segmented by traffic source before assuming one language works universally."

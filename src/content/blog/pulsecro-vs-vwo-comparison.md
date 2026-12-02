@@ -4,7 +4,7 @@ description: "Pulse CRO at ₹1,856/month vs VWO at roughly ₹25,000+/month (as
 pubDate: 2026-04-29
 author: "PulseCRO Team"
 tags: ["vwo", "comparison", "ab testing", "india", "cro tools"]
-image: /blog/images/pulsecro-vs-vwo-comparison.png
+image: /blog/images/pulsecro-vs-vwo-comparison.webp
 imageAlt: "Pulse CRO vs VWO: An Honest Comparison for Indian Teams in 2026"
 faqs:
   - q: "Is Pulse CRO as good as VWO?"

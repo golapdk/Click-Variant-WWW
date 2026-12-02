@@ -4,7 +4,7 @@ description: "A/B testing used to require a developer for every experiment. No-c
 pubDate: 2026-05-04
 author: "PulseCRO Team"
 tags: ["no-code a/b testing", "a/b testing without developers", "visual a/b testing", "no-code cro", "marketing tools"]
-image: /blog/images/no-code-ab-testing-guide.png
+image: /blog/images/no-code-ab-testing-guide.webp
 imageAlt: "No-Code A/B Testing Guide for Marketing Teams"
 faqs:
   - q: "Can I run A/B tests without a developer?"

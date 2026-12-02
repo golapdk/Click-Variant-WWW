@@ -5,7 +5,7 @@ description: "Conversion rate is not always the right north-star. Revenue per vi
 pubDate: 2026-04-23
 author: PulseCRO Team
 tags: [a/b testing, conversion rate, revenue uplift, cro]
-image: /blog/images/revenue-per-visitor-ab-testing.png
+image: /blog/images/revenue-per-visitor-ab-testing.webp
 imageAlt: "Revenue per Visitor vs Conversion Rate: What A/B Tests Should Actually Optimize"
 keywords: [revenue per visitor ab testing, conversion rate vs revenue]
 faqs:

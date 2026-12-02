@@ -4,8 +4,6 @@ description: "India's B2B marketplaces — IndiaMART, Moglix, Udaan, OfBusiness 
 pubDate: 2026-05-18
 author: "PulseCRO Team"
 tags: ["b2b marketplace cro", "indiamart conversion optimization", "b2b ecommerce india cro", "supplier acquisition funnel", "b2b saas india ab testing"]
-image: /blog/images/b2b-marketplace-cro-india-2026.png
-imageAlt: "B2B marketplace conversion optimization India 2026 — IndiaMART, Moglix, Udaan"
 faqs:
   - q: "What are the most important conversion points to test on an Indian B2B marketplace?"
     a: "Indian B2B marketplaces have two distinct user types: buyers (procurement teams, SMB owners) and suppliers/sellers (manufacturers, distributors). The highest-value conversion tests differ by side: Buyer side — search refinement to RFQ submission rate, contact supplier CTA format ('Get Quote' vs 'WhatsApp Supplier'), and login wall placement before inquiry. Supplier side — registration step count and progress visibility, GST verification friction, product catalogue upload CTA format, and first-listing completion rate. Pulse CRO's redirect test and visual editor cover all of these without engineering changes."

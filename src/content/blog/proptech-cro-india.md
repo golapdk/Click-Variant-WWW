@@ -4,7 +4,7 @@ description: "Indian real estate platforms have high traffic but low conversion 
 pubDate: 2026-04-30
 author: "PulseCRO Team"
 tags: ["proptech", "cro india", "real estate", "lead generation"]
-image: /blog/images/proptech-cro-india.png
+image: /blog/images/proptech-cro-india.webp
 faqs:
   - q: "What is a good conversion rate for an Indian real estate portal?"
     a: "Indian real estate portals (property listing sites) typically see low conversion from landing page to lead form submission, often below 1%. B2B PropTech SaaS platforms (sales CRM, construction management tools) usually convert better on trial or demo requests. Both are significantly improvable — even a small improvement in lead form conversion at a high-traffic portal translates to hundreds of additional qualified leads per day."

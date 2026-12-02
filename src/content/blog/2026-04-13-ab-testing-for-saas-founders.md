@@ -4,7 +4,7 @@ description: "Most SaaS founders make product decisions based on gut feel. Here'
 pubDate: 2026-04-13
 author: "PulseCRO Team"
 tags: ["a/b testing", "saas", "cro", "founders", "growth"]
-image: /blog/images/2026-04-13-ab-testing-for-saas-founders.jpg
+image: /blog/images/2026-04-13-ab-testing-for-saas-founders.webp
 imageAlt: "A/B Testing for SaaS Founders: How to Run Your First Experiment"
 faqs:
   - q: "Where should a SaaS founder start with A/B testing?"

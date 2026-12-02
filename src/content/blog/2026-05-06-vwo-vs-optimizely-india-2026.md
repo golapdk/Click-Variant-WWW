@@ -4,7 +4,7 @@ description: "VWO and Optimizely are both expensive and complex for Indian start
 pubDate: 2026-05-06
 author: "PulseCRO Team"
 tags: ["vwo vs optimizely", "vwo alternative", "optimizely alternative india", "a/b testing tools india", "cro tools 2026"]
-image: /blog/images/vwo-vs-optimizely-india-2026.png
+image: /blog/images/vwo-vs-optimizely-india-2026.webp
 imageAlt: "VWO vs Optimizely comparison for Indian startups 2026"
 faqs:
   - q: "Is VWO better than Optimizely for Indian startups?"

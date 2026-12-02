@@ -4,8 +4,6 @@ description: "Most Indian ecommerce traffic is mobile. Desktop CRO guides don't 
 pubDate: 2026-05-18
 author: "PulseCRO Team"
 tags: ["mobile cro india", "mobile conversion rate optimization india", "mobile ab testing india", "mobile first conversion india", "india mobile ecommerce cro"]
-image: /blog/images/mobile-first-cro-india-2026.png
-imageAlt: "Mobile-first CRO India 2026 — optimising for 800M mobile internet users"
 faqs:
   - q: "Why is mobile conversion rate lower than desktop in India?"
     a: "Mobile conversion rates in India are typically well below desktop. The primary causes are: (1) Slow page load — mobile connection speeds vary significantly by region; images above the fold that aren't lazy-loaded destroy mobile conversions; (2) Touch target sizing — CTA buttons and form fields designed for desktop cursor precision are too small for finger touches, especially on smaller screens; (3) Modal and popup handling — popups that work on desktop cover the entire mobile screen and are hard to dismiss; (4) One-thumb navigation — product pages designed for two-handed tablet use don't work for one-thumb mobile scrolling. A/B testing these mobile-specific elements closes the gap significantly."

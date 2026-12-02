@@ -5,7 +5,7 @@ description: "Minimum detectable effect decides whether your A/B test is realist
 pubDate: 2026-04-23
 author: PulseCRO Team
 tags: [a/b testing, statistics, mde, sample size]
-image: /blog/images/minimum-detectable-effect-ab-testing.png
+image: /blog/images/minimum-detectable-effect-ab-testing.webp
 imageAlt: "Minimum Detectable Effect in A/B Testing: The Metric Most Teams Skip"
 keywords: [minimum detectable effect a/b testing, mde ab testing, sample size]
 faqs:

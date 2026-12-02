@@ -4,7 +4,7 @@ description: "Agentic AI is running experiments without human review. Here's wha
 pubDate: 2026-04-13
 author: "PulseCRO Team"
 tags: ["a/b testing", "ai", "cro", "agentic ai", "growth"]
-image: /blog/images/2026-04-13-agentic-ai-ab-testing-2026.jpg
+image: /blog/images/2026-04-13-agentic-ai-ab-testing-2026.webp
 imageAlt: "How Agentic AI Is Changing A/B Testing in 2026 (And What It Means for Your Team)"
 faqs:
   - q: "What is agentic AI A/B testing?"

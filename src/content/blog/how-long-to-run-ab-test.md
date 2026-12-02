@@ -4,7 +4,7 @@ description: "Stop guessing when to end your A/B test. Here's the exact formula 
 pubDate: 2026-04-20
 author: "PulseCRO Team"
 tags: ["a/b testing", "cro", "test duration", "statistical significance"]
-image: /blog/images/how-long-to-run-ab-test.png
+image: /blog/images/how-long-to-run-ab-test.webp
 imageAlt: "How Long Should You Run an A/B Test? (With Real Numbers)"
 faqs:
   - q: "How long should you run an A/B test?"

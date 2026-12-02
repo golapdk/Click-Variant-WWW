@@ -4,7 +4,7 @@ description: "Compare the best exit-intent popup tools in 2026. Features, pricin
 pubDate: 2026-04-21
 author: "PulseCRO Team"
 tags: ["exit intent popup tool", "exit intent popup", "popup tools", "cro tools", "shopify popup"]
-image: /blog/images/exit-intent-popup-tools-2026.png
+image: /blog/images/exit-intent-popup-tools-2026.webp
 imageAlt: "Best Exit-Intent Popup Tools in 2026 (One Is Free)"
 faqs:
   - q: "Which exit-intent popup tool is free?"

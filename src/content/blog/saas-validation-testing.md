@@ -4,7 +4,7 @@ description: "Don't build until you validate. Learn how to use landing-page A/B 
 pubDate: 2026-04-26
 author: "PulseCRO Team"
 tags: ["saas", "validation", "startups"]
-image: /blog/images/saas-validation-testing.png
+image: /blog/images/saas-validation-testing.webp
 imageAlt: "SaaS Validation Testing: How to Use A/B Tests to Find Your Market"
 faqs:
   - q: "What is a fake door test?"

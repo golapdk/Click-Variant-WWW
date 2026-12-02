@@ -4,7 +4,7 @@ description: "Optimizely's entry plan is reportedly around $15,000/year (as of A
 pubDate: 2026-04-29
 author: "PulseCRO Team"
 tags: ["optimizely alternative", "india", "ab testing", "cro tools", "b2b saas"]
-image: /blog/images/optimizely-alternative-india-2026.png
+image: /blog/images/optimizely-alternative-india-2026.webp
 imageAlt: "The Best Optimizely Alternative for Indian Startups in 2026"
 faqs:
   - q: "How much does Optimizely cost in India?"

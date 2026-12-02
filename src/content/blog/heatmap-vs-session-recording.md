@@ -4,7 +4,7 @@ description: "Heatmaps show you where visitors click. Session recordings show yo
 pubDate: 2026-05-01
 author: "Pulse CRO Team"
 tags: ["heatmap vs session recording", "heatmap tool", "session recording", "CRO tools", "website analytics"]
-image: /blog/images/heatmap-vs-session-recording.png
+image: /blog/images/heatmap-vs-session-recording.webp
 imageAlt: "Heatmap vs Session Recording: Which Tool Does Your Site Actually Need?"
 faqs:
   - q: "What's the difference between a heatmap and a session recording?"

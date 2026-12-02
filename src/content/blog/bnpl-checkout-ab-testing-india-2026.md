@@ -4,7 +4,7 @@ description: "Buy Now Pay Later is reshaping Indian checkout conversion. Here's 
 pubDate: 2026-05-12
 author: "PulseCRO Team"
 tags: ["cro", "india", "bnpl", "checkout", "a/b testing", "fintech", "d2c"]
-image: /blog/images/bnpl-checkout-ab-testing-india-2026.png
+image: /blog/images/bnpl-checkout-ab-testing-india-2026.webp
 faqs:
   - q: "Does displaying BNPL options at checkout increase conversion rates?"
     a: "Yes — for high-AOV products (₹2,000+), prominently displaying BNPL options at checkout can noticeably increase conversion rates. The mechanism is purchase barrier reduction: a ₹8,000 product feels less daunting when displayed as '4 payments of ₹2,000 with Simpl' or '3 months at ₹2,667/month with LazyPay.' The key is showing the BNPL option early enough — at the product level, not just at checkout — so buyers include it in their mental budget."

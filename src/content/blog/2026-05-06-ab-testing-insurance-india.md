@@ -4,7 +4,7 @@ description: "Insurance landing pages in India have unique trust and compliance 
 pubDate: 2026-05-06
 author: "PulseCRO Team"
 tags: ["a/b testing insurance india", "insurtech cro", "insurance landing page optimization", "conversion rate optimisation india", "a/b testing fintech india"]
-image: /blog/images/ab-testing-insurance-india.png
+image: /blog/images/ab-testing-insurance-india.webp
 imageAlt: "A/B testing for Indian InsurTech and insurance platforms"
 faqs:
   - q: "Can insurance companies legally run A/B tests in India?"

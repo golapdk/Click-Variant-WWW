@@ -4,7 +4,7 @@ description: "A/B testing tells you what happened. Session recording tells you w
 pubDate: 2026-04-26
 author: "PulseCRO Team"
 tags: ["cro", "a/b testing", "session recording"]
-image: /blog/images/ab-testing-vs-session-recording.png
+image: /blog/images/ab-testing-vs-session-recording.webp
 imageAlt: "A/B Testing vs. Session Recording: Why You Need Both in 2026"
 faqs:
   - q: "What is the main difference between A/B testing and session recording?"

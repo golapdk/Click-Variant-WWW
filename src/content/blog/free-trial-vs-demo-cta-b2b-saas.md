@@ -4,7 +4,7 @@ description: "Your homepage CTA is your highest-leverage conversion decision. 'S
 pubDate: 2026-05-13
 author: "PulseCRO Team"
 tags: ["free trial cta b2b saas", "request demo vs free trial", "b2b saas cro", "cta copy testing", "a/b testing saas"]
-image: /blog/images/free-trial-vs-demo-cta-b2b-saas.png
+image: /blog/images/free-trial-vs-demo-cta-b2b-saas.webp
 faqs:
   - q: "Should B2B SaaS use 'Start Free Trial' or 'Request a Demo' as the primary CTA?"
     a: "It depends on your product complexity, deal size, and buyer type. Simple, self-serve products (under $50/month, fast time-to-value) convert better with 'Start Free Trial.' Complex products with enterprise buyers, long sales cycles, or high setup requirements convert better with 'Request Demo.' If your ACV is above $10,000/year, a demo often produces higher-quality pipeline even at a lower raw conversion rate."

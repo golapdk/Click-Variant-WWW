@@ -4,7 +4,7 @@ description: "Most popups convert poorly. The best ones convert several times be
 pubDate: 2026-04-21
 author: "PulseCRO Team"
 tags: ["popup a/b test", "popup optimization", "popup testing", "exit popup", "cro tools"]
-image: /blog/images/popup-ab-testing-guide.png
+image: /blog/images/popup-ab-testing-guide.webp
 imageAlt: "How to A/B Test Your Popups: The Optimization Guide"
 faqs:
   - q: "What is popup A/B testing?"

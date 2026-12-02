@@ -4,7 +4,6 @@ description: "Most B2B SaaS free trials never convert to paid. These 9 A/B tests
 pubDate: 2026-05-14
 author: "PulseCRO Team"
 tags: ["b2b saas", "free trial", "a/b testing", "cro", "india", "conversion"]
-image: /blog/images/b2b-saas-free-trial-optimization-2026.png
 faqs:
   - q: "What is the average free trial conversion rate for B2B SaaS?"
     a: "Commonly cited benchmarks put opt-in trials (no credit card required) well below opt-out trials (credit card required) on trial-to-paid conversion — but opt-out trial volume is significantly lower. Indian B2B SaaS products targeting SMBs and mid-market often sit at the lower end, with the primary drop-off happening at activation (users who start a trial but never reach their first 'aha moment')."

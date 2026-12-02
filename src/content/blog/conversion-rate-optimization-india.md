@@ -4,7 +4,7 @@ description: "Many Indian e-commerce sites convert below global averages. Here's
 pubDate: 2026-04-22
 author: "PulseCRO Team"
 tags: ["conversion rate optimization India", "CRO India", "D2C conversion optimization", "India ecommerce CRO", "A/B testing India"]
-image: /blog/images/conversion-rate-optimization-india.png
+image: /blog/images/conversion-rate-optimization-india.webp
 imageAlt: "Conversion Rate Optimization India: The Complete 2026 Guide"
 faqs:
   - q: "What is the average conversion rate for Indian e-commerce?"

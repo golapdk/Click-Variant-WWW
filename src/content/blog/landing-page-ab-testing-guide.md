@@ -4,7 +4,7 @@ description: "Everything you need to run landing page A/B tests that actually mo
 pubDate: 2026-04-17
 author: "PulseCRO Team"
 tags: ["landing page a/b testing", "a/b testing", "cro", "conversion optimisation", "landing pages"]
-image: /blog/images/landing-page-ab-testing-guide.jpg
+image: /blog/images/landing-page-ab-testing-guide.webp
 imageAlt: "Landing Page A/B Testing: The Complete Guide for Growth Teams in 2026"
 faqs:
   - q: "What should I test first on my landing page?"

@@ -4,7 +4,7 @@ description: "Landing pages are the highest-leverage place to run A/B tests. Her
 pubDate: 2026-04-14
 author: "PulseCRO Team"
 tags: ["Landing Page", "A/B Testing", "CRO", "Conversion Optimization"]
-image: /blog/images/landing-page-ab-testing-2026.png
+image: /blog/images/landing-page-ab-testing-2026.webp
 imageAlt: "Landing Page A/B Testing in 2026: What to Test, in What Order"
 faqs:
   - q: "What should I A/B test on a landing page first?"

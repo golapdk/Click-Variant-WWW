@@ -3,7 +3,7 @@ title: "Best Google Optimize Alternative in 2026 (Free & Paid Options Compared)"
 description: "Google Optimize shut down in 2023. We tested 7 replacements — one costs $20/month and covers everything GO did. No enterprise contract required."
 pubDate: 2026-04-12
 author: "PulseCRO Team"
-image: /blog/images/google-optimize-alternative-2026.jpg
+image: /blog/images/google-optimize-alternative-2026.webp
 tags: ["a/b testing", "google optimize", "cro", "tools"]
 imageAlt: "Google Optimize alternatives comparison"
 faqs:

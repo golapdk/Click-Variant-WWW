@@ -4,7 +4,7 @@ description: "Indian health, fitness, and wellness D2C brands face unique CRO ch
 pubDate: 2026-05-07
 author: "PulseCRO Team"
 tags: ["health d2c cro india", "wellness brand ab testing", "supplement landing page cro", "fitness platform conversion", "healthtech ab testing india"]
-image: /blog/images/health-wellness-cro-india-2026.png
+image: /blog/images/health-wellness-cro-india-2026.webp
 imageAlt: "A/B testing and CRO guide for Indian health and wellness D2C brands 2026"
 faqs:
   - q: "What are the highest-impact CRO tests for Indian health supplement brands?"

@@ -4,7 +4,7 @@ description: "Indonesia has one of the world's largest populations, fast-growing
 pubDate: 2026-04-28
 author: "PulseCRO Team"
 tags: ["indonesia", "southeast asia", "ecommerce", "cro"]
-image: /blog/images/cro-indonesia-ecommerce-2026.png
+image: /blog/images/cro-indonesia-ecommerce-2026.webp
 faqs:
   - q: "Do Indonesian ecommerce brands use A/B testing?"
     a: "Adoption is growing rapidly. Large Indonesian platforms like Tokopedia and Bukalapak run sophisticated internal A/B testing. Smaller D2C brands and SaaS startups are increasingly looking for affordable CRO tools as digital marketing matures."

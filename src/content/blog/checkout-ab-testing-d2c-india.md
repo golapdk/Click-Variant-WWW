@@ -4,7 +4,7 @@ description: "Indian D2C checkout has unique challenges: heavy COD usage, high c
 pubDate: 2026-04-28
 author: "PulseCRO Team"
 tags: ["d2c", "india", "checkout", "conversion optimisation", "shopify"]
-image: /blog/images/checkout-ab-testing-d2c-india.png
+image: /blog/images/checkout-ab-testing-d2c-india.webp
 faqs:
   - q: "Why is COD so high in Indian D2C ecommerce?"
     a: "COD (Cash on Delivery) accounts for a large share of Indian ecommerce orders due to limited credit card penetration, low trust in new brands, and consumer preference for inspecting products before paying. Tier 2 and Tier 3 cities typically have even higher COD rates."

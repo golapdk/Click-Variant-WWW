@@ -4,7 +4,7 @@ description: "Learn when your A/B test is statistically significant and when you
 pubDate: 2026-04-20
 author: "PulseCRO Team"
 tags: ["a/b testing", "statistical significance", "cro", "conversion optimization"]
-image: /blog/images/statistical-significance-ab-testing.png
+image: /blog/images/statistical-significance-ab-testing.webp
 imageAlt: "Statistical Significance in A/B Testing: When to Stop"
 faqs:
   - q: "What is statistical significance in A/B testing?"

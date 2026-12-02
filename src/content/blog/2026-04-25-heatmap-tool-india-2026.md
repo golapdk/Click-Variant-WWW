@@ -4,7 +4,7 @@ description: "Microsoft Clarity is free but limited. Hotjar's pricing has change
 pubDate: 2026-04-25
 author: "PulseCRO Team"
 tags: ["heatmap tool", "heatmap", "ux analytics", "cro tools", "india", "microsoft clarity", "hotjar alternative"]
-image: /blog/images/heatmap-tool-india-2026.png
+image: /blog/images/heatmap-tool-india-2026.webp
 imageAlt: "Best Heatmap Tools in 2026: Free and Paid Options for India and SEA"
 faqs:
   - q: "What is the best free heatmap tool in 2026?"

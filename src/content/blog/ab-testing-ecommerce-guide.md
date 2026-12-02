@@ -4,7 +4,7 @@ description: "A practical A/B testing guide for e-commerce teams. What to test, 
 pubDate: 2026-04-21
 author: "PulseCRO Team"
 tags: ["a/b testing for e-commerce", "ecommerce cro", "conversion rate optimization", "shopify a/b testing", "d2c conversion rate"]
-image: /blog/images/ab-testing-ecommerce-guide.png
+image: /blog/images/ab-testing-ecommerce-guide.webp
 imageAlt: "A/B Testing for E-Commerce: Increase Your Conversion Rate"
 faqs:
   - q: "What should I A/B test first on my e-commerce site?"

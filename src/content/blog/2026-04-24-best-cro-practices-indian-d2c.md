@@ -6,7 +6,7 @@ pubDate: 2026-04-24
 author: PulseCRO Team
 tags: [cro, d2c, india, ecommerce]
 keywords: [best cro practices india d2c, indian d2c conversion optimization]
-image: /blog/images/best-cro-practices-indian-d2c.png
+image: /blog/images/best-cro-practices-indian-d2c.webp
 imageAlt: "Best CRO Practices for Indian D2C Brands in 2026"
 faqs:
   - q: "What is the most important CRO practice for Indian D2C?"

@@ -4,7 +4,7 @@ description: "Indian ecommerce often converts below global averages. Here are di
 pubDate: 2026-04-29
 author: "PulseCRO Team"
 tags: ["conversion rate", "india", "ecommerce", "d2c", "benchmarks"]
-image: /blog/images/ecommerce-conversion-rate-india-benchmark.png
+image: /blog/images/ecommerce-conversion-rate-india-benchmark.webp
 imageAlt: "India Ecommerce Conversion Rate Benchmarks 2026: What's Normal (and What's Good)"
 faqs:
   - q: "What is the average ecommerce conversion rate in India?"

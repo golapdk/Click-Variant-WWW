@@ -4,7 +4,7 @@ description: "Looking for a free A/B testing tool? Here's what's actually free i
 pubDate: 2026-04-16
 author: "PulseCRO Team"
 tags: ["a/b testing", "free", "cro", "tools", "comparison"]
-image: /blog/images/free-ab-testing-tool-2026.png
+image: /blog/images/free-ab-testing-tool-2026.webp
 imageAlt: "Best Free A/B Testing Tools in 2026 (And What You Actually Get for Free)"
 faqs:
   - q: "Is there a truly free A/B testing tool in 2026?"

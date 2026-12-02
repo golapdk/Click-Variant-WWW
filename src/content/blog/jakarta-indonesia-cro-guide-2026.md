@@ -4,7 +4,7 @@ description: "Indonesia is Southeast Asia's largest ecommerce market. This guide
 pubDate: 2026-05-12
 author: "PulseCRO Team"
 tags: ["cro", "indonesia", "jakarta", "southeast asia", "a/b testing", "ecommerce"]
-image: /blog/images/jakarta-indonesia-cro-guide-2026.png
+image: /blog/images/jakarta-indonesia-cro-guide-2026.webp
 faqs:
   - q: "What makes CRO for Indonesian ecommerce different?"
     a: "Indonesian ecommerce is mobile-first, COD-heavy in tier 2/3 cities, and heavily influenced by local payment trust signals (GoPay, OVO, QRIS, Mandiri ClickPay). Indonesian buyers also respond strongly to social proof in Bahasa Indonesia, even on English-language brands. Trust signals from local logistics partners (JNE, J&T, SiCepat) significantly impact purchase decisions. A/B testing that works on Western ecommerce doesn't map directly to the Jakarta consumer."

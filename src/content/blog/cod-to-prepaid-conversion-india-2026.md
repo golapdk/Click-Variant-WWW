@@ -4,7 +4,7 @@ description: "A large share of Indian ecommerce orders are cash-on-delivery. Her
 pubDate: 2026-05-13
 author: "PulseCRO Team"
 tags: ["cod to prepaid conversion", "indian d2c", "a/b testing india", "rto reduction", "cash on delivery"]
-image: /blog/images/cod-to-prepaid-conversion-india-2026.png
+image: /blog/images/cod-to-prepaid-conversion-india-2026.webp
 faqs:
   - q: "Why do Indian D2C brands care about COD to prepaid conversion?"
     a: "Cash-on-delivery orders in India have much higher Return to Origin (RTO) rates than prepaid orders. Each RTO costs a D2C brand forward and reverse logistics, plus the cost of holding inventory. Converting COD customers to prepaid directly improves margins and reduces fulfilment complexity."

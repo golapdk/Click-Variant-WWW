@@ -4,7 +4,7 @@ description: "Add a free exit-intent popup to your Shopify store without paying 
 pubDate: 2026-04-21
 author: "PulseCRO Team"
 tags: ["shopify exit intent popup free", "shopify popup", "exit intent popup shopify", "shopify cro", "shopify conversion"]
-image: /blog/images/shopify-exit-intent-popup-free.png
+image: /blog/images/shopify-exit-intent-popup-free.webp
 imageAlt: "Free Exit-Intent Popup for Shopify: Setup in 15 Minutes"
 faqs:
   - q: "Is there a free exit-intent popup for Shopify?"

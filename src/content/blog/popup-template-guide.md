@@ -4,7 +4,7 @@ description: "A complete guide to the 9 popup template types in PulseCRO — inc
 pubDate: 2026-04-19
 author: "PulseCRO Team"
 tags: ["popup template", "exit popup design", "email capture popup", "coupon popup", "popup a/b testing", "website popup templates"]
-image: /blog/images/popup-template-guide.png
+image: /blog/images/popup-template-guide.webp
 imageAlt: "Popup Template Guide: 9 Designs for Every Use Case (With Conversion Tips)"
 faqs:
   - q: "Which popup template converts best for Indian D2C brands?"

@@ -4,7 +4,7 @@ description: "India's real-money gaming industry (Dream11, Zupee, MPL, Games24x7
 pubDate: 2026-05-11
 author: "PulseCRO Team"
 tags: ["cro", "india", "gaming", "a/b testing", "skill gaming", "d2c"]
-image: /blog/images/ab-testing-indian-gaming-apps-2026.png
+image: /blog/images/ab-testing-indian-gaming-apps-2026.webp
 faqs:
   - q: "What A/B tests are most valuable for Indian skill gaming companies?"
     a: "1. Withdrawal proof display — showing '₹2,340 withdrawn by Rahul M. (Bangalore) 3 minutes ago' above the CTA dramatically increases first-deposit conversion. Instant withdrawal proof is the single most trusted signal in the skill gaming category. 2. Bonus offer framing — 'Get ₹100 bonus on ₹100 deposit' vs '100% deposit match, up to ₹500' tests how different users respond to matched vs flat bonus framing. 3. RNG certification badge placement — move FIDE/AITFe certification badges above the fold; they're the skill gaming equivalent of 'licensed and regulated' in sports betting. 4. KYC timing — test whether KYC before first play or after first play produces higher activation. Pre-KYC reduces fraud but reduces activation rate. Post-play KYC often increases Day 1 activation. 5. Referral CTA placement — 'Invite 3 friends, get ₹200 cash' tests best when placed immediately after a user's first win, not on the homepage."

@@ -4,7 +4,7 @@ description: "Visual A/B testing lets you test changes on any page without a dev
 pubDate: 2026-04-16
 author: "PulseCRO Team"
 tags: ["a/b testing", "visual editor", "no-code", "cro", "experimentation"]
-image: /blog/images/visual-ab-testing-2026.png
+image: /blog/images/visual-ab-testing-2026.webp
 imageAlt: "Visual A/B Testing: Run Experiments Without Writing a Single Line of Code"
 faqs:
   - q: "What is visual A/B testing?"

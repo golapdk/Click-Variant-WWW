@@ -4,7 +4,6 @@ description: "India's online travel market is large and growing — but booking 
 pubDate: 2026-05-14
 author: "PulseCRO Team"
 tags: ["a/b testing", "travel", "india", "cro", "ota", "booking conversion"]
-image: /blog/images/ab-testing-travel-booking-india-2026.png
 faqs:
   - q: "What is the average conversion rate for Indian travel booking websites?"
     a: "Many Indian online travel platforms convert only a small fraction of visitors into bookings, and often lag global OTAs. The gap is usually driven by price sensitivity, trust anxiety (especially for first-time online bookers), and mobile UX friction. Closing even part of this gap can be worth a lot of additional bookings for mid-scale platforms."

@@ -4,7 +4,7 @@ description: "VWO bills by monthly tracked users (MTU). Use this guide to calcul
 pubDate: 2026-04-30
 author: "PulseCRO Team"
 tags: ["vwo alternative", "vwo pricing", "mtu billing", "india"]
-image: /blog/images/vwo-mtu-billing-guide.png
+image: /blog/images/vwo-mtu-billing-guide.webp
 faqs:
   - q: "What is an MTU in VWO billing?"
     a: "MTU stands for Monthly Tracked User — the number of unique visitors exposed to your A/B testing setup in a given month. VWO's pricing (as of April 2026) bills based on MTU count. If your site has 50,000 unique visitors/month and all pages have the VWO snippet installed, you're tracking 50,000 MTUs. Exceeding your plan's MTU cap triggers overage charges or an automatic plan upgrade."

@@ -4,7 +4,7 @@ description: "Shopify launched free A/B testing in 2026. But Rollouts has seriou
 pubDate: 2026-04-13
 author: "PulseCRO Team"
 tags: ["a/b testing", "shopify", "cro", "shopify rollouts"]
-image: /blog/images/2026-04-13-shopify-ab-testing-2026.jpg
+image: /blog/images/2026-04-13-shopify-ab-testing-2026.webp
 imageAlt: "Shopify A/B Testing in 2026: What Rollouts Can and Can't Do"
 faqs:
   - q: "Does Shopify have built-in A/B testing?"

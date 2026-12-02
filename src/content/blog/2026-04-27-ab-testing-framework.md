@@ -4,7 +4,7 @@ description: "A practical A/B testing framework for SaaS teams — how to priori
 pubDate: 2026-04-27
 author: "PulseCRO Team"
 tags: ["ab testing framework", "experimentation programme", "conversion rate optimization", "saas growth", "a/b testing"]
-image: /blog/images/ab-testing-framework.png
+image: /blog/images/ab-testing-framework.webp
 imageAlt: "How to Build an A/B Testing Framework for SaaS Teams in 2026"
 faqs:
   - q: "What is an A/B testing framework?"

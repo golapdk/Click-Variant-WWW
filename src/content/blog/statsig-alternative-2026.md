@@ -5,7 +5,7 @@ pubDate: 2026-04-17
 updatedDate: 2026-09-18
 author: "PulseCRO Team"
 tags: ["statsig alternative", "a/b testing tool", "cro", "experimentation platform", "feature flags"]
-image: /blog/images/statsig-alternative-2026.png
+image: /blog/images/statsig-alternative-2026.webp
 imageAlt: "Statsig Alternative in 2026: Best Options After the Amplitude Handover"
 faqs:
   - q: "Why is everyone looking for a Statsig alternative in 2026?"

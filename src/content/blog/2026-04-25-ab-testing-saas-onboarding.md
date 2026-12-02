@@ -4,7 +4,7 @@ description: "SaaS onboarding is the highest-leverage funnel to test. Here's how
 pubDate: 2026-04-25
 author: "PulseCRO Team"
 tags: ["a/b testing saas onboarding", "saas onboarding", "activation rate", "product-led growth", "cro saas"]
-image: /blog/images/ab-testing-saas-onboarding.png
+image: /blog/images/ab-testing-saas-onboarding.webp
 imageAlt: "A/B Testing for SaaS Onboarding: How to Improve Activation Without a Full Redesign"
 faqs:
   - q: "What is a good SaaS activation rate?"

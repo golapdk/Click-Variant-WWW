@@ -5,7 +5,7 @@ export interface Props {
   title: string;
   description?: string;
   canonicalPath?: string;       // e.g. "/plans-and-pricing/"
-  ogImage?: string;             // full URL or path; defaults to /og-image.svg
+  ogImage?: string;             // full URL or path; defaults to /og-image.jpg
   noIndex?: boolean;
   structuredData?: object | object[];
   ogType?: 'website' | 'article';
@@ -16,7 +16,7 @@ const {
   title,
   description = 'No-code CRO platform — A/B tests, exit-intent popups, inline lead forms, and click heatmaps on any website. No developers needed. Free plan available.',
   canonicalPath = '/',
-  ogImage = '/og-image.svg',
+  ogImage = '/og-image.jpg',
   noIndex = false,
   structuredData,
   ogType = 'website',

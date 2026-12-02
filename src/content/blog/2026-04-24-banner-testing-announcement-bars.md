@@ -6,7 +6,7 @@ pubDate: 2026-04-24
 author: PulseCRO Team
 tags: [cro, ecommerce, announcement bar, banner testing]
 keywords: [banner a/b testing, announcement bar testing, website banner conversion]
-image: /blog/images/banner-testing-announcement-bars.png
+image: /blog/images/banner-testing-announcement-bars.webp
 imageAlt: "Banner Testing: How to Use Announcement Bars to Drive Conversions"
 faqs:
   - q: "Are announcement bars effective for CRO?"

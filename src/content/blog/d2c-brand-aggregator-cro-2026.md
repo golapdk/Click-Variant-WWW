@@ -4,7 +4,7 @@ description: "Mensa Brands, GlobalBees, Mojo Capital — D2C brand aggregators m
 pubDate: 2026-05-13
 author: "PulseCRO Team"
 tags: ["d2c brand aggregator cro", "shopify multi-brand a/b testing", "mensa brands cro", "d2c portfolio cro", "a/b testing india"]
-image: /blog/images/d2c-brand-aggregator-cro-2026.png
+image: /blog/images/d2c-brand-aggregator-cro-2026.webp
 faqs:
   - q: "What is a D2C brand aggregator?"
     a: "A D2C brand aggregator (also called a brand roll-up or ecommerce aggregator) acquires multiple direct-to-consumer brands — typically Shopify stores — and operates them together under one holding entity. Examples include Mensa Brands, GlobalBees, Mojo Capital, and Evenflow in India. Internationally: Thrasio, Unybrands, Perch. The aggregator thesis: acquire profitable brands, apply operational efficiencies (logistics, marketing, CRO), and grow them faster than the original founders could."

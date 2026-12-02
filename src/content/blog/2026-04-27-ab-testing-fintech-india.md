@@ -4,7 +4,7 @@ description: "How Indian fintech teams run A/B tests on trust signals, UPI badge
 pubDate: 2026-04-27
 author: "PulseCRO Team"
 tags: ["a/b testing for fintech India", "fintech cro", "upi conversion optimization", "india fintech", "trust signals"]
-image: /blog/images/ab-testing-fintech-india.png
+image: /blog/images/ab-testing-fintech-india.webp
 imageAlt: "A/B Testing for Indian Fintech: Trust Signals That Convert UPI Users"
 faqs:
   - q: "What is the average conversion rate for Indian fintech landing pages?"

@@ -4,7 +4,7 @@ description: "Indian Shopify D2C brands need popups that convert mobile-first, p
 pubDate: 2026-05-01
 author: "Pulse CRO Team"
 tags: ["popup template Shopify India", "Shopify popup", "exit intent popup Shopify", "D2C conversion India", "email capture popup"]
-image: /blog/images/popup-template-shopify-india.png
+image: /blog/images/popup-template-shopify-india.webp
 imageAlt: "Popup Templates for Shopify India"
 faqs:
   - q: "What is the best popup template for Shopify India stores?"
