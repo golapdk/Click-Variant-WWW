@@ -10,7 +10,7 @@ export default defineConfig({
     sitemap({
       // Not listed: 404, the /pricing redirect, and tag pages (500+, most are thin and noindex; the strong ones
       // are still linked from the blog). Listing noindex pages in a sitemap sends Google mixed signals.
-      filter: (page) => !page.includes('/404') && !page.includes('/blog/tag/') && !/\/pricing\/?$/.test(page),
+      filter: (page) => !page.includes('/404') && !page.includes('/blog/tag/') && !/\/pricing\/?$/.test(page) && !page.endsWith('/links/'),
       serialize(item) {
         const url = item.url;
         let priority = 0.7;
