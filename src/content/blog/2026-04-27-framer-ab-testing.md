@@ -4,7 +4,7 @@ description: "Framer has no native A/B testing. Here's how to run real conversio
 pubDate: 2026-04-27
 author: "PulseCRO Team"
 tags: ["framer a/b testing", "framer conversion optimization", "no-code a/b testing", "framer experiments", "cro"]
-image: /blog/images/framer-ab-testing.png
+image: /blog/images/framer-ab-testing.webp
 imageAlt: "A/B Testing in Framer: How to Run Experiments on Your Framer Site"
 faqs:
   - q: "Does Framer have built-in A/B testing?"

@@ -63,7 +63,7 @@ const articleSchema = {
   "mainEntityOfPage": { "@type": "WebPage", "@id": postUrl },
   "image": post.data.image
     ? { "@type": "ImageObject", "url": `${SITE}${post.data.image}`, "alt": post.data.imageAlt || post.data.title }
-    : { "@type": "ImageObject", "url": `${SITE}/og-image.svg` },
+    : { "@type": "ImageObject", "url": `${SITE}/og-image.jpg` },
   "inLanguage": "en-US",
   "isPartOf": { "@type": "Blog", "name": "PulseCRO Blog", "url": `${SITE}/blog/` },
 };
@@ -99,7 +99,7 @@ const structuredData = [
   title={seoTitle}
   description={post.data.description}
   canonicalPath={`/blog/${post.slug}/`}
-  ogImage={post.data.image || '/og-image.svg'}
+  ogImage={post.data.image ? post.data.image.replace(/\.webp$/, '-og.jpg') : '/og-image.jpg'}
   structuredData={structuredData}
   ogType="article"
   ogArticle={{
@@ -154,6 +154,8 @@ const structuredData = [
           class="w-full rounded-2xl shadow-xl object-cover"
           style="max-height: 420px;"
           loading="eager"
+          fetchpriority="high"
+          decoding="async"
         />
       </div>
     )}

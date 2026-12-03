@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>CRO checklist for SaaS sign-up pages</title>
+<style>
+  @page { size: A4; margin: 16mm 16mm 18mm 16mm; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: #1f1d2b; font-size: 10.5pt; line-height: 1.4; background: #fff;
+  }
+  h1, h2, h3 { margin: 0; line-height: 1.2; }
+  .cover {
+    height: 255mm; display: flex; flex-direction: column; justify-content: space-between;
+    page-break-after: always; break-after: page;
+  }
+  .cover img { width: 52mm; }
+  .cover .mid { margin-bottom: 40mm; }
+  .cover .tag { display: inline-block; background: #f3edff; color: #7c3aed; font-weight: 600; font-size: 10pt; padding: 4px 10px; border-radius: 99px; margin-bottom: 8mm; }
+  .cover h1 { font-size: 38pt; letter-spacing: -0.5px; }
+  .cover h1 span { color: #7c3aed; }
+  .cover p.sub { font-size: 15pt; color: #514c66; margin-top: 6mm; max-width: 150mm; }
+  .cover .bar { height: 6px; width: 40mm; background: #7c3aed; border-radius: 3px; margin-top: 10mm; }
+  .cover .foot { font-size: 10pt; color: #6b6680; }
+  .page { page-break-before: always; break-before: page; }
+  h2.section {
+    font-size: 15pt; color: #7c3aed; padding-bottom: 2.5mm; border-bottom: 2px solid #ede4ff; margin-bottom: 1mm;
+    break-after: avoid; page-break-after: avoid;
+  }
+  .sec + .sec { margin-top: 6mm; }
+  .item {
+    display: grid; grid-template-columns: 7mm 1fr; column-gap: 3mm;
+    padding: 2.2mm 0; border-bottom: 1px solid #eeecf3;
+    break-inside: avoid; page-break-inside: avoid;
+  }
+  .cb { width: 5mm; height: 5mm; border: 1.6px solid #7c3aed; border-radius: 1mm; margin-top: 0.6mm; }
+  .item b { display: block; font-size: 10.5pt; }
+  .fix { color: #514c66; font-size: 9.5pt; }
+  .fix::before { content: "Fix: "; font-weight: 700; color: #7c3aed; }
+  .how { background: #faf7ff; border: 2px solid #7c3aed; border-radius: 4mm; padding: 4mm 6mm; margin-bottom: 6mm; }
+  .how h3 { color: #7c3aed; font-size: 12pt; margin-bottom: 1.5mm; }
+  .how p { margin: 1mm 0; }
+  .closing { height: 245mm; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; }
+  .closing img { width: 60mm; margin-bottom: 10mm; }
+  .closing h2 { font-size: 24pt; margin-bottom: 5mm; }
+  .closing p { font-size: 13pt; color: #514c66; margin: 1.5mm 0; }
+  .closing .url { font-size: 18pt; font-weight: 700; color: #7c3aed; margin-top: 8mm; }
+</style>
+</head>
+<body>
+
+<section class="cover">
+  <img src="../public/logo.png" alt="PulseCRO">
+  <div class="mid">
+    <div class="tag">Printable checklist</div>
+    <h1>CRO checklist for<br><span>SaaS sign-up pages</span></h1>
+    <p class="sub">38 checks to find what stops people from signing up and getting started.</p>
+    <div class="bar"></div>
+  </div>
+  <div class="foot">pulsecro.com</div>
+</section>
+
+<section>
+  <div class="how">
+    <h3>How to use it</h3>
+    <p>Open your sign-up page on a laptop and on a phone. Go through each line and tick it when it's true.</p>
+    <p>Fix the unticked items that are quick first. Turn the bigger or less certain ones into A/B tests.</p>
+  </div>
+
+  <div class="sec">
+    <h2 class="section">1. Headline and promise</h2>
+    <div class="item"><div class="cb"></div><div><b>The headline says what the product does, for whom.</b><span class="fix">Write it as "[Product] helps [who] [do what]". Cut clever wordplay.</span></div></div>
+    <div class="item"><div class="cb"></div><div><b>The page matches the ad or link people clicked.</b><span class="fix">Reuse the ad's main words in the headline. One landing page per campaign theme.</span></div></div>
+    <div class="item"><div class="cb"></div><div><b>The visitor knows what happens after they sign up.</b><span class="fix">Add a line like "Set up in 5 minutes. You'll land in your dashboard."</span></div></div>
+    <div class="item"><div class="cb"></div><div><b>There is one main action on the page.</b><span class="fix">Remove or tone down links that compete with "Sign up" (blog, careers, big nav).</span></div></div>
+    <div class="item"><div class="cb"></div><div><b>The button says what you get, not just "Submit".</b><span class="fix">Try "Create my free account" or "Start my trial".</span></div></div>
+    <div class="item"><div class="cb"></div><div><b>A product screenshot or short demo shows the real thing.</b><span class="fix">Use an actual screen from the app, not an abstract illustration.</span></div></div>
+  </div>
+
+  <div class="sec">
+    <h2 class="section">2. The form</h2>
+    <div class="item"><div class="cb"></div><div><b>Only the fields you truly need now.</b><span class="fix">Ask for company size, phone or role later, inside the app.</span></div></div>
+    <div class="item"><div class="cb"></div><div><b>Google / Microsoft (SSO) sign-up is offered, if your users have those accounts.</b><span class="fix">Put SSO buttons above the email form, with "or use email" below.</span></div></div>
+    <div class="item"><div class="cb"></div><div><b>Fields have visible labels, not only placeholder text.</b><span class="fix">Placeholders disappear while typing. Keep a label above each field.</span></div></div>
+    <div class="item"><div class="cb"></div><div><b>Password rules are shown before the user types.</b><span class="fix">List the rules under the field and tick them off live as they're met.</span></div></div>
+    <div class="item"><div class="cb"></div><div><b>Users can show or hide their password.</b><span class="fix">Add an eye icon toggle. It lets you drop the "confirm password" field too.</span></div></div>
+    <div class="item"><div class="cb"></div><div><b>Error messages say what's wrong and how to fix it.</b><span class="fix">"Use a work email like name@company.com", not "Invalid input".</span></div></div>
+    <div class="item"><div class="cb"></div><div><b>Errors appear next to the field, and typed data is kept.</b><span class="fix">Never clear the whole form after a failed submit.</span></div></div>
+    <div class="item"><div class="cb"></div><div><b>Browser autofill and password managers work.</b><span class="fix">Use correct autocomplete attributes (email, new-password, name).</span></div></div>
+    <div class="item"><div class="cb"></div><div><b>Existing users see a clear "Log in" link.</b><span class="fix">If an email already exists, offer "Log in instead?" rather than a dead-end error.</span></div></div>
+  </div>
+  <div class="sec">
+    <h2 class="section">3. Trust</h2>
+    <div class="item"><div class="cb"></div><div><b>Security basics are visible near the form.</b><span class="fix">A short line on HTTPS, data handling and a link to your privacy policy.</span></div></div>
+    <div class="item"><div class="cb"></div><div><b>Pricing is clear, or one click away.</b><span class="fix">Link to the pricing page, or say what the free plan includes.</span></div></div>
+    <div class="item"><div class="cb"></div><div><b>If no card is needed, the page says so.</b><span class="fix">Put "No credit card required" right under the button. Only if it's true.</span></div></div>
+    <div class="item"><div class="cb"></div><div><b>Trial terms are plain: length, and what happens at the end.</b><span class="fix">"14 days free, then you choose a plan. We won't charge you automatically." (adjust to your real terms)</span></div></div>
+    <div class="item"><div class="cb"></div><div><b>Proof is real and specific.</b><span class="fix">Use real customer logos or quotes you have permission for. Skip vague badges.</span></div></div>
+    <div class="item"><div class="cb"></div><div><b>People know what emails they'll get.</b><span class="fix">Add "We'll only email you about your account" or a clear opt-in for marketing.</span></div></div>
+  </div>
+
+  <div class="sec">
+    <h2 class="section">4. Speed and mobile</h2>
+    <div class="item"><div class="cb"></div><div><b>The page loads fast on a normal mobile connection.</b><span class="fix">Test with your browser's network throttling. Compress images, defer heavy scripts.</span></div></div>
+    <div class="item"><div class="cb"></div><div><b>The form is visible without scrolling on a phone.</b><span class="fix">Move the form or the button higher. Shorten the hero on small screens.</span></div></div>
+    <div class="item"><div class="cb"></div><div><b>The right keyboard opens for each field.</b><span class="fix">Use type="email" for email, so phones show the @ key.</span></div></div>
+    <div class="item"><div class="cb"></div><div><b>Buttons and checkboxes are easy to tap.</b><span class="fix">Aim for tap targets of about 44px high, with space between them.</span></div></div>
+    <div class="item"><div class="cb"></div><div><b>No popup or chat widget covers the form.</b><span class="fix">Turn off popups on the sign-up page, or delay them until after sign-up.</span></div></div>
+  </div>
+
+  <div class="sec">
+    <h2 class="section">5. After sign-up</h2>
+    <div class="item"><div class="cb"></div><div><b>The verification email arrives within a minute.</b><span class="fix">Test with Gmail and Outlook. Check spam folders and set up SPF / DKIM.</span></div></div>
+    <div class="item"><div class="cb"></div><div><b>Users can start before verifying, where it's safe.</b><span class="fix">Let them in right away and ask to verify later, if your product allows it.</span></div></div>
+    <div class="item"><div class="cb"></div><div><b>The "check your email" screen has a resend button and the email address shown.</b><span class="fix">Add "Wrong email? Change it" and "Resend" links.</span></div></div>
+    <div class="item"><div class="cb"></div><div><b>The first screen points to one next step.</b><span class="fix">Replace an empty dashboard with "Do this first" and a single button.</span></div></div>
+    <div class="item"><div class="cb"></div><div><b>You've defined what "activated" means.</b><span class="fix">Pick the one action that shows a user got value (e.g. first project created).</span></div></div>
+    <div class="item"><div class="cb"></div><div><b>Sample data or a template helps users see value fast.</b><span class="fix">Offer a demo project they can explore before setting up their own.</span></div></div>
+    <div class="item"><div class="cb"></div><div><b>Users who stall get a helpful nudge.</b><span class="fix">Send one email after a day: "Here's how to finish setting up."</span></div></div>
+  </div>
+
+  <div class="sec">
+    <h2 class="section">6. Measurement</h2>
+    <div class="item"><div class="cb"></div><div><b>You track each step: page view, form start, submit, verified, activated.</b><span class="fix">Fire one event per step so you can see where people drop off.</span></div></div>
+    <div class="item"><div class="cb"></div><div><b>Form errors are tracked by field.</b><span class="fix">Log which field failed validation. The worst one is your first fix.</span></div></div>
+    <div class="item"><div class="cb"></div><div><b>You can split results by traffic source and device.</b><span class="fix">Keep UTM parameters through sign-up and store them with the account.</span></div></div>
+    <div class="item"><div class="cb"></div><div><b>A heatmap shows what people click and skip on the page.</b><span class="fix">Look for clicks on things that aren't links, and parts nobody scrolls to.</span></div></div>
+    <div class="item"><div class="cb"></div><div><b>Tests are judged on sign-ups and activation, not clicks.</b><span class="fix">A change that adds sign-ups but no active users may not be a win.</span></div></div>
+  </div>
+</section>
+
+<section class="page closing">
+  <img src="../public/logo.png" alt="PulseCRO">
+  <h2>Test your sign-up page with PulseCRO</h2>
+  <p>A/B tests, heatmaps, popups, slide-ins, banners and lead forms from one snippet.</p>
+  <p>Free plan, no credit card.</p>
+  <div class="url">pulsecro.com</div>
+</section>
+
+</body>
+</html>

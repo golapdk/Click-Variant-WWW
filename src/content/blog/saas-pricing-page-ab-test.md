@@ -4,7 +4,7 @@ description: "Your pricing page is your highest-leverage, least-tested asset. He
 pubDate: 2026-04-14
 author: "PulseCRO Team"
 tags: ["a/b testing", "cro", "saas", "pricing", "conversion"]
-image: /blog/images/saas-pricing-page-ab-test.png
+image: /blog/images/saas-pricing-page-ab-test.webp
 imageAlt: "SaaS Pricing Page A/B Test: The Founder's Playbook"
 faqs:
   - q: "What should I A/B test on my SaaS pricing page?"

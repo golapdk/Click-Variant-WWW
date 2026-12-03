@@ -5,7 +5,7 @@ export interface Props {
   title: string;
   description?: string;
   canonicalPath?: string;       // e.g. "/plans-and-pricing/"
-  ogImage?: string;             // full URL or path; defaults to /og-image.svg
+  ogImage?: string;             // full URL or path; defaults to /og-image.jpg
   noIndex?: boolean;
   structuredData?: object | object[];
   ogType?: 'website' | 'article';
@@ -16,7 +16,7 @@ const {
   title,
   description = 'No-code CRO platform — A/B tests, exit-intent popups, inline lead forms, and click heatmaps on any website. No developers needed. Free plan available.',
   canonicalPath = '/',
-  ogImage = '/og-image.svg',
+  ogImage = '/og-image.jpg',
   noIndex = false,
   structuredData,
   ogType = 'website',
@@ -72,6 +72,22 @@ const schemas = [
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- PulseCRO snippet directly in <head> (CRO 283-285): loads before GTM so A/B tests don't flicker; the anti-flicker
+         part only hides the page while an A/B or redirect test is live, for at most 1 s. Container 17 = pulsecro.com
+         (consent mode on). After deploying, remove the PulseCRO tag from GTM so it isn't loaded twice. -->
+    <script is:inline>(function(w,e,b,s,i){
+  if(w.localStorage&&w.localStorage.getItem('__cv_af_needed')==='1'){
+    var af=e.createElement('style');af.id='__cv_af';af.textContent='html{opacity:0!important;transition:opacity 0.15s}';e.head.appendChild(af);
+    w.__cv_aft=setTimeout(function(){var el=e.getElementById('__cv_af');if(el)el.remove();},1000);
+  }
+  w.we=w.we||function(){(w.we.q=w.we.q||[]).push(arguments)};
+  w._settings={cid:'IN-480-UU-NQ'};
+  var origin=encodeURIComponent(w.location.origin);
+  s=e.getElementsByTagName('head')[0];
+  i=e.createElement('script');i.async=1;
+  i.src=b+w._settings.cid+'&origin='+origin;
+  s.appendChild(i);
+})(window,document,'https://app.pulsecro.com/api/ab-tool/script.min.js?id=');</script>
 
     <!-- Primary SEO -->
     <title>{fullTitle}</title>
@@ -214,7 +230,7 @@ const schemas = [
   </head>
   <body class="bg-white text-gray-900 antialiased">
     <!-- Cloudflare: don't obfuscate our support address (saves the email-decode script request on every page) -->
-    <!--email_off-->
+    <Fragment set:html={"<!--email_off-->"} />
     <!-- Skip to main content -->
     <a
       href="#main-content"
@@ -226,14 +242,32 @@ const schemas = [
     <!-- End Google Tag Manager (noscript) -->
     <slot />
     <script is:inline>
+      // CRO 411/412: remember the campaign a visitor arrived with (first touch in this tab) ...
+      (function () { try {
+        var q = new URLSearchParams(location.search), u = {};
+        ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content'].forEach(function (k) { if (q.get(k)) u[k] = q.get(k).slice(0, 100); });
+        if (u.utm_source && !sessionStorage.getItem('pcro_utm')) sessionStorage.setItem('pcro_utm', JSON.stringify(u));
+      } catch (_) {} })();
       // One event for every sign-up / sign-in click, tagged with the section it came from (GTM: event "cta_click").
       document.addEventListener('click', function (e) {
         var a = e.target.closest && e.target.closest('a[href*="app.pulsecro.com/auth/"]'); if (!a) return;
+        // ... and pass it on the sign-up link (stored by the sign-up page); otherwise tag the page it came from.
+        try {
+          var url = new URL(a.href);
+          if (url.pathname.indexOf('/auth/sign-up') === 0 && !url.searchParams.get('utm_source')) {
+            var first = JSON.parse(sessionStorage.getItem('pcro_utm') || 'null');
+            var path = location.pathname.replace(/^\/|\/$/g, '') || 'home';
+            var tags = first || { utm_source: 'pulsecro.com', utm_medium: path.split('/')[0] === 'blog' ? 'blog' : path.split('/')[0] === 'help' ? 'help' : 'site', utm_campaign: path.slice(0, 100) };
+            if (first) tags.utm_content = path.slice(0, 100);
+            Object.keys(tags).forEach(function (k) { url.searchParams.set(k, tags[k]); });
+            a.href = url.toString();
+          }
+        } catch (_) {}
         var sec = a.closest('section[id], header, footer, [id="mobile-cta"]');
         window.dataLayer = window.dataLayer || [];
         window.dataLayer.push({ event: 'cta_click', cta_section: sec ? (sec.id || sec.tagName.toLowerCase()) : 'other', cta_text: (a.textContent || '').trim().slice(0, 60), cta_page: location.pathname });
       }, true);
     </script>
-    <!--/email_off-->
+    <Fragment set:html={"<!--/email_off-->"} />
   </body>
 </html>

@@ -4,7 +4,7 @@ description: "A/B testing doesn't have to cost $500/month. But cheap and free to
 pubDate: 2026-04-14
 author: "PulseCRO Team"
 tags: ["A/B Testing", "Affordable", "CRO Tools", "Pricing"]
-image: /blog/images/affordable-ab-testing-2026.png
+image: /blog/images/affordable-ab-testing-2026.webp
 imageAlt: "Affordable A/B Testing in 2026: What You Actually Get at Every Price Point"
 faqs:
   - q: "What is the most affordable A/B testing tool in 2026?"

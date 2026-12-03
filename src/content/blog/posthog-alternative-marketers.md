@@ -4,7 +4,7 @@ description: "PostHog is built for engineers. If you're a marketer or growth man
 pubDate: 2026-04-17
 author: "PulseCRO Team"
 tags: ["posthog alternative", "posthog alternative for marketers", "a/b testing tool", "no-code testing", "cro"]
-image: /blog/images/posthog-alternative-marketers.png
+image: /blog/images/posthog-alternative-marketers.webp
 imageAlt: "PostHog Alternative for Marketers: Visual A/B Testing Without the Dev Dependency"
 faqs:
   - q: "Is PostHog good for marketers?"

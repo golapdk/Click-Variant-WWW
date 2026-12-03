@@ -4,7 +4,7 @@ description: "Chennai is one of India's biggest SaaS hubs — Freshworks, Zoho, 
 pubDate: 2026-05-11
 author: "PulseCRO Team"
 tags: ["cro", "india", "saas", "chennai", "a/b testing", "b2b saas"]
-image: /blog/images/chennai-saas-cro-guide-2026.png
+image: /blog/images/chennai-saas-cro-guide-2026.webp
 faqs:
   - q: "What makes CRO for Chennai SaaS companies different?"
     a: "Chennai SaaS is predominantly B2B — Freshworks, Zoho, Chargebee, Kissflow, Ramco, and hundreds of Series A–B companies all run self-serve sign-up funnels. The conversion surface is different from D2C: the critical pages are free trial landing pages, pricing comparison pages, and demo booking flows — not checkout pages. CRO for Chennai SaaS means testing social proof (G2 reviews, customer logos), free trial CTA copy, and pricing page feature gating."

@@ -4,7 +4,6 @@ description: "Indian fintech platforms — payments, lending, POS, neobanks — 
 pubDate: 2026-05-14
 author: "PulseCRO Team"
 tags: ["fintech", "merchant acquisition", "a/b testing", "india", "cro", "payments"]
-image: /blog/images/fintech-merchant-acquisition-cro-india-2026.png
 faqs:
   - q: "What is the conversion rate for Indian fintech merchant sign-up pages?"
     a: "Indian fintech merchant acquisition pages (payments gateways, POS platforms, lending) convert only a small share of visitors from landing page to completed sign-up. KYC completion — the step after sign-up — is often the bigger drop-off, with many started KYC flows abandoned. The highest ROI CRO work in Indian fintech is usually optimising the KYC completion flow, not the initial landing page."

@@ -4,8 +4,6 @@ description: "Mobile app onboarding is where most Indian consumer startups lose 
 pubDate: 2026-05-24
 author: "PulseCRO Team"
 tags: ["mobile app onboarding ab testing", "app activation india", "mobile app cro india 2026", "indian app retention testing", "otp onboarding ab test"]
-image: /blog/images/mobile-app-onboarding-ab-testing-india-2026.png
-imageAlt: "Mobile app onboarding A/B testing playbook for Indian startups 2026"
 faqs:
   - q: "What are the highest-ROI A/B tests for Indian mobile app onboarding in 2026?"
     a: "Five tests consistently move Day 1 activation and Day 7 retention for Indian consumer apps: (1) OTP-only vs OTP+password signup — OTP-only often wins; (2) Permission request ordering — asking for location/notifications AFTER first value moment, not before; (3) Skip vs forced profile completion — let users explore first, fill profile later; (4) Hindi/regional language toggle on the first screen — opt-in language matters more than auto-detect for Tier 2/3 traffic; (5) Reduce the number of onboarding screens from 5+ to 2–3. Pulse CRO supports A/B testing the web-app handoff pages, deep-link landing pages, and PWA experiences directly; native iOS/Android tests typically require Firebase Remote Config alongside Pulse CRO for the web layer."

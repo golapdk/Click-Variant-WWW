@@ -4,7 +4,7 @@ description: "GrowthBook is powerful but requires engineers to set up. Here are 
 pubDate: 2026-04-20
 author: "PulseCRO Team"
 tags: ["a/b testing", "growthbook alternative", "cro", "no-code testing"]
-image: /blog/images/growthbook-alternative.png
+image: /blog/images/growthbook-alternative.webp
 imageAlt: "GrowthBook Alternative for Non-Technical Teams (2026)"
 faqs:
   - q: "What is GrowthBook and why do people look for alternatives?"

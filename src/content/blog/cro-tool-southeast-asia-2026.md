@@ -4,7 +4,7 @@ description: "Looking for a CRO or A/B testing tool for your Southeast Asia busi
 pubDate: 2026-04-16
 author: "PulseCRO Team"
 tags: ["cro", "southeast asia", "sea", "a/b testing", "conversion rate", "singapore", "malaysia", "indonesia"]
-image: /blog/images/cro-tool-southeast-asia-2026.png
+image: /blog/images/cro-tool-southeast-asia-2026.webp
 imageAlt: "Best CRO Tools for Southeast Asia in 2026 (SEA Market Guide)"
 faqs:
   - q: "What is the best CRO tool for Southeast Asia in 2026?"

@@ -4,7 +4,7 @@ description: "Indian digital marketing agencies can't build CRO practices on ₹
 pubDate: 2026-04-21
 author: "PulseCRO Team"
 tags: ["a/b testing for agencies", "cro for agencies", "digital marketing agency india", "client a/b testing", "agency cro tool"]
-image: /blog/images/ab-testing-for-agencies.png
+image: /blog/images/ab-testing-for-agencies.webp
 imageAlt: "A/B Testing for Agencies: Run CRO for Clients Without Enterprise Pricing"
 faqs:
   - q: "Can I use PulseCRO for client A/B testing?"

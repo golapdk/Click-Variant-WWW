@@ -4,7 +4,7 @@ description: "GrowthBook is a powerful open-source A/B testing platform. But it'
 pubDate: 2026-04-22
 author: "PulseCRO Team"
 tags: ["GrowthBook alternative", "GrowthBook alternative 2026", "open source a/b testing alternative", "a/b testing tools comparison", "no-code a/b testing"]
-image: /blog/images/growthbook-alternative-2026.png
+image: /blog/images/growthbook-alternative-2026.webp
 imageAlt: "GrowthBook Alternative 2026: When Open Source A/B Testing Isn't Enough"
 faqs:
   - q: "What is GrowthBook and why do teams look for alternatives?"

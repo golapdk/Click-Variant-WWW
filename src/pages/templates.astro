@@ -1,0 +1,66 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Navbar from '../components/Navbar.astro';
+import Footer from '../components/Footer.astro';
+import CTASection from '../components/CTASection.astro';
+
+// CRO-PLAN item 348: public library of the exit-intent popup templates that ship in the dashboard
+// (list copied from ab-tool-angular exit-intent-editor.component.ts — keep in sync when templates change).
+const templates: { id: string; name: string; desc: string; for: string[] }[] = [{"id": "default", "name": "Default", "desc": "Headline + body + CTA", "for": ["agency"]}, {"id": "minimal", "name": "Minimal Dark", "desc": "Clean, dark, no image", "for": ["blog"]}, {"id": "countdown", "name": "Countdown", "desc": "Timer + urgency CTA", "for": ["store"]}, {"id": "newsletter", "name": "Newsletter", "desc": "Email capture with incentive", "for": ["store", "blog"]}, {"id": "free_trial", "name": "Free Trial", "desc": "No-credit-card trial offer", "for": ["saas"]}, {"id": "social_proof", "name": "Social Proof", "desc": "Trust + customer numbers", "for": ["store", "saas"]}, {"id": "coupon", "name": "Coupon Code", "desc": "Bold discount code reveal", "for": ["store"]}, {"id": "webinar", "name": "Webinar", "desc": "Event registration, dark", "for": ["saas", "agency"]}, {"id": "cart_abandon", "name": "Cart Recovery", "desc": "Recover abandoned carts", "for": ["store"]}, {"id": "lead_magnet", "name": "Lead Magnet", "desc": "Free resource download", "for": ["saas", "blog", "agency"]}, {"id": "demo", "name": "Book Demo", "desc": "B2B demo booking, blue", "for": ["saas", "agency"]}, {"id": "flash_sale", "name": "Flash Sale", "desc": "Urgent sale, bold red", "for": ["store"]}, {"id": "feedback", "name": "Feedback", "desc": "Quick exit survey", "for": ["saas", "blog", "agency"]}, {"id": "image_hero", "name": "Image Hero", "desc": "Full-bleed image, text at bottom", "for": ["store"]}, {"id": "image_lifestyle", "name": "Image Lifestyle", "desc": "Edge-to-edge, no border radius", "for": ["store"]}, {"id": "split_promo", "name": "Split Promo", "desc": "Image left, offer right", "for": ["store"]}, {"id": "split_newsletter", "name": "Split Subscribe", "desc": "Image left, email capture right", "for": ["blog"]}, {"id": "image_top_announce", "name": "Image Top", "desc": "Photo header, content below", "for": []}, {"id": "image_top_sale", "name": "Image Sale", "desc": "Photo header, sale offer below", "for": ["store"]}, {"id": "spin_win", "name": "Spin to Win", "desc": "Gamification wheel offer", "for": ["store"]}, {"id": "video_teaser", "name": "Video Teaser", "desc": "Play-button CTA, dark", "for": ["saas", "blog"]}, {"id": "testimonial", "name": "Testimonial", "desc": "Customer quote social proof", "for": ["saas", "agency"]}, {"id": "referral", "name": "Referral", "desc": "Give $20 · Get $20 invite", "for": ["store"]}, {"id": "community", "name": "Community", "desc": "Free community invite, dark", "for": ["blog"]}, {"id": "limited_stock", "name": "Limited Stock", "desc": "Scarcity badge + urgency", "for": ["store"]}, {"id": "content_upgrade", "name": "Content Upgrade", "desc": "Free checklist / PDF download", "for": ["blog"]}, {"id": "early_access", "name": "Early Access", "desc": "Waitlist / launch countdown", "for": ["saas"]}, {"id": "bundle_deal", "name": "Bundle Deal", "desc": "Buy 3 get 1 coupon layout", "for": ["store"]}, {"id": "app_download", "name": "App Download", "desc": "Mobile app install CTA", "for": ["saas"]}, {"id": "consultation", "name": "Consultation", "desc": "Free strategy call booking", "for": ["agency"]}, {"id": "loyalty_reward", "name": "Loyalty Reward", "desc": "Member-exclusive coupon", "for": ["store"]}];
+const industries: { key: string; label: string }[] = [{"key": "store", "label": "Online store"}, {"key": "saas", "label": "SaaS / software"}, {"key": "blog", "label": "Blog / content"}, {"key": "agency", "label": "Agency / services"}];
+const signup = (id: string) => `https://app.pulsecro.com/auth/sign-up?utm_source=pulsecro.com&utm_medium=template-library&utm_campaign=${id}`;
+const label = (k: string) => industries.find(i => i.key === k)?.label ?? k;
+---
+<Layout
+  title="31 Free Exit-Intent Popup Templates — PulseCRO"
+  description="31 ready-made exit-intent popup templates for online stores, SaaS, blogs and agencies: coupons, cart recovery, free trial, demo booking, lead magnets and more. Included on the free plan."
+  canonicalPath="/templates/"
+>
+  <Navbar />
+  <main id="main-content">
+    <section class="bg-hero-gradient text-white py-16 lg:py-20">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold mb-4">Exit-intent popup templates</h1>
+        <p class="text-lg text-gray-300">{templates.length} ready-made popups you can edit in the visual editor and put live in minutes. All included on the free plan.</p>
+      </div>
+    </section>
+    <section class="py-12 lg:py-16 bg-gray-50">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-wrap gap-2 mb-8" role="group" aria-label="Filter templates by type of website">
+          <button type="button" data-f="" class="tpl-f px-4 py-2 rounded-full text-sm font-semibold border border-gray-300 bg-brand-purple text-white" aria-pressed="true">All</button>
+          {industries.map(i => <button type="button" data-f={i.key} class="tpl-f px-4 py-2 rounded-full text-sm font-semibold border border-gray-300 bg-white" aria-pressed="false">{i.label}</button>)}
+        </div>
+        <ul class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          {templates.map(t => (
+            <li class="tpl bg-white rounded-2xl border border-gray-200 p-5 flex flex-col" data-for={t.for.join(' ')}>
+              <h2 class="font-bold text-brand-navy">{t.name}</h2>
+              <p class="text-sm text-gray-600 mt-1 flex-1">{t.desc}</p>
+              <p class="text-xs text-gray-500 mt-3">{t.for.length ? 'Fits: ' + t.for.map(label).join(', ') : 'Fits any website'}</p>
+              <a href={signup(t.id)} class="mt-4 self-start px-4 py-2 text-sm font-semibold text-white rounded-xl bg-brand-gradient hover:opacity-90">Use this template →</a>
+            </li>
+          ))}
+        </ul>
+        <div class="mt-12 grid md:grid-cols-3 gap-4 text-sm">
+          <a href="/tools/popup-copy-generator/" class="block bg-white rounded-2xl border border-gray-200 p-5 hover:border-brand-purple"><strong class="text-brand-navy">Need the words?</strong><br/>Popup copy generator: headlines, buttons and no-thanks lines.</a>
+          <a href="/blog/2026-04-25-exit-intent-popup-examples/" class="block bg-white rounded-2xl border border-gray-200 p-5 hover:border-brand-purple"><strong class="text-brand-navy">12 examples that work</strong><br/>Full copy, timing and who each one suits.</a>
+          <a href="/help/ab-test-ideas/" class="block bg-white rounded-2xl border border-gray-200 p-5 hover:border-brand-purple"><strong class="text-brand-navy">A/B test ideas</strong><br/>12 tests worth running first, with what to measure.</a>
+        </div>
+      </div>
+    </section>
+    <CTASection />
+  </main>
+  <Footer />
+</Layout>
+
+<script is:inline>
+  document.querySelectorAll('.tpl-f').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var f = b.getAttribute('data-f');
+      document.querySelectorAll('.tpl-f').forEach(function (x) {
+        var on = x === b; x.setAttribute('aria-pressed', String(on));
+        x.classList.toggle('bg-brand-purple', on); x.classList.toggle('text-white', on); x.classList.toggle('bg-white', !on);
+      });
+      document.querySelectorAll('.tpl').forEach(function (c) { c.hidden = !!f && (' ' + c.getAttribute('data-for') + ' ').indexOf(' ' + f + ' ') < 0; });
+    });
+  });
+</script>

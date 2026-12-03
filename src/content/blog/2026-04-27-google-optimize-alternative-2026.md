@@ -4,7 +4,7 @@ description: "Google Optimize shut down in September 2023 and is no longer avail
 pubDate: 2026-04-27
 author: "PulseCRO Team"
 tags: ["google optimize alternative", "google optimize shut down", "a/b testing tool india", "website testing tool India", "conversion rate optimization"]
-image: /blog/images/google-optimize-alternative-2026.png
+image: /blog/images/google-optimize-alternative-2026.webp
 imageAlt: "Google Optimize Is Gone: The Best Alternatives in 2026"
 faqs:
   - q: "Is Google Optimize still available in 2026?"

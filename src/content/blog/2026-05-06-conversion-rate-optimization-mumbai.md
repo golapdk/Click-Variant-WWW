@@ -4,7 +4,7 @@ description: "Mumbai is India's financial capital and D2C hub. Here's how Mumbai
 pubDate: 2026-05-06
 author: "PulseCRO Team"
 tags: ["conversion rate optimisation mumbai", "cro india", "a/b testing mumbai", "d2c cro india", "fintech cro india"]
-image: /blog/images/conversion-rate-optimization-mumbai.png
+image: /blog/images/conversion-rate-optimization-mumbai.webp
 imageAlt: "Conversion rate optimisation for Mumbai startups and D2C brands 2026"
 faqs:
   - q: "What industries in Mumbai benefit most from CRO?"

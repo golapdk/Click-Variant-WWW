@@ -33,7 +33,7 @@ Click **Start Free Trial** in Billing for 14 days of Pro. No credit card is need
 
 ## Upgrade or cancel
 
-Click **Upgrade to Pro** or **Upgrade to PRO +** in Billing. To cancel or change payment details, click **Manage Billing & Invoices**. After cancelling, the workspace returns to the Free plan.
+Click **Upgrade to Pro** or **Upgrade to PRO +** in Billing. To cancel or change payment details, click **Manage Billing & Invoices**. After cancelling, the workspace returns to the Free plan. Nothing is deleted: your experiences, results, heatmaps and leads stay in your account, and you can upgrade again any time to pick up where you left off.
 
 ## Delete your account
 

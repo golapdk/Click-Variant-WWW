@@ -4,7 +4,7 @@ description: "Indian healthtech is growing fast but most brands leave conversion
 pubDate: 2026-04-28
 author: "PulseCRO Team"
 tags: ["healthtech", "india", "patient acquisition", "medtech"]
-image: /blog/images/ab-testing-healthcare-india.png
+image: /blog/images/ab-testing-healthcare-india.webp
 faqs:
   - q: "Can you A/B test healthcare websites in India?"
     a: "Yes, with important caveats. You can A/B test landing pages, onboarding flows, pricing pages, and CTAs. For pages displaying medical advice or treatment information, consult your legal team before running tests that alter clinical content."

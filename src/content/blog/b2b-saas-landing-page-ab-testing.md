@@ -4,7 +4,7 @@ description: "How Indian B2B SaaS companies — HR tech, sales tools, compliance
 pubDate: 2026-04-19
 author: "PulseCRO Team"
 tags: ["b2b saas landing page ab testing", "saas demo conversion", "trial sign-up conversion", "hr tech ab testing", "b2b conversion rate optimization india"]
-image: /blog/images/b2b-saas-landing-page-ab-testing.png
+image: /blog/images/b2b-saas-landing-page-ab-testing.webp
 imageAlt: "CRM and B2B SaaS Landing Page A/B Testing: The Playbook for Indian SaaS Founders"
 faqs:
   - q: "What is a good conversion rate for a B2B SaaS demo request page?"

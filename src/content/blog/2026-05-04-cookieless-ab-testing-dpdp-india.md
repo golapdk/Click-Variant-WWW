@@ -4,7 +4,7 @@ description: "India's DPDP Act 2023 changes how you track users. Here's how to r
 pubDate: 2026-05-04
 author: "PulseCRO Team"
 tags: ["cookieless a/b testing", "dpdp act india", "privacy-first cro", "a/b testing compliance", "consent management"]
-image: /blog/images/cookieless-ab-testing-dpdp-india.png
+image: /blog/images/cookieless-ab-testing-dpdp-india.webp
 imageAlt: "Cookieless A/B Testing Under India DPDP Act"
 faqs:
   - q: "Does India's DPDP Act 2023 affect A/B testing?"

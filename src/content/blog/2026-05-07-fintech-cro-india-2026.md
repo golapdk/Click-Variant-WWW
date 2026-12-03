@@ -4,7 +4,7 @@ description: "Indian fintech has some of the most conversion-critical pages in a
 pubDate: 2026-05-07
 author: "PulseCRO Team"
 tags: ["fintech cro india", "a/b testing fintech india", "kyc funnel optimisation", "upi conversion testing", "fintech landing page ab test"]
-image: /blog/images/fintech-cro-india-2026.png
+image: /blog/images/fintech-cro-india-2026.webp
 imageAlt: "A/B testing for Indian fintech - KYC, UPI and lending flow conversion guide 2026"
 faqs:
   - q: "Can I A/B test KYC flows without violating RBI regulations?"

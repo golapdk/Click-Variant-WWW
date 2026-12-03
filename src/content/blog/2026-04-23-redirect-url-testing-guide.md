@@ -5,7 +5,7 @@ description: "Redirect URL testing is the right choice when you're comparing ful
 pubDate: 2026-04-23
 author: PulseCRO Team
 tags: [redirect testing, split url test, landing pages, cro]
-image: /blog/images/redirect-url-testing-guide.png
+image: /blog/images/redirect-url-testing-guide.webp
 imageAlt: "Redirect URL Testing: When a Split URL Test Beats a Visual A/B Test"
 keywords: [redirect url testing, split url test, redirect test]
 faqs:

@@ -4,7 +4,7 @@ pubDate: 2026-04-18
 author: "PulseCRO Team"
 description: "Exit-intent popups recover abandoning visitors — but most are wasted. Learn how to A/B test your exit-intent popup to find the version that actually converts, with examples and best practices."
 tags: ["exit intent popup a/b testing", "exit intent popup best practices", "exit intent popup examples", "exit popup conversion optimization", "exit intent popup tool free"]
-image: /blog/images/exit-intent-popup-ab-testing.png
+image: /blog/images/exit-intent-popup-ab-testing.webp
 imageAlt: "Exit-Intent Popup A/B Testing: Best Practices + 7 Examples That Convert"
 faqs:
   - q: "What is an exit-intent popup?"

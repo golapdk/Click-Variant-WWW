@@ -4,7 +4,7 @@ description: "A complete CRO audit checklist covering homepage, landing pages, p
 pubDate: 2026-04-25
 author: "PulseCRO Team"
 tags: ["cro audit checklist", "cro audit", "conversion rate optimization checklist", "cro", "landing page audit"]
-image: /blog/images/cro-audit-checklist-2026.png
+image: /blog/images/cro-audit-checklist-2026.webp
 imageAlt: "CRO Audit Checklist 2026: 40 Questions to Find Your Conversion Leaks"
 faqs:
   - q: "What is a CRO audit?"

@@ -4,7 +4,7 @@ description: "Before spending on CRO, prove it pays. Here's the exact calculatio
 pubDate: 2026-05-04
 author: "PulseCRO Team"
 tags: ["cro roi", "a/b testing roi", "conversion rate optimisation", "cro business case", "a/b testing"]
-image: /blog/images/cro-roi-calculator-guide.png
+image: /blog/images/cro-roi-calculator-guide.webp
 imageAlt: "How to Calculate CRO ROI for A/B Testing"
 faqs:
   - q: "What is a good ROI for CRO?"

@@ -1086,6 +1086,13 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
+"how-to-read-a-heatmap.md": {
+	id: "how-to-read-a-heatmap.md";
+  slug: "how-to-read-a-heatmap";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
 "is-hotjar-free-2026.md": {
 	id: "is-hotjar-free-2026.md";
   slug: "is-hotjar-free-2026";
@@ -1596,6 +1603,197 @@ declare module 'astro:content' {
   body: string;
   collection: "blog";
   data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"wordpress-ab-testing.md": {
+	id: "wordpress-ab-testing.md";
+  slug: "wordpress-ab-testing";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+};
+"help": {
+"ab-test-ideas.md": {
+	id: "ab-test-ideas.md";
+  slug: "ab-test-ideas";
+  body: string;
+  collection: "help";
+  data: InferEntrySchema<"help">
+} & { render(): Render[".md"] };
+"add-an-inline-lead-form.md": {
+	id: "add-an-inline-lead-form.md";
+  slug: "add-an-inline-lead-form";
+  body: string;
+  collection: "help";
+  data: InferEntrySchema<"help">
+} & { render(): Render[".md"] };
+"consent-mode.md": {
+	id: "consent-mode.md";
+  slug: "consent-mode";
+  body: string;
+  collection: "help";
+  data: InferEntrySchema<"help">
+} & { render(): Render[".md"] };
+"create-an-exit-intent-popup.md": {
+	id: "create-an-exit-intent-popup.md";
+  slug: "create-an-exit-intent-popup";
+  body: string;
+  collection: "help";
+  data: InferEntrySchema<"help">
+} & { render(): Render[".md"] };
+"experiment-webhooks.md": {
+	id: "experiment-webhooks.md";
+  slug: "experiment-webhooks";
+  body: string;
+  collection: "help";
+  data: InferEntrySchema<"help">
+} & { render(): Render[".md"] };
+"first-10-minutes.md": {
+	id: "first-10-minutes.md";
+  slug: "first-10-minutes";
+  body: string;
+  collection: "help";
+  data: InferEntrySchema<"help">
+} & { render(): Render[".md"] };
+"flicker-and-page-speed.md": {
+	id: "flicker-and-page-speed.md";
+  slug: "flicker-and-page-speed";
+  body: string;
+  collection: "help";
+  data: InferEntrySchema<"help">
+} & { render(): Render[".md"] };
+"google-analytics-4.md": {
+	id: "google-analytics-4.md";
+  slug: "google-analytics-4";
+  body: string;
+  collection: "help";
+  data: InferEntrySchema<"help">
+} & { render(): Render[".md"] };
+"install-on-any-website.md": {
+	id: "install-on-any-website.md";
+  slug: "install-on-any-website";
+  body: string;
+  collection: "help";
+  data: InferEntrySchema<"help">
+} & { render(): Render[".md"] };
+"install-on-react-nextjs-vue.md": {
+	id: "install-on-react-nextjs-vue.md";
+  slug: "install-on-react-nextjs-vue";
+  body: string;
+  collection: "help";
+  data: InferEntrySchema<"help">
+} & { render(): Render[".md"] };
+"install-on-shopify.md": {
+	id: "install-on-shopify.md";
+  slug: "install-on-shopify";
+  body: string;
+  collection: "help";
+  data: InferEntrySchema<"help">
+} & { render(): Render[".md"] };
+"install-on-webflow.md": {
+	id: "install-on-webflow.md";
+  slug: "install-on-webflow";
+  body: string;
+  collection: "help";
+  data: InferEntrySchema<"help">
+} & { render(): Render[".md"] };
+"install-on-wix.md": {
+	id: "install-on-wix.md";
+  slug: "install-on-wix";
+  body: string;
+  collection: "help";
+  data: InferEntrySchema<"help">
+} & { render(): Render[".md"] };
+"install-on-wordpress.md": {
+	id: "install-on-wordpress.md";
+  slug: "install-on-wordpress";
+  body: string;
+  collection: "help";
+  data: InferEntrySchema<"help">
+} & { render(): Render[".md"] };
+"install-with-google-tag-manager.md": {
+	id: "install-with-google-tag-manager.md";
+  slug: "install-with-google-tag-manager";
+  body: string;
+  collection: "help";
+  data: InferEntrySchema<"help">
+} & { render(): Render[".md"] };
+"plans-limits-and-billing.md": {
+	id: "plans-limits-and-billing.md";
+  slug: "plans-limits-and-billing";
+  body: string;
+  collection: "help";
+  data: InferEntrySchema<"help">
+} & { render(): Render[".md"] };
+"preview-a-variant.md": {
+	id: "preview-a-variant.md";
+  slug: "preview-a-variant";
+  body: string;
+  collection: "help";
+  data: InferEntrySchema<"help">
+} & { render(): Render[".md"] };
+"reading-your-results.md": {
+	id: "reading-your-results.md";
+  slug: "reading-your-results";
+  body: string;
+  collection: "help";
+  data: InferEntrySchema<"help">
+} & { render(): Render[".md"] };
+"run-a-heatmap.md": {
+	id: "run-a-heatmap.md";
+  slug: "run-a-heatmap";
+  body: string;
+  collection: "help";
+  data: InferEntrySchema<"help">
+} & { render(): Render[".md"] };
+"run-a-redirect-test.md": {
+	id: "run-a-redirect-test.md";
+  slug: "run-a-redirect-test";
+  body: string;
+  collection: "help";
+  data: InferEntrySchema<"help">
+} & { render(): Render[".md"] };
+"run-an-ab-test.md": {
+	id: "run-an-ab-test.md";
+  slug: "run-an-ab-test";
+  body: string;
+  collection: "help";
+  data: InferEntrySchema<"help">
+} & { render(): Render[".md"] };
+"switching-from-another-tool.md": {
+	id: "switching-from-another-tool.md";
+  slug: "switching-from-another-tool";
+  body: string;
+  collection: "help";
+  data: InferEntrySchema<"help">
+} & { render(): Render[".md"] };
+"verify-says-not-found.md": {
+	id: "verify-says-not-found.md";
+  slug: "verify-says-not-found";
+  body: string;
+  collection: "help";
+  data: InferEntrySchema<"help">
+} & { render(): Render[".md"] };
+"what-pulsecro-does.md": {
+	id: "what-pulsecro-does.md";
+  slug: "what-pulsecro-does";
+  body: string;
+  collection: "help";
+  data: InferEntrySchema<"help">
+} & { render(): Render[".md"] };
+"where-your-data-is-stored.md": {
+	id: "where-your-data-is-stored.md";
+  slug: "where-your-data-is-stored";
+  body: string;
+  collection: "help";
+  data: InferEntrySchema<"help">
+} & { render(): Render[".md"] };
+"words-we-use.md": {
+	id: "words-we-use.md";
+  slug: "words-we-use";
+  body: string;
+  collection: "help";
+  data: InferEntrySchema<"help">
 } & { render(): Render[".md"] };
 };
 

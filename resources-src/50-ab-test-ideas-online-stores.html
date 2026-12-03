@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>50 A/B test ideas for online stores</title>
+<style>
+  @page { size: A4; margin: 16mm 16mm 18mm 16mm; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: #1f1d2b; font-size: 10.5pt; line-height: 1.45; background: #fff;
+  }
+  .accent { color: #7c3aed; }
+  h1, h2, h3 { margin: 0; line-height: 1.2; }
+  .cover {
+    height: 255mm; display: flex; flex-direction: column; justify-content: space-between;
+    page-break-after: always; break-after: page;
+  }
+  .cover img { width: 52mm; }
+  .cover .mid { margin-bottom: 40mm; }
+  .cover .tag { display: inline-block; background: #f3edff; color: #7c3aed; font-weight: 600; font-size: 10pt; padding: 4px 10px; border-radius: 99px; margin-bottom: 8mm; }
+  .cover h1 { font-size: 40pt; letter-spacing: -0.5px; color: #1f1d2b; }
+  .cover h1 span { color: #7c3aed; }
+  .cover p.sub { font-size: 15pt; color: #514c66; margin-top: 6mm; max-width: 150mm; }
+  .cover .bar { height: 6px; width: 40mm; background: #7c3aed; border-radius: 3px; margin-top: 10mm; }
+  .cover .foot { font-size: 10pt; color: #6b6680; }
+  .page { page-break-before: always; break-before: page; }
+  h2.section {
+    font-size: 17pt; color: #7c3aed; padding-bottom: 3mm; border-bottom: 2px solid #ede4ff; margin-bottom: 2mm;
+  }
+  p.intro { color: #514c66; margin: 2mm 0 4mm; }
+  .idea {
+    display: grid; grid-template-columns: 10mm 1fr; column-gap: 3mm;
+    padding: 2.6mm 0; border-bottom: 1px solid #eeecf3;
+    break-inside: avoid; page-break-inside: avoid;
+  }
+  .num {
+    width: 9mm; height: 9mm; border-radius: 50%; background: #7c3aed; color: #fff;
+    font-weight: 700; font-size: 9.5pt; display: flex; align-items: center; justify-content: center;
+  }
+  .idea h3 { font-size: 11pt; margin-bottom: 1mm; }
+  .idea p { margin: 0.4mm 0; }
+  .lbl { font-weight: 700; font-size: 8.5pt; text-transform: uppercase; letter-spacing: 0.4px; color: #7c3aed; margin-right: 1.5mm; }
+  .sec { break-inside: auto; }
+  .sec + .sec { margin-top: 7mm; }
+  .sec h2.section { break-after: avoid; page-break-after: avoid; }
+  .box {
+    border: 2px solid #7c3aed; background: #faf7ff; border-radius: 4mm; padding: 5mm 6mm; margin: 5mm 0;
+    break-inside: avoid; page-break-inside: avoid;
+  }
+  .box h3 { font-size: 13pt; color: #7c3aed; margin-bottom: 2mm; }
+  table { border-collapse: collapse; width: 100%; margin: 3mm 0; font-size: 10pt; }
+  th, td { text-align: left; padding: 2mm 3mm; border-bottom: 1px solid #e4dcf7; }
+  th { background: #ede4ff; color: #3b2a6b; }
+  td.n { font-weight: 700; }
+  ol.steps { padding-left: 6mm; margin: 2mm 0; }
+  ol.steps li { margin-bottom: 3mm; }
+  ul { padding-left: 5mm; margin: 2mm 0; }
+  ul li { margin-bottom: 1.5mm; }
+  .small { font-size: 9pt; color: #6b6680; }
+  .score { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin: 4mm 0; }
+  .score div { background: #f3edff; border-radius: 3mm; padding: 4mm; }
+  .score b { display: block; color: #7c3aed; font-size: 11.5pt; margin-bottom: 1mm; }
+  .closing { height: 245mm; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; }
+  .closing img { width: 60mm; margin-bottom: 10mm; }
+  .closing h2 { font-size: 24pt; margin-bottom: 5mm; }
+  .closing p { font-size: 13pt; color: #514c66; margin: 1.5mm 0; }
+  .closing .url { font-size: 18pt; font-weight: 700; color: #7c3aed; margin-top: 8mm; }
+</style>
+</head>
+<body>
+
+<!-- COVER -->
+<section class="cover">
+  <img src="../public/logo.png" alt="PulseCRO">
+  <div class="mid">
+    <div class="tag">Free guide for store owners</div>
+    <h1><span>50</span> A/B test ideas<br>for online stores</h1>
+    <p class="sub">Practical tests for every part of your store, with what to change, why it might help and what to measure.</p>
+    <div class="bar"></div>
+  </div>
+  <div class="foot">pulsecro.com</div>
+</section>
+
+<!-- HOW TO USE + PICK FIRST 3 -->
+<section>
+  <h2 class="section">How to use this guide</h2>
+  <p class="intro">Each idea has three parts:</p>
+  <ul>
+    <li><b>The change</b>: what you show to half of your visitors.</li>
+    <li><b>Why it might help</b>: the reason it could work. It is a guess until you test it.</li>
+    <li><b>What to measure</b>: the goal that decides the winner.</li>
+  </ul>
+  <p>None of these ideas is a sure win. What works for one store can do nothing, or even hurt, on another. That is the point of testing.</p>
+
+  <h2 class="section" style="margin-top:8mm">How to pick your first 3 tests</h2>
+  <ol class="steps">
+    <li><b>Start where the traffic is.</b> Open your analytics and list your 5 busiest pages. A test on a page with little traffic can take months to finish.</li>
+    <li><b>Look for the leak.</b> Find the step where most people drop off: home to product, product to cart, or cart to checkout. Use a heatmap to see what people click and ignore on that page.</li>
+    <li><b>Score each idea from 1 to 3 on three things</b>, then add the scores up:</li>
+  </ol>
+  <div class="score">
+    <div><b>Impact</b>Is it on a busy page, close to the purchase?</div>
+    <div><b>Confidence</b>Do you have a reason to believe it, like heatmaps, customer questions or reviews?</div>
+    <div><b>Ease</b>Can you build it in an hour, without a developer?</div>
+  </div>
+  <ol class="steps" start="4">
+    <li><b>Pick the top 3, and run them one at a time on the same page</b> (or at the same time on different pages).</li>
+    <li><b>Write down your guess before you start.</b> For example: "If we show delivery dates on the product page, more visitors will add to cart, because 'when will it arrive?' is our most common question."</li>
+    <li><b>Pick one main goal per test.</b> Usually that is orders or add-to-cart. Clicks alone can be misleading.</li>
+  </ol>
+
+  <div class="box">
+    <h3>How long does a test need?</h3>
+    <p>It depends on your current conversion rate and on how big a change you want to be able to spot. Smaller changes need far more visitors.</p>
+    <p class="small">Visitors needed <b>per variant</b>, at 95% confidence and 80% power (two-sided test), using the standard two-proportion formula:</p>
+    <table>
+      <tr><th>Current rate</th><th>You want to detect</th><th>Visitors per variant</th></tr>
+      <tr><td>1%</td><td>1.2% (a 20% relative change)</td><td class="n">about 42,700</td></tr>
+      <tr><td>3%</td><td>3.3% (a 10% relative change)</td><td class="n">about 53,200</td></tr>
+      <tr><td>3%</td><td>3.6% (a 20% relative change)</td><td class="n">about 14,000</td></tr>
+      <tr><td>5%</td><td>6% (a 20% relative change)</td><td class="n">about 8,200</td></tr>
+      <tr><td>10%</td><td>12% (a 20% relative change)</td><td class="n">about 3,800</td></tr>
+    </table>
+    <ul class="small">
+      <li>Two variants means double the total: 3% to 3.6% needs about 28,000 visitors in total.</li>
+      <li>Run every test for at least one full week, ideally two, so weekdays and weekends are both included.</li>
+      <li>Decide the sample size before you start. Do not stop the moment one side looks ahead.</li>
+      <li>Low traffic? Test bigger, bolder changes, or test on pages closer to the top of the funnel.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- IDEAS -->
+<section class="page">
+
+<div class="sec">
+  <h2 class="section">1. Homepage</h2>
+  <div class="idea"><div class="num">1</div><div><h3>Replace a rotating slider with one clear hero</h3>
+    <p><span class="lbl">Why</span>Sliders split attention, and many visitors never see slide two. One message with one button is easier to act on.</p>
+    <p><span class="lbl">Measure</span>Clicks to product or collection pages; orders per visitor.</p></div></div>
+  <div class="idea"><div class="num">2</div><div><h3>Say what you sell in the first line</h3>
+    <p><span class="lbl">Why</span>A vague slogan makes new visitors guess. A plain line like "Handmade leather bags, shipped in 2 days" sets the context fast.</p>
+    <p><span class="lbl">Measure</span>Bounce rate; clicks into the catalogue.</p></div></div>
+  <div class="idea"><div class="num">3</div><div><h3>Show best sellers above the fold</h3>
+    <p><span class="lbl">Why</span>Products people already buy are a safe first step for someone new to your store.</p>
+    <p><span class="lbl">Measure</span>Product page views from the homepage; add-to-cart rate.</p></div></div>
+  <div class="idea"><div class="num">4</div><div><h3>Shop-by-need tiles instead of plain category names</h3>
+    <p><span class="lbl">Why</span>"Gifts under $50" or "For sensitive skin" matches how people think, not how your stock is organised.</p>
+    <p><span class="lbl">Measure</span>Tile clicks; orders per visitor.</p></div></div>
+  <div class="idea"><div class="num">5</div><div><h3>Put the shipping and returns promise in a bar at the top</h3>
+    <p><span class="lbl">Why</span>Delivery cost and returns are common worries. Answering them early can keep people browsing.</p>
+    <p><span class="lbl">Measure</span>Orders per visitor; cart abandonment.</p></div></div>
+  <div class="idea"><div class="num">6</div><div><h3>Make search more visible</h3>
+    <p><span class="lbl">Why</span>Visitors who know what they want often prefer to search. A hidden search icon slows them down.</p>
+    <p><span class="lbl">Measure</span>Search usage; orders from visitors who search.</p></div></div>
+</div>
+
+<div class="sec">
+  <h2 class="section">2. Collection and category pages</h2>
+  <div class="idea"><div class="num">7</div><div><h3>Change the default sort order</h3>
+    <p><span class="lbl">Why</span>"Best selling" or "Most reviewed" first may put stronger products in front of more people than "Newest".</p>
+    <p><span class="lbl">Measure</span>Product clicks from the list; add-to-cart rate.</p></div></div>
+  <div class="idea"><div class="num">8</div><div><h3>Show a second photo on hover</h3>
+    <p><span class="lbl">Why</span>A lifestyle or back view can answer a question without a click.</p>
+    <p><span class="lbl">Measure</span>Product page views; add-to-cart rate.</p></div></div>
+  <div class="idea"><div class="num">9</div><div><h3>Add a quick-add button to product cards</h3>
+    <p><span class="lbl">Why</span>For simple products, one less page means one less chance to leave.</p>
+    <p><span class="lbl">Measure</span>Add-to-cart rate; orders per visitor (watch returns too).</p></div></div>
+  <div class="idea"><div class="num">10</div><div><h3>Move the most-used filters to the top</h3>
+    <p><span class="lbl">Why</span>If people filter by size or price most, make those filters the easiest to reach. A heatmap shows which ones they use.</p>
+    <p><span class="lbl">Measure</span>Filter usage; product clicks.</p></div></div>
+  <div class="idea"><div class="num">11</div><div><h3>Show star ratings on product cards</h3>
+    <p><span class="lbl">Why</span>Ratings help people choose which product to open first.</p>
+    <p><span class="lbl">Measure</span>Product clicks; add-to-cart rate.</p></div></div>
+  <div class="idea"><div class="num">12</div><div><h3>Add a short intro and buying tip above the grid</h3>
+    <p><span class="lbl">Why</span>One or two lines like "Not sure of your size? Most people order their usual size" can remove doubt.</p>
+    <p><span class="lbl">Measure</span>Add-to-cart rate from the category.</p></div></div>
+</div>
+
+<div class="sec">
+  <h2 class="section">3. Product pages</h2>
+  <div class="idea"><div class="num">13</div><div><h3>Show an estimated delivery date near the buy button</h3>
+    <p><span class="lbl">Why</span>"Arrives by Friday" is more concrete than "Ships in 3–5 days", and answers a common question.</p>
+    <p><span class="lbl">Measure</span>Add-to-cart rate; orders.</p></div></div>
+  <div class="idea"><div class="num">14</div><div><h3>Rewrite the description as benefits first, specs second</h3>
+    <p><span class="lbl">Why</span>People buy what the product does for them. Specs still matter, but they can come after.</p>
+    <p><span class="lbl">Measure</span>Add-to-cart rate.</p></div></div>
+  <div class="idea"><div class="num">15</div><div><h3>Make the add-to-cart button stand out more</h3>
+    <p><span class="lbl">Why</span>If the button blends in with other elements, some visitors miss it. Test contrast, size or wording.</p>
+    <p><span class="lbl">Measure</span>Add-to-cart rate.</p></div></div>
+  <div class="idea"><div class="num">16</div><div><h3>Add a size guide or fit note next to size options</h3>
+    <p><span class="lbl">Why</span>Fear of the wrong size stops many clothing and shoe purchases.</p>
+    <p><span class="lbl">Measure</span>Add-to-cart rate; returns for size reasons.</p></div></div>
+  <div class="idea"><div class="num">17</div><div><h3>Move reviews higher on the page</h3>
+    <p><span class="lbl">Why</span>A rating summary near the title gives proof before the visitor scrolls away.</p>
+    <p><span class="lbl">Measure</span>Add-to-cart rate; scroll depth.</p></div></div>
+  <div class="idea"><div class="num">18</div><div><h3>Add a short product video or 360° view</h3>
+    <p><span class="lbl">Why</span>Movement shows texture, size and use better than still photos.</p>
+    <p><span class="lbl">Measure</span>Add-to-cart rate; video plays.</p></div></div>
+  <div class="idea"><div class="num">19</div><div><h3>Show "frequently bought together" bundles</h3>
+    <p><span class="lbl">Why</span>A bundle can raise order value and saves the shopper from searching again.</p>
+    <p><span class="lbl">Measure</span>Average order value; revenue per visitor.</p></div></div>
+  <div class="idea"><div class="num">20</div><div><h3>Answer the top 3 questions in a short FAQ</h3>
+    <p><span class="lbl">Why</span>Use your support inbox. If people ask it by email, others leave without asking.</p>
+    <p><span class="lbl">Measure</span>Add-to-cart rate; support tickets about that product.</p></div></div>
+</div>
+
+<div class="sec">
+  <h2 class="section">4. Cart</h2>
+  <div class="idea"><div class="num">21</div><div><h3>Show a free-shipping progress bar</h3>
+    <p><span class="lbl">Why</span>"You're $8 away from free shipping" gives a clear reason to add one more item.</p>
+    <p><span class="lbl">Measure</span>Average order value; checkout starts.</p></div></div>
+  <div class="idea"><div class="num">22</div><div><h3>Slide-out cart drawer vs. a full cart page</h3>
+    <p><span class="lbl">Why</span>A drawer keeps people shopping; a page focuses them on paying. Which suits your store is worth testing.</p>
+    <p><span class="lbl">Measure</span>Orders per visitor; items per order.</p></div></div>
+  <div class="idea"><div class="num">23</div><div><h3>Show the full cost early</h3>
+    <p><span class="lbl">Why</span>Surprise costs at the last step are a common reason people leave. Show shipping and tax estimates in the cart.</p>
+    <p><span class="lbl">Measure</span>Checkout completion rate.</p></div></div>
+  <div class="idea"><div class="num">24</div><div><h3>Add one low-price add-on suggestion</h3>
+    <p><span class="lbl">Why</span>A small, related item (batteries, care kit) is an easy yes. Keep it to one so the cart stays clean.</p>
+    <p><span class="lbl">Measure</span>Average order value; checkout starts (make sure they don't drop).</p></div></div>
+  <div class="idea"><div class="num">25</div><div><h3>Hide or shrink the discount code field</h3>
+    <p><span class="lbl">Why</span>A big empty "Promo code" box can send people off to search for a code, and some don't come back.</p>
+    <p><span class="lbl">Measure</span>Checkout completion; revenue per visitor.</p></div></div>
+  <div class="idea"><div class="num">26</div><div><h3>Add payment logos and a returns line under the checkout button</h3>
+    <p><span class="lbl">Why</span>A last reminder of how they can pay and what happens if it doesn't fit.</p>
+    <p><span class="lbl">Measure</span>Checkout starts.</p></div></div>
+</div>
+
+<div class="sec">
+  <h2 class="section">5. Checkout-adjacent</h2>
+  <p class="intro">Many platforms lock the checkout itself. These are changes you can still make around it.</p>
+  <div class="idea"><div class="num">27</div><div><h3>Show express payment buttons on the cart or product page</h3>
+    <p><span class="lbl">Why</span>Wallet buttons let returning customers skip typing their address.</p>
+    <p><span class="lbl">Measure</span>Orders per visitor; time to purchase.</p></div></div>
+  <div class="idea"><div class="num">28</div><div><h3>Make guest checkout obvious before the checkout step</h3>
+    <p><span class="lbl">Why</span>If visitors think they must create an account, some will leave. Say "No account needed" in the cart.</p>
+    <p><span class="lbl">Measure</span>Checkout starts; checkout completion.</p></div></div>
+  <div class="idea"><div class="num">29</div><div><h3>Add a delivery-options summary in the cart</h3>
+    <p><span class="lbl">Why</span>Showing standard, express and pickup options up front removes a guess.</p>
+    <p><span class="lbl">Measure</span>Checkout completion.</p></div></div>
+  <div class="idea"><div class="num">30</div><div><h3>Add an exit-intent reminder on the cart page</h3>
+    <p><span class="lbl">Why</span>A short "Your cart is saved, here's what's in it" message can catch people about to leave.</p>
+    <p><span class="lbl">Measure</span>Checkout starts; orders from the popup.</p></div></div>
+  <div class="idea"><div class="num">31</div><div><h3>Improve the order confirmation page</h3>
+    <p><span class="lbl">Why</span>It's the page with the most attention after paying. Test a referral offer, an account sign-up or a "complete the look" link.</p>
+    <p><span class="lbl">Measure</span>Repeat orders; referral or sign-up clicks.</p></div></div>
+</div>
+
+<div class="sec">
+  <h2 class="section">6. Popups and offers</h2>
+  <div class="idea"><div class="num">32</div><div><h3>Exit-intent popup vs. a timed popup</h3>
+    <p><span class="lbl">Why</span>A popup that appears as people leave interrupts less than one that appears while they browse.</p>
+    <p><span class="lbl">Measure</span>Email sign-ups; orders per visitor (don't judge by sign-ups alone).</p></div></div>
+  <div class="idea"><div class="num">33</div><div><h3>Discount vs. free shipping as the sign-up offer</h3>
+    <p><span class="lbl">Why</span>Some audiences care more about shipping cost than a percentage off. Margins differ too.</p>
+    <p><span class="lbl">Measure</span>Sign-up rate; revenue per visitor; margin.</p></div></div>
+  <div class="idea"><div class="num">34</div><div><h3>A slide-in instead of a full-screen popup</h3>
+    <p><span class="lbl">Why</span>A corner slide-in lets people keep reading. It may annoy fewer visitors.</p>
+    <p><span class="lbl">Measure</span>Sign-ups; bounce rate.</p></div></div>
+  <div class="idea"><div class="num">35</div><div><h3>A quiz or "find your product" offer</h3>
+    <p><span class="lbl">Why</span>Asking 2–3 questions gives a reason to share an email and a better product match.</p>
+    <p><span class="lbl">Measure</span>Lead captures; orders from quiz takers.</p></div></div>
+  <div class="idea"><div class="num">36</div><div><h3>Delay the popup for first-page visitors</h3>
+    <p><span class="lbl">Why</span>Showing an offer before someone has seen a product can feel pushy. Try after the second page view.</p>
+    <p><span class="lbl">Measure</span>Sign-up rate; bounce rate.</p></div></div>
+  <div class="idea"><div class="num">37</div><div><h3>Offer-specific banners per traffic source</h3>
+    <p><span class="lbl">Why</span>A visitor from an ad promising 15% off should see that offer when they land.</p>
+    <p><span class="lbl">Measure</span>Orders from that campaign; bounce rate.</p></div></div>
+</div>
+
+<div class="sec">
+  <h2 class="section">7. Trust and proof</h2>
+  <div class="idea"><div class="num">38</div><div><h3>Show real customer photos from reviews</h3>
+    <p><span class="lbl">Why</span>Photos from buyers show the product as it really looks, not just in a studio.</p>
+    <p><span class="lbl">Measure</span>Add-to-cart rate.</p></div></div>
+  <div class="idea"><div class="num">39</div><div><h3>Make the returns policy short and visible</h3>
+    <p><span class="lbl">Why</span>"Free returns within 30 days" in one line is clearer than a link to a long policy.</p>
+    <p><span class="lbl">Measure</span>Add-to-cart rate; orders.</p></div></div>
+  <div class="idea"><div class="num">40</div><div><h3>Add an "about us" strip with real faces</h3>
+    <p><span class="lbl">Why</span>A small brand can feel more trustworthy when people see who is behind it.</p>
+    <p><span class="lbl">Measure</span>Orders from first-time visitors.</p></div></div>
+  <div class="idea"><div class="num">41</div><div><h3>Show contact options clearly</h3>
+    <p><span class="lbl">Why</span>A visible phone number, email or chat tells people they can get help if something goes wrong.</p>
+    <p><span class="lbl">Measure</span>Orders per visitor; contact volume.</p></div></div>
+  <div class="idea"><div class="num">42</div><div><h3>Show only honest stock and urgency messages</h3>
+    <p><span class="lbl">Why</span>Real low-stock notices can help people decide. Fake timers can hurt trust. Test real ones only.</p>
+    <p><span class="lbl">Measure</span>Add-to-cart rate; returns and complaints.</p></div></div>
+</div>
+
+<div class="sec">
+  <h2 class="section">8. Mobile</h2>
+  <div class="idea"><div class="num">43</div><div><h3>Sticky add-to-cart bar on mobile product pages</h3>
+    <p><span class="lbl">Why</span>On a long mobile page, the buy button scrolls out of sight. A sticky bar keeps it within reach.</p>
+    <p><span class="lbl">Measure</span>Mobile add-to-cart rate.</p></div></div>
+  <div class="idea"><div class="num">44</div><div><h3>Shorter mobile product pages with tabs or accordions</h3>
+    <p><span class="lbl">Why</span>Less scrolling to reach reviews and shipping info. A scroll heatmap shows where people stop.</p>
+    <p><span class="lbl">Measure</span>Mobile add-to-cart rate; scroll depth.</p></div></div>
+  <div class="idea"><div class="num">45</div><div><h3>Bigger tap targets for size and colour options</h3>
+    <p><span class="lbl">Why</span>Small swatches lead to mis-taps and frustration.</p>
+    <p><span class="lbl">Measure</span>Mobile add-to-cart rate.</p></div></div>
+  <div class="idea"><div class="num">46</div><div><h3>Swipeable image gallery with dots</h3>
+    <p><span class="lbl">Why</span>Swiping is natural on phones. Dots show there is more to see.</p>
+    <p><span class="lbl">Measure</span>Image views; add-to-cart rate.</p></div></div>
+  <div class="idea"><div class="num">47</div><div><h3>Smaller or no popups on mobile</h3>
+    <p><span class="lbl">Why</span>A popup that covers the whole phone screen is harder to close and more annoying.</p>
+    <p><span class="lbl">Measure</span>Mobile bounce rate; mobile orders per visitor.</p></div></div>
+</div>
+
+<div class="sec">
+  <h2 class="section">9. Emails and landing pages</h2>
+  <div class="idea"><div class="num">48</div><div><h3>Send email clicks to a matching landing page</h3>
+    <p><span class="lbl">Why</span>If the email is about one product, landing on the homepage makes people search again.</p>
+    <p><span class="lbl">Measure</span>Orders from the email campaign.</p></div></div>
+  <div class="idea"><div class="num">49</div><div><h3>Match the landing page headline to the ad</h3>
+    <p><span class="lbl">Why</span>When the words match what they clicked, visitors know they're in the right place.</p>
+    <p><span class="lbl">Measure</span>Bounce rate; orders per visitor from the campaign.</p></div></div>
+  <div class="idea"><div class="num">50</div><div><h3>One product focus vs. a full collection on the landing page</h3>
+    <p><span class="lbl">Why</span>Fewer choices can make deciding easier. More choices can help undecided visitors. Test which suits your offer.</p>
+    <p><span class="lbl">Measure</span>Orders per visitor; average order value.</p></div></div>
+</div>
+
+</section>
+
+<!-- CLOSING -->
+<section class="page closing">
+  <img src="../public/logo.png" alt="PulseCRO">
+  <h2>Run these tests with PulseCRO</h2>
+  <p>A/B tests, heatmaps, popups, slide-ins, banners and lead forms from one snippet.</p>
+  <p>Free plan, no credit card.</p>
+  <div class="url">pulsecro.com</div>
+</section>
+
+</body>
+</html>

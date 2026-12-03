@@ -4,7 +4,7 @@ description: "Stop waiting for developer bandwidth to run A/B tests. Here's how 
 pubDate: 2026-04-16
 author: "PulseCRO Team"
 tags: ["a/b testing", "no-code", "growth", "cro", "no developer"]
-image: /blog/images/ab-testing-without-developers-2026.png
+image: /blog/images/ab-testing-without-developers-2026.webp
 imageAlt: "A/B Testing Without Developers: How to Run Experiments Without a Single Dev Ticket"
 faqs:
   - q: "Can you run A/B tests without a developer?"

@@ -4,7 +4,7 @@ description: "Stop testing button colors. Learn the pricing page A/B test best p
 pubDate: 2026-04-26
 author: "PulseCRO Team"
 tags: ["pricing optimization", "a/b testing", "saas"]
-image: /blog/images/ab-test-pricing-page-best-practices.png
+image: /blog/images/ab-test-pricing-page-best-practices.webp
 imageAlt: "A/B Testing Your Pricing Page: 5 Best Practices for 2026"
 faqs:
   - q: "What is the best thing to A/B test on a pricing page?"

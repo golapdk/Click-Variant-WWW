@@ -4,7 +4,7 @@ description: "You don't need to spend $200/month to run great A/B tests. Here's 
 pubDate: 2026-04-13
 author: "PulseCRO Team"
 tags: ["a/b testing", "cro", "tools", "pricing", "comparison"]
-image: /blog/images/2026-04-13-cheapest-ab-testing-tool-2026.jpg
+image: /blog/images/2026-04-13-cheapest-ab-testing-tool-2026.webp
 imageAlt: "The Cheapest A/B Testing Tool in 2026 (Honest Comparison)"
 faqs:
   - q: "What is the cheapest A/B testing tool in 2026?"

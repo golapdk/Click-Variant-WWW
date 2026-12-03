@@ -4,7 +4,7 @@ description: "Your demo page is the highest-leverage page in your B2B SaaS funne
 pubDate: 2026-05-01
 author: "Pulse CRO Team"
 tags: ["a/b testing B2B SaaS demo pages", "demo page conversion", "B2B SaaS CRO", "landing page optimization", "conversion rate optimization"]
-image: /blog/images/ab-testing-b2b-saas-demo-pages.png
+image: /blog/images/ab-testing-b2b-saas-demo-pages.webp
 imageAlt: "A/B Testing Your B2B SaaS Demo Page"
 faqs:
   - q: "What is a good conversion rate for a B2B SaaS demo page in India?"

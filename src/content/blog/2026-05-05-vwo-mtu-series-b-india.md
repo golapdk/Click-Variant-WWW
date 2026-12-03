@@ -4,7 +4,7 @@ description: "VWO's MTU-based billing model creates unexpected costs for Indian 
 pubDate: 2026-05-05
 author: "PulseCRO Team"
 tags: ["vwo alternative", "vwo pricing india", "vwo mtu billing", "a/b testing tools india", "series b startup tools"]
-image: /blog/images/vwo-mtu-series-b-india.png
+image: /blog/images/vwo-mtu-series-b-india.webp
 imageAlt: "VWO MTU billing surprises for Indian Series B startups explained"
 faqs:
   - q: "What is an MTU in VWO billing?"

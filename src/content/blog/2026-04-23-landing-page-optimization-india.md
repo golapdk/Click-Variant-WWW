@@ -5,7 +5,7 @@ description: "Landing page optimization in India needs a different playbook: low
 pubDate: 2026-04-23
 author: PulseCRO Team
 tags: [landing page optimization, India, saas, cro]
-image: /blog/images/landing-page-optimization-india.png
+image: /blog/images/landing-page-optimization-india.webp
 imageAlt: "Landing Page Optimization India: The Highest-ROI Tests for SaaS Teams"
 keywords: [landing page optimization India, indian saas landing page]
 faqs:

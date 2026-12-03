@@ -1,0 +1,75 @@
+---
+import ToolLayout from '../../layouts/ToolLayout.astro';
+
+// CRO-PLAN item 330: "Heatmap my homepage free" — enter a URL, get the exact steps for that page, then sign up.
+const SITE = 'https://pulsecro.com';
+const TOOL_URL = `${SITE}/tools/free-heatmap/`;
+const faqs = [
+  { q: 'Is the heatmap really free?', a: 'Yes. The Free plan includes one live heatmap with 10,000 heatmap clicks a month, and it does not use up your one live experiment. No credit card.' },
+  { q: 'Will it slow my site down?', a: 'The snippet loads asynchronously, so your page renders first. Heatmap clicks are sent in small batches in the background.' },
+  { q: 'How long until I see data?', a: 'Clicks appear as soon as visitors use the page. Give it a few days of normal traffic before drawing conclusions.' },
+  { q: 'Does it work on phones?', a: 'Yes. You can filter the heatmap by Desktop, Tablet and Mobile, and see a scroll map for each.' },
+];
+const faqSchema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
+const breadcrumbSchema = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+  { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE}/` },
+  { '@type': 'ListItem', position: 2, name: 'Free Tools', item: `${SITE}/tools/` },
+  { '@type': 'ListItem', position: 3, name: 'Free Heatmap', item: TOOL_URL },
+] };
+---
+
+<ToolLayout
+  title="Free Heatmap for Your Website: Set Up in 5 Minutes"
+  description="See where visitors click, get stuck and stop scrolling. Enter your page and get the exact steps to run a free click and scroll heatmap on it."
+  canonicalPath="/tools/free-heatmap/"
+  heading="Heatmap your homepage, free"
+  subheading="See where visitors click, where they get stuck and where they stop scrolling. Enter your page to get the steps."
+  structuredData={[faqSchema, breadcrumbSchema]}
+>
+  <section class="py-16 lg:py-20 bg-gray-50">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-white rounded-2xl border border-gray-200 p-6">
+        <label for="fh-url" class="block text-sm font-semibold text-brand-navy">Which page do you want to see?</label>
+        <input id="fh-url" type="url" inputmode="url" placeholder="https://yourstore.com/" class="mt-1 w-full px-3 py-2.5 text-base border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-brand-purple/40" />
+        <p class="text-xs text-gray-500 mt-2">Stays in your browser. We use it only to fill in the steps below.</p>
+      </div>
+
+      <ol class="mt-8 space-y-4">
+        <li class="bg-white rounded-2xl border border-gray-200 p-5"><p class="font-bold text-brand-navy">1. Create a free account</p><p class="text-sm text-gray-600 mt-1">No credit card. Your site <strong class="fh-host">(your domain)</strong> becomes your first container.</p>
+          <a href="https://app.pulsecro.com/auth/sign-up" class="mt-3 inline-block px-4 py-2 text-sm font-bold text-white rounded-xl bg-brand-gradient hover:opacity-90">Create my free account →</a></li>
+        <li class="bg-white rounded-2xl border border-gray-200 p-5"><p class="font-bold text-brand-navy">2. Add the snippet once</p><p class="text-sm text-gray-600 mt-1">Paste one line into the <code>&lt;head&gt;</code> of your site, or use our guides for <a class="underline" href="/help/install-on-wordpress/">WordPress</a>, <a class="underline" href="/help/install-on-shopify/">Shopify</a>, <a class="underline" href="/help/install-on-webflow/">Webflow</a>, <a class="underline" href="/help/install-on-wix/">Wix</a> or <a class="underline" href="/help/install-with-google-tag-manager/">Google Tag Manager</a>.</p></li>
+        <li class="bg-white rounded-2xl border border-gray-200 p-5"><p class="font-bold text-brand-navy">3. Create the heatmap</p><p class="text-sm text-gray-600 mt-1">New Experience → <strong>See where people click</strong> → Page URL: <code class="fh-url-text">(your page)</code> → Create → Start.</p></li>
+        <li class="bg-white rounded-2xl border border-gray-200 p-5"><p class="font-bold text-brand-navy">4. Read it after a few days</p><p class="text-sm text-gray-600 mt-1">Reports → Open Heatmap. Check <strong>Dead Clicks</strong> (people clicking things that aren't links), <strong>Rage Clicks</strong> (frustration) and the <strong>Scroll Map</strong> (where people stop). Filter by Mobile: phones often tell a different story.</p></li>
+      </ol>
+
+      <div class="mt-10 rounded-2xl bg-white border border-gray-200 p-6">
+        <h2 class="text-lg font-bold text-brand-navy mb-3">What the free plan includes</h2>
+        <ul class="text-sm text-gray-700 space-y-1.5 list-disc pl-5">
+          <li>One live heatmap (click map, dead clicks, rage clicks, scroll map)</li>
+          <li>10,000 heatmap clicks a month</li>
+          <li>Plus one live experiment: an exit popup, a lead form or an A/B test</li>
+        </ul>
+        <p class="text-sm text-gray-600 mt-3">New to heatmaps? Read <a class="underline" href="/help/run-a-heatmap/">how to run and read a heatmap</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-12 bg-white">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6 text-gray-700 leading-relaxed">
+      <h2 class="text-2xl font-extrabold text-brand-navy">Questions</h2>
+      {faqs.map(f => (<div><h3 class="font-bold text-brand-navy">{f.q}</h3><p>{f.a}</p></div>))}
+    </div>
+  </section>
+</ToolLayout>
+
+<script is:inline>
+(function () {
+  var input = document.getElementById('fh-url');
+  input.addEventListener('input', function () {
+    var u = null; try { u = new URL(/^https?:\/\//.test(input.value.trim()) ? input.value.trim() : 'https://' + input.value.trim()); } catch (e) {}
+    var ok = u && /\./.test(u.hostname);
+    document.querySelectorAll('.fh-host').forEach(function (el) { el.textContent = ok ? u.hostname : '(your domain)'; });
+    document.querySelectorAll('.fh-url-text').forEach(function (el) { el.textContent = ok ? u.origin + u.pathname : '(your page)'; });
+  });
+})();
+</script>

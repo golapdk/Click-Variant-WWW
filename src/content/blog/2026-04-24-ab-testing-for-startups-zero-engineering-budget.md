@@ -6,7 +6,7 @@ pubDate: 2026-04-24
 author: PulseCRO Team
 tags: [a/b testing, startups, cro, no-code]
 keywords: [a/b testing for startups, no-code ab testing, startup cro]
-image: /blog/images/ab-testing-for-startups-zero-engineering-budget.png
+image: /blog/images/ab-testing-for-startups-zero-engineering-budget.webp
 imageAlt: "A/B Testing for Startups with Zero Engineering Budget"
 faqs:
   - q: "Can I run A/B tests without a developer?"

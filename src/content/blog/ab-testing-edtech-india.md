@@ -4,7 +4,7 @@ description: "How Indian EdTech platforms and online learning brands use A/B tes
 pubDate: 2026-04-19
 author: "PulseCRO Team"
 tags: ["ab testing edtech", "edtech conversion rate", "course enrolment conversion", "online learning conversion", "ab testing india edtech"]
-image: /blog/images/ab-testing-edtech-india.png
+image: /blog/images/ab-testing-edtech-india.webp
 imageAlt: "A/B Testing for EdTech: How Online Learning Platforms Improve Course Enrolment"
 faqs:
   - q: "What should EdTech brands test first?"

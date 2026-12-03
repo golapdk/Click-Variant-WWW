@@ -6,7 +6,7 @@ pubDate: 2026-04-24
 author: PulseCRO Team
 tags: [cro, agency, software, experimentation]
 keywords: [cro agency vs tool, conversion optimization agency or software]
-image: /blog/images/cro-agency-vs-cro-tool.png
+image: /blog/images/cro-agency-vs-cro-tool.webp
 imageAlt: "CRO Agency vs CRO Tool: When You Need Each"
 faqs:
   - q: "Should I hire a CRO agency or use a tool?"

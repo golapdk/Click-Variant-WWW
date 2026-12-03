@@ -4,7 +4,7 @@ description: "Google Tag Manager lets you deploy Pulse CRO and run A/B tests on 
 pubDate: 2026-05-12
 author: "PulseCRO Team"
 tags: ["a/b testing", "google tag manager", "gtm", "technical", "implementation", "cro"]
-image: /blog/images/google-tag-manager-ab-testing-2026.png
+image: /blog/images/google-tag-manager-ab-testing-2026.webp
 faqs:
   - q: "Can you run A/B tests through Google Tag Manager?"
     a: "Yes. You can install the Pulse CRO snippet via Google Tag Manager as a Custom HTML tag, which fires on All Pages (or specific page triggers). This gives you full A/B testing capability without deploying code through your development pipeline. Tests can be created and launched in the Pulse CRO dashboard, and the GTM-installed snippet handles the experiment logic on-page. This approach is used by marketing teams who don't want to wait for engineering to push a snippet update."

@@ -4,7 +4,7 @@ description: "Should your Indian D2C brand use WhatsApp for checkout? Learn how 
 pubDate: 2026-04-26
 author: "PulseCRO Team"
 tags: ["d2c", "india", "whatsapp marketing"]
-image: /blog/images/whatsapp-vs-web-checkout-india.png
+image: /blog/images/whatsapp-vs-web-checkout-india.webp
 imageAlt: "WhatsApp Checkout vs. Web Cart: Which Converts Better for Indian D2C?"
 faqs:
   - q: "Does WhatsApp checkout improve conversion rates in India?"

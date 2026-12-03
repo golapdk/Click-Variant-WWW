@@ -4,8 +4,6 @@ description: "India's checkout is unique — COD-first, UPI-native, mobile-domin
 pubDate: 2026-05-18
 author: "PulseCRO Team"
 tags: ["checkout optimization india", "checkout ab testing india", "ecommerce conversion india", "cod checkout conversion", "upi checkout testing"]
-image: /blog/images/ecommerce-checkout-optimization-india-2026.png
-imageAlt: "Ecommerce checkout A/B testing India 2026 — COD, UPI, mobile checkout"
 faqs:
   - q: "Why does Indian ecommerce checkout abandon at such a high rate?"
     a: "Indian ecommerce checkout abandonment is high, and the primary reasons are unique to India: (1) COD anxiety — buyers unsure if COD is available for their pincode or product; (2) UPI friction — UPI intent payment requires opening a separate app, and any interruption loses the buyer; (3) Address disambiguation — Indian addresses are often non-standardised, and form validation errors for Tier 2/3 cities cause drop-off; (4) Unexpected shipping cost display — Indian buyers expect free shipping more often than global benchmarks. A/B testing each of these friction points is how Indian D2C brands close the gap from 1.5–2% conversion to 3%+."

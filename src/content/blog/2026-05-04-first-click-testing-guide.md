@@ -4,7 +4,7 @@ description: "First click testing tells you whether users know where to click to
 pubDate: 2026-05-04
 author: "PulseCRO Team"
 tags: ["first click testing", "ux research", "conversion rate optimisation", "cro tools", "usability testing"]
-image: /blog/images/first-click-testing-guide.png
+image: /blog/images/first-click-testing-guide.webp
 imageAlt: "First Click Testing Guide for CRO Teams"
 faqs:
   - q: "What is first click testing?"

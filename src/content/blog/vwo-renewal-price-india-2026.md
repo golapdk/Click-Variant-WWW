@@ -4,7 +4,7 @@ description: "VWO's 2026 renewal prices have jumped sharply for some Indian comp
 pubDate: 2026-05-12
 author: "PulseCRO Team"
 tags: ["vwo alternative", "india", "cro", "a/b testing", "pricing"]
-image: /blog/images/vwo-renewal-price-india-2026.png
+image: /blog/images/vwo-renewal-price-india-2026.webp
 faqs:
   - q: "Why did VWO's price increase so much in 2026?"
     a: "VWO's ownership, pricing and packaging have changed in recent years, with a clear shift toward enterprise customers. The pricing model moved from session-based to MTU (Monthly Tracked Users) — a fundamentally different unit that scales much faster and catches many Indian companies off-guard at renewal. Depending on MTU usage, a renewal quote can come in at a multiple of the previous year's price."

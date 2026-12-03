@@ -4,7 +4,7 @@ description: "A practical guide to A/B testing for startups in 2026. No engineer
 pubDate: 2026-04-22
 author: "PulseCRO Team"
 tags: ["a/b testing for startups", "startup a/b testing", "no-code a/b testing", "conversion optimization startups", "startup growth"]
-image: /blog/images/ab-testing-for-startups.png
+image: /blog/images/ab-testing-for-startups.webp
 imageAlt: "A/B Testing for Startups: The No-Code Guide to Running Your First Experiment"
 faqs:
   - q: "When should a startup start A/B testing?"

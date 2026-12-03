@@ -4,7 +4,7 @@ description: "Funnel analysis tells you where users drop off. A/B testing tells 
 pubDate: 2026-05-05
 author: "PulseCRO Team"
 tags: ["funnel analysis", "a/b testing", "conversion rate optimisation", "cro tools", "funnel optimization"]
-image: /blog/images/funnel-analysis-ab-testing.png
+image: /blog/images/funnel-analysis-ab-testing.webp
 imageAlt: "How to combine funnel analysis with A/B testing for conversion optimisation"
 faqs:
   - q: "What is funnel analysis in CRO?"

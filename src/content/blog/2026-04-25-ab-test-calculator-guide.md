@@ -4,7 +4,7 @@ description: "An A/B test calculator tells you how long to run your test and how
 pubDate: 2026-04-25
 author: "PulseCRO Team"
 tags: ["a/b test calculator", "sample size calculator", "statistical significance", "a/b testing", "cro"]
-image: /blog/images/ab-test-calculator-guide.png
+image: /blog/images/ab-test-calculator-guide.webp
 imageAlt: "How to Use an A/B Test Calculator: A Complete Guide for Marketers"
 faqs:
   - q: "What does an A/B test calculator tell you?"

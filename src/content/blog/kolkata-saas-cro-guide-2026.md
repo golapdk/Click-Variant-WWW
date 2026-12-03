@@ -4,8 +4,6 @@ description: "Kolkata's startup ecosystem — backed by IIM Calcutta, IIT Kharag
 pubDate: 2026-05-24
 author: "PulseCRO Team"
 tags: ["kolkata cro", "kolkata saas ab testing", "east india startups conversion", "kolkata startup ecosystem", "bengal cro guide"]
-image: /blog/images/kolkata-saas-cro-guide-2026.png
-imageAlt: "Kolkata SaaS and startup A/B testing and CRO guide 2026"
 faqs:
   - q: "Why is Kolkata an underrated CRO market for SaaS startups in 2026?"
     a: "Kolkata is the largest startup ecosystem in East India with three structural advantages — IIM Calcutta and IIT Kharagpur as talent pipelines, the lowest operational cost among India's tier-1 cities, and a deep fintech, gaming, and edtech cluster nobody outside Bengal talks about. Companies like Bajaj Allianz Life, ITC Infotech, Tata Steel, and India's largest gaming cluster (Gameskraft, Junglee Games offices, Mobile Premier League back-office) all operate from or have major Kolkata teams. The CRO market is wide open because no dedicated content has been written for it. Pulse CRO Pro at ₹1,856/month is well-aligned to Bengali startup budget discipline."

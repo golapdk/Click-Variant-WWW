@@ -4,7 +4,7 @@ description: "AB Tasty routes new accounts through sales. Here are the best AB T
 pubDate: 2026-04-30
 author: "PulseCRO Team"
 tags: ["ab tasty alternative", "a/b testing", "startups"]
-image: /blog/images/ab-tasty-alternative-startups.png
+image: /blog/images/ab-tasty-alternative-startups.webp
 faqs:
   - q: "Why are startups looking for AB Tasty alternatives?"
     a: "AB Tasty is focused on mid-market and enterprise teams, and the vendor landscape around AB Tasty and VWO has changed in recent years. Startups typically need a sales call to get pricing — which adds weeks of friction and often results in enterprise-priced contracts."

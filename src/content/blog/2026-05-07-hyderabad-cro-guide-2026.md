@@ -4,7 +4,7 @@ description: "Hyderabad is India's #3 tech hub and home to a fast-growing SaaS a
 pubDate: 2026-05-07
 author: "PulseCRO Team"
 tags: ["hyderabad cro", "a/b testing hyderabad", "cro tool hyderabad", "hyderabad startups conversion", "telangana saas cro"]
-image: /blog/images/hyderabad-cro-guide-2026.png
+image: /blog/images/hyderabad-cro-guide-2026.webp
 imageAlt: "A/B testing and CRO guide for Hyderabad startups 2026"
 faqs:
   - q: "What are the top CRO priorities for Hyderabad SaaS startups?"

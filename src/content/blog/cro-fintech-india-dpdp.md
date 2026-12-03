@@ -4,7 +4,7 @@ description: "India's Digital Personal Data Protection Act (DPDP) changes how fi
 pubDate: 2026-04-30
 author: "PulseCRO Team"
 tags: ["fintech", "cro india", "dpdp", "kyc conversion"]
-image: /blog/images/cro-fintech-india-dpdp.png
+image: /blog/images/cro-fintech-india-dpdp.webp
 faqs:
   - q: "Does the DPDP Act affect A/B testing in India?"
     a: "The Digital Personal Data Protection Act (DPDP) 2023 requires explicit consent for personal data collection. A/B testing tools that store user identifiers or behaviour data need a compliant consent flow. PulseCRO uses a lightweight, anonymised tracking approach — we do not store personally identifiable information by default. For regulated fintech platforms, consult your legal team about which data elements your testing tool collects."

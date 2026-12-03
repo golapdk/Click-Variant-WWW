@@ -4,7 +4,7 @@ description: "Multivariate testing sounds more powerful than A/B testing — but
 pubDate: 2026-04-20
 author: "PulseCRO Team"
 tags: ["a/b testing", "multivariate testing", "cro", "conversion optimization"]
-image: /blog/images/multivariate-testing-vs-ab-testing.png
+image: /blog/images/multivariate-testing-vs-ab-testing.webp
 imageAlt: "Multivariate Testing vs A/B Testing: Which One to Run"
 faqs:
   - q: "What is the difference between multivariate testing and A/B testing?"

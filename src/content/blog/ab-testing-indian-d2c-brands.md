@@ -4,7 +4,7 @@ pubDate: 2026-04-18
 author: "PulseCRO Team"
 description: "Many Indian D2C brands convert only a small share of visitors. A/B testing is the most reliable lever to push past that. Here's how Indian D2C brands can run their first experiments — and what to test first."
 tags: ["A/B testing Indian D2C brands", "D2C conversion rate India", "Shopify A/B testing India", "CRO for Indian brands", "increase D2C conversion rate"]
-image: /blog/images/ab-testing-indian-d2c-brands.png
+image: /blog/images/ab-testing-indian-d2c-brands.webp
 imageAlt: "A/B Testing for Indian D2C Brands: How to Break the 2% Conversion Barrier"
 faqs:
   - q: "What is the average conversion rate for Indian D2C brands?"

@@ -4,7 +4,7 @@ description: "Most Indian web traffic is mobile, but most A/B tests are designed
 pubDate: 2026-04-15
 author: "PulseCRO Team"
 tags: ["a/b testing", "mobile", "india", "cro", "d2c", "saas", "conversion rate"]
-image: /blog/images/mobile-ab-testing-india-2026.png
+image: /blog/images/mobile-ab-testing-india-2026.webp
 imageAlt: "Mobile A/B Testing in India: 5 Tests That Actually Move the Needle"
 faqs:
   - q: "What A/B tests work best for mobile traffic in India?"

@@ -4,7 +4,7 @@ description: "How do you test an AI agent? Learn how to A/B test prompts, model 
 pubDate: 2026-04-26
 author: "PulseCRO Team"
 tags: ["a/b testing", "ai agents", "cro"]
-image: /blog/images/ab-testing-for-ai.png
+image: /blog/images/ab-testing-for-ai.webp
 imageAlt: "A/B Testing for AI Agents: How to Optimize Your \"Agentic\" Workflows"
 faqs:
   - q: "What is Agentic CRO?"

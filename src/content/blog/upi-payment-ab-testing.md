@@ -4,7 +4,7 @@ description: "UPI is India's default payment method, but checkout conversion sti
 pubDate: 2026-04-28
 author: "PulseCRO Team"
 tags: ["fintech", "india", "checkout optimisation", "upi"]
-image: /blog/images/upi-payment-ab-testing.png
+image: /blog/images/upi-payment-ab-testing.webp
 faqs:
   - q: "Can you A/B test UPI payment pages in India?"
     a: "Yes. You can A/B test the UPI entry screen, QR code display, payment button copy, error messages, and the redirect confirmation screen. The PulseCRO visual editor works on any HTML page, including payment flow pages."

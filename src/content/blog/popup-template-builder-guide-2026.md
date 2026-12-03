@@ -4,7 +4,7 @@ description: "Pulse CRO ships 9 popup templates built for real conversion goals 
 pubDate: 2026-05-11
 author: "PulseCRO Team"
 tags: ["popup", "cro", "conversion", "templates", "exit-intent", "lead capture"]
-image: /blog/images/popup-template-builder-guide-2026.png
+image: /blog/images/popup-template-builder-guide-2026.webp
 faqs:
   - q: "What popup templates does Pulse CRO have?"
     a: "Pulse CRO ships 9 popup templates: Email Capture (subscriber form), Lead Form (name/email/phone/company), Coupon (click-to-copy code), Announcement (headline + CTA), Age Gate (yes/no confirm), Social Proof (stat + label + CTA), Video (YouTube/Vimeo embed), Survey/Poll (single or multi-select), and Custom HTML (fully custom with data-abt-cta and data-abt-dismiss attributes for tracking). All templates are free to use. Trigger type determines plan — time delay is free; scroll, exit-intent, and click triggers require Pro (₹1,856/month)."

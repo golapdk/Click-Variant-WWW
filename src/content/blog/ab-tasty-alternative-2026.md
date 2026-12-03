@@ -4,7 +4,7 @@ description: "AB Tasty is built for enterprise teams. If you're looking for a le
 pubDate: 2026-04-18
 author: "PulseCRO Team"
 tags: ["AB Tasty alternative", "AB Tasty alternative 2026", "VWO alternative", "cheap a/b testing tool", "AB Tasty replacement"]
-image: /blog/images/ab-tasty-alternative-2026.png
+image: /blog/images/ab-tasty-alternative-2026.webp
 imageAlt: "AB Tasty Alternative in 2026: Best Tools for Lean Teams"
 faqs:
   - q: "Is AB Tasty still worth using for small teams?"

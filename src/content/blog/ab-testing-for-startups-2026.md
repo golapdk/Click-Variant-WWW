@@ -4,7 +4,7 @@ description: "Most startups run A/B tests wrong — or not at all. Here's the ex
 pubDate: 2026-04-14
 author: "PulseCRO Team"
 tags: ["A/B Testing", "Startups", "CRO", "Growth"]
-image: /blog/images/ab-testing-for-startups-2026.png
+image: /blog/images/ab-testing-for-startups-2026.webp
 imageAlt: "A/B Testing for Startups in 2026: The Practical Playbook"
 faqs:
   - q: "When should a startup start A/B testing?"

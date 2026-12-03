@@ -1,0 +1,30 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Logo from '../components/Logo.astro';
+
+// CRO 414: one link-in-bio page. Share it per channel, e.g. pulsecro.com/links/?utm_source=instagram&utm_medium=bio
+// — the layout remembers that first touch for the tab and passes it on any sign-up link.
+const links = [
+  { label: 'Start free (no card)', href: 'https://app.pulsecro.com/auth/sign-up', primary: true },
+  { label: 'Free tools: calculators, popup copy, page grader', href: '/tools/' },
+  { label: '31 exit-intent popup templates', href: '/templates/' },
+  { label: 'Free downloads: 50 A/B test ideas and more', href: '/tools/#downloads' },
+  { label: 'Blog: practical CRO guides', href: '/blog/' },
+  { label: 'Pricing', href: '/plans-and-pricing/' },
+  { label: 'Help center', href: '/help/' },
+];
+---
+<Layout title="PulseCRO links" description="Start free, free CRO tools, popup templates, guides and pricing." canonicalPath="/links/" noIndex={true}>
+  <main id="main-content" class="min-h-screen bg-gray-50 px-4 py-12">
+    <div class="max-w-md mx-auto text-center">
+      <div class="flex justify-center mb-4"><Logo height="h-12" /></div>
+      <p class="text-gray-600 mb-8">See why visitors leave. Win more of them back. Heatmaps, exit popups, lead forms and A/B tests from one snippet.</p>
+      <ul class="space-y-3">
+        {links.map(l => (
+          <li><a href={l.href} class={`block w-full rounded-xl px-5 py-4 font-semibold border transition-colors ${l.primary ? 'bg-brand-gradient text-white border-transparent' : 'bg-white text-brand-navy border-gray-200 hover:border-brand-purple'}`}>{l.label}</a></li>
+        ))}
+      </ul>
+      <p class="text-xs text-gray-400 mt-8">Questions? support@pulsecro.com</p>
+    </div>
+  </main>
+</Layout>

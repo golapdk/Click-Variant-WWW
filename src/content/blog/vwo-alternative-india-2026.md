@@ -4,7 +4,7 @@ description: "VWO's India pricing started around ₹25,000/month as of April 202
 pubDate: 2026-04-17
 author: "PulseCRO Team"
 tags: ["vwo alternative india", "a/b testing india", "cro tool india", "vwo alternative", "india saas"]
-image: /blog/images/vwo-alternative-india-2026.png
+image: /blog/images/vwo-alternative-india-2026.webp
 imageAlt: "VWO Alternative India: Why Indian Startups Are Switching in 2026"
 faqs:
   - q: "What is the best VWO alternative in India for 2026?"

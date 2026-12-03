@@ -4,7 +4,7 @@ description: "GrowthBook and Pulse CRO both offer A/B testing, but they serve di
 pubDate: 2026-05-05
 author: "PulseCRO Team"
 tags: ["growthbook vs pulse cro", "growthbook alternative", "a/b testing tools", "open source ab testing", "no-code ab testing"]
-image: /blog/images/growthbook-vs-pulsecro-comparison-2026.png
+image: /blog/images/growthbook-vs-pulsecro-comparison-2026.webp
 imageAlt: "GrowthBook vs Pulse CRO feature comparison 2026"
 faqs:
   - q: "What is the main difference between GrowthBook and Pulse CRO?"

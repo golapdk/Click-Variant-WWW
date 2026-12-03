@@ -4,7 +4,7 @@ description: "Most carts on Indian D2C sites are abandoned. Here's a 7-step play
 pubDate: 2026-04-29
 author: "PulseCRO Team"
 tags: ["cart abandonment", "india", "d2c", "checkout optimization", "exit-intent"]
-image: /blog/images/cart-abandonment-recovery-india-2026.png
+image: /blog/images/cart-abandonment-recovery-india-2026.webp
 imageAlt: "How to Reduce Cart Abandonment in India: A 7-Step Recovery Playbook"
 faqs:
   - q: "What is the average cart abandonment rate for Indian D2C brands?"

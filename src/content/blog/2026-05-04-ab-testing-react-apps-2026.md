@@ -4,7 +4,7 @@ description: "A/B testing React apps without breaking your component architectur
 pubDate: 2026-05-04
 author: "PulseCRO Team"
 tags: ["a/b testing react", "react experimentation", "next.js a/b testing", "feature flags react", "cro developers"]
-image: /blog/images/ab-testing-react-apps-2026.png
+image: /blog/images/ab-testing-react-apps-2026.webp
 imageAlt: "A/B Testing React Apps — Developer Guide 2026"
 faqs:
   - q: "How do you A/B test a React application?"

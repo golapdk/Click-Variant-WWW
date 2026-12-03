@@ -4,7 +4,6 @@ description: "Fashion ecommerce has high browse abandonment — most visitors le
 pubDate: 2026-05-14
 author: "PulseCRO Team"
 tags: ["exit intent popup", "fashion ecommerce", "india", "d2c", "shopify", "cro"]
-image: /blog/images/exit-intent-popup-fashion-ecommerce-2026.png
 faqs:
   - q: "Why is exit-intent popup performance different for fashion vs other ecommerce?"
     a: "Fashion has a high browse-to-exit rate — most visitors leave without buying. The primary reasons are size uncertainty, price sensitivity, and the 'I'll think about it' consideration cycle. Effective fashion exit-intent popups address these specific objections: size guarantee (free returns), discount framing (first-purchase urgency), and wishlist capture (low-commitment re-engagement hook). Generic 'Get 10% off' popups often underperform fashion-specific objection-handling popups."

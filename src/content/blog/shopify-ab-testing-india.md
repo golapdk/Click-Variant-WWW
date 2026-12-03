@@ -4,7 +4,7 @@ description: "How to set up A/B testing on your Shopify India store in 2026. Vis
 pubDate: 2026-04-22
 author: "PulseCRO Team"
 tags: ["Shopify A/B testing India", "Shopify India CRO", "D2C A/B testing India", "Shopify conversion optimization", "Indian D2C Shopify"]
-image: /blog/images/shopify-ab-testing-india.png
+image: /blog/images/shopify-ab-testing-india.webp
 imageAlt: "Shopify A/B Testing India: Complete Setup Guide for D2C Brands (2026)"
 faqs:
   - q: "Does Shopify have built-in A/B testing?"

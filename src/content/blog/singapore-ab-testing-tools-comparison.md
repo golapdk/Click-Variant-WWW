@@ -1,4 +1,5 @@
 ---
+draft: true # merged into /blog/ab-testing-singapore-2026/ (CRO 292); URL redirects there
 title: "A/B Testing Tools Compared for Singapore Teams (2026)"
 description: "Singapore A/B testing tools comparison for 2026: Pulse CRO, VWO, AB Tasty, Optimizely and GrowthBook — real pricing, self-serve access, honest verdicts."
 pubDate: 2026-07-09

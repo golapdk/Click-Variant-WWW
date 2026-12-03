@@ -1,10 +1,11 @@
 ---
+draft: true # merged into /blog/2026-04-27-website-testing-tool-india/ (CRO 292); URL redirects there
 title: "Best A/B Testing Tools for Indian Startups and D2C Brands (2026)"
 pubDate: 2026-04-18
 author: "PulseCRO Team"
 description: "The best A/B testing tools for Indian startups and D2C brands in 2026 — compared on price, features, and fit for the Indian market. Includes INR pricing."
 tags: ["best CRO tool India", "best A/B testing tool India", "A/B testing tool for Indian startups", "VWO alternative India 2026", "cheap CRO tool India"]
-image: /blog/images/best-ab-testing-tools-india-2026.png
+image: /blog/images/best-ab-testing-tools-india-2026.webp
 imageAlt: "Best A/B Testing Tools for Indian Startups and D2C Brands (2026)"
 faqs:
   - q: "What is the best A/B testing tool for Indian startups?"

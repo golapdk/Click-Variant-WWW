@@ -4,7 +4,7 @@ description: "B2B SaaS CRO in India is different from D2C CRO. Here's how Indian
 pubDate: 2026-04-29
 author: "PulseCRO Team"
 tags: ["b2b saas", "india", "cro", "saas growth", "demo conversion"]
-image: /blog/images/cro-saas-india-2026.png
+image: /blog/images/cro-saas-india-2026.webp
 imageAlt: "CRO for B2B SaaS in India: Demo Pages, Trial Activation, and Pricing Pages"
 faqs:
   - q: "What is a good demo request conversion rate for B2B SaaS in India?"

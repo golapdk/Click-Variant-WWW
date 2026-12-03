@@ -4,8 +4,6 @@ description: "Your /careers page is the second-most-visited page on most SaaS si
 pubDate: 2026-05-24
 author: "PulseCRO Team"
 tags: ["careers page ab testing", "hiring page cro", "saas talent funnel india", "recruitment landing page optimization", "indian saas hiring conversion"]
-image: /blog/images/saas-hiring-page-ab-testing-india-2026.png
-imageAlt: "Hiring and careers page A/B testing for Indian SaaS 2026"
 faqs:
   - q: "Why should I A/B test my careers page?"
     a: "Three reasons your careers page deserves the same CRO discipline as your pricing page: (1) It is often one of the most-visited pages on B2B SaaS sites — engineers and PMs check careers pages before applying anywhere; (2) Better conversion on this page directly lowers your effective cost-per-hire — saving lakhs per role in agency fees; (3) The same candidates evaluating your careers page also evaluate your product. A weak careers page signals a weak company, period. The good news: even basic A/B tests on Indian SaaS careers pages can meaningfully lift application rate. The tests are simple and the ROI is enormous."

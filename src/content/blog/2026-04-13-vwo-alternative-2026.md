@@ -4,7 +4,7 @@ description: "VWO's pricing and packaging have changed in recent years. If you'r
 pubDate: 2026-04-13
 author: "PulseCRO Team"
 tags: ["a/b testing", "vwo alternative", "cro", "ab tasty alternative"]
-image: /blog/images/2026-04-13-vwo-alternative-2026.png
+image: /blog/images/2026-04-13-vwo-alternative-2026.webp
 imageAlt: "Best VWO Alternative in 2026: What SMBs Should Do as VWO Changes"
 faqs:
   - q: "Why are SMBs looking for VWO alternatives in 2026?"

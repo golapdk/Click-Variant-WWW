@@ -4,7 +4,7 @@ description: "Feature flags and A/B tests are both used to control what users se
 pubDate: 2026-04-27
 author: "PulseCRO Team"
 tags: ["feature flag a/b testing", "feature flags", "a/b testing", "experimentation", "product engineering"]
-image: /blog/images/feature-flag-ab-testing.png
+image: /blog/images/feature-flag-ab-testing.webp
 imageAlt: "Feature Flags vs. A/B Testing: What's the Difference and When to Use Each"
 faqs:
   - q: "What is the difference between feature flags and A/B tests?"

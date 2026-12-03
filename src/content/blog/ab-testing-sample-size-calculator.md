@@ -5,7 +5,7 @@ pubDate: 2026-04-10
 author: "PulseCRO Team"
 tags: ["a/b testing", "statistics", "cro"]
 draft: false
-image: /blog/images/ab-testing-sample-size-calculator.jpg
+image: /blog/images/ab-testing-sample-size-calculator.webp
 imageAlt: "How to Calculate the Right Sample Size for Your A/B Test"
 faqs:
   - q: "How many visitors do I need for a valid A/B test?"

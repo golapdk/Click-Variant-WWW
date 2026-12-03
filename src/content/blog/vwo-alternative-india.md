@@ -4,7 +4,7 @@ description: "VWO's India pricing has moved well upmarket. The best VWO alternat
 pubDate: 2026-04-13
 author: "PulseCRO Team"
 tags: ["a/b testing", "vwo alternative", "india", "cro", "wingify"]
-image: /blog/images/vwo-alternative-india.png
+image: /blog/images/vwo-alternative-india.webp
 imageAlt: "VWO Alternative for Indian Startups: What to Use in 2026"
 faqs:
   - q: "Why did VWO become unaffordable for Indian startups?"

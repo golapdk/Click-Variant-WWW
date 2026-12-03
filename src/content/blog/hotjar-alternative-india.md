@@ -4,7 +4,7 @@ description: "Looking for a Hotjar alternative for your Indian startup? Compare 
 pubDate: 2026-04-19
 author: "PulseCRO Team"
 tags: ["hotjar alternative india", "heatmap tool india", "best heatmap tool 2026", "session recording tool india", "CRO tool india"]
-image: /blog/images/hotjar-alternative-india.png
+image: /blog/images/hotjar-alternative-india.webp
 imageAlt: "Hotjar Alternative India: Best Heatmap Tools for Indian Startups in 2026"
 faqs:
   - q: "Is Hotjar free for Indian startups?"

@@ -4,7 +4,7 @@ description: "Third-party cookies are going away. Here's how to run A/B tests wi
 pubDate: 2026-04-15
 author: "PulseCRO Team"
 tags: ["a/b testing", "cookieless", "privacy", "cro", "dpdp", "gdpr"]
-image: /blog/images/cookieless-ab-testing-2026.png
+image: /blog/images/cookieless-ab-testing-2026.webp
 imageAlt: "Cookieless A/B Testing: How to Run Experiments Without Third-Party Cookies"
 faqs:
   - q: "Can I run A/B tests without third-party cookies?"

@@ -4,7 +4,7 @@ description: "Indian EdTech platforms have huge free user bases and low paid con
 pubDate: 2026-04-30
 author: "PulseCRO Team"
 tags: ["edtech", "subscription conversion", "a/b testing india"]
-image: /blog/images/edtech-subscription-conversion-india.png
+image: /blog/images/edtech-subscription-conversion-india.webp
 faqs:
   - q: "What is a good subscription conversion rate for Indian EdTech?"
     a: "Most Indian EdTech platforms convert only a small share of free users to paid. Niche exam prep platforms (UPSC, CA, GMAT) often do better because the audience self-selects with high intent. If your conversion is low, the issue is usually trust signals or price framing — both testable in 2 weeks."

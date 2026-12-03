@@ -4,7 +4,7 @@ description: "Your demo request page is your most important B2B SaaS conversion 
 pubDate: 2026-05-12
 author: "PulseCRO Team"
 tags: ["cro", "b2b saas", "demo page", "a/b testing", "conversion"]
-image: /blog/images/b2b-saas-demo-page-ab-testing-2026.png
+image: /blog/images/b2b-saas-demo-page-ab-testing-2026.webp
 faqs:
   - q: "What is a good demo request conversion rate for B2B SaaS?"
     a: "There is no universal benchmark — it depends on traffic source, ACV and positioning. For Indian B2B SaaS companies selling to other Indian companies (FinTech, HRtech, MarTech), the baseline is often lower than for global products because buyers are more cautious and have more alternatives to evaluate. If your demo request page converts well below your other key pages, there's likely a friction point in the form or a trust gap in the surrounding content."

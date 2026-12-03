@@ -5,7 +5,7 @@ pubDate: 2026-04-09
 author: "PulseCRO Team"
 tags: ["cro", "landing pages", "a/b testing"]
 draft: false
-image: /blog/images/conversion-rate-optimization-checklist.jpg
+image: /blog/images/conversion-rate-optimization-checklist.webp
 imageAlt: "The 25-Point CRO Checklist Every Landing Page Needs"
 faqs:
   - q: "What is conversion rate optimization (CRO)?"

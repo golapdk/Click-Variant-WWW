@@ -4,7 +4,7 @@ description: "Looking for an A/B testing tool for your Singapore startup? This g
 pubDate: 2026-04-15
 author: "PulseCRO Team"
 tags: ["a/b testing", "singapore", "southeast asia", "sea", "cro", "startups"]
-image: /blog/images/ab-testing-singapore-2026.png
+image: /blog/images/ab-testing-singapore-2026.webp
 imageAlt: "Best A/B Testing Tools for Singapore Startups in 2026"
 faqs:
   - q: "What is the best A/B testing tool for Singapore startups?"

@@ -4,7 +4,7 @@ description: "Bangalore is India's SaaS capital — but most Bangalore startups 
 pubDate: 2026-05-01
 author: "Pulse CRO Team"
 tags: ["conversion rate optimization Bangalore", "CRO India", "Bangalore SaaS", "conversion optimization India", "A/B testing India"]
-image: /blog/images/conversion-rate-optimization-bangalore.png
+image: /blog/images/conversion-rate-optimization-bangalore.webp
 imageAlt: "Conversion Rate Optimisation in Bangalore: A 2026 Startup Playbook"
 faqs:
   - q: "What is a good conversion rate for Bangalore SaaS companies?"
