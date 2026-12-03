@@ -64,7 +64,7 @@ You do not need seven tools. You need three working together:
 2. **Pulse CRO free plan** to *test* the fix and *recover* abandoning visitors with popups.
 3. **GA4** (free) as the measurement baseline.
 
-That stack costs ₹0 and covers diagnosis, experimentation, and lead recovery — the full CRO loop. When you outgrow the free tier, Pulse CRO Pro at ₹1,856/month is still a fraction of what VWO charges Indian teams on MTU billing. For the wider picture of building a CRO function on an Indian startup budget, see our [CRO for SaaS India guide](https://pulsecro.com/blog/cro-saas-india-2026) and our roundup of the [best A/B testing tools for India](https://pulsecro.com/blog/best-ab-testing-tools-india-2026).
+That stack costs ₹0 and covers diagnosis, experimentation, and lead recovery — the full CRO loop. When you outgrow the free tier, Pulse CRO Pro at ₹1,856/month is still a fraction of what VWO charges Indian teams on MTU billing. For the wider picture of building a CRO function on an Indian startup budget, see our [CRO for SaaS India guide](https://pulsecro.com/blog/cro-saas-india-2026) and our roundup of the [best A/B testing tools for India](https://pulsecro.com/blog/2026-04-27-website-testing-tool-india).
 
 ## The bottom line
 

@@ -1,4 +1,5 @@
 ---
+draft: true # merged into /blog/2026-04-27-website-testing-tool-india/ (CRO 292); URL redirects there
 title: "Best A/B Testing Tools for Indian Startups and D2C Brands (2026)"
 pubDate: 2026-04-18
 author: "PulseCRO Team"

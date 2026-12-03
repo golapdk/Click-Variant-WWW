@@ -1,4 +1,5 @@
 ---
+draft: true # merged into /blog/multivariate-testing-vs-ab-testing/ (CRO 292); URL redirects there
 title: "Multivariate Testing vs A/B Testing: When to Use Which (2026 Guide)"
 description: "Multivariate testing and A/B testing solve different problems. Here's how to decide which to run, when each approach breaks down, and how to set up both in Pulse CRO without developer help."
 pubDate: 2026-05-14

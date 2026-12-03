@@ -1,4 +1,5 @@
 ---
+draft: true # merged into /blog/2026-05-04-no-code-ab-testing-guide/ (CRO 292); URL redirects there
 title: "No-Code A/B Testing: Run Experiments Without a Developer"
 pubDate: 2026-04-18
 author: "PulseCRO Team"
