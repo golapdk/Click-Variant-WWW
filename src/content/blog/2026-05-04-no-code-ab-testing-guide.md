@@ -42,6 +42,12 @@ Every no-code A/B testing tool uses the same fundamental architecture:
 
 ---
 
+### A trial run for the visual editor
+
+Use a real signup page to evaluate a tool. Select its CTA in the editor, change the label and preview the variant on a phone. Check that a second button with the same styling keeps its original label. This reveals whether a marketer can target the intended element without writing a CSS selector.
+
+Set an even traffic split and choose a completed signup as the primary goal. Walk through both versions in preview or test mode. Check that the goal fires once on success and stays silent when a visitor clicks the button but leaves the form unfinished. Before launch, check the page on a slow connection for a flash of the original label.
+
 ## What You Can Test Without a Developer
 
 A visual editor works by selecting elements from the DOM and modifying their properties. Anything that is rendered as a DOM element on your page can be tested:

@@ -87,6 +87,12 @@ Many Indian startups were on Google Optimize's free tier. The post-Optimize migr
 
 ---
 
+## How to evaluate a tool for an Indian D2C store
+
+For a Shopify store, run the same trial on each shortlisted tool. Ask whoever manages the storefront to create a mobile-only variant of a product page in the visual editor. Preview it on a phone, confirm the desktop page keeps its original layout, and follow a test order through checkout. Check that you can see purchases and visitor counts for each variant. Those are the numbers you need to judge whether a change helped sales.
+
+Compare the monthly cost in rupees at your usual traffic and at sale-week volume. If you also use popups to capture abandoning shoppers, include any separate popup subscription or usage fee. Try the trigger on a phone so you know what shoppers will actually see.
+
 ## Heatmap Tools for Indian Startups
 
 ### Microsoft Clarity — Free

@@ -66,6 +66,12 @@ A Mumbai D2C brand with 60,000 monthly visitors might reach significance on a st
 
 Most Indian SaaS startups and D2C brands do not have the traffic to run meaningful multivariate tests on most of their pages. This isn't a limitation to work around — it's the correct reason to use sequential A/B testing instead. Not sure which element to test first? See our [prioritisation framework for what to A/B test first](https://pulsecro.com/blog/what-to-ab-test-first/).
 
+### How to design a test for an interaction
+
+Suppose you think a delivery promise above the buy button makes “Order today” more persuasive. Cross two headlines (with and without the promise) with two button labels (“Order today” and “Add to cart”). That gives four combinations. Keep the image fixed. Adding three images would triple the number of combinations without helping answer the question about the button.
+
+When you read the results, compare the two button labels under each headline. The interaction is the difference between those two effects. A single combination having the highest observed purchase rate tells you little about whether the headline changed the effect of the button. Plan for enough purchases to estimate that difference before you launch.
+
 ## Sequential A/B Testing: The Practical Alternative
 
 Instead of testing everything at once (multivariate), test one thing at a time in sequence. This is how high-performing growth teams at resource-constrained companies actually operate.

@@ -106,6 +106,12 @@ GrowthBook is popular among Singapore's developer-heavy SaaS startups who want f
 
 ---
 
+### What to check before buying from Singapore
+
+Ask each vendor to price two months in SGD using your own traffic figures, one ordinary month and one campaign peak. If the quote meters visitors, check whether it counts everyone on the site or only visitors enrolled in experiments. That distinction matters when a regional campaign sends traffic to pages you rarely test.
+
+Have the person who will run experiments try the buying and setup process. Can your marketer sign up with a Singapore corporate card, change a headline in the editor and set a demo-booking goal? For an engineering-owned programme, ask who will maintain the integration and analyse results. If procurement is comparing enterprise options such as AB Tasty or Optimizely, request written terms covering regional support and renewal pricing.
+
 ## Singapore-Specific A/B Tests Worth Running
 
 If you're just starting your testing program in Singapore, here are the five highest-leverage experiments for the local market:
