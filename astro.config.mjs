@@ -1,9 +1,11 @@
 import { defineConfig } from 'astro/config';
 import tailwind from '@astrojs/tailwind';
 import sitemap from '@astrojs/sitemap';
+import { rehypeHelpImages } from './src/lib/rehype-help-images.mjs';
 
 export default defineConfig({
   site: 'https://pulsecro.com',
+  markdown: { rehypePlugins: [rehypeHelpImages] },
   redirects: { '/pricing': '/plans-and-pricing/', '/blog/multivariate-testing-vs-ab-testing-2026': '/blog/multivariate-testing-vs-ab-testing/', '/blog/singapore-ab-testing-tools-comparison': '/blog/ab-testing-singapore-2026/', '/blog/no-code-ab-testing-tool': '/blog/2026-05-04-no-code-ab-testing-guide/', '/blog/best-ab-testing-tools-india-2026': '/blog/2026-04-27-website-testing-tool-india/' }, // blog duplicates merged (CRO 292)
   integrations: [
     tailwind(),

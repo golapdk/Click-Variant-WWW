@@ -1,0 +1,13 @@
+---
+// "On this page": the article's h2 headings.
+interface Props { headings: { depth: number; slug: string; text: string }[]; }
+const items = Astro.props.headings.filter(h => h.depth === 2);
+---
+{items.length > 1 && (
+  <nav aria-label="On this page" class="text-sm">
+    <p class="font-semibold text-brand-navy mb-2">On this page</p>
+    <ul class="space-y-1.5 border-l border-gray-200">
+      {items.map(h => <li><a href={`#${h.slug}`} class="block pl-3 text-gray-600 hover:text-brand-purple">{h.text}</a></li>)}
+    </ul>
+  </nav>
+)}

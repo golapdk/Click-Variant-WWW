@@ -1,0 +1,32 @@
+---
+// Left menu of the help centre: every section, the current one open, the current page highlighted.
+import { buildNav } from '../../lib/help-nav.mjs';
+interface Props { articles: any[]; currentSlug: string | null; }
+const { articles, currentSlug } = Astro.props;
+const nav = buildNav(articles, currentSlug);
+---
+<nav aria-label="Help sections" class="text-sm">
+  <a href="/help/" class="block font-semibold text-brand-navy mb-3 hover:text-brand-purple">Help home</a>
+  <ul class="space-y-1">
+    {nav.map(s => (
+      <li>
+        <details open={s.open} class="group">
+          <summary class="cursor-pointer list-none flex items-center justify-between rounded-lg px-2 py-1.5 font-semibold text-brand-navy hover:bg-gray-50">
+            {s.section}
+            <span aria-hidden="true" class="text-gray-400 transition-transform group-open:rotate-90">›</span>
+          </summary>
+          <ul class="mt-1 mb-2 ml-2 border-l border-gray-200">
+            {s.items.map(i => (
+              <li>
+                <a href={`/help/${i.slug}/`} aria-current={i.current ? 'page' : undefined}
+                  class:list={['block -ml-px border-l-2 pl-3 py-1.5', i.current ? 'border-brand-purple text-brand-purple font-semibold' : 'border-transparent text-gray-600 hover:text-brand-navy hover:border-gray-300']}>
+                  {i.title}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </details>
+      </li>
+    ))}
+  </ul>
+</nav>

@@ -3,31 +3,58 @@ import { getCollection } from 'astro:content';
 import Layout from '../../layouts/Layout.astro';
 import Navbar from '../../components/Navbar.astro';
 import Footer from '../../components/Footer.astro';
+import HelpSidebar from '../../components/help/HelpSidebar.astro';
+import HelpToc from '../../components/help/HelpToc.astro';
+import HelpWhere from '../../components/help/HelpWhere.astro';
+import HelpNext from '../../components/help/HelpNext.astro';
+import { nextArticle } from '../../lib/help-nav.mjs';
 
 export async function getStaticPaths() {
-  return (await getCollection('help')).map(a => ({ params: { slug: a.slug }, props: { a } }));
+  const all = await getCollection('help');
+  return all.map(a => ({ params: { slug: a.slug }, props: { a, all } }));
 }
-const { a } = Astro.props;
-const { Content } = await a.render();
+const { a, all } = Astro.props;
+const { Content, headings } = await a.render();
+const next = nextArticle(all, a);
 const updated = a.data.updatedDate.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
 ---
 <Layout title={a.data.title.length > 44 ? a.data.title : `${a.data.title} — PulseCRO Help`} description={a.data.description} canonicalPath={`/help/${a.slug}/`}>
   <Navbar />
   <main id="main-content">
-    <article class="py-14 lg:py-20">
-      <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
-        <a href="/help/" class="text-sm text-brand-purple hover:underline">← Help center</a>
-        <p class="text-xs font-semibold uppercase tracking-wider text-gray-500 mt-6">{a.data.section}</p>
-        <h1 class="text-3xl font-extrabold text-brand-navy mt-1 mb-2">{a.data.title}</h1>
-        <p class="text-sm text-gray-500 mb-8">Updated {updated}</p>
-        <div class="prose prose-gray max-w-none prose-headings:text-brand-navy prose-a:text-brand-purple">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 lg:py-14 lg:grid lg:grid-cols-[240px_minmax(0,1fr)_200px] lg:gap-10">
+      <aside class="hidden lg:block">
+        <div class="sticky top-28 max-h-[calc(100vh-8rem)] overflow-y-auto pr-2">
+          <HelpSidebar articles={all} currentSlug={a.slug} />
+        </div>
+      </aside>
+
+      <article class="min-w-0 max-w-3xl">
+        <details class="lg:hidden mb-6 rounded-xl border border-gray-200 bg-white">
+          <summary class="cursor-pointer px-4 py-3 text-sm font-semibold text-brand-navy">Browse help</summary>
+          <div class="px-4 pb-4"><HelpSidebar articles={all} currentSlug={a.slug} /></div>
+        </details>
+
+        <nav aria-label="Breadcrumb" class="text-sm text-gray-500">
+          <a href="/help/" class="text-brand-purple hover:underline">Help</a>
+          <span aria-hidden="true"> › </span><span>{a.data.section}</span>
+          <span aria-hidden="true"> › </span><span class="text-gray-700">{a.data.title}</span>
+        </nav>
+        <h1 class="text-3xl font-extrabold text-brand-navy mt-3 mb-2">{a.data.title}</h1>
+        <p class="text-sm text-gray-500 mb-6">Updated {updated}</p>
+        <HelpWhere where={a.data.where} />
+        <div class="prose prose-gray max-w-none prose-headings:text-brand-navy prose-a:text-brand-purple prose-img:rounded-xl prose-img:border prose-img:border-gray-200 prose-headings:scroll-mt-28">
           <Content />
         </div>
-        <div class="rounded-2xl bg-gray-50 border border-gray-200 p-6 mt-12">
+        <HelpNext next={next} />
+        <div class="rounded-2xl bg-gray-50 border border-gray-200 p-6 mt-6">
           <p class="text-gray-700 text-sm">Didn't solve it? Email <a class="text-brand-purple underline" href="mailto:support@pulsecro.com">support@pulsecro.com</a>. A person replies within 1 business day.</p>
         </div>
-      </div>
-    </article>
+      </article>
+
+      <aside class="hidden lg:block">
+        <div class="sticky top-28"><HelpToc headings={headings} /></div>
+      </aside>
+    </div>
   </main>
   <Footer />
 </Layout>

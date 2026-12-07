@@ -4,8 +4,9 @@ import Layout from '../../layouts/Layout.astro';
 import Navbar from '../../components/Navbar.astro';
 import Footer from '../../components/Footer.astro';
 
-import { SECTIONS } from '../../lib/help-nav.mjs';
+import { SECTIONS, startPath } from '../../lib/help-nav.mjs';
 const all = (await getCollection('help')).sort((a, b) => a.data.order - b.data.order || a.data.title.localeCompare(b.data.title));
+const start = startPath(all);
 ---
 <Layout title="Help center — PulseCRO" description="Short guides for PulseCRO: install the snippet, run a heatmap, popup or A/B test, and read your results." canonicalPath="/help/">
   <Navbar />
@@ -16,6 +17,22 @@ const all = (await getCollection('help')).sort((a, b) => a.data.order - b.data.o
         <p class="text-gray-600 mb-6">Short guides. Most take two minutes to read.</p>
         <input id="help-search" type="search" placeholder="Search help (e.g. Shopify, popup, results)" aria-label="Search help"
           class="w-full rounded-xl border border-gray-300 px-4 py-3 text-sm mb-10 focus:outline-none focus:ring-2 focus:ring-brand-purple" />
+        {start.length > 0 && (
+          <div id="start-here" class="mb-12">
+            <h2 class="text-lg font-bold text-brand-navy mb-1">New here? Start here</h2>
+            <p class="text-sm text-gray-600 mb-4">{start.length} short steps from sign-up to your first result.</p>
+            <ol class="grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
+              {start.map((a, i) => (
+                <li>
+                  <a href={`/help/${a.slug}/`} class="flex h-full flex-col rounded-xl border border-gray-200 bg-white p-4 hover:border-brand-purple hover:shadow-sm">
+                    <span class="flex h-7 w-7 items-center justify-center rounded-full bg-brand-purple text-sm font-bold text-white">{i + 1}</span>
+                    <span class="mt-2 text-sm font-semibold text-brand-navy">{a.data.title}</span>
+                  </a>
+                </li>
+              ))}
+            </ol>
+          </div>
+        )}
         {SECTIONS.map(sec => {
           const items = all.filter(a => a.data.section === sec);
           return items.length > 0 && (

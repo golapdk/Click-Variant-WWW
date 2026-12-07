@@ -1,0 +1,11 @@
+---
+// "Where to find it": the click path in the dashboard, e.g. "Websites › your website › Settings".
+interface Props { where?: string; }
+const { where } = Astro.props;
+---
+{where && (
+  <div class="rounded-xl border border-gray-200 bg-gray-50 px-4 py-3 mb-8 text-sm">
+    <span class="font-semibold text-brand-navy">Where to find it:</span>
+    <span class="text-gray-700"> {where}</span>
+  </div>
+)}
