@@ -1,7 +1,7 @@
 ---
 title: "Verify says the snippet is not found"
 description: "The common reasons PulseCRO cannot detect your snippet, and how to fix each one."
-section: "Install"
+section: "Troubleshooting"
 order: 8
 updatedDate: 2026-12-02
 ---

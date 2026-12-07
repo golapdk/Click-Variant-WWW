@@ -1,4 +1,5 @@
 import { defineCollection, z } from 'astro:content';
+import { SECTIONS } from '../lib/help-nav.mjs';
 
 const blog = defineCollection({
   type: 'content',
@@ -25,9 +26,12 @@ const help = defineCollection({
   schema: z.object({
     title: z.string(),
     description: z.string(),
-    section: z.enum(['Get started', 'Install', 'Experiences', 'Results', 'Account and billing']),
+    section: z.enum(SECTIONS as [string, ...string[]]),
     order: z.number().default(100),
     updatedDate: z.coerce.date(),
+    next: z.string().optional(),   // slug of the "Next step" page; default = next page in the same section
+    start: z.number().int().min(1).max(5).optional(), // step number on the "Start here" path
+    where: z.string().optional(),  // "Where to find it" click path in the dashboard
   }),
 });
 

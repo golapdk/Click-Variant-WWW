@@ -1,7 +1,7 @@
 ---
 title: "Where your data is stored"
 description: "Which servers and services hold PulseCRO data, and what each one is used for."
-section: "Account and billing"
+section: "Team and account"
 order: 20
 updatedDate: 2026-12-03
 ---

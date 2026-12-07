@@ -4,7 +4,7 @@ import Layout from '../../layouts/Layout.astro';
 import Navbar from '../../components/Navbar.astro';
 import Footer from '../../components/Footer.astro';
 
-const SECTIONS = ['Get started', 'Install', 'Experiences', 'Results', 'Account and billing'] as const;
+import { SECTIONS } from '../../lib/help-nav.mjs';
 const all = (await getCollection('help')).sort((a, b) => a.data.order - b.data.order || a.data.title.localeCompare(b.data.title));
 ---
 <Layout title="Help center — PulseCRO" description="Short guides for PulseCRO: install the snippet, run a heatmap, popup or A/B test, and read your results." canonicalPath="/help/">

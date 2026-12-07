@@ -4,6 +4,7 @@ description: "Add the PulseCRO snippet to a website you or your developer can ed
 section: "Install"
 order: 1
 updatedDate: 2026-12-02
+start: 2
 ---
 
 If your site is built with plain HTML, a template system or your own code, you add the snippet to the `<head>` of every page. You only do this once per website.

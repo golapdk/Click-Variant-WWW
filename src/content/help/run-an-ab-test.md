@@ -4,6 +4,7 @@ description: "Create a variant of a page without code, choose what counts as suc
 section: "Experiences"
 order: 4
 updatedDate: 2026-12-02
+start: 4
 ---
 
 An A/B test shows different versions of the same page to different visitors, so you can see which one gets more conversions. You make the changes in the visual editor, with no code.

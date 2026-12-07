@@ -1,7 +1,7 @@
 ---
 title: "Flicker and page speed: how the snippet avoids both"
 description: "Why visitors might briefly see the original page in an A/B test, how PulseCRO hides it, and how to keep your site fast."
-section: "Install"
+section: "Troubleshooting"
 order: 10
 updatedDate: 2026-12-03
 ---

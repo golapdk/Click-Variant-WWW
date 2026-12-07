@@ -4,6 +4,7 @@ description: "What conversion rate, uplift and P(Best) mean, when to call a winn
 section: "Results"
 order: 1
 updatedDate: 2026-12-02
+start: 5
 ---
 
 Open an experience and click **Reports**. Results refresh roughly every 5 minutes, so the first numbers appear about 5 minutes after your first visitors. Form submissions appear instantly.

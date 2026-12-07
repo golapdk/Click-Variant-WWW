@@ -1,7 +1,7 @@
 ---
 title: "Plans, limits, trial, cancelling and account security"
 description: "What each plan includes, what happens at a limit, the free Pro trial, cancelling, deleting your account and two-factor authentication."
-section: "Account and billing"
+section: "Team and account"
 order: 1
 updatedDate: 2026-12-02
 ---

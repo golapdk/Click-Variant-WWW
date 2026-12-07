@@ -4,6 +4,7 @@ description: "The experiences you can run with PulseCRO, and why a heatmap is th
 section: "Get started"
 order: 1
 updatedDate: 2026-12-02
+start: 1
 ---
 
 PulseCRO helps you turn more of your website visitors into leads and customers. You add one snippet of code to your site once. After that, everything happens in the dashboard at app.pulsecro.com, with no further code changes.
