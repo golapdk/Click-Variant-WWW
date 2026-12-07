@@ -5,12 +5,14 @@ import puppeteer from 'puppeteer-core';
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 import { assertLocalUrl } from './guard.mjs';
 import { validateShots } from '../../src/lib/shots-validate.mjs';
-import { SHOTS } from './shots.mjs';
+import { SHOTS as LIST } from './shots.mjs';
+// PEEK=<json list> PEEK_OUT=<dir>: try shots without touching public/ (for writing guides).
+const SHOTS = process.env.PEEK ? JSON.parse(process.env.PEEK) : LIST;
 
 const env = Object.fromEntries(readFileSync(new URL('./demo.env', import.meta.url), 'utf8').split('\n').filter(l => /^[A-Z_]+=/.test(l)).map(l => [l.slice(0, l.indexOf('=')), l.slice(l.indexOf('=') + 1).trim()]));
 const BASE = env.BASE_URL || 'http://127.0.0.1:4201';
 assertLocalUrl(BASE);
-const OUT = new URL('../../public/help/images/', import.meta.url).pathname;
+const OUT = process.env.PEEK_OUT ? process.env.PEEK_OUT.replace(/\/?$/, '/') : new URL('../../public/help/images/', import.meta.url).pathname;
 const CORAL = '#d61f39';
 
 const errors = validateShots(SHOTS);

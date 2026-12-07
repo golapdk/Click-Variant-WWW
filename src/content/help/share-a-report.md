@@ -1,0 +1,25 @@
+---
+title: "Share a report"
+description: "Send a read-only link to a test's results to someone without a PulseCRO login."
+section: "Results"
+order: 3
+updatedDate: 2026-12-07
+where: "Open an experience › Reports › Share Report"
+---
+
+You can share a test's results with your team, a client or your boss, even if they don't have a PulseCRO account.
+
+## Create a link
+
+1. Open the experience and click **Reports**.
+2. Click **Share Report**, then **Share Report Link**.
+3. Copy the link and send it.
+
+The person sees a read-only page with the results. They can't change anything.
+
+## Good to know
+
+- Links work for 30 days.
+- Each time you click **Share Report Link**, you get a new link.
+- Sharing reports is on the Pro and Pro Plus plans.
+- For a quick message instead, use **Share this result**, then **Copy a one-line summary**.
