@@ -3,7 +3,8 @@ title: "Install PulseCRO with Google Tag Manager"
 description: "Add the PulseCRO snippet as a Custom HTML tag in Google Tag Manager."
 section: "Install"
 order: 4
-updatedDate: 2026-12-02
+updatedDate: 2026-12-07
+where: "Containers › your container › Settings › Install the tracking snippet"
 ---
 
 If your site already uses Google Tag Manager (GTM), you can add PulseCRO there without touching your site's code.
@@ -17,6 +18,8 @@ If your site already uses Google Tag Manager (GTM), you can add PulseCRO there w
 5. Under **Triggering**, choose **Initialization - All Pages**. If you do not see it, use **All Pages**.
 6. Save the tag.
 7. Click **Submit** and publish the container.
+
+![Container settings with the snippet and the Copy button](/help/images/install-on-any-website-1.webp)
 
 Publishing is the step people most often miss. Preview mode is not enough: PulseCRO checks your published GTM container.
 

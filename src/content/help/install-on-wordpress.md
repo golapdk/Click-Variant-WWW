@@ -3,7 +3,8 @@ title: "Install PulseCRO on WordPress"
 description: "Add PulseCRO to a WordPress site with our plugin or with the free WPCode plugin."
 section: "Install"
 order: 2
-updatedDate: 2026-12-02
+updatedDate: 2026-12-07
+where: "Containers › your container › Settings › Install the tracking snippet"
 ---
 
 You can install PulseCRO on WordPress without editing your theme. Use our plugin (recommended) or, if you already use it, the free WPCode plugin. Either way you only do this once.
@@ -15,6 +16,8 @@ You can install PulseCRO on WordPress without editing your theme. Use our plugin
 3. In PulseCRO, open your container and click **Settings**. Copy the **Container ID** shown under Container details. It looks like AB-123-C4-D5. (In the setup wizard it is shown as "Your site ID".)
 4. In WordPress, go to **Settings → PulseCRO**, paste the ID into **Site ID** and click **Save Changes**. The page then says "Installed. Now press Verify in PulseCRO."
 5. In PulseCRO, click **Verify installation**.
+
+![Container settings with the snippet and the Copy button](/help/images/install-on-any-website-1.webp)
 
 The plugin adds the snippet near the top of the `<head>` on every page of your site. It does not load on the WordPress admin screens.
 

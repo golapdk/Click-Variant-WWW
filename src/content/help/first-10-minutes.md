@@ -3,7 +3,8 @@ title: "Your first 10 minutes with PulseCRO"
 description: "Sign up, add your website, install the snippet and launch a free heatmap."
 section: "Get started"
 order: 2
-updatedDate: 2026-12-02
+updatedDate: 2026-12-07
+where: "Dashboard (top menu)"
 ---
 
 This walk-through gets you from a new account to a live heatmap. Most people finish in about 5 minutes.
@@ -12,6 +13,8 @@ This walk-through gets you from a new account to a live heatmap. Most people fin
 
 1. Go to app.pulsecro.com and click **Create free account**. No credit card is needed.
 2. Confirm your email address using the link we send you, then sign in.
+
+![The Overview page with containers and running experiences](/help/images/first-10-minutes-1.webp)
 
 ## 2. Run the setup wizard
 

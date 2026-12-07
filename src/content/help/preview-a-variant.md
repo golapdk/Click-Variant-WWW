@@ -3,7 +3,8 @@ title: "Preview a variant before going live"
 description: "Open your real page with a variant applied, without counting the visit in your results."
 section: "Experiences"
 order: 6
-updatedDate: 2026-12-02
+updatedDate: 2026-12-07
+where: "Open an experience › Variants › View"
 ---
 
 Before you start an A/B or redirect test, check that your variant looks right on the real page, on desktop and on your phone. A preview is never counted in your results.
@@ -13,6 +14,8 @@ Before you start an A/B or redirect test, check that your variant looks right on
 1. Open the experience.
 2. In the **Variants** list, click **Preview** next to the variant.
 3. Your page opens in a new tab with that variant applied.
+
+![The Variants list on an experience, with a View button next to each version](/help/images/preview-a-variant-1.webp)
 
 A small bar in the bottom-left corner shows "Preview: experience name — variant name (not counted)." Click **Exit preview** in the bar to go back to the normal page.
 

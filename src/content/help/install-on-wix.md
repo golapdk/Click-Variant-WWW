@@ -3,7 +3,8 @@ title: "Install PulseCRO on Wix"
 description: "Add the PulseCRO snippet to your Wix site with Custom code."
 section: "Install"
 order: 6
-updatedDate: 2026-12-02
+updatedDate: 2026-12-07
+where: "Containers › your container › Settings › Install the tracking snippet"
 ---
 
 On Wix you add the snippet through the Custom code setting in your site dashboard.
@@ -20,6 +21,8 @@ Wix only allows custom code on sites with a Premium plan and a connected domain.
 4. Under where to add it, choose **All pages**.
 5. Place the code in **Head**.
 6. Click **Apply**.
+
+![Container settings with the snippet and the Copy button](/help/images/install-on-any-website-1.webp)
 
 ## Verify the install
 

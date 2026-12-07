@@ -3,8 +3,9 @@ title: "Reading your results"
 description: "What conversion rate, uplift and P(Best) mean, when to call a winner and why PulseCRO says keep running."
 section: "Results"
 order: 1
-updatedDate: 2026-12-02
+updatedDate: 2026-12-07
 start: 5
+where: "Open an experience › Reports"
 ---
 
 Open an experience and click **Reports**. Results refresh roughly every 5 minutes, so the first numbers appear about 5 minutes after your first visitors. Form submissions appear instantly.
@@ -25,6 +26,8 @@ The **Result so far** panel unlocks **Declare Winner** only when all of these ar
 1. The leading version's P(Best) reaches your **Winner confidence threshold**: 95% by default. You can choose 90%, 95% or 99% under the experience's **Settings**.
 2. Every version has at least 100 visitors and 25 conversions.
 3. The test has run for at least 7 days, so it covers a full week of traffic.
+
+![The variants table in Reports with conversions, sessions, rate, uplift and P(Best)](/help/images/reading-your-results-1.webp)
 
 When you declare a winner, the experiment stops and every visitor sees the winning version. If the Original wins, nothing changes on your site. You can turn this off later with **Stop serving winner**.
 

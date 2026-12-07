@@ -3,9 +3,10 @@ title: "Run an A/B test with the visual editor"
 description: "Create a variant of a page without code, choose what counts as success and start the test."
 section: "Experiences"
 order: 4
-updatedDate: 2026-12-02
+updatedDate: 2026-12-07
 start: 4
 next: goals
+where: "Containers › your container › New Experience › Test a change to a page"
 ---
 
 An A/B test shows different versions of the same page to different visitors, so you can see which one gets more conversions. You make the changes in the visual editor, with no code.
@@ -16,6 +17,8 @@ An A/B test shows different versions of the same page to different visitors, so 
 2. Enter a name and choose **Test a change to a page**.
 3. Enter the **Editor page URL**: the page you will open in the visual editor. It must be on your container's domain.
 4. Click **Create experience**.
+
+![The New experience drawer with "Test a change to a page" selected](/help/images/run-an-ab-test-1.webp)
 
 ## 2. Make a variant
 

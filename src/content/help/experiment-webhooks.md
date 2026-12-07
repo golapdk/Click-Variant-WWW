@@ -3,7 +3,8 @@ title: "Webhooks and Slack: get told when a test starts, stops or wins"
 description: "Send experiment events to Slack or your own server, and check the signature."
 section: "Experiences"
 order: 50
-updatedDate: 2026-12-03
+updatedDate: 2026-12-07
+where: "Containers › your container › Settings › Analytics Integrations › Experiment webhook"
 ---
 
 PulseCRO can call a URL when an experiment on a website **starts**, **stops** or **gets a winner**. Use it to post to a Slack channel or to update your own tools.
@@ -16,6 +17,8 @@ PulseCRO can call a URL when an experiment on a website **starts**, **stops** or
    - **Your own server:** any other HTTPS URL gets a JSON POST (below).
 3. Optional: enter a **Signing secret** so your server can check the call really came from PulseCRO.
 4. Save.
+
+![The Experiment webhook URL and signing secret in container settings](/help/images/experiment-webhooks-1.webp)
 
 ## What your server receives
 

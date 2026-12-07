@@ -3,7 +3,8 @@ title: "Run a heatmap (click and scroll map)"
 description: "Create a free heatmap experience and read where visitors click and how far they scroll."
 section: "Experiences"
 order: 1
-updatedDate: 2026-12-02
+updatedDate: 2026-12-07
+where: "Containers › your container › New Experience › See where people click"
 ---
 
 A heatmap records where visitors click and how far they scroll on a page. It has no variants and no goal, so it takes a minute to set up. Standalone heatmaps are free on every plan, and one live heatmap does not count toward your live experience limit.
@@ -15,6 +16,8 @@ A heatmap records where visitors click and how far they scroll on a page. It has
 3. Under **What do you want to do?**, choose **See where people click**.
 4. Check the **Page URL**. It is pre-filled with your verified domain; change it to the page you want to track.
 5. Click **Create experience**.
+
+![The New experience drawer with "See where people click" selected](/help/images/run-a-heatmap-1.webp)
 
 ## Choose the pages and start
 

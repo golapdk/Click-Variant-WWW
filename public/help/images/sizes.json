@@ -62,5 +62,57 @@
   "invite-your-team-and-roles-1.webp": [
     1440,
     900
+  ],
+  "add-an-inline-lead-form-1.webp": [
+    512,
+    900
+  ],
+  "create-an-exit-intent-popup-1.webp": [
+    512,
+    900
+  ],
+  "run-an-ab-test-1.webp": [
+    512,
+    900
+  ],
+  "run-a-heatmap-1.webp": [
+    512,
+    900
+  ],
+  "run-a-redirect-test-1.webp": [
+    1216,
+    1112
+  ],
+  "preview-a-variant-1.webp": [
+    1216,
+    1081
+  ],
+  "reading-your-results-1.webp": [
+    1216,
+    853
+  ],
+  "first-10-minutes-1.webp": [
+    1440,
+    900
+  ],
+  "consent-mode-1.webp": [
+    1152,
+    900
+  ],
+  "google-analytics-4-1.webp": [
+    1152,
+    900
+  ],
+  "experiment-webhooks-1.webp": [
+    1152,
+    900
+  ],
+  "plans-limits-and-billing-1.webp": [
+    1440,
+    900
+  ],
+  "share-a-report-1.webp": [
+    1440,
+    900
   ]
 }

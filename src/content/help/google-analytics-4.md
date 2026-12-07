@@ -3,7 +3,8 @@ title: "See experiment results in Google Analytics 4"
 description: "PulseCRO adds experiment events and a user property to GA4, so you can build audiences and slice any GA4 report by variant."
 section: "Results"
 order: 20
-updatedDate: 2026-12-03
+updatedDate: 2026-12-07
+where: "Containers › your container › Settings › Analytics Integrations"
 ---
 
 PulseCRO reports results itself, but many teams also want variants inside Google Analytics 4: to see revenue, retention or any other GA4 report split by version, or to build an audience of everyone who saw a variant.
@@ -31,6 +32,8 @@ Custom dimensions only fill from the day you create them, so set them up before 
 ## Server-side forwarding (optional)
 
 For sites without GTM or gtag on the page, or ad blockers that stop them, open the website's **Settings → Analytics Integrations** and enter your GA4 **Measurement ID** and **API secret** (or a Segment write key). PulseCRO then also sends variant assignments and conversions from its server.
+
+![Analytics Integrations in container settings, with the GA4 Measurement ID and API Secret](/help/images/google-analytics-4-1.webp)
 
 ## Consent
 

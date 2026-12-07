@@ -3,7 +3,8 @@ title: "Install PulseCRO on Shopify"
 description: "Add the PulseCRO snippet to your Shopify theme in a few clicks."
 section: "Install"
 order: 3
-updatedDate: 2026-12-02
+updatedDate: 2026-12-07
+where: "Containers › your container › Settings › Install the tracking snippet"
 ---
 
 On Shopify you add the snippet to your theme's main layout file, so it loads on every page of your store.
@@ -12,6 +13,8 @@ On Shopify you add the snippet to your theme's main layout file, so it loads on 
 
 1. In PulseCRO, open your container and click **Settings**.
 2. Under **Install the tracking snippet**, click **Copy**.
+
+![Container settings with the snippet and the Copy button](/help/images/install-on-any-website-1.webp)
 
 ## Add it to your theme
 

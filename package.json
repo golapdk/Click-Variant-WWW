@@ -8,7 +8,7 @@
     "build": "astro build",
     "preview": "astro preview",
     "test": "node --test 'tests/*.test.mjs'",
-    "prebuild": "node scripts/check-help.mjs --warn-only",
+    "prebuild": "node scripts/check-help.mjs",
     "check:help-links": "node scripts/check-help-links.mjs",
     "docs:shots": "node scripts/docs-screenshots/take.mjs"
   },

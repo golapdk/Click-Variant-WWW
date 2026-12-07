@@ -4,7 +4,7 @@ description: "Send a read-only link to a test's results to someone without a Pul
 section: "Results"
 order: 3
 updatedDate: 2026-12-07
-where: "Open an experience › Reports › Share Report"
+where: "Open an experience › Reports › Export › Share Report Link"
 ---
 
 You can share a test's results with your team, a client or your boss, even if they don't have a PulseCRO account.
@@ -12,8 +12,10 @@ You can share a test's results with your team, a client or your boss, even if th
 ## Create a link
 
 1. Open the experience and click **Reports**.
-2. Click **Share Report**, then **Share Report Link**.
-3. Copy the link and send it.
+2. Click **Export**, then **Share Report Link**.
+3. Copy the link from the **Share Report** window and send it.
+
+![The Export menu in Reports with Share Report Link](/help/images/share-a-report-1.webp)
 
 The person sees a read-only page with the results. They can't change anything.
 

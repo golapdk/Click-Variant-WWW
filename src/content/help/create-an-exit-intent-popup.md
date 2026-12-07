@@ -3,7 +3,8 @@ title: "Create an exit-intent popup"
 description: "Show a popup when visitors move to leave the page, and see how many click or dismiss it."
 section: "Experiences"
 order: 2
-updatedDate: 2026-12-02
+updatedDate: 2026-12-07
+where: "Containers › your container › New Experience › Stop visitors leaving"
 ---
 
 An exit-intent popup appears when a visitor moves their cursor to leave the page. It is a good place for a discount, a lead magnet or a last question. Exit-intent popups are available on every plan, including Free.
@@ -13,6 +14,8 @@ An exit-intent popup appears when a visitor moves their cursor to leave the page
 1. Open your container and click **New Experience**.
 2. Enter a name and choose **Stop visitors leaving** under **What do you want to do?**
 3. Enter the **Page URL** where the popup should appear and click **Create experience**.
+
+![The New experience drawer with "Stop visitors leaving" selected](/help/images/create-an-exit-intent-popup-1.webp)
 
 ## Design the popup
 

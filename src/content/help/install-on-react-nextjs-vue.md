@@ -3,7 +3,8 @@ title: "Install PulseCRO on React, Next.js or Vue"
 description: "Add the PulseCRO snippet to a single-page app so it loads once and follows page changes."
 section: "Install"
 order: 7
-updatedDate: 2026-12-02
+updatedDate: 2026-12-07
+where: "Containers › your container › Settings › Install the tracking snippet"
 ---
 
 Single-page apps (React, Next.js, Vue, Nuxt, Angular and similar) change pages without a full reload. PulseCRO handles this for you: you add the snippet once, and page changes inside the app are picked up automatically.
@@ -23,6 +24,8 @@ Copy the snippet from your container's **Settings** (click **Copy**) and keep it
 1. Paste the snippet as an inline script in the root HTML, inside `<head>`. In JSX you will need to output it as raw HTML rather than as a React component.
 2. Deploy your app.
 3. In PulseCRO, click **Verify installation** in your container's **Settings**.
+
+![Container settings with the snippet and the Copy button](/help/images/install-on-any-website-1.webp)
 
 ## Make sure Verify can see it
 

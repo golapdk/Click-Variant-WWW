@@ -3,10 +3,13 @@ title: "Plans, limits, trial, cancelling and account security"
 description: "What each plan includes, what happens at a limit, the free Pro trial, cancelling, deleting your account and two-factor authentication."
 section: "Team and account"
 order: 1
-updatedDate: 2026-12-02
+updatedDate: 2026-12-07
+where: "Profile menu (top right) › Workspace Settings › Billing"
 ---
 
 Plans apply to a workspace. Manage yours under your profile menu → **Workspace Settings** → **Billing**, which also shows **Usage and limits**.
+
+![Workspace Settings, Billing tab, with your plan and usage](/help/images/plans-limits-and-billing-1.webp)
 
 ## Plans
 

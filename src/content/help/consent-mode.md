@@ -3,7 +3,8 @@ title: "Wait for cookie consent before tracking"
 description: "Turn on consent mode so PulseCRO stores and sends nothing until a visitor agrees."
 section: "Install"
 order: 9
-updatedDate: 2026-12-02
+updatedDate: 2026-12-07
+where: "Containers › your container › Settings › Wait for visitor consent (GDPR)"
 ---
 
 If your site asks visitors for consent (for example under GDPR), you can make PulseCRO wait until the visitor agrees to analytics.
@@ -13,6 +14,8 @@ If your site asks visitors for consent (for example under GDPR), you can make Pu
 1. Open your container and click **Settings**.
 2. Find **Wait for visitor consent (GDPR)**.
 3. Switch on **Wait for visitor consent**.
+
+![The "Wait for visitor consent (GDPR)" switch in container settings](/help/images/consent-mode-1.webp)
 
 The setting applies to every page where your snippet is installed. You do not need to change the snippet.
 

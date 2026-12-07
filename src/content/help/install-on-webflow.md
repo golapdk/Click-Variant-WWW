@@ -3,7 +3,8 @@ title: "Install PulseCRO on Webflow"
 description: "Add the PulseCRO snippet to your Webflow site's head code."
 section: "Install"
 order: 5
-updatedDate: 2026-12-02
+updatedDate: 2026-12-07
+where: "Containers › your container › Settings › Install the tracking snippet"
 ---
 
 On Webflow you add the snippet once in your site settings, and it loads on every page.
@@ -19,6 +20,8 @@ Webflow only allows custom code on sites with a paid site plan. You also need to
 3. Paste the snippet into the **Head code** box.
 4. Save your changes.
 5. **Publish** the site. Custom code only goes live after you publish.
+
+![Container settings with the snippet and the Copy button](/help/images/install-on-any-website-1.webp)
 
 ## Verify the install
 

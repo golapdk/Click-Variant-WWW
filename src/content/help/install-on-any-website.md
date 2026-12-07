@@ -3,9 +3,10 @@ title: "Install PulseCRO on any HTML site"
 description: "Add the PulseCRO snippet to a website you or your developer can edit directly."
 section: "Install"
 order: 1
-updatedDate: 2026-12-02
+updatedDate: 2026-12-07
 start: 2
 next: check-it-works
+where: "Containers › your container › Settings › Install the tracking snippet"
 ---
 
 If your site is built with plain HTML, a template system or your own code, you add the snippet to the `<head>` of every page. You only do this once per website.
@@ -14,6 +15,8 @@ If your site is built with plain HTML, a template system or your own code, you a
 
 1. In PulseCRO, open your container and click **Settings**.
 2. Under **Install the tracking snippet**, click **Copy**.
+
+![Container settings with the snippet and the Copy button](/help/images/install-on-any-website-1.webp)
 
 The snippet is a single `<script>` tag that is unique to your container. Do not edit it.
 

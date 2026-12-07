@@ -3,7 +3,8 @@ title: "Add an inline lead form and get submissions"
 description: "Build a form in PulseCRO, place it on your page and view or export the leads."
 section: "Experiences"
 order: 3
-updatedDate: 2026-12-02
+updatedDate: 2026-12-07
+where: "Containers › your container › New Experience › Collect leads with a form"
 ---
 
 An inline form sits inside your page, for example under an article or on a contact page. You build it in PulseCRO and place it with one line of HTML.
@@ -14,6 +15,8 @@ An inline form sits inside your page, for example under an article or on a conta
 2. Enter a name and choose **Collect leads with a form**.
 3. The **Page URL** is optional and only for your records. Click **Create experience**.
 4. Click **Open Form Editor**.
+
+![The New experience drawer with "Collect leads with a form" selected](/help/images/add-an-inline-lead-form-1.webp)
 
 ## Build it
 

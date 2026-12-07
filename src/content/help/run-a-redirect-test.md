@@ -3,7 +3,8 @@ title: "Run a redirect (split URL) test"
 description: "Split visitors between two different pages and compare which one converts better."
 section: "Experiences"
 order: 5
-updatedDate: 2026-12-02
+updatedDate: 2026-12-07
+where: "Containers › your container › New Experience › Compare two different pages"
 ---
 
 A redirect test, also called a split URL test, sends some visitors to a different page instead of changing the current one. Use it when you have built a completely new version of a page, such as a redesigned landing page. Redirect tests are available on Pro and above.
@@ -14,6 +15,8 @@ A redirect test, also called a split URL test, sends some visitors to a differen
 2. Enter a name and choose **Compare two different pages**.
 3. Enter the base URL: the page visitors will be redirected away from. This is your current page, shown to the **Original** group.
 4. Click **Create experience**.
+
+![Redirect test variants with Set URL for each version](/help/images/run-a-redirect-test-1.webp)
 
 ## Add the new page
 
