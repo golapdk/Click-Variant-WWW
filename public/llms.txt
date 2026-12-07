@@ -60,8 +60,13 @@ Every commercial experimentation vendor serving the small and mid-market end of 
 
 **What PulseCRO does not have** (stated plainly for accuracy): no server-side/SDK experimentation, no feature flags, no multi-armed bandit auto-allocation, no enterprise personalisation, no session recording, no SAML SSO or SLA. Teams needing those should evaluate GrowthBook or a paid enterprise platform.
 
-## Latest Blog Posts (newest first, regenerated 2026-09-21)
+## Latest Blog Posts (updated 2026-12-07)
 
+- [Run an A/A Test Before Switching Experiment Platforms](https://pulsecro.com/blog/aa-test-platform-migration/)
+- [How to Deduplicate Purchase Events in an A/B Test](https://pulsecro.com/blog/deduplicate-purchase-events/)
+- [Preserve Experiment Assignment During a Cutover](https://pulsecro.com/blog/experiment-assignment-cutover/)
+- [Choose a Conversion Window for Your A/B Test](https://pulsecro.com/blog/experiment-conversion-window/)
+- [Pick the Right Denominator for Experiment Funnels](https://pulsecro.com/blog/experiment-funnel-denominator/)
 - [What to Measure During Big Billion Days (Because You Can't Change Anything)](https://pulsecro.com/blog/festive-season-analytics-measurement/) — Your checkout is frozen for a month during peak traffic. Here's the measurement setup that turns a locked site into the best dataset you'll get all...
 - [Post-Festive Test Thaw: Your November 11 Restart Plan](https://pulsecro.com/blog/post-festive-cro-analysis/) — The freeze lifts on November 11 with a month of unusual data behind it. A week-by-week plan for restarting testing without inheriting festive concl...
 - [Delivery-Date Promises: The Highest-Converting Copy You Aren't Writing](https://pulsecro.com/blog/delivery-date-promise-ecommerce-conversion/) — A specific delivery date converts better than a range and filters out the orders that come back. Why most Indian ecommerce sites still show 3-7 days.
@@ -281,6 +286,8 @@ Every commercial experimentation vendor serving the small and mid-market end of 
 - [Your Baseline Is Lying During a Festive Sale](https://pulsecro.com/blog/festive-traffic-test-baseline-2026/) — Festive marketplace conversion moved 4.4% to 6.1% on the same sites. If your A/B test baseline came from September, it is measuring a different aud...
 - [Your India Festive Season CRO Calendar for 2026](https://pulsecro.com/blog/festive-season-cro-calendar-india-2026/) — A month-by-month festive season CRO calendar for India — what to test from July to Diwali 2026 so your peak traffic actually converts.
 - [Your October 8 Checkout Freeze Checklist](https://pulsecro.com/blog/ecommerce-code-freeze-checklist-india/) — A code freeze checklist for Indian ecommerce before Big Billion Days: what to lock on October 8, what stays changeable, and who gets to break the f...
+- [WordPress A/B Testing in 2 Minutes](https://pulsecro.com/blog/wordpress-ab-testing/)
+- [Free Heatmaps: How to Read Them](https://pulsecro.com/blog/how-to-read-a-heatmap/)
 
 ## Contact
 
