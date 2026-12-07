@@ -25,17 +25,20 @@ const sizesFile = OUT + 'sizes.json';
 const sizes = existsSync(sizesFile) ? JSON.parse(readFileSync(sizesFile, 'utf8')) : {};
 
 // Find the last visible element whose own text is exactly `text` (buttons, headings, labels...).
-const byText = (page, text) => page.evaluateHandle((t) => {
-  const els = [...document.querySelectorAll('button,a,[role=button],[role=tab],summary,label,h1,h2,h3,h4,span,div,p,th,td,li')]
-    .filter(e => (e.offsetParent !== null || e.getClientRects().length) && e.textContent.replace(/\s+/g, ' ').trim() === t);
-  return els.sort((a, b) => a.textContent.length - b.textContent.length || 0)[0] ?? null;
+// "Edit@3" = the 3rd visible element with that text, in page order.
+const byText = (page, text) => page.evaluateHandle((raw) => {
+  const m = /^(.*)@(\d+)$/.exec(raw); const t = m ? m[1] : raw; const nth = m ? +m[2] : 1;
+  const els = [...document.querySelectorAll('button,a,[role=button],[role=tab],summary,label,h1,h2,h3,h4,span,div,p,th,td,li,code')]
+    .filter(e => (e.offsetParent !== null || e.getClientRects().length) && e.textContent.replace(/\s+/g, ' ').trim() === t)
+    .filter((e, _, all) => !all.some(o => o !== e && e.contains(o))); // innermost only
+  return els[nth - 1] ?? null;
 }, text);
 // "panel" = the fixed drawer/modal the element is in; "card" = the nearest rounded box around it.
 const around = (handle, kind) => handle.evaluateHandle((el, kind) => {
   for (let e = el; e && e !== document.body; e = e.parentElement) {
     const cs = getComputedStyle(e);
     if (kind === 'panel' && cs.position === 'fixed' && e.getBoundingClientRect().width < innerWidth - 20) return e;
-    if (kind === 'card' && /rounded-(xl|2xl)/.test(e.className) && e !== el) return e;
+    if (kind === 'card' && e !== el && /\brounded(-md|-lg|-xl|-2xl)\b/.test(e.className) && /\b(border|shadow)/.test(e.className)) return e;
   }
   return null;
 }, kind);
@@ -44,17 +47,20 @@ async function el(page, sel) {
   return page.$(sel);
 }
 
-const browser = await puppeteer.launch({ channel: 'chrome', headless: true, defaultViewport: { width: 1440, height: 900, deviceScaleFactor: 1 } });
+const browser = await puppeteer.launch({ channel: 'chrome', headless: true, userDataDir: new URL('./raw/profile', import.meta.url).pathname, defaultViewport: { width: 1440, height: 900, deviceScaleFactor: 1 } });
 const page = await browser.newPage();
 await page.emulateMediaFeatures([{ name: 'prefers-color-scheme', value: 'light' }]);
 await page.evaluateOnNewDocument(() => { try { localStorage.setItem('theme', 'light'); } catch {} });
 
-// Log in once as the demo user
-await page.goto(BASE + '/auth/sign-in', { waitUntil: 'networkidle2' });
+// Log in as the demo user (session kept in raw/profile, so we don't hit the login rate limit)
+await page.goto(BASE + '/home', { waitUntil: 'networkidle2' });
+await new Promise(r => setTimeout(r, 1500));
+if (page.url().includes('/auth/')) {
 await page.type('input[type=email]', env.DEMO_EMAIL);
 await page.type('input[type=password]', env.DEMO_PASSWORD);
 await Promise.all([page.waitForNavigation({ waitUntil: 'networkidle2' }).catch(() => {}), page.keyboard.press('Enter')]);
 for (let t = 0; t < 40 && page.url().includes('/auth/'); t++) await new Promise(r => setTimeout(r, 500));
+}
 if (page.url().includes('/auth/')) throw new Error('Demo login failed: run seed-demo.mjs first');
 
 for (const s of list) {
@@ -66,7 +72,8 @@ for (const s of list) {
       if (!h) throw new Error(`${s.name}: can't find ${step.click}`);
       await h.evaluate(e => e.click());
     }
-    if (step.type) { await page.waitForSelector(step.type[0], { visible: true, timeout: 15000 }); await page.type(step.type[0], step.type[1]); }
+    if (step.type) { await page.waitForSelector(step.type[0], { visible: true, timeout: 15000 }); await page.click(step.type[0], { clickCount: 3 }); await page.type(step.type[0], step.type[1]); }
+    if (step.select) { await page.waitForSelector(step.select[0], { timeout: 15000 }); await page.select(step.select[0], step.select[1]); }
     await new Promise(r => setTimeout(r, step.wait ?? 400));
   }
   let ready = null;
@@ -79,8 +86,10 @@ for (const s of list) {
     for (let n; (n = w.nextNode());) if (/localhost:(3000|3999|4201)|127\.0\.0\.1:4201/.test(n.nodeValue)) n.nodeValue = n.nodeValue.replace(/https?:\/\/(localhost|127\.0\.0\.1):(3000|3999|4201)/g, 'https://app.pulsecro.com');
   });
   for (const hl of [].concat(s.highlight ?? [])) {
-    const h = await el(page, hl);
-    if (!h) throw new Error(`${s.name}: highlight ${hl} not found`);
+    const spec = typeof hl === 'string' ? { sel: hl } : hl;
+    let h = await el(page, spec.sel);
+    if (h && spec.to) h = await around(h, spec.to);
+    if (!h || !(await h.evaluate(e => !!e))) throw new Error(`${s.name}: highlight ${spec.sel} not found`);
     await h.evaluate((e, c) => { e.scrollIntoView({ block: 'center' }); e.style.outline = `3px solid ${c}`; e.style.outlineOffset = '3px'; e.style.borderRadius ||= '6px'; }, CORAL);
     await new Promise(r => setTimeout(r, 200));
   }

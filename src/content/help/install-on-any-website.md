@@ -5,6 +5,7 @@ section: "Install"
 order: 1
 updatedDate: 2026-12-02
 start: 2
+next: check-it-works
 ---
 
 If your site is built with plain HTML, a template system or your own code, you add the snippet to the `<head>` of every page. You only do this once per website.

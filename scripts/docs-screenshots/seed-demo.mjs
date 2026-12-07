@@ -82,8 +82,12 @@ async function variant(expId, name, redirect) {
   await api('POST', '/variant/create', { name, experience_id: expId });
   if (redirect) await db.query('UPDATE variant SET redirect_url=? WHERE experience_id=? AND name=?', [redirect, expId, name]);
 }
-await variant(exps[1], 'Original'); await variant(exps[1], 'Variant B');
-await variant(exps[2], 'Original'); await variant(exps[2], 'New pricing page', SITE + 'pricing-new/');
+// (the API adds the "Original" version itself with the first variant)
+await variant(exps[1], 'Variant B');
+await variant(exps[2], 'New pricing page', SITE + 'pricing-new/');
+// 50/50 split for the A/B test and the redirect test
+await db.query('UPDATE experience SET original_weight=50 WHERE id IN (?)', [[exps[1], exps[2]]]);
+await db.query("UPDATE variant SET weight=50 WHERE experience_id IN (?) AND name<>'Original'", [[exps[1], exps[2]]]);
 for (const t of [7, 8, 3, 11, 9])
   if (!(await one('SELECT id FROM variant WHERE experience_id=?', [exps[t]]))) await db.query("INSERT INTO variant (experience_id, name) VALUES (?, 'Original')", [exps[t]]);
 await db.query('UPDATE experience SET is_live=1, heatmap_enabled=1 WHERE id IN (?)', [[exps[1], exps[7], exps[10], exps[3]]]);
@@ -112,6 +116,7 @@ const variants = await all('SELECT id, name FROM variant WHERE experience_id=? O
 const ids = Object.values(exps);
 await db.query('DELETE FROM flattened_variantevents WHERE experienceId IN (?)', [ids]);
 await db.query('DELETE FROM heatmap_clicks WHERE experience_id IN (?)', [ids]);
+await db.query('DELETE FROM report_cache WHERE experience_id IN (?)', [ids]); // reports recompute from the new visits
 const devices = ['Desktop', 'Desktop', 'Mobile', 'Mobile', 'Tablet'], sources = ['Direct', 'Organic Search', 'Paid', 'Social', 'Referral'];
 const rows = []; let vid = 900000000;
 for (let s = 0; s < 2000; s++) {
