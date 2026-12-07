@@ -27,7 +27,7 @@ Open the experience, click **Add objective** in **Objectives** and choose the fu
 
 ## Read the results
 
-Open the experience, click **Reports**, then **Objectives**. You see how many visitors in each version reached each step.
+Open the experience, click **Reports**, then **Objectives**. You see how many visitors in each version reached each step. Funnel analysis in reports is on the Pro and Pro Plus plans.
 
 ## Measure without changing anything
 

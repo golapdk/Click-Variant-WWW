@@ -36,6 +36,8 @@ A popup appears over your page to show an offer, collect emails or ask a quick q
 - **Exit intent**: when the visitor goes to leave. For a popup made only for this, see [Create an exit-intent popup](/help/create-an-exit-intent-popup/).
 - **Click on element**: when the visitor clicks something on your page, such as a "Get the guide" button.
 
+On the Free plan, popups use **Time on page** only. The other triggers are on Pro and Pro Plus.
+
 ### How often (Show frequency)
 
 **Once per session**, **Once a week**, **Once ever** or **Every visit**. Start with once per session so visitors are not annoyed.

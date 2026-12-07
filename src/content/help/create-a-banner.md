@@ -7,7 +7,7 @@ updatedDate: 2026-12-07
 where: "Containers › your container › New Experience › Announce something on top"
 ---
 
-A banner is a bar across the top or bottom of your page. Use it for a sale, free shipping, a new feature or a cookie notice.
+A banner is a bar across the top or bottom of your page. Use it for a sale, free shipping, a new feature or a cookie notice. Banners are on the Pro and Pro Plus plans.
 
 ## 1. Create the banner
 

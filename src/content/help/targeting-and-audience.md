@@ -34,7 +34,7 @@ Tip: "URL contains /blog/" runs on every blog post. "URL matches" runs on one pa
 2. Pick a rule, for example **Device Type** (Desktop, Mobile, Tablet), **Geo / Country**, **Referrer URL** or **Cookie Value**. Popups, banners and slide-ins also offer **Visit Count**, **Scroll Depth**, **Time on Page** and **Element Clicked**.
 3. Save.
 
-With no rules, every visitor on the targeted pages can see the experience.
+With no rules, every visitor on the targeted pages can see the experience. Audience rules are on the Pro and Pro Plus plans.
 
 ## Good to know
 

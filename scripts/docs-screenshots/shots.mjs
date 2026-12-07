@@ -2,7 +2,8 @@
 // before: clicks to make first ({ click: 'css' | 'text=Exact text' }). waitFor: what must show.
 // highlight: what the step talks about (coral box). clip + clipTo ('panel' | 'card'): crop to that area.
 export const C = '/home/containers/121';
-export const AB = C + '/experiments/317'; // demo A/B test // demo website (seed-demo.mjs); re-check after a fresh seed
+export const AB = C + '/experiments/317'; // demo A/B test
+// Demo workspace id is 101 on this machine (seed-demo.mjs prints it); update if you re-seed from scratch. // demo website (seed-demo.mjs); re-check after a fresh seed
 
 export const SHOTS = [
   { name: 'install-on-any-website-1', route: C, before: [{ click: 'text=Settings' }, { click: 'text=View snippet' }], waitFor: 'text=Container details', highlight: 'text=Copy', clip: 'text=Container details', clipTo: 'panel' },
@@ -19,4 +20,6 @@ export const SHOTS = [
   { name: 'targeting-and-audience-1', route: C + '/experiments/318', before: [{ click: 'button:has(path[d^="M11 5H6"])' }], waitFor: 'text=Activate On', highlight: { sel: 'text=Current Rule', to: null }, clip: 'text=Activate On', clipTo: 'panel' },
   { name: 'form-analytics-1', route: C + '/experiments/318', waitFor: 'text=Form Analytics', highlight: { sel: 'text=Form Analytics', to: null }, clip: 'text=Form Analytics', clipTo: 'card' },
   { name: 'sample-size-and-winner-1', route: AB + '/reports', waitFor: 'text=Result so far', settle: 2000, highlight: 'text=Deploy Winner', clip: 'text=Result so far', clipTo: 'card' },
+  { name: 'workspaces-and-websites-1', route: '/home', before: [{ click: 'text=Demo Store Pro+ owner' }], waitFor: 'text=New Workspace', highlight: { sel: 'text=New Workspace', to: null } },
+  { name: 'invite-your-team-and-roles-1', route: '/workspace/101/settings?tab=members', before: [{ type: ['input[placeholder="email@example.com"]', 'sam@demo-store.test'] }], waitFor: 'text=Invite a Member', highlight: { sel: 'text=Invite a Member', to: 'card' } },
 ];
