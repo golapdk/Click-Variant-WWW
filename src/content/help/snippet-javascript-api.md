@@ -3,7 +3,7 @@ title: "JavaScript API for your site"
 description: "Every command your site's code can call on the PulseCRO snippet: custom events, consent, opt-out and revenue."
 section: "Reference"
 order: 1
-updatedDate: 2026-12-07
+updatedDate: 2026-12-08
 ---
 
 Once the snippet is on a page, it adds `window.pulsecro`. Your site's code can use these commands. Always check that PulseCRO exists first, so your site works even when the script is blocked.
@@ -15,17 +15,21 @@ window.pulsecro && window.pulsecro.track && window.pulsecro.track('account_creat
 ```
 
 - Counts the event for the goals that use this name. See [Custom events](/help/custom-events/).
-- Returns `true` if it matched a goal of a test the visitor is in, `false` if not.
+- Returns `true` if a live goal uses this name, `false` if not (or the name is not valid). It is counted only if this visitor is in that test.
 - Names: letters, numbers and `_ . : -`, up to 100 characters, case-sensitive.
 
 ### Before the script has loaded
 
-```js
-window.pulsecro = window.pulsecro || {};
-(window.pulsecro.q = window.pulsecro.q || []).push(['track', 'account_created']);
-```
+Calls added to the queue are sent once, when the script loads. Anything added to the queue after that is not sent. So when you can't be sure, use this. It works both before and after load:
 
-Queued events are sent as soon as the script loads.
+```js
+if (window.pulsecro && window.pulsecro.track) {
+  window.pulsecro.track('account_created');
+} else {
+  window.pulsecro = window.pulsecro || {};
+  (window.pulsecro.q = window.pulsecro.q || []).push(['track', 'account_created']);
+}
+```
 
 ## Consent
 

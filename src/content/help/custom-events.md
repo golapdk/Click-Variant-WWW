@@ -3,7 +3,7 @@ title: "Custom events: count anything your site's code knows"
 description: "Use pulsecro.track('name') to count sign-ups, purchases or any step PulseCRO can't see on the page."
 section: "Goals and tracking"
 order: 2
-updatedDate: 2026-12-07
+updatedDate: 2026-12-08
 where: "Containers › your container › Custom Objectives › New Objective › Action: Custom event"
 ---
 
@@ -34,11 +34,15 @@ The first two parts make sure nothing breaks if the PulseCRO script is blocked o
 
 ### If it can happen before PulseCRO has loaded
 
-Use the queue instead. PulseCRO sends queued events as soon as it loads:
+Use this instead. If PulseCRO is ready it sends the event now; if not, it waits in a queue and is sent when PulseCRO loads. (Don't use the queue on its own: events added to it after PulseCRO has loaded are not sent.)
 
 ```js
-window.pulsecro = window.pulsecro || {};
-(window.pulsecro.q = window.pulsecro.q || []).push(['track', 'account_created']);
+if (window.pulsecro && window.pulsecro.track) {
+  window.pulsecro.track('account_created');
+} else {
+  window.pulsecro = window.pulsecro || {};
+  (window.pulsecro.q = window.pulsecro.q || []).push(['track', 'account_created']);
+}
 ```
 
 ## 3. Add the goal to your experience
@@ -53,4 +57,4 @@ If your sign-up happens on another subdomain (for example `app.yoursite.com`), t
 
 ## Check it works
 
-Open your site, do the action, then in your browser's console run `pulsecro.track('account_created')`. It returns `true` when the event matched a goal of a test you are in, and `false` when it didn't (wrong name, or you're not in a test). Results appear in **Reports** after a few minutes.
+Open your site, do the action, then in your browser's console run `pulsecro.track('account_created')`. It returns `true` when a live goal uses this name, and `false` when none does (check the spelling). `true` does not mean it was counted: it is counted only if this visitor is in that test. To be sure, open the page with the test first, then do the action. Results appear in **Reports** after a few minutes.
