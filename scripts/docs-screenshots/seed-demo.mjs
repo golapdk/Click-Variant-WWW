@@ -2,18 +2,19 @@
 // type, a few goals and made-up visits, so report / funnel / heatmap screens are not empty.
 // Needs: local API on http://localhost:3999 and the local MySQL from the backend's environment/.env.
 // Re-running keeps the same structure and replaces the made-up visits (same counts every time).
+import { fileURLToPath } from 'node:url';
 import { createRequire } from 'node:module';
 import { readFileSync, existsSync } from 'node:fs';
 import { assertLocalDb, assertLocalUrl } from './guard.mjs';
 
-const BACKEND = new URL('../../../AB-Tool-Backend/ab-tool-nest/', import.meta.url).pathname;
+const BACKEND = fileURLToPath(new URL('../../../AB-Tool-Backend/ab-tool-nest/', import.meta.url));
 const req = createRequire(BACKEND + 'package.json'); // reuse the backend's mysql2 + bcrypt (no new deps here)
 const mysql = req('mysql2/promise');
 const bcrypt = req('bcrypt');
 
 const readEnv = (file) => Object.fromEntries(readFileSync(file, 'utf8').split('\n').filter(l => /^[A-Z_]+=/.test(l)).map(l => [l.slice(0, l.indexOf('=')), l.slice(l.indexOf('=') + 1).trim()]));
 const env = readEnv(BACKEND + 'environment/.env');
-const demoFile = new URL('./demo.env', import.meta.url).pathname;
+const demoFile = fileURLToPath(new URL('./demo.env', import.meta.url));
 if (!existsSync(demoFile)) throw new Error('Copy scripts/docs-screenshots/demo.example.env to demo.env first');
 const demo = readEnv(demoFile);
 const API = demo.API_URL || 'http://localhost:3999/api';

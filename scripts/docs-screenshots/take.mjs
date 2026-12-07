@@ -1,6 +1,7 @@
 // Takes the help centre screenshots from the LOCAL dashboard with the demo account (see seed-demo.mjs).
 // Usage: npm run docs:shots [-- --only <slug>]
 // Output: public/help/images/<name>.webp + sizes.json (width/height used by the page).
+import { fileURLToPath } from 'node:url';
 import puppeteer from 'puppeteer-core';
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 import { assertLocalUrl } from './guard.mjs';
@@ -12,7 +13,7 @@ const SHOTS = process.env.PEEK ? JSON.parse(process.env.PEEK) : LIST;
 const env = Object.fromEntries(readFileSync(new URL('./demo.env', import.meta.url), 'utf8').split('\n').filter(l => /^[A-Z_]+=/.test(l)).map(l => [l.slice(0, l.indexOf('=')), l.slice(l.indexOf('=') + 1).trim()]));
 const BASE = env.BASE_URL || 'http://127.0.0.1:4201';
 assertLocalUrl(BASE);
-const OUT = process.env.PEEK_OUT ? process.env.PEEK_OUT.replace(/\/?$/, '/') : new URL('../../public/help/images/', import.meta.url).pathname;
+const OUT = process.env.PEEK_OUT ? process.env.PEEK_OUT.replace(/\/?$/, '/') : fileURLToPath(new URL('../../public/help/images/', import.meta.url));
 const CORAL = '#d61f39';
 
 const errors = validateShots(SHOTS);
@@ -49,7 +50,7 @@ async function el(page, sel) {
   return page.$(sel);
 }
 
-const browser = await puppeteer.launch({ channel: 'chrome', headless: true, userDataDir: new URL('./raw/profile', import.meta.url).pathname, defaultViewport: { width: 1440, height: 900, deviceScaleFactor: 1 } });
+const browser = await puppeteer.launch({ channel: 'chrome', headless: true, userDataDir: fileURLToPath(new URL('./raw/profile', import.meta.url)), defaultViewport: { width: 1440, height: 900, deviceScaleFactor: 1 } });
 const page = await browser.newPage();
 await page.emulateMediaFeatures([{ name: 'prefers-color-scheme', value: 'light' }]);
 await page.evaluateOnNewDocument(() => { try { localStorage.setItem('theme', 'light'); } catch {} });
