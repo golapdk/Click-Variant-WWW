@@ -2,3 +2,7 @@ node_modules/
 dist/
 .env
 .env.*
+
+# Help screenshot script (local only)
+scripts/docs-screenshots/demo.env
+scripts/docs-screenshots/raw/
