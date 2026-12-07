@@ -7,7 +7,9 @@
     "start": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "test": "node --test 'tests/*.test.mjs'"
+    "test": "node --test 'tests/*.test.mjs'",
+    "prebuild": "node scripts/check-help.mjs --warn-only",
+    "check:help-links": "node scripts/check-help-links.mjs"
   },
   "dependencies": {
     "@astrojs/sitemap": "3.1.6",
