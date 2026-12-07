@@ -6,7 +6,7 @@
 
 PulseCRO is a SaaS A/B testing and conversion rate optimization tool that lets marketers, designers, and product teams run experiments on any website without writing code. Install one JavaScript snippet, use the visual editor to build variants, and let real-time analytics tell you which version converts better. Plans start at $0/month.
 
-Founded 2022. Based in India. Serving startups and SMBs in India, Southeast Asia, and globally.
+Founded 2025. Based in India. Serving startups and SMBs in India, Southeast Asia, and globally.
 
 ## Pricing
 
@@ -35,7 +35,7 @@ Free plan forever (no credit card). Pro has a 14-day free trial that starts at s
 
 ## Company Facts (Last Audit: September 18, 2026)
 
-- Founded: 2022
+- Founded: 2025
 - Mission: Democratize A/B testing for small and mid-sized teams
 - Pricing: Free plan, $20/month Pro, $99/month Pro Plus
 - India pricing: ₹1,856/month Pro, ₹9,188/month Pro Plus
