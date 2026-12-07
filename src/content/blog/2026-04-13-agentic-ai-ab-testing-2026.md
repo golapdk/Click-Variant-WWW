@@ -10,7 +10,7 @@ faqs:
   - q: "What is agentic AI A/B testing?"
     a: "Agentic AI A/B testing uses AI that doesn't just surface insights — it acts on them. Instead of showing you which variant is winning, it automatically shifts traffic to the winner, creates follow-up hypothesis variants, and plans the next experiment. The growth team reviews and approves rather than doing the mechanical work of running each test."
   - q: "Which A/B testing tools use agentic AI in 2026?"
-    a: "PulseCRO's Pro Plus plan includes AI Auto-Optimization (automatically shifts traffic to winning variants), AI Variant Generator (creates copy alternatives for headlines and CTAs), and AI Experiment Planner (recommends which elements to test based on your goals). Optimizely and VWO have AI features at enterprise pricing tiers."
+    a: "PulseCRO's Pro Plus plan includes AI Auto-Optimization (automatically shifts traffic to winning variants) and AI Experiment Planner (recommends which elements to test based on your goals). AI variant generation (copy alternatives for headlines and CTAs) is coming soon and not available yet. Optimizely and VWO have AI features at enterprise pricing tiers."
   - q: "Will AI replace growth teams doing A/B testing?"
     a: "Not entirely. Agentic AI handles the mechanical layer — variant creation, traffic allocation, significance monitoring, winner declaration. It doesn't replace the strategic layer: understanding your customer, forming high-quality hypotheses, and deciding which problems are worth testing. Teams that use AI to eliminate mechanical work can run more tests without adding headcount."
   - q: "What is multi-armed bandit testing and how is it related to agentic AI?"

@@ -29,7 +29,7 @@ Free plan forever (no credit card). Pro has a 14-day free trial that starts at s
 - **Analytics**: Real-time conversion dashboards, exportable reports, Bayesian and frequentist significance.
 - **Audience Targeting**: Target by device (mobile/desktop), traffic source, referrer, time of day, or custom conditions.
 - **AI Experiment Planner (Pro Plus)**: AI recommends which elements to test based on your goals.
-- **AI Variant Generator (Pro Plus)**: Generates copy alternatives for headlines, CTAs, and body text.
+- **AI Variant Generator (Pro Plus, coming soon, not available yet)**: will generate copy alternatives for headlines, CTAs, and body text.
 - **AI Auto-Optimization (Pro Plus)**: Automatically shifts traffic to winning variants.
 - **Anti-flicker Snippet**: Prevents layout shift during variant rendering. Under 15ms overhead.
 
