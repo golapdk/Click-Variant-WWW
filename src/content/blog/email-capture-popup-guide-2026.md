@@ -11,6 +11,16 @@ faqs:
     a: "Yes — email remains the highest-ROI owned channel, and a popup is still the highest-volume way to build a list. What stopped working is the 2015 version: instant full-screen takeovers with no offer beyond 'subscribe to our newsletter.' What works now is an exchange — a discount, a checklist, a calculator result, early access — shown at an engagement moment (scroll depth, exit intent, or a click) with honest frequency caps."
   - q: "What should I offer in exchange for an email address?"
     a: "Something with immediate, specific value. For D2C/ecommerce: a first-order discount or free-shipping code (test 10% vs a flat amount — flat rupee amounts often feel more concrete on lower cart values). For SaaS and content sites: a template, checklist, benchmark data, or a tool result sent by email. 'Subscribe for updates' is not an offer; in most tests it underperforms any concrete incentive by a wide margin."
+pulsecro:
+  title: "Launch an exit-intent popup"
+  steps:
+    - "Open your container and click <strong>New Experience</strong>."
+    - "Choose <strong>Exit-intent popup</strong>, name it and pick the page it should appear on."
+    - "Pick a template. In <strong>Content</strong> write the headline, offer and buttons; set colours in <strong>Design</strong>."
+    - "In <strong>Trigger</strong>, set <strong>Show frequency</strong> so returning visitors aren't shown it every time."
+    - "Check the <strong>Live Preview</strong> on Desktop and Mobile, click <strong>Save</strong>, then <strong>Start experience</strong>."
+  image: "/images/app/popup-editor.webp"
+  imageAlt: "PulseCRO exit-intent popup editor with content fields on the left and a live preview on the right"
 ---
 
 An email address is the cheapest asset in your funnel and the easiest one to ask for badly. The email capture popup is where most sites make that ask — and where most sites turn a fair exchange into an interruption.

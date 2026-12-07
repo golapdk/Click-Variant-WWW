@@ -12,6 +12,16 @@ faqs:
   - q: "Should the popup show the code or auto-apply it?"
     a: "Click-to-copy is the pragmatic default: the visitor sees the code, taps once, and the code travels with them to checkout — no retyping failures, no 'where do I paste this' abandonment. Auto-apply is smoother still if your cart supports it, but it hides the value moment (people like seeing the code they 'earned'). Whichever you pick, track the full chain — impressions → copies → redemptions — so you can see where the drop-off actually is."
 seoTitle: "Coupon Popups for D2C: Codes, Click-to-Copy, RTO"
+pulsecro:
+  title: "Launch an exit-intent popup"
+  steps:
+    - "Open your container and click <strong>New Experience</strong>."
+    - "Choose <strong>Exit-intent popup</strong>, name it and pick the page it should appear on."
+    - "Pick a template. In <strong>Content</strong> write the headline, offer and buttons; set colours in <strong>Design</strong>."
+    - "In <strong>Trigger</strong>, set <strong>Show frequency</strong> so returning visitors aren't shown it every time."
+    - "Check the <strong>Live Preview</strong> on Desktop and Mobile, click <strong>Save</strong>, then <strong>Start experience</strong>."
+  image: "/images/app/popup-editor.webp"
+  imageAlt: "PulseCRO exit-intent popup editor with content fields on the left and a live preview on the right"
 ---
 
 The coupon popup is the bluntest instrument in CRO — and one of the few popups visitors are genuinely glad to see. Nobody dismisses free money angrily. The craft isn't convincing people to want a discount; it's showing the right discount, at the right moment, to the people whose decision it actually changes.

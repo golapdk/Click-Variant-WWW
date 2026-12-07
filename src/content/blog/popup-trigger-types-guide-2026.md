@@ -11,6 +11,16 @@ faqs:
     a: "Google's interstitial guidance penalises popups that block content immediately on mobile entry from search. The trigger type is exactly what determines that: a popup firing at 0 seconds on page load risks the penalty; exit-intent, click, scroll-past-50%, and reasonable time delays (after the visitor has engaged with content) do not block the initial view and are broadly safe. Popups also can't cause layout shift if they render as an overlay after first paint — see our flicker and Core Web Vitals guide for the mechanics."
   - q: "How many times should a popup show to the same visitor?"
     a: "Once per session is the safe default, with a cooldown of 3–7 days before the same visitor sees it again. Frequency capping matters more than most design decisions: the second impression of the same popup to the same visitor converts a fraction of the first and generates most of the annoyance. Use a tool with built-in frequency controls and track dismissal rate — if dismissals exceed roughly 85–90% of impressions, your trigger or offer is wrong."
+pulsecro:
+  title: "Launch an exit-intent popup"
+  steps:
+    - "Open your container and click <strong>New Experience</strong>."
+    - "Choose <strong>Exit-intent popup</strong>, name it and pick the page it should appear on."
+    - "Pick a template. In <strong>Content</strong> write the headline, offer and buttons; set colours in <strong>Design</strong>."
+    - "In <strong>Trigger</strong>, set <strong>Show frequency</strong> so returning visitors aren't shown it every time."
+    - "Check the <strong>Live Preview</strong> on Desktop and Mobile, click <strong>Save</strong>, then <strong>Start experience</strong>."
+  image: "/images/app/popup-editor.webp"
+  imageAlt: "PulseCRO exit-intent popup editor with content fields on the left and a live preview on the right"
 ---
 
 Most teams A/B test their popup's headline, image, and button — and never test the single setting that decides whether the popup was welcome or infuriating: **when it fires**. The trigger is the popup's targeting. Same offer, same design, different trigger, and conversion can move several times over.

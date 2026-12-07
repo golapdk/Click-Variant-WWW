@@ -16,6 +16,16 @@ faqs:
   - q: "Is no-code A/B testing accurate?"
     a: "Yes, when implemented correctly. No-code tools apply changes via JavaScript DOM modification, which is identical to what a developer would implement in code. The statistical methodology (Bayesian or frequentist significance testing) is the same regardless of how the variant was created. The key is ensuring the snippet loads synchronously to prevent flicker and that conversion tracking fires on the correct events."
 seoTitle: "No-Code A/B Testing for Non-Technical Teams"
+pulsecro:
+  title: "Run this A/B test"
+  steps:
+    - "Open your container and click <strong>New Experience</strong>, choose <strong>A/B test</strong> and pick the page."
+    - "Click <strong>Add variant</strong>. Your page opens in the visual editor: click any text, button or image to change it, then save."
+    - "In <strong>Objectives</strong>, set a primary objective. For a button click, create a <strong>Custom Objective</strong> and point it at that button."
+    - "Click <strong>Start experience</strong>. <strong>Visitors needed</strong> tells you how many sessions to wait for."
+    - "Open <strong>Reports</strong>. Pick a winner only once the report says the result is significant."
+  image: "/images/app/ab-report.webp"
+  imageAlt: "PulseCRO report comparing two variants of an add-to-cart button"
 ---
 
 When an A/B test requires a developer ticket, a sprint slot, code review, QA, and deployment, most tests never get run. The idea lives in a backlog for three months and dies when priorities shift.

@@ -14,6 +14,8 @@ const blog = defineCollection({
     imageAlt: z.string().optional(),
     draft: z.boolean().default(false),
     faqs: z.array(z.object({ q: z.string(), a: z.string() })).optional(),
+    // "Do this in PulseCRO" box: real dashboard steps (and optional real screenshot) shown after the post body.
+    pulsecro: z.object({ title: z.string(), steps: z.array(z.string()).min(1), image: z.string().optional(), imageAlt: z.string().optional() }).optional(),
   }),
 });
 

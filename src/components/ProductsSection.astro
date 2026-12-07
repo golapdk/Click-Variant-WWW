@@ -114,102 +114,15 @@
 
     <!-- Feature 2: A/B Testing -->
     <div id="feature-ab-testing" class="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center mb-14 lg:mb-28 scroll-mt-24">
-      <!-- A/B Test Mockup (left on this one) -->
+      <!-- A/B report: real screenshot -->
       <div class="hidden md:block relative order-last lg:order-first">
-        <p class="text-[11px] text-gray-400 mb-2 text-left">Illustration with example data, not a real result</p>
-        <div class="bg-white rounded-2xl shadow-2xl border border-gray-200 overflow-hidden">
-          <div class="bg-gray-100 border-b border-gray-200 px-4 py-2.5 flex items-center gap-3">
-            <div class="flex gap-1.5">
-              <div class="w-2.5 h-2.5 rounded-full bg-red-400"></div>
-              <div class="w-2.5 h-2.5 rounded-full bg-yellow-400"></div>
-              <div class="w-2.5 h-2.5 rounded-full bg-green-400"></div>
-            </div>
-            <div class="flex-1 bg-white rounded border border-gray-200 px-3 py-1 text-xs text-gray-500 font-mono">app.pulsecro.com/experiments/42</div>
-          </div>
-          <div class="p-5">
-            <div class="flex items-center justify-between mb-4">
-              <div>
-                <div class="text-sm font-bold text-brand-navy">Pricing CTA Test</div>
-                <div class="text-xs text-gray-500">Started 6 days ago · 3,847 visitors</div>
-              </div>
-              <div class="flex items-center gap-2">
-                <div class="w-1.5 h-1.5 rounded-full bg-green-400 animate-pulse"></div>
-                <span class="text-xs font-semibold text-green-600">Running</span>
-              </div>
-            </div>
-            <!-- Traffic split -->
-            <div class="mb-4">
-              <div class="text-xs text-gray-500 mb-1.5">Traffic split</div>
-              <div class="flex rounded-full overflow-hidden h-3">
-                <div class="bg-gray-400 flex-1 flex items-center justify-center">
-                </div>
-                <div class="bg-violet-500 flex-1 flex items-center justify-center">
-                </div>
-              </div>
-              <div class="flex justify-between text-xs text-gray-500 mt-1">
-                <span>Control 50%</span>
-                <span>Variant A 50%</span>
-              </div>
-            </div>
-            <!-- Variants -->
-            <div class="space-y-3">
-              <div class="bg-gray-50 border border-gray-200 rounded-xl p-3">
-                <div class="flex items-center justify-between mb-2">
-                  <div class="flex items-center gap-2">
-                    <div class="w-2 h-2 rounded-full bg-gray-400"></div>
-                    <span class="text-xs font-semibold text-gray-700">Control</span>
-                  </div>
-                  <span class="text-xs text-gray-600">1,923 visitors</span>
-                </div>
-                <div class="flex items-center gap-3">
-                  <div class="flex-1">
-                    <div class="h-2 bg-gray-200 rounded-full">
-                      <div class="h-2 bg-gray-400 rounded-full" style="width: 32%"></div>
-                    </div>
-                  </div>
-                  <div class="text-right">
-                    <div class="text-sm font-bold text-gray-600">3.2%</div>
-                    <div class="text-xs text-gray-600">conv. rate</div>
-                  </div>
-                </div>
-              </div>
-              <div class="bg-violet-50 border border-violet-300 rounded-xl p-3">
-                <div class="flex items-center justify-between mb-2">
-                  <div class="flex items-center gap-2">
-                    <div class="w-2 h-2 rounded-full bg-violet-500"></div>
-                    <span class="text-xs font-semibold text-violet-700">Variant A</span>
-                    <span class="text-xs bg-green-500/20 text-green-700 border border-green-400/30 rounded-full px-1.5 py-0.5">🏆 Winning</span>
-                  </div>
-                  <span class="text-xs text-gray-600">1,924 visitors</span>
-                </div>
-                <div class="flex items-center gap-3">
-                  <div class="flex-1">
-                    <div class="h-2 bg-violet-100 rounded-full">
-                      <div class="h-2 bg-violet-500 rounded-full" style="width: 58%"></div>
-                    </div>
-                  </div>
-                  <div class="text-right">
-                    <div class="text-sm font-bold text-violet-600">5.8%</div>
-                    <div class="text-xs text-gray-600">conv. rate</div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <!-- Lift -->
-            <div class="mt-4 bg-green-50 border border-green-200 rounded-xl px-4 py-3 flex items-center justify-between">
-              <div class="text-xs text-gray-600">Statistical confidence</div>
-              <div>
-                <span class="text-sm font-bold text-green-600">+81.2% lift</span>
-                <span class="text-xs text-gray-600 ml-2">96% confidence</span>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="hidden sm:flex absolute -top-4 -right-4 bg-white rounded-xl px-3 py-2 shadow-xl border border-gray-100 items-center gap-2">
+        <p class="text-[11px] text-gray-400 mb-2 text-left">Real PulseCRO report, demo store with example data</p>
+        <img src="/images/app/ab-report.webp" alt="PulseCRO A/B test report: two variants with conversions, sessions, conversion rate, uplift and probability to be best, marked Inconclusive" width="1100" height="933" loading="lazy" decoding="async" class="w-full rounded-2xl shadow-2xl border border-gray-200" />
+        <div class="hidden sm:flex absolute -bottom-4 -right-4 bg-white rounded-xl px-3 py-2 shadow-xl border border-gray-100 items-center gap-2">
           <div class="text-lg">📊</div>
           <div>
-            <div class="text-xs font-bold text-brand-navy">Real-time data</div>
-            <div class="text-xs text-gray-500">No sampling</div>
+            <div class="text-xs font-bold text-brand-navy">No sampling</div>
+            <div class="text-xs text-gray-500">Bayesian and frequentist stats</div>
           </div>
         </div>
       </div>
@@ -272,53 +185,10 @@
           </a>
         </div>
       </div>
-      <!-- Popup mockup -->
+      <!-- Popup editor: real screenshot -->
       <div class="hidden md:block relative">
-        <p class="text-[11px] text-gray-400 mb-2 text-left">Illustration with example data, not a real result</p>
-        <div class="bg-white rounded-2xl shadow-2xl border border-gray-200 overflow-hidden">
-          <div class="bg-gray-100 border-b border-gray-200 px-4 py-2.5 flex items-center gap-3">
-            <div class="flex gap-1.5">
-              <div class="w-2.5 h-2.5 rounded-full bg-red-400"></div>
-              <div class="w-2.5 h-2.5 rounded-full bg-yellow-400"></div>
-              <div class="w-2.5 h-2.5 rounded-full bg-green-400"></div>
-            </div>
-            <div class="flex-1 bg-white rounded border border-gray-200 px-3 py-1 text-xs text-gray-500 font-mono">yoursite.com/blog/article</div>
-          </div>
-          <!-- Page with exit-intent popup overlay -->
-          <div class="relative p-4 bg-gray-50 min-h-56">
-            <!-- Background page (blurred) -->
-            <div class="opacity-40">
-              <div class="w-full h-3 bg-gray-300 rounded mb-2"></div>
-              <div class="w-4/5 h-3 bg-gray-300 rounded mb-2"></div>
-              <div class="w-3/5 h-3 bg-gray-200 rounded mb-4"></div>
-              <div class="w-full h-2 bg-gray-200 rounded mb-1.5"></div>
-              <div class="w-5/6 h-2 bg-gray-200 rounded mb-1.5"></div>
-              <div class="w-4/6 h-2 bg-gray-200 rounded"></div>
-            </div>
-            <!-- Exit intent popup -->
-            <div class="absolute inset-0 bg-black/20 flex items-center justify-center p-4">
-              <div class="bg-white rounded-2xl p-5 shadow-2xl border border-gray-200 max-w-xs w-full">
-                <div class="text-2xl mb-2 text-center">👋</div>
-                <h4 class="text-sm font-bold text-brand-navy text-center mb-1">Wait — before you go!</h4>
-                <p class="text-xs text-gray-500 text-center mb-4">Get 20% off your first month. No code needed.</p>
-                <div class="bg-yellow-50 border border-yellow-200 rounded-lg px-3 py-2 text-center mb-3">
-                  <span class="text-sm font-bold text-yellow-700">WELCOME20</span>
-                </div>
-                <button class="w-full bg-brand-gradient text-white text-xs font-semibold rounded-lg py-2.5 mb-2">Claim my 20% off →</button>
-                <div class="text-xs text-gray-600 text-center cursor-pointer">No thanks</div>
-              </div>
-            </div>
-          </div>
-          <!-- Trigger config panel -->
-          <div class="border-t border-gray-200 bg-white p-4">
-            <div class="text-xs font-bold text-gray-700 mb-2">Trigger settings</div>
-            <div class="flex flex-wrap gap-2">
-              <div class="text-xs bg-purple-50 border border-purple-200 text-purple-700 rounded-full px-2.5 py-1 font-medium">Exit intent ✓</div>
-              <div class="text-xs bg-gray-50 border border-gray-200 text-gray-500 rounded-full px-2.5 py-1">≥ 30s on page</div>
-              <div class="text-xs bg-gray-50 border border-gray-200 text-gray-500 rounded-full px-2.5 py-1">Scroll 50%</div>
-            </div>
-          </div>
-        </div>
+        <p class="text-[11px] text-gray-400 mb-2 text-left">Real PulseCRO screen, demo store with example data</p>
+        <img src="/images/app/popup-editor.webp" alt="PulseCRO exit-intent popup editor: headline, offer and buttons on the left, live preview of the popup on the right" width="1248" height="880" loading="lazy" decoding="async" class="w-full rounded-2xl shadow-2xl border border-gray-200" />
         <div class="hidden sm:flex absolute -bottom-4 -right-4 bg-white rounded-xl px-3 py-2 shadow-xl border border-gray-100 items-center gap-2">
           <div class="text-lg">🚀</div>
           <div>

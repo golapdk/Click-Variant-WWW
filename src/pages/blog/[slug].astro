@@ -186,6 +186,23 @@ const structuredData = [
         <Content />
       </div>
 
+      {post.data.pulsecro && (
+        <aside class="not-prose my-10 p-6 rounded-2xl border border-gray-200 bg-white shadow-sm">
+          <p class="text-xs font-semibold uppercase tracking-wider text-brand-purple mb-1">Do this in PulseCRO</p>
+          <p class="font-bold text-brand-navy text-lg mb-3">{post.data.pulsecro.title}</p>
+          <ol class="list-decimal pl-5 space-y-1.5 text-sm text-gray-700 mb-4">
+            {post.data.pulsecro.steps.map(s => <li set:html={s} />)}
+          </ol>
+          {post.data.pulsecro.image && (
+            <figure class="mb-4">
+              <img src={post.data.pulsecro.image} alt={post.data.pulsecro.imageAlt || ''} loading="lazy" decoding="async" width="1200" class="w-full rounded-xl border border-gray-200" />
+              <figcaption class="text-[11px] text-gray-400 mt-1.5">Real PulseCRO screen, demo store with example data.</figcaption>
+            </figure>
+          )}
+          <a href={signupUrl} class="inline-flex px-5 py-2.5 rounded-xl text-sm font-semibold text-white bg-brand-gradient hover:opacity-90">Start free</a>
+        </aside>
+      )}
+
       <!-- In-post CTA: moved by the script below to after the 2nd section, where far more readers see it than at the end -->
       <aside id="post-cta" class="not-prose my-10 p-6 rounded-2xl border border-brand-purple/20 bg-brand-purple/5">
         <p class="font-bold text-brand-navy text-lg mb-1">Try this on your own site</p>

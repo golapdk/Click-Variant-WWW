@@ -16,6 +16,16 @@ faqs:
   - q: "Can I A/B test a landing page without a developer?"
     a: "Yes. PulseCRO's visual editor lets you test any landing page element — headline, CTA copy, images, form fields, layout — without writing code. Install one JavaScript snippet once (takes 5 minutes with developer help or via CMS custom code field), then create and run tests from the visual dashboard."
 seoTitle: "Landing Page A/B Testing: The Complete Guide"
+pulsecro:
+  title: "Run this A/B test"
+  steps:
+    - "Open your container and click <strong>New Experience</strong>, choose <strong>A/B test</strong> and pick the page."
+    - "Click <strong>Add variant</strong>. Your page opens in the visual editor: click any text, button or image to change it, then save."
+    - "In <strong>Objectives</strong>, set a primary objective. For a button click, create a <strong>Custom Objective</strong> and point it at that button."
+    - "Click <strong>Start experience</strong>. <strong>Visitors needed</strong> tells you how many sessions to wait for."
+    - "Open <strong>Reports</strong>. Pick a winner only once the report says the result is significant."
+  image: "/images/app/ab-report.webp"
+  imageAlt: "PulseCRO report comparing two variants of an add-to-cart button"
 ---
 
 **Landing page A/B testing** is the highest-ROI activity available to most growth teams. The math is straightforward: a landing page with 10,000 monthly visitors converting at 3% generates 300 leads. The same page converting at 4% generates 400 leads — a 33% increase in leads from the same traffic, for the cost of one test.

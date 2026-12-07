@@ -16,6 +16,12 @@ faqs:
     a: "There's no single number. Collect at least a full week so weekdays and weekends are both covered, look at each device type separately, and wait until the overall pattern stops changing as new data comes in. Small pages with little traffic need longer."
   - q: "Are there free heatmap tools?"
     a: "Yes. PulseCRO's Free plan includes one live heatmap with 10,000 heatmap clicks per month, alongside one other experience such as an A/B test or exit-intent popup. Microsoft Clarity is another free option, as of late 2026, with heatmaps and session recordings."
+pulsecro:
+  title: "Get a heatmap of your page"
+  steps:
+    - "Open your container and click <strong>New Experience</strong>, choose <strong>Heatmap</strong> and pick the page."
+    - "Click <strong>Start experience</strong>. Clicks are collected from real visitors from that moment on."
+    - "Open the heatmap and switch between <strong>All Clicks</strong>, <strong>Dead Clicks</strong>, <strong>Rage Clicks</strong> and <strong>Scroll Map</strong>, or filter by device."
 ---
 
 A heatmap shows where visitors click and how far they scroll, as colour on top of your page. It's one of the quickest ways to see what people actually do on a page, without asking them.

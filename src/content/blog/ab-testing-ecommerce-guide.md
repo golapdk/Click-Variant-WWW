@@ -15,6 +15,16 @@ faqs:
     a: "You need enough visitors to reach statistical significance — typically 500 conversions per variant minimum. For an Indian D2C store converting at 2%, you need at least 25,000 visitors per variant. At 50,000 monthly visitors split equally, that's about 4 weeks. Use PulseCRO's sample size calculator to get the exact number for your site."
   - q: "Can I run A/B tests on Shopify without a developer?"
     a: "Yes. PulseCRO installs on Shopify with one line of JavaScript in your theme's head section — no developer needed. You can then create visual experiments on any page using the point-and-click editor. Changes deploy instantly without modifying your theme code."
+pulsecro:
+  title: "Run this A/B test"
+  steps:
+    - "Open your container and click <strong>New Experience</strong>, choose <strong>A/B test</strong> and pick the page."
+    - "Click <strong>Add variant</strong>. Your page opens in the visual editor: click any text, button or image to change it, then save."
+    - "In <strong>Objectives</strong>, set a primary objective. For a button click, create a <strong>Custom Objective</strong> and point it at that button."
+    - "Click <strong>Start experience</strong>. <strong>Visitors needed</strong> tells you how many sessions to wait for."
+    - "Open <strong>Reports</strong>. Pick a winner only once the report says the result is significant."
+  image: "/images/app/ab-report.webp"
+  imageAlt: "PulseCRO report comparing two variants of an add-to-cart button"
 ---
 
 # A/B Testing for E-Commerce: Increase Your Conversion Rate
