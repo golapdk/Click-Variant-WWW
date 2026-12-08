@@ -1,10 +1,12 @@
 // Takes the help centre screenshots from the LOCAL dashboard with the demo account (see seed-demo.mjs).
 // Usage: npm run docs:shots [-- --only <slug>]
+// Before: 1) local API running (port 3999 in proxy.json), 2) node scripts/docs-screenshots/seed-demo.mjs,
+//         3) dashboard: cd ../ab-tool-angular && npx ng serve --port 4201 --host 127.0.0.1 --proxy-config ../marketing/scripts/docs-screenshots/proxy.json
 // Output: public/help/images/<name>.webp + sizes.json (width/height used by the page).
 import { fileURLToPath } from 'node:url';
 import puppeteer from 'puppeteer-core';
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
-import { assertLocalUrl } from './guard.mjs';
+import { assertLocalUrl, blockRequest } from './guard.mjs';
 import { validateShots } from '../../src/lib/shots-validate.mjs';
 import { SHOTS as LIST } from './shots.mjs';
 // PEEK=<json list> PEEK_OUT=<dir>: try shots without touching public/ (for writing guides).
@@ -52,6 +54,9 @@ async function el(page, sel) {
 
 const browser = await puppeteer.launch({ channel: 'chrome', headless: true, userDataDir: fileURLToPath(new URL('./raw/profile', import.meta.url)), defaultViewport: { width: 1440, height: 900, deviceScaleFactor: 1 } });
 const page = await browser.newPage();
+// Only this computer: stop any request to the live site or another API.
+await page.setRequestInterception(true);
+page.on('request', (r) => { if (blockRequest(r.url(), r.resourceType())) { console.warn('Blocked (not local): ' + r.url()); r.abort(); } else r.continue(); });
 await page.emulateMediaFeatures([{ name: 'prefers-color-scheme', value: 'light' }]);
 await page.evaluateOnNewDocument(() => { try { localStorage.setItem('theme', 'light'); } catch {} });
 

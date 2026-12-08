@@ -2,6 +2,8 @@
 import { SECTIONS, sortArticles } from './help-nav.mjs';
 
 const SITE = 'https://pulsecro.com';
+// Site-relative links (/help/...) become full URLs, so an agent quoting the text gives working links.
+const fullLinks = (md, site = SITE) => md.replace(/\]\(\//g, '](' + site + '/');
 const bySection = (articles) => SECTIONS.map(s => [s, sortArticles(articles.filter(a => a.data.section === s))]).filter(([, l]) => l.length);
 
 export function helpIndexSection(articles, site = SITE) {
@@ -23,12 +25,12 @@ export function llmsFullTxt(articles, site = SITE) {
     for (const a of list) {
       out += `\n---\n\n## ${a.data.title}\n\nURL: ${site}/help/${a.slug}/\nSection: ${a.data.section}\n`;
       if (a.data.where) out += `Where to find it: ${a.data.where}\n`;
-      out += `\n${a.body.trim()}\n`;
+      out += `\n${fullLinks(a.body.trim(), site)}\n`;
     }
   }
   return out;
 }
 
 export function articleMarkdown(a) {
-  return `# ${a.data.title}\n\n${a.data.description}\n\n` + (a.data.where ? `Where to find it: ${a.data.where}\n\n` : '') + `${a.body.trim()}\n`;
+  return `# ${a.data.title}\n\n${a.data.description}\n\n` + (a.data.where ? `Where to find it: ${a.data.where}\n\n` : '') + `${fullLinks(a.body.trim())}\n`;
 }

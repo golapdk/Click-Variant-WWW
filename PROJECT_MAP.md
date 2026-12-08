@@ -90,8 +90,22 @@
 | `logo.svg` | Standalone logo SVG |
 | `og-image.svg` | Default OpenGraph preview image (1200×630) |
 | `robots.txt` | Crawl directives |
-| `llms.txt` | LLM access policy |
+| `help/images/*.webp` + `sizes.json` | Help page screenshots (made by `npm run docs:shots`) |
 | `blog/images/*.png|jpg` | ~70 featured images referenced in blog frontmatter as `/blog/images/<filename>` |
+
+---
+
+## AI files (`/llms.txt`, `/llms-full.txt`, `/help/<slug>.md`)
+
+Not in `public/` any more: they are built. **Do not create `public/llms.txt`** (it would clash with the built one).
+
+| Path | What it is |
+|------|-----------|
+| `src/data/llms-base.txt` | Hand-written top of `/llms.txt` (policy, product facts, **Latest Blog Posts** list — edit here when adding a blog post) |
+| `src/pages/llms.txt.ts` | `/llms.txt` = `llms-base.txt` + an auto list of every help page |
+| `src/pages/llms-full.txt.ts` | `/llms-full.txt` = full text of every help page |
+| `src/pages/help/[slug].md.ts` | `/help/<slug>.md` = one help page as markdown |
+| `src/lib/help-ai.mjs` | Builds the three (links made absolute) |
 
 ---
 

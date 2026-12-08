@@ -47,7 +47,7 @@ if (window.pulsecro && window.pulsecro.track) {
 
 ## 3. Add the goal to your experience
 
-Open the experience, click **Add objective** in **Objectives**, and choose your new goal. See [Goals](/help/goals/).
+Open the experience, click **Add objective** in **Objectives**, and choose your new goal. (**Add objective** shows only while the experience is stopped. Stop it first if it is live.) See [Goals](/help/goals/).
 
 ## Which test gets the credit
 

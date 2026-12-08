@@ -3,6 +3,7 @@
 // Needs: local API on http://localhost:3999 and the local MySQL from the backend's environment/.env.
 // Re-running keeps the same structure and replaces the made-up visits (same counts every time).
 import { fileURLToPath } from 'node:url';
+import { writeDemoIds } from './demo-ids.mjs';
 import { createRequire } from 'node:module';
 import { readFileSync, existsSync } from 'node:fs';
 import { assertLocalDb, assertLocalUrl } from './guard.mjs';
@@ -139,5 +140,6 @@ for (let s = 0; s < 300; s++) {
 }
 await db.query('INSERT INTO heatmap_clicks (experience_id, variant_id, session_id, page_url, clicks, max_scroll, device) VALUES ?', [hrows]);
 
+writeDemoIds({ workspace: wsId, container: cont.id, exps: { ab: exps[1], redirect: exps[2], popup: exps[8], banner: exps[3], slideIn: exps[11] } });
 console.log(`Demo seeded: workspace ${wsId}, container ${cont.id}, experiences ${ids.length}, events ${rows.length}, heatmap sessions ${hrows.length}`);
 await db.end();

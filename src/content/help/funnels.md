@@ -3,7 +3,7 @@ title: "Funnels: track steps in order"
 description: "Build a funnel goal, such as sign-up started then account created, and see where visitors drop off."
 section: "Goals and tracking"
 order: 4
-updatedDate: 2026-12-07
+updatedDate: 2026-12-08
 where: "Containers › your container › Custom Objectives › New Objective › Funnel"
 ---
 
@@ -23,7 +23,7 @@ Steps on pages PulseCRO can't see (a server-side sign-up, a payment) should be [
 
 ## Add it to a test
 
-Open the experience, click **Add objective** in **Objectives** and choose the funnel. Make it the **Primary objective** if the funnel's last step is what you want to improve.
+Open the experience, click **Add objective** in **Objectives** and choose the funnel. (**Add objective** shows only while the experience is stopped. Stop it first if it is live.) Make it the **Primary objective** if the funnel's last step is what you want to improve.
 
 ## Read the results
 

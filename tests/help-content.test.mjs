@@ -28,3 +28,13 @@ test('dashboard help links name their topic for screen readers', { skip: !exists
   assert.ok(out.length >= 10);
   for (const line of out) assert.doesNotMatch(line, /label="Help"|<app-help-link(?![^>]*label=)/, line);
 });
+
+test('sidebar hides the browser arrow in Safari too (it draws its own)', () => {
+  const s = readFileSync(new URL('../src/components/help/HelpSidebar.astro', import.meta.url), 'utf8');
+  for (const tag of s.match(/<summary[^>]*list-none[^>]*>/g) || []) assert.match(tag, /\[&::-webkit-details-marker\]:hidden/);
+  assert.ok((s.match(/<summary/g) || []).length > 0);
+});
+
+test('custom events and funnels say goals are added to a stopped experience', () => {
+  for (const slug of ['custom-events', 'funnels']) assert.match(page(slug), /stopped/i, slug);
+});
