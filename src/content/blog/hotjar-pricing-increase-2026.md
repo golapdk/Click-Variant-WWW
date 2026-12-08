@@ -1,87 +1,81 @@
 ---
-title: "Hotjar Pricing Increase 2026: What Changed, What to Do"
-description: "Hotjar pricing increase 2026: the Contentsquare module split, the €39-to-€300 math, and a free-first stack that replaces it for less."
+title: "Hotjar Pricing in 2026: What Happened and What It Costs Now"
+seoTitle: "Hotjar Pricing 2026: What Changed and What It Costs Now"
+description: "Hotjar is now Contentsquare: new sign-ups are closed and pricing moved. Free plan limits, Growth from $39/mo billed yearly, and cheaper options."
 pubDate: 2026-07-08
+updatedDate: 2026-12-08
 author: "PulseCRO Team"
 tags: ["hotjar pricing", "hotjar alternative", "heatmap tool cost", "contentsquare", "cro tool cost"]
 faqs:
   - q: "Did Hotjar raise its prices in 2026?"
-    a: "Not as a single sticker hike — as a structural change. Since Hotjar was folded into Contentsquare, the product has been split into three modules — Experience Analytics, Voice of Customer, and Product Analytics — each with its own Free, Growth, Pro, and Enterprise tiers, and each billed separately. Paid entry still starts at €39/month for one module, but the published range (as of July 2026) runs from €0 to €9,500+/month depending on modules and volume. Teams that used the old all-in-one Hotjar often need two or three subscriptions to cover the same feature set, which is where the effective increase actually lives."
-  - q: "Is Hotjar's free plan still enough in 2026?"
-    a: "It depends on traffic. The free plan is now capped at 35 session recordings per day — roughly 1,050 a month — which suits low-traffic sites but forces sampling the moment a store or SaaS site does a few hundred sessions daily. If you want unlimited free recordings and heatmaps, Microsoft Clarity has no caps; its trade-off is roughly 30-day data retention against Hotjar's 365 days. And if what you actually need is click heatmaps tied to conversion work, heatmap experiments are free on Pulse CRO, with results that stay in your account rather than expiring on a retention clock."
+    a: "We could not find a 2026 price increase announced by Hotjar or Contentsquare. What changed is where Hotjar lives: Hotjar is now part of Contentsquare, new Hotjar accounts can no longer be created, and hotjar.com/pricing redirects to contentsquare.com/pricing. There, Experience Analytics (recordings and heatmaps) Growth starts at $49/month, or $39/month billed yearly, and Voice of Customer (surveys) is priced separately (checked December 2026)."
+  - q: "Can I still sign up for Hotjar?"
+    a: "No. Contentsquare's Hotjar page says it is no longer possible to create a new Hotjar account and points new users to the Contentsquare free plan. Existing Hotjar users can log in to Contentsquare with the same credentials (checked December 2026)."
+  - q: "What does the Contentsquare free plan include?"
+    a: "$0: up to 200,000 sessions a month, replay on 5% of sessions (up to 10,000), basic heatmaps, 100 survey responses a month, 1 month of data and 1 project (checked December 2026). Microsoft Clarity is also free, with no traffic limits; it keeps recordings for 30 days and heatmap data for 9 months."
   - q: "What's the cheapest Hotjar replacement for Indian and SEA teams?"
-    a: "The free-first stack: Microsoft Clarity for passive behavior analytics — free, unlimited recordings and heatmaps, with a roughly 30-day retention caveat — plus Pulse CRO for active experimentation. Pulse CRO's free plan includes visual A/B tests, click-heatmap experiments, exit-intent popups, and full significance reporting; Pro is $20/month flat (₹1,856/month) with no traffic metering, and adds heatmap overlays on A/B results. Together the stack runs ₹0–1,856/month and separates the two jobs Hotjar bundles: watching behavior and testing changes. Export or screenshot anything you need from Clarity before its window closes; your Pulse CRO experiment history persists."
+    a: "Microsoft Clarity for recordings and heatmaps (free), plus PulseCRO for A/B tests, popups and click heatmaps. PulseCRO Free is $0 with 1 website, 1 live experience plus 1 heatmap and 10,000 events a month; Pro is $20/month (₹1,856) with 5 websites, 20 live experiences and 200,000 events. PulseCRO has no session recordings, so keep Clarity for that job."
 ---
 
-If your Hotjar renewal quote looks nothing like last year's invoice, you're not misreading it. The 2026 Hotjar pricing increase isn't a sticker bump on one plan — it's the whole product changing shape. Since Hotjar was folded into Contentsquare, "Hotjar" is really three separately billed modules; as of July 2026 the free plan is capped at 35 session recordings a day, and the published range stretches from €0 to €9,500+ per month. Here's what changed, what it actually costs now, and what a startup-sized team in India or SEA should do about it.
+Hotjar is now part of Contentsquare, and you can no longer create a new Hotjar account. Hotjar's pricing page redirects to contentsquare.com/pricing, where recordings and heatmaps (Experience Analytics) have a free plan and a Growth plan from $49/month, or $39/month billed yearly, at the lowest volume; surveys (Voice of Customer) are a separate line from $79/month billed yearly (checked December 2026). We found no official announcement of a 2026 price increase: the change is the move to Contentsquare and its separately priced products. If you only need heatmaps and testing, Microsoft Clarity (free) plus PulseCRO (free, Pro $20/month) covers most of it for less.
 
-## What actually changed in Hotjar pricing
+## What happened to Hotjar
 
-Old Hotjar was one product with one bill: recordings, heatmaps, surveys, and feedback bundled into tiered plans. Post-Contentsquare Hotjar is a suite of three modules, each with its own Free/Growth/Pro/Enterprise ladder — and each billed separately:
+- **Hotjar is part of Contentsquare.** Contentsquare's [Hotjar page](https://contentsquare.com/hotjar/) says the two platforms have merged into one.
+- **No new Hotjar accounts.** The same page says "It's no longer possible to create a new account on Hotjar" and sends new users to the Contentsquare free plan.
+- **Existing users log in with the same credentials.** The page does not say what happens to existing Hotjar plans or prices, so ask your account contact before renewal rather than assuming your old price carries over.
+- **Pricing moved.** hotjar.com/pricing now redirects to [contentsquare.com/pricing](https://contentsquare.com/pricing/).
 
-| Module | What it covers | Tiers | Billing |
-|--------|----------------|-------|---------|
-| Experience Analytics | Session recordings, heatmaps | Free / Growth / Pro / Enterprise | Its own invoice |
-| Voice of Customer | Surveys, feedback, user interviews | Free / Growth / Pro / Enterprise | Its own invoice |
-| Product Analytics | Funnels, journeys, retention | Free / Growth / Pro / Enterprise | Its own invoice |
+## What it costs now (checked December 2026)
 
-Three consequences fall out of that table:
+From Contentsquare's pricing page. Growth is billed in euros for European customers and in US dollars elsewhere; yearly billing saves 20%.
 
-1. **The entry price is real but narrow.** Paid plans start at €39/month — for the bottom rung of *one* module at low session volume.
-2. **The free plan got a hard cap:** 35 session recordings per day. Cross it and you're sampling your visitors, not seeing them.
-3. **The ceiling moved to enterprise altitude.** The published range runs €0 to €9,500+/month — €0 to €114,000+ a year — depending on modules and usage.
+**Experience Analytics** (session replay, heatmaps):
 
-If the pattern feels familiar, it should. It's the same modular unbundling we documented in VWO's pricing, where Testing, Insights, Personalize, and Rollouts bill separately and growing teams can land in the five figures a year (as of July 2026). Unbundle, meter each piece, let the modules multiply — that's the 2026 CRO-suite playbook.
+| Plan | Price | Sessions/month | Replay | Data kept |
+|------|-------|----------------|--------|-----------|
+| Free | $0 | Up to 200k | 5% of sessions (max 10k) | 1 month |
+| Growth | $49/month, or $39/month billed yearly (lowest tier, 7k sessions) | 7k to 240k+ tiers | 15% of sessions (min 20k) | 13 months |
+| Pro | Custom quote | 1M+ | Up to 100% | 13 months |
+| Enterprise | Custom quote | 1M+ | Up to 100% | 13 months |
 
-## The module math: how €39 becomes €300+
+Growth prices for higher session tiers aren't shown on the page; you see them as you move up.
 
-The numbers below are an illustrative sketch, not a quote — exact rungs vary by module and volume — but the structure is the point:
+**Voice of Customer** (surveys, feedback widgets): Free includes 100 responses a month; Growth starts at $99/month, or $79/month billed yearly, for 500 responses. **Product Analytics** is custom quote only. Some features (for example Sense Analyst and Data Connect) are optional add-ons.
 
-- **Month 1.** A D2C team signs up for Experience Analytics at Hotjar's paid entry point, €39/month: recordings and heatmaps at the lowest paid volume. Fine.
-- **Month 3.** They want the exit-survey they had on old Hotjar. That's Voice of Customer now — a second Growth-tier subscription, a second meter. Call the combined bill €80–100/month at entry volumes.
-- **Month 6.** Festive-season campaigns double sessions. Paid tiers ladder by volume, so *both* modules step up a rung. €150–250/month.
-- **Month 9.** Someone wants funnel analysis: Product Analytics, meter number three. You're past €300/month, and every future traffic spike raises all three meters at once.
+**What a typical old-Hotjar setup costs now.** If you used Hotjar for both recordings and surveys, that is two products on Contentsquare. The page's own plan builder estimates Experience Analytics Growth plus Voice of Customer Growth at $148/month, or $114/month billed yearly, at the lowest tiers. A 10% discount applies to the lower-priced plan when you take two paid Growth plans.
 
-Cost = modules × volume tier, and both multiply. The €9,500+/month top of the published range tells you how far that ladder extends.
+## When Contentsquare (ex-Hotjar) is still the right call
 
-Ask teams why they leave and three reasons repeat: the pricing itself, GDPR and data-privacy concerns after the acquisition, and feature bloat — paying Growth-tier money for surveys nobody sends and analytics nobody opens. If two of those three sound like your renewal doc, keep reading.
+- **You use surveys and recordings together.** One vendor, one place where a survey answer sits next to the session behind it.
+- **You need long history.** Paid plans keep data 13 months. Clarity keeps recordings 30 days and heatmaps 9 months.
+- **You need revenue and form analysis.** Pro adds revenue metrics on heatmaps and form analysis, which free tools don't offer.
+- **You're a UX research team in recordings every day.** Pro and Enterprise are built for that.
 
-## When Hotjar is still the right call
+If you check a heatmap once a month and send two surveys a year, you are probably paying for more than you use.
 
-Honesty clause — there are three cases where staying is rational:
+## A cheaper stack for Indian and SEA teams
 
-- **You genuinely use surveys and recordings together.** One vendor, one contract, one place where a survey response sits next to the session recording behind it. If your team ships surveys weekly, Voice of Customer earns its invoice.
-- **You need 365-day retention.** Hotjar keeps data for a year; Microsoft Clarity keeps it roughly 30 days. For quarterly UX research and year-on-year behavior comparisons, that gap is the single best argument for paying.
-- **You're an enterprise UX research team.** If researchers are in recordings daily, the Pro and Enterprise tiers are priced for you.
-
-The mismatch is everyone else: teams that check a heatmap monthly and send two surveys a year, paying modular prices for bundled habits.
-
-## The free-first stack for Indian and SEA teams
-
-The alternative isn't a cheaper Hotjar clone — it's splitting the job in two and noticing both halves are free:
+Split the work in two:
 
 | Job | Tool | Cost | The catch |
 |-----|------|------|-----------|
-| Passive behavior: recordings + heatmaps at scale | Microsoft Clarity | Free, unlimited | ~30-day retention |
-| Active experimentation: A/B tests, click heatmaps, popups | Pulse CRO | Free; Pro $20/month (₹1,856) flat | Heatmap overlay on A/B results is Pro |
-| Both jobs, halfway | Hotjar (2–3 modules) | €39–300+/month, volume-metered | Neither job done better |
+| Recordings and heatmaps | Microsoft Clarity | Free, no traffic limits | Recordings kept 30 days |
+| A/B tests, popups, click heatmaps | PulseCRO | Free; Pro $20/month (₹1,856) | No session recordings |
+| Both, plus surveys | Contentsquare | Free; Growth from $39/month billed yearly per product | Paid products are priced separately |
 
-Clarity covers the watching: unlimited session recordings and heatmaps, no caps, no meters — the [Clarity vs Hotjar comparison](https://pulsecro.com/blog/microsoft-clarity-vs-hotjar-2026/) has the full teardown. Pulse CRO covers the acting: heatmap experiments are free — click heatmaps on any page, no A/B split required — alongside free visual A/B tests, free exit-intent popups, and full analytics with statistical significance on every plan. Pro at $20/month flat (₹1,856/month, no traffic metering) adds the heatmap overlay on A/B results, so you can see exactly where clicks moved between variant A and variant B.
+[Microsoft Clarity](https://clarity.microsoft.com/) is free with no traffic limits. It keeps recordings 30 days and heatmap data 9 months, so save what matters before it expires. The [Clarity vs Hotjar comparison](https://pulsecro.com/blog/microsoft-clarity-vs-hotjar-2026/) goes deeper.
 
-Two details matter for the retention caveat. First, Clarity's ~30-day window means passive insights must be harvested — screenshot heatmaps and log findings monthly. Second, your experiment data doesn't share that problem: Pulse CRO results persist in your account, so test history and winning variants outlive any retention clock. The [Clarity + Pulse CRO setup guide](https://pulsecro.com/blog/microsoft-clarity-pulse-cro-integration-2026/) shows how the two run together on one snippet-friendly site.
+PulseCRO handles testing. Free ($0, no card) gives you 1 website, 1 live experience plus 1 heatmap, and 10,000 events a month: A/B tests with a visual editor, exit-intent popups, and click heatmaps with dead and rage clicks plus scroll maps. Results show the conversion rate per version with a range and the probability each version is best. Pro ($20/month, 14-day free trial, no card) gives 5 websites, 20 live experiences, 200,000 events a month, redirect tests, banners and audience targeting. PulseCRO does not do session recordings, so keep Clarity for that.
 
-That's the positioning in one line: Clarity for passive behavior analytics, Pulse CRO for active experimentation — and Hotjar's paid tiers sit exactly in between, costing more than the first and testing less than the second.
+![Choosing a heatmap in the new-experience picker (PulseCRO, demo data)](/help/images/run-a-heatmap-1.webp)
+
+The [Clarity + PulseCRO setup guide](https://pulsecro.com/blog/microsoft-clarity-pulse-cro-integration-2026/) shows how to run both on one site.
 
 ## How to switch without losing insight
 
-The retention asymmetry favors leaving carefully, not abruptly:
-
-1. **Export first.** You have 365 days of history — download survey results, screenshot the heatmaps that shaped decisions, write down the top five recorded frustrations. Insight survives cancellation; the subscription doesn't need to.
-2. **Parallel-run for 30 days.** Install Clarity and the Pulse CRO snippet alongside Hotjar before renewal, and verify the new click data matches your Hotjar baselines. Unsure whether you need recordings at all? The [heatmap vs session recording breakdown](https://pulsecro.com/blog/heatmap-vs-session-recording/) settles it per use case.
-3. **Rebuild the funnels.** Recreate key conversion goals as Pulse CRO objectives and baseline them — the free [conversion rate calculator](https://pulsecro.com/tools/conversion-rate-calculator/) helps sanity-check the numbers before and after.
-4. **Move the survey job.** Light polls don't need a Voice of Customer subscription: Pulse CRO's popup templates include a survey/poll format you can launch on the free plan.
-5. **Cancel module by module.** Modular billing cuts both ways — drop Voice of Customer this quarter and Experience Analytics next, instead of one all-or-nothing exit. The [India-focused alternatives guide](https://pulsecro.com/blog/hotjar-alternative-india/) has the full replacement map.
-
-The 2026 Hotjar pricing increase is less a price rise than a repricing of shape: three meters where there was one. If your team's real jobs are "watch behavior" and "test changes," both jobs now have a free-first answer.
-
-See where visitors click — run [free heatmap experiments at pulsecro.com](https://pulsecro.com/).
+1. **Export first.** Download survey results, screenshot the heatmaps that shaped decisions and note the top recorded problems before your plan ends.
+2. **Run both for a few weeks.** Install Clarity and the PulseCRO snippet next to Hotjar before renewal and check that click patterns match. Not sure you need recordings at all? See [heatmap vs session recording](https://pulsecro.com/blog/heatmap-vs-session-recording/).
+3. **Set up your first heatmap.** The [heatmap help guide](/help/run-a-heatmap/) takes a few minutes.
+4. **Replace light surveys.** For simple lead capture, PulseCRO's inline lead forms (up to 3 fields on Free) show where people drop off field by field. For real survey programs, Contentsquare's Voice of Customer is the better tool.
+5. **Cancel what you don't use.** Growth plans have no annual contract per Contentsquare's pricing FAQ; monthly plans can be downgraded to Free. The [India-focused alternatives guide](https://pulsecro.com/blog/hotjar-alternative-india/) has the full replacement map.

@@ -1,6 +1,7 @@
 ---
 title: "Conversion Rate Optimization India: The Complete 2026 Guide"
 description: "Many Indian e-commerce sites convert below global averages. Here's the complete guide to conversion rate optimization for Indian D2C brands and SaaS startups in 2026."
+updatedDate: 2026-12-08
 pubDate: 2026-04-22
 author: "PulseCRO Team"
 tags: ["conversion rate optimization India", "CRO India", "D2C conversion optimization", "India ecommerce CRO", "A/B testing India"]
@@ -12,7 +13,7 @@ faqs:
   - q: "What is the highest-ROI A/B test for Indian D2C brands?"
     a: "The trust signal placement test consistently delivers the highest ROI for Indian D2C brands. Moving returns policy, delivery time, and COD availability above the fold (before the hero image) often improves add-to-cart rates. The second-highest ROI test is an exit-intent popup — PulseCRO includes this free on all plans."
   - q: "What CRO tools work best for Indian companies?"
-    a: "PulseCRO is built specifically for India and SEA markets at ₹1,856/month for the Pro plan. It includes a visual A/B testing editor, exit-intent popups (free), heatmaps, and INR billing. VWO is the other Indian-built option but starts at around ₹25,000+/month (as of April 2026) — out of range for most startups."
+    a: "PulseCRO has a free plan and costs ₹1,856/month ($20) for Pro, with servers in Bangalore. It includes a visual A/B testing editor, exit-intent popups (on the free plan too) and heatmaps. VWO, the other India-built option, is now part of Wingify and sells on custom quotes with a 30-day free trial (checked December 2026)."
   - q: "How does COD affect conversion rate optimization in India?"
     a: "Cash-on-delivery (a large share of Indian e-commerce) creates a specific CRO challenge: brands need to build enough trust to shift buyers toward prepaid, which has significantly lower return rates than COD. Testing prepaid incentives at checkout — 'Pay now: ships in 24h vs 48h for COD' — can shift a meaningful share of orders to prepaid and improve net revenue."
 ---
@@ -110,12 +111,11 @@ Each of these is a testable hypothesis.
 
 ## CRO Tools That Work in India
 
-| Tool | Price (as of April 2026) | India-Specific Features | Best For |
+| Tool | Price (checked December 2026) | Notes for Indian teams | Best For |
 |------|-------|------------------------|---------|
-| **PulseCRO** | Free – ₹1,856/mo | INR billing, Shopify India support, exit-intent free | D2C brands, SaaS startups |
-| VWO | ₹25,000+/mo | Built in India, enterprise feature set | Enterprise teams |
-| AB Tasty | Contact sales | No India pricing | Enterprise |
-| Hotjar | $39/mo | Heatmaps only — no A/B testing | Research companion |
+| **PulseCRO** | Free; Pro ₹1,856/mo ($20) | Prices in INR, servers in Bangalore, exit-intent popups on the Free plan | D2C brands, SaaS startups |
+| VWO (now Wingify, merged with AB Tasty) | Custom quote; 30-day free trial | Free Starter plan has ended | Enterprise teams |
+| Hotjar (now part of Contentsquare) | Contentsquare Free plan; paid from $39/mo billed yearly | New Hotjar accounts can't be created; heatmaps and recordings, no A/B testing | Research companion |
 
 ---
 

@@ -1,84 +1,91 @@
 ---
-title: "Microsoft Clarity vs Hotjar: Which Heatmap Tool Wins in 2026?"
-description: "Microsoft Clarity vs Hotjar compared honestly for Indian and SEA teams — pricing, heatmaps, session limits, and where each one fits your CRO stack in 2026."
+title: "Microsoft Clarity vs Hotjar in 2026: Hotjar Is Now Contentsquare"
+seoTitle: "Microsoft Clarity vs Hotjar (Now Contentsquare) in 2026"
+description: "Clarity is free with no traffic limits. Hotjar no longer takes new sign-ups; it is now Contentsquare. Free plans, limits and what Hotjar users get."
 pubDate: 2026-06-24
+updatedDate: 2026-12-08
 author: "PulseCRO Team"
-tags: ["microsoft clarity vs hotjar", "heatmap tool", "session recording", "cro", "free heatmap tool india"]
+tags: ["microsoft clarity vs hotjar", "hotjar vs clarity", "contentsquare", "heatmap tool", "session recording", "cro"]
 faqs:
-  - q: "Is Microsoft Clarity really free, or is there a catch?"
-    a: "Microsoft Clarity is genuinely free with no traffic limits, no session caps, and no paid tier. Microsoft funds it as part of its advertising and analytics ecosystem — the trade-off is that your aggregated, anonymised behaviour data helps improve Microsoft's products. For most Indian and SEA startups that trade-off is acceptable. There is no upsell, no 'free for 30 days then pay' model, and no feature that suddenly locks behind a paywall. Hotjar, by contrast, caps daily sessions on its free Basic plan (around 35 sessions/day) and charges from roughly $39/month upward once you exceed that."
-  - q: "Which is better for a low-traffic startup, Clarity or Hotjar?"
-    a: "Clarity, in almost every case. A low-traffic startup doing a few thousand visits a month will blow past Hotjar's free 35-sessions-per-day cap and either lose data or get pushed to a paid plan it does not need yet. Clarity records every session with no cap, so you keep 100% of your behaviour data while traffic is still small and every session is precious. Use the money you save on a CRO tool that actually changes the page — Clarity shows you the problem, but it cannot run an A/B test or a popup to fix it."
-  - q: "Do I still need an A/B testing tool if I use Clarity or Hotjar?"
-    a: "Yes. Both Clarity and Hotjar are behaviour analytics tools — they record sessions and draw heatmaps so you can see what visitors do and where they get stuck. Neither one runs A/B tests or builds popups. They diagnose; they do not fix. To act on what you find, you pair the heatmap tool with a CRO platform like Pulse CRO, which runs A/B tests with a visual editor and ships exit-intent popups — free on all plans. The standard 2026 stack for an Indian startup is Clarity (free behaviour analytics) plus Pulse CRO (free A/B testing and popups)."
-  - q: "Is Microsoft Clarity DPDP compliant for Indian websites?"
-    a: "Clarity masks form fields and sensitive data by default and applies session-level rather than user-level tracking, which makes it broadly DPDP-friendly. To stay compliant under India's DPDP Act 2023 you should still name Clarity in your privacy policy as a third-party analytics provider, fire it only after consent if you run a cookie banner (Clarity supports a consent-mode API), and enable IP masking. Hotjar offers similar suppression and consent controls but, being a paid EU-based product, requires a closer look at its data-processing terms for Indian data residency."
+  - q: "Can I still sign up for Hotjar in 2026?"
+    a: "No. Hotjar is now part of Contentsquare, and Contentsquare's Hotjar page says it is no longer possible to create a new Hotjar account. hotjar.com/pricing now redirects to Contentsquare's pricing page. New users are sent to Contentsquare's free plan instead (checked December 2026)."
+  - q: "Is Microsoft Clarity really free?"
+    a: "Yes. Microsoft's Clarity FAQ says it is free forever, with no traffic limits and no paid version to upgrade to. Session recordings are kept for 30 days; heatmap data and favorited or labeled sessions are kept for 9 months (checked December 2026)."
+  - q: "What is the free alternative to Hotjar now: Clarity or Contentsquare Free?"
+    a: "Both are free. Clarity has no traffic limits, records sessions without a stated cap and keeps heatmap data for 9 months. Contentsquare Free covers up to 200k sessions a month, replays about 5% of sessions (max 10k), includes basic heatmaps and basic surveys, and keeps 1 month of data for 1 project. Pick Clarity for unlimited recordings and longer history; pick Contentsquare if you want surveys in the same tool."
+  - q: "What happens to my existing Hotjar account?"
+    a: "Contentsquare says existing Hotjar customers get 30 days to try Contentsquare alongside Hotjar. After that, unless the account owner opts out by the deadline in the notification email, the Hotjar subscription ends, a Contentsquare Growth plan starts (first charge at the next renewal date), and Hotjar becomes read-only for 12 months before the account and its data are deleted. The existing Hotjar tracking code keeps working, but historical Hotjar data does not move to Contentsquare, so export what you want to keep."
+  - q: "Do I still need an A/B testing tool if I use Clarity or Contentsquare?"
+    a: "Usually, yes. Clarity's free product is behaviour analytics: recordings, heatmaps and insights. It shows where visitors get stuck but does not run A/B tests or popups. To test a fix, pair it with an experimentation tool such as PulseCRO, whose Free plan includes A/B tests with a visual editor and exit-intent popups."
 ---
 
-You installed a heatmap tool last month. Three weeks later you hit a daily session cap you did not know existed, half your weekend traffic went unrecorded, and the dashboard is now asking for ₹3,200 a month to keep recording. That is the Hotjar free-plan experience for a growing Indian startup — and it is exactly why "Microsoft Clarity vs Hotjar" is one of the most-searched comparisons in CRO right now.
+**Short answer:** Microsoft Clarity is free with no traffic limits, unlimited session recordings (kept 30 days) and heatmaps (kept 9 months). Hotjar is now part of Contentsquare and no longer accepts new sign-ups, so the real choice for a new site is Clarity vs Contentsquare's Free plan (up to 200k sessions a month, replays on about 5% of sessions, 1 month of data, basic surveys). If you already pay for Hotjar, Contentsquare is moving you to its Growth plan unless you opt out.
 
-This is an honest breakdown for teams in India and Southeast Asia who want to *see* what visitors do before they spend money testing changes. Both tools draw heatmaps and record sessions. One is free forever with no caps. One is a polished, mature product that charges once you grow. The right answer depends on your traffic, your budget, and — crucially — what you plan to do with the insights.
+## Microsoft Clarity vs Hotjar (Contentsquare) at a glance
 
-## Microsoft Clarity vs Hotjar at a glance
-
-| | Microsoft Clarity | Hotjar |
+| | Microsoft Clarity | Contentsquare (formerly Hotjar) |
 |---|---|---|
-| Price (as of June 2026) | Free forever, no caps | Free (capped) → ~$39–$213/month |
-| Session recordings | Unlimited | ~35 sessions/day on free plan |
-| Click + scroll heatmaps | Yes, unlimited | Yes, limited on free plan |
-| Frustration signals (rage/dead clicks) | Yes, automatic | Partial (newer feature) |
-| Surveys & feedback widgets | No | Yes |
-| Funnels | Yes | Yes (paid) |
-| Runs A/B tests | No | No |
-| Best for | Any team that wants unlimited free behaviour data | Teams needing surveys + recordings in one paid tool |
+| New sign-ups | Yes | Yes, on Contentsquare. New Hotjar accounts: no |
+| Price (checked December 2026) | Free, no paid tier | Free $0; Growth $49/month, or $39/month billed yearly; Pro and Enterprise custom |
+| Traffic covered on free plan | No traffic limits | Up to 200k sessions/month |
+| Session replays on free plan | Recorded without a stated cap, kept 30 days | About 5% of sessions (max 10k) |
+| Heatmaps | Yes, data kept 9 months | Basic heatmaps on Free; zone-based on Growth |
+| Data history on free plan | Heatmaps 9 months, recordings 30 days | 1 month (13 months on Growth) |
+| Rage clicks, dead clicks, quick backs | Yes, built in | See Contentsquare's docs |
+| Surveys and feedback | Not part of Clarity | Basic surveys on Free (100 responses/month, 3 surveys) |
 
-The headline: Clarity is free and uncapped; Hotjar is more feature-rich but meters you. Neither runs experiments — that gap is where a CRO platform comes in, which we cover at the end.
+Sources: [Clarity FAQ](https://learn.microsoft.com/en-us/clarity/faq), [Clarity data retention](https://learn.microsoft.com/en-us/clarity/setup-and-installation/data-retention), [Contentsquare pricing](https://contentsquare.com/pricing/), [Contentsquare's Hotjar page](https://contentsquare.com/hotjar/).
+
+## What happened to Hotjar
+
+Hotjar is now part of Contentsquare. Contentsquare's Hotjar page says "it's no longer possible to create a new account on Hotjar", and hotjar.com/pricing now redirects to Contentsquare's pricing page. Hotjar's old free plan was capped at 35 sessions a day; that plan is gone for new users.
+
+If you already use Hotjar, Contentsquare's [migration page](https://contentsquare.com/hotjar/your-new-ai-powered-platform/) says:
+
+- You get 30 days to try Contentsquare alongside Hotjar, logging in with your Hotjar credentials.
+- After that, unless your account owner opts out by the deadline in the notification email, your Hotjar subscription ends and a Contentsquare Growth plan starts. The first charge is on your next renewal date.
+- Your existing Hotjar tracking code keeps working, so no re-tagging.
+- Hotjar stops collecting data and becomes read-only for 12 months, then the account and its data are deleted. Historical Hotjar data does not move to Contentsquare, so export what you need.
+
+So "Hotjar vs Clarity" in 2026 is really two questions: for a new site, Clarity vs Contentsquare Free; for a Hotjar customer, stay on the Contentsquare plan you are being moved to, or switch to Clarity.
 
 ## Where Microsoft Clarity wins
 
-**It never caps you.** This is the single biggest difference. Clarity records every session on your site with no daily or monthly limit, on a forever-free plan. For an Indian D2C brand doing 50,000 monthly sessions or a Bangalore SaaS startup with bursty launch-day traffic, this matters enormously. Hotjar's free Basic plan records roughly 35 sessions a day — you will hit that ceiling before lunch on any decent traffic day, and everything after is lost.
+**No traffic limits.** Microsoft says Clarity is "a free service forever. You never encounter traffic limits or are compelled to upgrade to a paid version." It also does no sampling. Contentsquare Free replays only about 5% of sessions, so on a small site you see few recordings.
 
-**Frustration signals are built in.** Clarity automatically surfaces rage clicks (repeated clicks in the same spot), dead clicks (clicks on things that are not actually clickable), excessive scrolling, and quick-backs. These are gold for CRO because they hand you a prioritised list of broken experiences without you watching hours of recordings. A dead click on a product image that looks like it should zoom is a fix you can ship today.
+**Longer free history.** Clarity keeps heatmap data for 9 months and recordings for 30 days. Contentsquare Free keeps 1 month of data.
 
-**It is genuinely DPDP-friendly.** Clarity masks form fields by default, tracks at session level rather than building user profiles, and supports a consent-mode API — which sits well with India's DPDP Act 2023 obligations. We cover the full free-and-compliant setup in our [Microsoft Clarity and Pulse CRO integration guide](https://pulsecro.com/blog/microsoft-clarity-pulse-cro-integration-2026).
+**Frustration signals built in.** Clarity flags rage clicks, dead clicks, excessive scrolling and quick backs, so you get a list of broken spots without watching hours of recordings.
 
-## Where Hotjar wins
+**Privacy controls.** Clarity masks the content of input boxes in every masking mode and has a consent API. Microsoft requires consent signals for visitors in the EEA, UK and Switzerland. Name Clarity in your privacy policy and check your own legal needs (for India, the DPDP Act). Our [Clarity and PulseCRO setup guide](/blog/microsoft-clarity-pulse-cro-integration-2026) covers the install.
 
-Be fair to Hotjar — it is a mature product and there are real reasons teams pick it.
+## Where Contentsquare (formerly Hotjar) wins
 
-**Surveys and feedback in the same tool.** Hotjar bundles on-page surveys, feedback widgets, and incoming-feedback polls alongside recordings. If you want to ask "what stopped you buying today?" right where the visitor is, and watch their session, Hotjar keeps both in one dashboard. Clarity has no survey feature at all.
+**Surveys in the same tool.** Contentsquare Free includes basic surveys and feedback widgets (100 responses a month, 3 surveys). Asking "what stopped you buying today?" next to the recordings is useful, and Clarity does not do it.
 
-**Polished session-recording UX.** Hotjar's recording player, tagging, and filtering are slightly more refined than Clarity's, and its funnel and conversion views are mature. Teams that live inside session recordings all day sometimes prefer the workflow.
+**More depth if you pay.** Growth adds zone-based heatmaps with engagement metrics, more replays (15% of sessions, min. 20k) and 13 months of data. Pro adds revenue metrics. For a funded team that wants one vendor for analytics and feedback, that is a real reason to pay.
 
-**Established integrations.** Hotjar has years of native integrations with tools like Slack, Jira, and various CDPs. Clarity's integration list is shorter, though it covers Google Analytics and the major essentials.
+**Easy for current Hotjar users.** The same tracking code keeps working, so moving to Contentsquare needs no developer.
 
-Who should genuinely pick Hotjar: a funded growth team that wants surveys plus recordings in one paid tool and does not mind paying $39–$200+/month. For almost everyone else in India and SEA, the free, uncapped option wins.
+## Which should you pick?
 
-## The pricing reality for Indian and SEA teams
+- **New site, small budget:** Microsoft Clarity. Free, no traffic limits, longer history.
+- **You want on-page surveys too:** Contentsquare Free, or Clarity plus a separate survey tool.
+- **Existing Hotjar customer:** decide before the opt-out deadline in your email. If you mainly used recordings and heatmaps, Clarity covers that for free; export your Hotjar data first either way.
 
-Here is the maths that decides most of these searches. As of June 2026, Hotjar's paid plans start around $39/month (~₹3,250) for Plus and climb to $213/month (~₹17,700) for Pro-tier session volumes. That is real money for a seed-stage Indian startup — comparable to the VWO pricing shock founders keep complaining about. Clarity costs ₹0 at any traffic level.
+## Heatmaps show the problem. They do not fix it.
 
-So the cost comparison is not "₹0 vs ₹3,250." It is: with the ₹3,250/month you would have spent on Hotjar, what else could move conversions? Behaviour analytics tells you *where* the problem is. It does not fix anything. The budget is better spent — or saved entirely — on the layer that actually changes the page and measures the lift.
+A heatmap is a diagnosis. It might show that most mobile visitors never reach your pricing table, or that people rage-click a badge that is not a link. Nothing changes until you test a fix and measure it.
 
-## Heatmaps tell you where to look — they do not fix anything
+That is where an experimentation tool comes in. [PulseCRO](https://pulsecro.com) runs A/B tests with a visual editor and exit-intent popups on its Free plan ($0, no card: 1 website, 1 live experience plus 1 heatmap, 10,000 events a month). It also has its own click heatmaps with dead/rage clicks and scroll maps, but no session recordings, so it pairs well with Clarity rather than replacing it.
 
-This is the part both Clarity and Hotjar leave out of their marketing. A heatmap is a diagnosis, not a cure. It might show you that most mobile visitors never scroll to your pricing table, or that everyone rage-clicks a non-clickable badge. Knowing that changes nothing until you *test* a fix and measure whether conversions actually improve.
+![Choosing a heatmap in the new-experience picker (PulseCRO, demo data)](/help/images/run-a-heatmap-1.webp)
 
-That is the role of a CRO platform. [Pulse CRO](https://pulsecro.com) runs A/B tests with a visual editor — no developer needed — and ships exit-intent popups free on every plan. The 2026 workflow that works:
+A simple workflow:
 
-1. **Clarity (free)** records sessions and surfaces a rage click on your mobile checkout button.
-2. **You form a hypothesis:** the button is too small and too far down.
-3. **Pulse CRO (free A/B testing)** lets you build a variant with a larger, sticky button in the visual editor and split traffic 50/50.
-4. **You measure the lift** with full Bayesian and frequentist significance — free on all plans. If you want to plan the test properly first, the [A/B test duration calculator](https://pulsecro.com/tools/ab-test-duration-calculator/) tells you how long to run it before you peek.
+1. **Clarity** shows rage clicks on your mobile checkout button.
+2. **Hypothesis:** the button is too small and too far down.
+3. **PulseCRO** builds a variant with a larger, sticky button in the visual editor and splits traffic.
+4. **Results** show the conversion rate per version with a range and the probability each version is best, and warn you when there is not enough data yet.
 
-Clarity sees the problem. Pulse CRO fixes it and proves the fix worked. They are complementary, not competing — exactly like a heatmap and an A/B test are complementary, a point we expand on in [heatmaps vs session recording](https://pulsecro.com/blog/heatmap-vs-session-recording).
-
-## The honest recommendation
-
-For most Indian and SEA startups in 2026: **use Microsoft Clarity.** It is free, uncapped, DPDP-friendly, and its frustration signals hand you a ready-made fix list. Save the Hotjar money.
-
-Pick Hotjar only if you specifically need on-page surveys plus recordings in one paid tool and you have the budget for it.
-
-And whichever heatmap tool you choose, pair it with an experimentation layer — because seeing the problem is half the job. If you want to estimate what fixing it is worth before you start, run your numbers through the free [conversion rate calculator](https://pulsecro.com/tools/conversion-rate-calculator/) and you will usually find the business case writes itself.
-
-See where your visitors actually click — then test a fix and prove the lift, free at [pulsecro.com](https://pulsecro.com).
+To set up a PulseCRO heatmap next to Clarity, see [how to run a heatmap](/help/run-a-heatmap/). For the difference between the two kinds of data, read [heatmaps vs session recording](/blog/heatmap-vs-session-recording).

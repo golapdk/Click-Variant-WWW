@@ -1,150 +1,136 @@
 ---
-title: "Hotjar Alternative India: Best Heatmap Tools for Indian Startups in 2026"
-description: "Looking for a Hotjar alternative for your Indian startup? Compare the best heatmap and session recording tools with honest INR pricing."
+title: "Hotjar Alternative India: Heatmap Tools for Indian Startups After the Contentsquare Move"
+seoTitle: "Hotjar Alternative in India: 4 Options Compared (2026)"
+description: "Hotjar no longer takes new sign-ups. Compare Microsoft Clarity, PostHog and PulseCRO for Indian startups: free plans, INR prices and where data is stored."
 pubDate: 2026-04-19
+updatedDate: 2026-12-08
 author: "PulseCRO Team"
 tags: ["hotjar alternative india", "heatmap tool india", "best heatmap tool 2026", "session recording tool india", "CRO tool india"]
 image: /blog/images/hotjar-alternative-india.webp
 imageAlt: "Hotjar Alternative India: Best Heatmap Tools for Indian Startups in 2026"
 faqs:
-  - q: "Is Hotjar free for Indian startups?"
-    a: "As of April 2026, Hotjar's free plan had limited sessions (35/day) and no heatmaps. For meaningful heatmap data, most Indian startups need the Business plan at $99/month (₹9,188/month) — which is expensive for early-stage teams."
+  - q: "Can I still sign up for Hotjar in India?"
+    a: "No. Hotjar is now part of Contentsquare, and Contentsquare's Hotjar page says it is no longer possible to create a new Hotjar account. New users are pointed to Contentsquare's free plan instead (checked December 2026)."
+  - q: "Is there a free Hotjar alternative?"
+    a: "Yes. Microsoft Clarity is free with no traffic limits and includes heatmaps and session recordings. Contentsquare also has a free plan (up to 200k sessions/month, replays on 5% of sessions, 1 month of data). PulseCRO's free plan includes 1 heatmap plus 1 live A/B test or popup, 10,000 events/month, no card needed (all checked December 2026)."
   - q: "What is the cheapest heatmap tool for Indian startups?"
-    a: "PulseCRO includes heatmap experiments on all plans — including the free plan (1 heatmap, 10,000 heatmap clicks/month). You install the script tag once and run heatmaps alongside your tests. At $20/month (₹1,856/month) for Pro, it's the most affordable option that bundles heatmaps with full A/B testing."
+    a: "Microsoft Clarity costs nothing. If you also want A/B tests and popups in the same tool, PulseCRO Pro is $20/month (₹1,856) and PulseCRO Free is $0 forever with 1 heatmap and 1 live experience."
   - q: "Does PulseCRO work with Shopify?"
-    a: "Yes. PulseCRO's script tag can be added to any Shopify store's theme.liquid file. Heatmap experiments and A/B tests work on all Shopify pages including product pages, collection pages, and the cart."
+    a: "Yes. PulseCRO uses one snippet that works on Shopify, WordPress, Webflow, Wix and custom sites, or you can add it through Google Tag Manager."
   - q: "Can I use a heatmap tool without a developer?"
-    a: "Yes. PulseCRO's heatmap experiment type requires only a one-time script tag install (5 minutes, any developer or Shopify admin can do it). After setup, you create and launch heatmap experiments from the visual dashboard — no code required."
-seoTitle: "Hotjar Alternatives for Indian Startups (2026)"
+    a: "Yes. With PulseCRO you add the snippet once (or through Google Tag Manager), then create heatmaps, popups and A/B tests from the dashboard. The A/B test visual editor is on the Free plan."
 ---
 
-# Hotjar Alternative India: Best Heatmap Tools for Indian Startups in 2026
+# Hotjar Alternative India: Heatmap Tools for Indian Startups After the Contentsquare Move
 
-Hotjar built the heatmap category. But for Indian startups and D2C brands in 2026, the pricing story has changed — and cheaper, more capable alternatives exist.
-
-Here's the honest comparison.
+Hotjar is now part of Contentsquare and no longer accepts new accounts, so if you are in India and want heatmaps today, these are the realistic options: **Microsoft Clarity** (free, no traffic limits, heatmaps plus session recordings), **Contentsquare's own free plan** (the official Hotjar successor), **PostHog** (developer-led analytics with replays, heatmaps and A/B tests, generous free tier) and **PulseCRO** (click and scroll heatmaps bundled with A/B tests and popups, ₹1,856/month for Pro, servers in Bangalore). The details, prices and trade-offs are below.
 
 ---
 
-## Why Indian Startups Are Looking for Hotjar Alternatives
+## What happened to Hotjar
 
-**Hotjar's pricing reality for India (as of April 2026):**
+Contentsquare's [Hotjar page](https://contentsquare.com/hotjar/) says: "Hotjar is now part of Contentsquare" and "It's no longer possible to create a new account on Hotjar." The old hotjar.com pricing page now redirects to Contentsquare's pricing.
 
-- Free plan: 35 sessions/day, no heatmaps
-- Business plan: $99/month (₹9,188/month) — just for heatmaps and session recording
-- Scale plan: $213/month (₹17,700/month)
+Contentsquare's Experience Analytics plans (checked December 2026):
 
-For a seed-stage Indian startup running 50,000–100,000 sessions/month, Hotjar Business costs ₹1 lakh/year for heatmaps alone. That's before any A/B testing tool.
+- **Free:** $0, up to 200k sessions/month, replays on 5% of sessions (max 10k), heatmaps, basic surveys, 1 month of data, 1 project.
+- **Growth:** $49/month, or $39/month billed yearly (about ₹4,550 or ₹3,620 at ₹92.8/$), 15% replay capture, 13 months of data, 3 projects.
+- **Pro and Enterprise:** custom quotes.
 
-The second issue: Hotjar is heatmap-and-recording only. To run A/B tests, you need a separate tool (VWO, Optimizely, PulseCRO). Most Indian startups end up paying for two tools.
+If you liked Hotjar, the Contentsquare Free plan is the closest like-for-like replacement. The catch for small teams: only 1 month of data and replays on a small share of sessions.
 
-The closest free, uncapped rival to Hotjar is Microsoft Clarity — we break down the head-to-head in [Microsoft Clarity vs Hotjar](https://pulsecro.com/blog/microsoft-clarity-vs-hotjar-2026), and for the full ₹0 toolkit see the [best free CRO tools for Indian startups](https://pulsecro.com/blog/best-free-cro-tools-india-2026).
+Like Hotjar, Contentsquare and Clarity do not run A/B tests, so most startups end up pairing a heatmap tool with a separate testing tool.
+
+For a deeper head-to-head of the two best-known options, see [Microsoft Clarity vs Hotjar](https://pulsecro.com/blog/microsoft-clarity-vs-hotjar-2026). For a full ₹0 toolkit, see the [best free CRO tools for Indian startups](https://pulsecro.com/blog/best-free-cro-tools-india-2026).
 
 ---
 
 ## The Best Hotjar Alternatives for Indian Startups
 
-### 1. PulseCRO — Best Value (Heatmaps + A/B Testing Bundled)
+### 1. Microsoft Clarity: best free option
 
-**Price:** Free plan available. Pro: $20/month (₹1,856/month)
+**Price:** Free, no traffic limits (checked December 2026)
 
-**What it does:** PulseCRO bundles heatmap experiments with full A/B testing in one tool. You don't pay separately for heatmaps.
+**Good at:** Heatmaps and session recordings at no cost, with no sampling. Clarity flags rage clicks, dead clicks and excessive scrolling, and it can connect to Google Analytics 4.
 
-- Heatmap experiment type: tracks all clicks on any page, no session limit
-- A/B test, redirect, banner, exit-intent popup, and popup template experiments in the same dashboard
-- Visual editor — no developer needed for experiments after initial setup
-- Full analytics: click distribution, statistical significance, conversion tracking
+**Data retention:** Recordings are kept 30 days; heatmap data and favourited or labelled recordings are kept 9 months ([Microsoft docs](https://learn.microsoft.com/en-us/clarity/setup-and-installation/data-retention)).
 
-**Best for:** Indian SaaS startups, D2C Shopify brands, any team that wants both heatmaps and A/B testing without paying for two tools.
+**Data location:** Microsoft's FAQ says data is stored in the Microsoft Azure cloud; it does not name an Indian region.
 
-**Limitation:** Session recording (video replay) is not included — PulseCRO captures click heatmaps, not full screen recordings. If video replay is a must-have, combine with Microsoft Clarity (free).
+**Limitation:** No A/B testing or popups.
 
 ---
 
-### 2. Microsoft Clarity — Best Free Option (Session Recording Only)
+### 2. PostHog: best for developer-led teams
 
-**Price:** Free (no limits)
+**Price:** Free each month for 1M analytics events and 5,000 session recordings; after that, usage pricing starting at $0.00005 per event and $0.005 per recording (checked December 2026).
 
-**What it does:** Hotjar-style heatmaps and full session recordings. Unlimited sessions, unlimited recordings. No A/B testing.
+**Good at:** Product analytics, session replay, feature flags and A/B tests in one place. Heatmaps include clicks, dead clicks, rage clicks and scroll depth.
 
-- Click maps, scroll maps, session replay
-- Dead clicks and rage clicks detection
-- Google Analytics 4 integration
+**Limitations:** On the free plan, PostHog collects heatmap data for up to 3 pages you choose, and viewing heatmaps from the toolbar needs a pay-as-you-go plan. It has a no-code web experiment editor, but PostHog's docs say it suits small text or style changes and is a poor fit for React, Vue or Angular single-page apps. Most experiments are set up by developers in code.
 
-**Best for:** Teams that need session recording on a zero budget. Works well alongside PulseCRO (heatmap + A/B testing from PulseCRO, video replay from Clarity).
-
-**Limitation:** No A/B testing. Data can lag 24–48 hours.
+**Data location:** PostHog Cloud runs in the US (Virginia) or the EU (Frankfurt); you pick at signup. A self-hosted option exists.
 
 ---
 
-### 3. PostHog — Best for Developer-Led Teams
+### 3. PulseCRO: heatmaps plus A/B tests and popups in one tool
 
-**Price:** Free up to 1M events/month. Paid from $0.00045/event (as of April 2026)
+**Price:** Free $0 forever (no card). Pro $20/month (₹1,856), 14-day free trial, no card. Pro Plus $99/month (₹9,188).
 
-**What it does:** Product analytics, session recording, feature flags, and A/B testing for developer-first teams.
+**What you get:**
 
-- Full session recording, heatmaps, and A/B testing
-- Requires developers to instrument — not visual/no-code
-- Open source self-hosted option available
+- Click heatmaps with dead and rage clicks, plus scroll maps
+- A/B tests with a visual editor (Free); redirect tests, audience targeting and scheduling (Pro)
+- Exit-intent popups (Free), other popups, slide-ins, banners (Pro) and inline lead forms with field-by-field drop-off
+- Results with conversion rate per version, probability each version is best, and a "not enough data yet" warning
+- One snippet for Shopify, WordPress, Webflow, Wix or custom code, or Google Tag Manager
+- No cookies set by the script; works with consent banners and Google Consent Mode
 
-**Best for:** Engineering-led teams who already use PostHog for product analytics. Not suitable for marketing teams or non-technical users.
+**Plan limits:** Free covers 1 website, 1 live experience + 1 heatmap, 10,000 events/month. Pro covers 5 websites, 20 live experiences + 1 heatmap, 200,000 events/month, 5 team members.
 
-**Limitation:** No visual editor. Every experiment requires developer involvement.
+**Data location:** DigitalOcean servers in Bangalore, India, behind Cloudflare. Built in Guwahati, Assam.
 
----
+**Limitation:** No session recordings. If you need video replay, add Microsoft Clarity alongside it.
 
-### 4. Smartlook — Best for Mobile Apps + Web
+![Choosing a heatmap in the new-experience picker (PulseCRO, demo data)](/help/images/run-a-heatmap-1.webp)
 
-**Price:** Free plan (3,000 sessions/month). Pro from $55/month (₹4,600/month), as of April 2026
-
-**What it does:** Session recording for both web and mobile apps. Heatmaps, funnels, and basic analytics.
-
-**Best for:** Companies with both a mobile app and a website who want session recording across both. No A/B testing included.
-
----
-
-## Comparison Table — Hotjar vs Alternatives (India-Relevant Pricing)
-
-Competitor prices as of April 2026.
-
-| Tool | Price (India) | Heatmaps | Session Recording | A/B Testing | Visual Editor |
-|------|--------------|----------|-------------------|-------------|---------------|
-| Hotjar Business | ₹9,188/month | ✅ | ✅ | ❌ | ❌ |
-| **PulseCRO Pro** | **₹1,856/month** | **✅** | **❌** | **✅** | **✅** |
-| Microsoft Clarity | Free | ✅ | ✅ | ❌ | ❌ |
-| PostHog | Free (1M events) | ✅ | ✅ | ✅ | ❌ |
-| Smartlook Pro | ₹4,600/month | ✅ | ✅ | ❌ | ❌ |
+Step-by-step setup: [how to run a heatmap](/help/run-a-heatmap/).
 
 ---
 
-## The Recommended Setup for Indian Startups
+### A note on Smartlook
 
-**Budget setup (₹0/month):**
-- Microsoft Clarity for heatmaps + session recording (free, unlimited)
-- PulseCRO free plan for A/B testing + exit-intent popups
-
-**Growth setup (₹1,856/month):**
-- PulseCRO Pro for heatmaps + A/B testing + popup templates + all experiment types
-- Microsoft Clarity for session recording (optional addition)
-
-This setup costs less than one month of Hotjar Business and gives you significantly more — full A/B testing capabilities on top of heatmap data.
+Smartlook used to be a common pick here. Its own site says End of Sale took effect on 31 May 2026 (no new subscriptions) and the platform will be shut down on 30 September 2027, with Splunk's Digital Experience Analytics as the replacement. We no longer recommend it for new setups.
 
 ---
 
-## Why PulseCRO Heatmaps Work Differently
+## Comparison Table
 
-Unlike Hotjar's heatmaps, PulseCRO heatmaps are experiment-linked. You don't just see where people click on a page — you see where they click *in the context of an A/B test*.
+Prices checked December 2026. INR shown at ₹92.8/$ where the vendor lists only USD.
 
-Example: You run an A/B test on your pricing page (variant A: "Start Free Trial" vs variant B: "See Pricing First"). The PulseCRO heatmap shows you click distribution for each variant separately. You see not just *what* they clicked — you see *what they clicked on the variant that converted better*.
+| Tool | Lowest paid price | Free plan | Heatmaps | Session recording | A/B testing | Data location |
+|------|------------------|-----------|----------|-------------------|-------------|---------------|
+| Contentsquare (ex-Hotjar) | $39/month billed yearly (≈₹3,620) | Yes, 200k sessions, 1 month data | ✅ | ✅ (5% of sessions on Free) | ❌ | See Contentsquare's privacy page |
+| Microsoft Clarity | Free only | Yes, no traffic limits | ✅ | ✅ | ❌ | Microsoft Azure |
+| PostHog | Usage-based | Yes, 1M events + 5,000 recordings | ✅ (3 pages on Free) | ✅ | ✅ | US or EU |
+| **PulseCRO** | **₹1,856/month** | **Yes, 1 heatmap + 1 experience** | **✅** | **❌** | **✅** | **Bangalore, India** |
 
-This closes the gap between "what are users doing" and "which version should I ship."
+---
+
+## A Sensible Setup for Indian Startups
+
+**₹0/month:**
+- Microsoft Clarity for heatmaps and session recordings
+- PulseCRO Free for one A/B test or exit-intent popup at a time
+
+**₹1,856/month:**
+- PulseCRO Pro for heatmaps, up to 20 live A/B tests and popups, redirect tests and targeting
+- Microsoft Clarity for session recordings (free)
 
 ---
 
 ## Bottom Line
 
-If you need Hotjar specifically for session recording (video replay), use Microsoft Clarity — it's free and has no meaningful limitations for most Indian startup use cases.
-
-If you need heatmaps + A/B testing in one tool without paying for two platforms, PulseCRO Pro at ₹1,856/month is the clear answer.
+If you only need session recordings and heatmaps, start with Microsoft Clarity: it is free and has no traffic limits. If you want the Hotjar experience specifically, Contentsquare's free plan is its official successor. If your engineers own analytics, PostHog is strong. If you want heatmaps, A/B tests and popups in one tool, with servers in India, try PulseCRO.
 
 [Start PulseCRO free →](https://pulsecro.com)

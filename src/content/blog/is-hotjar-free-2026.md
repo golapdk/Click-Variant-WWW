@@ -1,87 +1,87 @@
 ---
-title: "Is Hotjar Free in 2026? The Honest Answer After the Module Split"
-description: "Hotjar's free tier still exists, but not the way it used to. What the Contentsquare module split actually did to the free plan, and what replaces it."
+title: "Is Hotjar Free in 2026? What Changed, and the Free Alternatives"
+description: "No: you can't create a new Hotjar account in 2026. What Contentsquare's free plan includes, what existing Hotjar users must export, and free alternatives."
 pubDate: 2026-09-21
+updatedDate: 2026-12-08
 author: "Pulse CRO Team"
 tags: ["hotjar", "heatmaps", "cro tools", "pricing"]
 faqs:
   - q: "Is Hotjar still free in 2026?"
-    a: "There are still free tiers, but not one free Hotjar. Since the Contentsquare merger the product has been split into three separately-packaged lines — Experience Analytics, Voice of Customer and Product Analytics — each with its own tiering. What used to be one free plan covering heatmaps, recordings and surveys is now spread across products that are priced separately."
-  - q: "Can I still sign up for standalone Hotjar?"
-    a: "No. Standalone Hotjar signups have closed. New users go through Contentsquare's packaging, and existing Hotjar customers have been migrating through 2026 on roughly 30-day notices."
-  - q: "What is the best free alternative to Hotjar?"
-    a: "Microsoft Clarity for heatmaps and session recordings — it is genuinely free with no session cap, not a trial. For A/B testing and popups alongside it, Pulse CRO's free plan covers those. Running Clarity plus a testing tool is the common replacement for what one Hotjar plan used to do."
+    a: "Not for new users. Hotjar is now part of Contentsquare and it is no longer possible to create a new Hotjar account; hotjar.com redirects to Contentsquare. The replacement is Contentsquare's Free plan: $0, up to 200k sessions a month, session replay on 5% of sessions (max 10k), basic heatmaps, basic surveys, 1 month of data and 1 project (checked December 2026)."
+  - q: "Can I still sign up for Hotjar?"
+    a: "No. Contentsquare's Hotjar page says it is no longer possible to create a new account on Hotjar, and new users are sent to Contentsquare's free plan instead."
+  - q: "What happens to existing Hotjar customers?"
+    a: "Contentsquare's page for Hotjar customers says a Contentsquare account is created for you, you get 30 days alongside Hotjar, then the Contentsquare Growth plan activates (first charge at your next renewal) unless your account owner opts out by the deadline in the notification email. Your Hotjar tracking code keeps working. Hotjar then becomes read-only for 12 months and is permanently deleted after that."
   - q: "Will my Hotjar data transfer to Contentsquare?"
-    a: "Transfer terms vary by account and historical data is not guaranteed to carry over in a form you can query later. Export your heatmap screenshots, key recordings and survey CSVs before your cutover date, and treat anything not exported as gone."
+    a: "No. Contentsquare says historical Hotjar analytics data (heatmaps, recordings, funnels, dashboards, saved analyses) does not move to Contentsquare. Export what you need before the 12-month read-only period ends."
+  - q: "What is the best free alternative to Hotjar?"
+    a: "Microsoft Clarity for heatmaps and session recordings: Microsoft says it is free forever with no traffic limits and no sampling. Recordings are kept 30 days, heatmap data 9 months. It does not run A/B tests or popups; a tool like PulseCRO's free plan can cover those."
   - q: "How much does Contentsquare cost for a small business?"
-    a: "There is no single published number, which is itself the answer. Pricing is packaged per module and typically quoted rather than listed, so a team that used one Hotjar plan can end up evaluating two or three separate line items. Get a written quote covering every module you actually use before committing."
-seoTitle: "Is Hotjar Free in 2026? The Honest Answer"
+    a: "Contentsquare has a Free plan at $0. Its Growth plan is listed at $49/month, or $39/month billed yearly (the page says yearly saves 20%), with 13 months of data. Pro and Enterprise are custom-quoted (checked December 2026)."
+seoTitle: "Is Hotjar Free in 2026? No New Accounts + Free Options"
 ---
 
-"Is Hotjar free?" used to have a one-word answer. It now has a paragraph, and the paragraph is the point.
+**No, not for new users.** Hotjar is now part of Contentsquare, and [Contentsquare says](https://contentsquare.com/hotjar/) it is no longer possible to create a new Hotjar account; hotjar.com now redirects there. The free replacement is **Contentsquare Free**: $0, up to 200k sessions a month, session replay on 5% of them (max 10k), basic heatmaps and surveys, 1 month of data, 1 project (checked December 2026). If you already use Hotjar, you get 30 days alongside a new Contentsquare account, then Hotjar goes read-only for 12 months and is deleted, and **your Hotjar history does not move over**, so export it. Fully free alternatives: **Microsoft Clarity** (heatmaps and recordings, no traffic limits) and **PulseCRO Free** (heatmaps, A/B tests and popups, no recordings).
 
-Since the Contentsquare merger completed, standalone Hotjar signups have closed and the product has been split across **three separately-packaged lines**: Experience Analytics, Voice of Customer, and Product Analytics. Existing customers have been migrating through 2026 on roughly 30-day notices.
+## What changed
 
-So: free tiers exist. One free Hotjar does not.
+Hotjar merged into Contentsquare. On Contentsquare's [Hotjar page](https://contentsquare.com/hotjar/), the old Hotjar free plan is shown at 35 sessions a day and 20 survey responses a month, next to Contentsquare Free at 200k sessions a month and 100 survey responses. Both hotjar.com and hotjar.com/pricing now redirect to Contentsquare.
 
-## What actually changed
+So the question is no longer "is Hotjar free?" but "is Contentsquare Free enough for me?"
 
-The old Hotjar free plan was a single thing. Heatmaps, session recordings and surveys, one signup, one limit to understand, one bill if you outgrew it.
+## Contentsquare's plans (checked December 2026)
 
-The module split breaks that apart along product lines rather than along what a small team actually does in a day. Heatmaps and recordings live in one place. Survey and feedback tooling lives in another. Product analytics is a third. If your workflow was "look at a heatmap, watch three recordings, read the exit survey" — a completely ordinary CRO workflow — you are now touching what the vendor treats as separate products.
+From [contentsquare.com/pricing](https://contentsquare.com/pricing/):
 
-The practical consequence for a small team is not that everything costs more immediately. It is that **the question "what am I paying for?" got harder to answer**, and questions that get harder to answer tend to get answered badly at renewal.
+| Plan | Price | Sessions | Replay | Data access |
+|---|---|---|---|---|
+| Free | $0 forever | Up to 200k/month | 5% of sessions (max 10k) | 1 month |
+| Growth | $49/month, or $39/month billed yearly | 7k to 240k+/month | 15% of sessions (min 20k) | 13 months |
+| Pro | Custom quote | 1m to unlimited | Up to 100% | 13 months |
+| Enterprise | Custom quote | 1m to unlimited | Up to 100% | 13 months |
 
-## The export deadline is the urgent part
+Free includes basic heatmaps and basic surveys (100 responses a month, 3 feedback widgets and surveys) on 1 project. It is a generous free tier on session count. The main limits are one month of data and recordings on only a small share of sessions.
 
-If you are inside a migration window, the pricing question is genuinely second. The first question has a deadline.
+## If you already use Hotjar
 
-Transfer terms vary by account, and historical data is not guaranteed to carry over in a form you can query later. Before your cutover date:
+Contentsquare's [page for Hotjar customers](https://contentsquare.com/hotjar/your-new-ai-powered-platform/) says:
 
-- **Export heatmap screenshots** for every page you actually reference
-- **Download key session recordings** — the ones you cite in decks or docs
-- **Pull survey results as CSV**
-- **Write down what you were tracking and why**, because the configuration is as easy to lose as the data
+- A Contentsquare account is created for you, and your existing Hotjar tracking code sends data to it. No re-tagging.
+- You get **30 days** with both. Then the **Contentsquare Growth plan activates**, your Hotjar subscription ends, and the first Contentsquare charge is on your next renewal date, unless your account owner opts out by the deadline in the notification email.
+- Hotjar stops collecting and becomes **read-only for 12 months**, then the account and its data are **permanently deleted**.
+- **Historical Hotjar data does not move to Contentsquare**: heatmaps, recordings, funnels, dashboards and saved analyses.
 
-Treat anything not exported as gone. This is the irreversible half of the decision and it is the half most "Hotjar alternatives" articles skip entirely — they are written to rank for a shopping query, not to help you keep your data.
+That page is written for paying customers. It does not say how free Hotjar accounts are handled, so check your notification email.
 
-We wrote the full sequence up in the [Hotjar to Contentsquare 30-day migration plan](/blog/hotjar-contentsquare-migration-guide/) if you are mid-window right now.
+Whatever plan you are on, before your read-only period ends:
 
-## What replaces a free Hotjar
+- **Save heatmap screenshots** for the pages you actually reference
+- **Download key recordings**, the ones cited in decks or docs
+- **Export survey results as CSV**
+- **Write down what you were tracking and why**; the setup is as easy to lose as the data
 
-Be specific about which Hotjar you were using, because the answer differs.
+The step-by-step version is in our [Hotjar to Contentsquare migration plan](/blog/hotjar-contentsquare-migration-guide/).
 
-**If you used heatmaps and recordings:** **Microsoft Clarity** is free, genuinely free, with no session cap and no trial clock. It is the single most-recommended replacement in this category and for good reason. It does not do A/B testing, and it is not trying to.
+## Free alternatives to Hotjar
 
-**If you used surveys and feedback:** the free options thin out considerably here. This is the module most likely to become a real line item, and worth deciding whether you used it enough to pay for.
+**Microsoft Clarity (heatmaps + recordings).** Microsoft's [FAQ](https://learn.microsoft.com/en-us/clarity/faq) says Clarity is "a free service forever" with no traffic limits and no sampling. Recordings are kept 30 days; heatmap data and labelled or favorited recordings are kept 9 months ([data retention](https://learn.microsoft.com/en-us/clarity/setup-and-installation/data-retention)). For watching what people do, it is the strongest free option. It does not run A/B tests or popups.
 
-**If you used Hotjar as your whole CRO stack:** you were always using a diagnosis tool as if it were a full stack. Hotjar told you *where* people struggled; it never tested a fix. The common replacement is two free things rather than one paid thing — Clarity for diagnosis, plus a testing tool for the fix.
+**Contentsquare Free.** If you liked Hotjar's surveys and want them in the same tool as heatmaps, this is the closest thing to the old free plan. Watch the 1-month data limit.
 
-That second half is where Pulse CRO fits. Click heatmaps, A/B testing, exit-intent popups and inline lead forms are all on the free plan; Pro is **₹1,856/month** flat with no traffic meter. What we do not have: session recording. We deliberately do not build it, because Clarity gives it away and our published advice is to run both.
+**PulseCRO Free (heatmaps + testing).** Heatmaps tell you *where* people struggle; they don't test a fix. That's the part PulseCRO covers. The Free plan is $0 forever with no card: 1 website, 1 live experience plus 1 heatmap, 10,000 events a month, 1 team member. You get click heatmaps with dead and rage clicks, scroll maps, A/B tests with a visual editor, and exit-intent popups. **PulseCRO has no session recordings**, so many teams run it next to Clarity. Pro is $20/month (₹1,856) for 5 websites, 20 live experiences and 200,000 events, with a 14-day free trial.
 
-## The pattern worth noticing
+![Choosing a heatmap in the new-experience picker (PulseCRO, demo data)](/help/images/run-a-heatmap-1.webp)
 
-The Hotjar split is not an isolated repackaging. In eighteen months:
+Setting one up takes a few minutes: [how to run a heatmap](/help/run-a-heatmap/).
 
-- **Google Optimize** shut down entirely
-- **VWO** changed its pricing and packaging, and [its free Starter plan was discontinued](/blog/vwo-free-plan-discontinued-alternatives-2026/)
-- **Hotjar** became three Contentsquare modules
-- **Statsig** was acquired by OpenAI
+## A common free setup
 
-Four vendors, four different mechanisms, one direction: fewer free tiers, more modules, less published pricing. The [consolidation ledger](/blog/experimentation-platform-consolidation-2026/) has the full version.
+- **See the problem:** Clarity (recordings, heatmaps) or Contentsquare Free
+- **Test the fix:** an A/B testing tool such as PulseCRO Free
+- **Keep your own record:** test names, hypotheses, dates and outcomes in a spreadsheet you own, so the next vendor change can't take your history. [Check whether a tool lets you export](/blog/ab-testing-tool-data-export/) before you sign.
 
-The only tool in this category whose ownership has not changed is **GrowthBook** — which is open-source. That is not a coincidence. Free tiers are the first thing removed when a category consolidates, because they are the cheapest cost to cut and the customers using them have the least bargaining power.
-
-## What to do about it, generally
-
-Whatever you pick next, two habits protect you from the next round:
-
-**Keep your own record.** Test names, hypotheses, dates, outcomes, in a spreadsheet you own. Whatever tool you use, that file should be yours. It is the difference between owning a track record and renting one, and it survives any merger. [Whether your tool lets you export at all](/blog/ab-testing-tool-data-export/) is worth checking before you sign, not at renewal.
-
-**Prefer published pricing.** Not because published is always cheaper — it frequently is not — but because a vendor that publishes a price has committed to a number in public, and a vendor that has stopped publishing has decided the number needs a conversation first.
+Hotjar isn't the only free tier to change: VWO's free Starter plan was also [discontinued](/blog/vwo-free-plan-discontinued-alternatives-2026/).
 
 ## The short answer
 
-Hotjar is not free the way it was, standalone signups are closed, and your old plan now spans products that are priced separately.
-
-If you only need heatmaps and recordings, Microsoft Clarity is free and good. If you need to test the fixes you find, pair it with something that runs experiments. And whichever way you go, export your history this week — that part has a deadline and no undo.
+You can't sign up for Hotjar in 2026. Contentsquare Free is the official replacement, Microsoft Clarity is the fully free option for heatmaps and recordings, and if you're an existing Hotjar customer, export your data before the read-only period ends.
