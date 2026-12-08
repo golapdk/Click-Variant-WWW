@@ -288,6 +288,16 @@ Every commercial experimentation vendor serving the small and mid-market end of 
 - [WordPress A/B Testing in 2 Minutes](https://pulsecro.com/blog/wordpress-ab-testing/)
 - [Free Heatmaps: How to Read Them](https://pulsecro.com/blog/how-to-read-a-heatmap/)
 
+- [Test Fit Advice for Shoppers Between Sizes](https://pulsecro.com/blog/between-sizes-fit-advice-test/)
+
+- [How to Test Gift Wrap in a Multi-Item Cart](https://pulsecro.com/blog/gift-wrap-cart-test/)
+
+- [Test an In-Stock Size Filter on a Fashion Store](https://pulsecro.com/blog/in-stock-size-filter-test/)
+
+- [How to Test Preorder Messaging in a Mixed Cart](https://pulsecro.com/blog/mixed-cart-preorder-test/)
+
+- [Test a Monogram Preview Before Personalised Checkout](https://pulsecro.com/blog/monogram-preview-test/)
+
 ## Contact
 
 - Support: support@pulsecro.com
