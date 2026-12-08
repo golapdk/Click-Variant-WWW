@@ -3,6 +3,7 @@ import Layout from '../layouts/Layout.astro';
 import Navbar from '../components/Navbar.astro';
 import CTASection from '../components/CTASection.astro';
 import Footer from '../components/Footer.astro';
+import { planSlug } from '../lib/plan-cta.mjs';
 
 // Structured data built after faqItems and plan data are defined — see bottom of frontmatter
 
@@ -354,7 +355,7 @@ import CompareTable from '../components/CompareTable.astro';
                   <p class="text-xs text-gray-500">No credit card · No time limit</p>
                 )}
 
-                <a href={`https://app.pulsecro.com/auth/sign-up?${plan.name === 'Pro' ? 'plan=pro&' : ''}utm_source=site&utm_medium=pricing`} class={`mt-5 block w-full text-center py-3 text-sm font-semibold rounded-xl transition-all ${plan.ctaStyle}`}>
+                <a href={`https://app.pulsecro.com/auth/sign-up?${plan.name === 'Pro' ? 'plan=pro&' : ''}utm_source=site&utm_medium=pricing`} data-pcro-plan={planSlug(plan.name)} class={`mt-5 block w-full text-center py-3 text-sm font-semibold rounded-xl transition-all ${plan.ctaStyle}`}>
                   {plan.cta}
                 </a>
               </div>
