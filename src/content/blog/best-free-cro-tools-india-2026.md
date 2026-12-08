@@ -1,73 +1,76 @@
 ---
-title: "7 Best Free CRO Tools for Indian Startups (2026)"
-description: "The best free CRO tools for Indian startups in 2026 — heatmaps, A/B testing, exit-intent popups and analytics that genuinely cost ₹0, with no hidden caps."
+title: "6 Best Free CRO Tools for Indian Startups (2026)"
+seoTitle: "Best Free CRO Tools in India (2026): 6 That Cost ₹0"
+description: "Six free CRO tools checked in December 2026: Clarity, GA4, PostHog, Contentsquare Free, PulseCRO. What each free plan includes and its limits."
 pubDate: 2026-06-24
+updatedDate: 2026-12-08
 author: "PulseCRO Team"
 tags: ["best free cro tool india", "free ab testing tool", "free heatmap tool india", "cro saas india", "conversion rate optimization india"]
 faqs:
-  - q: "Can you actually run CRO for free in India, or do free tools cripple you?"
-    a: "You can run a genuinely useful CRO programme for ₹0 in 2026. The combination of Microsoft Clarity (unlimited free behaviour analytics) and Pulse CRO's free plan (A/B testing, exit-intent popups, heatmaps, and full statistical significance) covers diagnosis, testing, and lead recovery without spending a rupee. The catch with most 'free' CRO tools is hidden caps — Hotjar limits daily sessions, some A/B tools paywall the statistics. The tools in this list either have no cap or keep the insights free, which is what matters for a budget-conscious Indian startup."
+  - q: "Can you actually run CRO for free in India?"
+    a: "Yes. Microsoft Clarity is free with no traffic limits and gives you heatmaps, session recordings and rage/dead click signals. Google Analytics 4 is free for traffic and funnel data. For testing, PulseCRO's free plan runs one live A/B test or popup on one website (10,000 events a month), and PostHog's free tier includes 1 million feature flag and experiment requests a month. The limits are real, so pick tools by what you need to do next: see the problem, or test a fix."
   - q: "What is the best free A/B testing tool for an Indian startup?"
-    a: "Pulse CRO's free plan is the strongest fit for most Indian startups because it does not gate insights. You get A/B tests with a visual editor, full Bayesian and frequentist significance, the declare-winner workflow, exit-intent popups, and heatmaps — all free, with no developer required for each test. Export, share links, and audience targeting come in on the Pro plan at ₹1,856/month, but you can see everything and run real experiments before you ever pay."
-  - q: "Are free exit-intent popups available for Indian D2C stores?"
-    a: "Yes. Pulse CRO ships exit-intent popups free on every plan, and the snippet works on Shopify, WooCommerce and custom Indian D2C stacks. Given how high Indian D2C cart abandonment tends to be, a free exit-intent popup that offers a coupon or captures an email is one of the highest-ROI free CRO moves available. Most competitors charge for popups; Pulse CRO does not, which makes it a strong free acquisition layer for budget-conscious stores."
+    a: "If you want a visual editor and no developer, PulseCRO's free plan ($0 forever, no card) runs A/B tests with a visual editor on 1 website, with 1 live experience at a time and 10,000 events a month. Results show each version's conversion rate with a range, the probability each version is best, and a warning when there is not enough data yet. If you have developers, PostHog's free tier (1 million flag/experiment requests a month) is generous. VWO no longer lists a free plan; it offers a 30-day free trial. Google Optimize shut down in September 2023."
+  - q: "Is Hotjar still free?"
+    a: "Hotjar is now part of Contentsquare, and new Hotjar accounts can no longer be created. The replacement is the Contentsquare Free plan: up to 200,000 sessions a month, basic heatmaps, session replay on 5% of sessions (max 10,000), basic surveys, and 1 month of data access (checked December 2026)."
+  - q: "Are free exit-intent popups available?"
+    a: "Yes. PulseCRO's free plan ($0 forever, no card) includes exit-intent popups, which show an offer or email capture when a visitor is about to leave. Free allows 1 live experience plus 1 heatmap at a time on 1 website. The separate general popup type is time-trigger-only on Free; all 4 triggers come with Pro ($20/month, ₹1,856, 14-day free trial, no card)."
   - q: "Is free CRO tooling DPDP compliant in India?"
-    a: "It can be, if configured correctly. Microsoft Clarity masks form fields and tracks at session level by default. Pulse CRO uses event-only tracking with no PII collection and supports consent gating. For DPDP Act 2023 compliance, name each tool in your privacy policy, fire analytics only after consent if you run a cookie banner, and enable IP masking where offered. None of the free tools in this list force you into non-compliant data collection."
+    a: "Compliance depends on how you set the tools up, not on the price. Microsoft Clarity masks the content of input boxes in every masking mode and supports consent signals. PulseCRO's script sets no cookies (it keeps a random visitor ID and test assignments in localStorage), and its consent mode can wait for Cookiebot, OneTrust, Google Consent Mode or your own banner. For the DPDP Act 2023, name each tool in your privacy policy, load tracking only after consent if you run a consent banner, and mask sensitive fields."
 ---
 
-A seed-stage founder in Bangalore told us last quarter that her entire CRO budget was zero rupees — and then asked, half-apologetically, whether that meant she just could not do CRO. It does not. In 2026, an Indian startup can diagnose its conversion leaks, run real A/B tests, and recover abandoning visitors without spending a single rupee. The trick is knowing which "free" tools are genuinely free and which quietly cap you the moment you grow.
+The best free CRO tools in 2026 are **Microsoft Clarity** (free heatmaps and session recordings, no traffic limit), **Google Analytics 4** (free traffic and funnel data), **PulseCRO's free plan** (A/B tests with a visual editor, popups and a heatmap on one site), **PostHog** (free tier with 1 million experiment requests a month, best with a developer) and **Contentsquare Free** (the replacement for Hotjar's free plan, up to 200,000 sessions a month). Google Optimize shut down in September 2023, and VWO no longer lists a free plan. All plan details below were checked on each company's own site in December 2026.
 
-This is the honest list. We weighted four things: whether it is truly free (not "free for 14 days"), whether it hides a usage cap, whether it suits India-specific needs like mobile-first and DPDP, and whether it actually moves conversions rather than just showing you charts.
+We judged each tool on three things: is it free for good (not a trial), what is the limit, and does it help you find or fix a conversion problem.
 
-## How we evaluated these tools
+## The 6 best free CRO tools
 
-- **Genuinely free** — a real free tier, not a trial.
-- **No crippling cap** — either uncapped, or the *insights* stay free even if automation is paid.
-- **India-fit** — works on Indian stacks, handles mobile-first traffic, DPDP-friendly.
-- **Moves the needle** — diagnoses *or* fixes conversions, not vanity dashboards.
+### 1. Microsoft Clarity: free heatmaps and recordings, no traffic limit
 
-## The 7 best free CRO tools for Indian startups
+**Best for:** seeing where visitors get stuck, at any traffic level. Microsoft's own FAQ says Clarity is "a free service forever" with no traffic limits and no sampling. You get session recordings, heatmaps, and automatic signals for rage clicks, dead clicks and quick backs, which point you to problems without watching hours of recordings. Recordings are kept for 30 days. Input boxes are masked in every masking mode. **It does not run A/B tests or popups**; it shows the problem, not the fix. We compare it in detail in [Microsoft Clarity vs Hotjar](https://pulsecro.com/blog/microsoft-clarity-vs-hotjar-2026).
 
-### 1. Microsoft Clarity — free behaviour analytics (no caps)
+### 2. Google Analytics 4: free traffic and funnel data
 
-**Best for:** seeing where visitors get stuck, at any traffic level. Clarity records unlimited sessions and draws click and scroll heatmaps with zero cap and zero cost. Its standout feature is automatic frustration signals — rage clicks, dead clicks, quick-backs — which hand you a prioritised fix list without watching hours of footage. It is DPDP-friendly by default (form masking, session-level tracking). **It does not run tests or popups** — it is pure diagnosis. We compare it head-to-head in [Microsoft Clarity vs Hotjar](https://pulsecro.com/blog/microsoft-clarity-vs-hotjar-2026).
+**Best for:** baseline measurement. Google describes Analytics as free of charge. It shows where traffic comes from, which pages convert and where a funnel drops off. It tells you *what* happened, not *why* (Clarity helps there), and it cannot test a fix.
 
-### 2. Pulse CRO (free plan) — A/B testing, popups, heatmaps
+### 3. PulseCRO free plan: A/B tests, popups and a heatmap
 
-**Best for:** actually fixing what Clarity finds. Pulse CRO's free plan runs A/B tests with a visual editor (no developer per test), ships exit-intent popups, includes heatmaps, and — crucially for budget teams — gives you full Bayesian and frequentist statistical significance and the declare-winner workflow for free. Export, share links, and audience targeting are the paid upgrades on Pro (₹1,856/month). For an Indian startup, this is the testing layer that costs nothing to start. **Best free A/B testing fit on this list.**
+**Best for:** testing a fix without a developer. PulseCRO's free plan is $0 forever with no card: 1 website, 1 live experience plus 1 heatmap, 10,000 events a month and 1 team member. That covers:
 
-### 3. Google Analytics 4 — free funnel and traffic data
+- **A/B tests with a visual editor.** Results show each version's conversion rate with a range, the probability each version is best, and a "not enough data yet" warning. The deploy-winner button unlocks at 95%.
+- **Click and scroll heatmaps** with dead and rage clicks. No session recordings, so pair it with Clarity if you want those.
+- **Exit-intent popups** to offer a coupon or capture an email when a visitor is about to leave.
+- **General popups** (time trigger only on Free) and **inline lead forms** up to 3 fields, with field-by-field drop-off.
 
-**Best for:** baseline measurement. GA4 is free and tells you where traffic comes from, which pages convert, and where funnels drop off. It is essential plumbing — but it tells you *what* happened, not *why* (that is Clarity) and it cannot *test* a fix (that is Pulse CRO). Treat it as the measurement floor, not your CRO programme.
+It installs with one snippet on WordPress, Shopify, Webflow, Wix or custom code, or through Google Tag Manager; WordPress sites can also use the [PulseCRO plugin](/help/install-on-wordpress/). The limit to know: one live experience at a time, so you run a test *or* a popup, not both. All 4 triggers for general popups, redirect tests, audience targeting and more live experiences come with Pro at $20/month (₹1,856, 14-day free trial, no card).
 
-### 4. Pulse CRO free tools — calculators that need no sign-up
+![Choosing a heatmap in the new-experience picker (PulseCRO, demo data)](/help/images/run-a-heatmap-1.webp)
 
-**Best for:** planning tests and building the business case. Before you run anything, the free [sample size calculator](https://pulsecro.com/tools/sample-size-calculator/) tells you how much traffic you need, and the free [A/B test significance calculator](https://pulsecro.com/tools/ab-test-calculator/) tells you when a result is real versus noise. No account required, shareable links, embeddable. For low-traffic Indian startups especially, knowing your sample size up front prevents the classic mistake of calling a winner on 40 conversions.
+### 4. PulseCRO free tools: no sign-up needed
 
-### 5. PostHog (free tier) — for the technical team
+**Best for:** planning a test and checking a page before you change it. The [sample size calculator](/tools/sample-size-calculator/) tells you how many visitors you need before you start, and the [A/B test significance calculator](/tools/ab-test-calculator/) tells you whether a result is real or noise. The [landing page grader](/tools/landing-page-grader/) is a 12-point checklist for headline, call to action, trust and speed. For low-traffic sites, checking sample size first stops you from calling a winner too early. See all of them on the [free tools page](/tools/).
 
-**Best for:** product-led teams with a developer. PostHog's generous free tier covers product analytics, session recording, and feature-flag-style experiments. The catch for most Indian marketing teams: it is developer-oriented, with no visual editor — which is why non-technical growth leads often find it heavy. Great if you have engineering bandwidth; overkill if you do not.
+### 5. PostHog free tier: for teams with a developer
 
-### 6. Hotjar (free Basic) — capped, but usable for tiny sites
+**Best for:** product teams with engineering time. PostHog's free tier includes, each month, 1 million analytics events, 5,000 session recordings, 1 million feature flag and experiment requests, and 1,500 survey responses, with 1 year of data retention (checked December 2026). Experiments run on feature flags. There is a no-code toolbar for web experiments, but it needs a setting in the snippet and PostHog notes that React, Vue and Angular sites can overwrite no-code changes. Very generous if you have a developer; more setup than marketing teams usually want.
 
-**Best for:** very small sites that also want surveys. Hotjar's free plan adds on-page surveys to recordings and heatmaps, which Clarity lacks. But it caps daily sessions (around 35 as of June 2026), so any growing Indian D2C store hits the ceiling fast and either loses data or gets pushed to pay. Use it only if surveys matter more than unlimited recording.
+### 6. Contentsquare Free (formerly Hotjar's free plan)
 
-### 7. Pulse CRO exit-intent popups — free lead and cart recovery
+**Best for:** small sites that want surveys alongside heatmaps. Hotjar is now part of Contentsquare, and new Hotjar accounts can no longer be created. The Contentsquare Free plan ($0 forever) includes up to 200,000 sessions a month, basic heatmaps, session replay on 5% of sessions (max 10,000), basic surveys (100 responses a month) and 1 month of data access, for 1 project (checked December 2026). Once you hit the session limit, new heatmap data stops until the monthly reset. Surveys are the main thing it adds over Clarity.
 
-**Best for:** Indian D2C stores fighting high cart abandonment. Pulse CRO's exit-intent popup is free on every plan and works on Shopify and custom Indian stacks — offer a coupon or capture an email exactly when a visitor is about to leave. Most tools charge for this; here it is part of the free layer, making it one of the highest-ROI zero-cost moves a D2C brand can make.
+## Not free anymore: Google Optimize and VWO
 
-## The free CRO stack that actually works in India
+- **Google Optimize** shut down in September 2023. Any list still recommending it is out of date.
+- **VWO** now sells through Wingify (vwo.com/pricing redirects to wingify.com/pricing). The pricing page lists Growth, Pro and Enterprise plans with no published prices and no free plan, plus a 30-day free trial with no card (checked December 2026). VWO is a strong full-featured platform if you have the budget.
 
-You do not need seven tools. You need three working together:
+## A free CRO stack that works
 
-1. **Microsoft Clarity** (free) to *see* where visitors struggle.
-2. **Pulse CRO free plan** to *test* the fix and *recover* abandoning visitors with popups.
-3. **GA4** (free) as the measurement baseline.
+You do not need six tools. Three cover the full loop:
 
-That stack costs ₹0 and covers diagnosis, experimentation, and lead recovery — the full CRO loop. When you outgrow the free tier, Pulse CRO Pro at ₹1,856/month is still a fraction of what VWO charges Indian teams on MTU billing. For the wider picture of building a CRO function on an Indian startup budget, see our [CRO for SaaS India guide](https://pulsecro.com/blog/cro-saas-india-2026) and our roundup of the [best A/B testing tools for India](https://pulsecro.com/blog/2026-04-27-website-testing-tool-india).
+1. **Microsoft Clarity** to *see* where visitors struggle.
+2. **PulseCRO free plan** to *test* a fix.
+3. **GA4** to measure the result over time.
 
-## The bottom line
+That stack costs ₹0. For more on building a CRO process on a startup budget, see our [CRO for SaaS India guide](https://pulsecro.com/blog/cro-saas-india-2026) and our [best A/B testing tools for India](https://pulsecro.com/blog/2026-04-27-website-testing-tool-india) roundup.
 
-"No budget" is not a reason to skip CRO in 2026 — it is a reason to be deliberate. Pair Clarity's unlimited free analytics with Pulse CRO's free A/B testing and popups, plant GA4 underneath, and you have a real conversion programme that costs nothing to start. The only thing free tooling cannot do is run the tests for you.
-
-Start optimising your conversion rate free — run your first A/B test at [pulsecro.com](https://pulsecro.com).
+Run your first free A/B test at [pulsecro.com](https://pulsecro.com).

@@ -1,31 +1,29 @@
 ---
-title: "Best Convert.com Alternatives in 2026: Cheaper, Easier, and No Enterprise Lock-In"
-description: "Convert.com is a premium A/B testing tool that started at $699/month as of May 2026. If you need a more affordable alternative with a visual editor and no enterprise contracts, here are the best options."
+title: "Convert.com Alternatives in 2026: Cheaper and Free Options Compared"
+seoTitle: "Convert.com Alternatives in 2026: 4 Options Compared"
+description: "Convert.com starts at $399/month. Compare 4 alternatives (PulseCRO, Wingify/VWO, GrowthBook, Optimizely) on price, free plans and visual editing."
 pubDate: 2026-05-05
+updatedDate: 2026-12-08
 author: "PulseCRO Team"
 tags: ["convert.com alternative", "a/b testing tools", "affordable ab testing", "cro tools 2026", "vwo alternative"]
 image: /blog/images/convert-com-alternative-2026.webp
 imageAlt: "Best Convert.com alternatives for 2026 compared"
 faqs:
   - q: "How much does Convert.com cost?"
-    a: "As of May 2026, Convert.com started at $699/month for the Kickstart plan (up to 500,000 monthly tested users). The Expert plan is $1,399/month and the Enterprise plan is custom-priced. Annual billing discounts bring these to approximately $599 and $1,199/month respectively. For most startups and SMBs, Convert.com's pricing places it firmly in the enterprise tier."
+    a: "Checked December 2026 on convert.com/pricing: Growth is $399/month billed monthly or $299/month billed annually; Pro is $599/month monthly or $420/month annually. Both include 100,000 tested users a month. Enterprise is priced on request and annual only. Growth and Pro have a 15-day free trial with no card."
   - q: "What is Convert.com best known for?"
-    a: "Convert.com is known for its strong privacy features (GDPR and CCPA compliance tools built-in), its reliability track record, and its agency-friendly multi-site management. It is popular with digital marketing agencies running CRO for enterprise clients and with privacy-conscious teams in regulated industries."
+    a: "Privacy and compliance. Convert runs on EU servers in Frankfurt, uses first-party cookies only, and lists GDPR, CCPA, HIPAA, SOC 2 Type 2 and ISO 27001 on its pricing page. Heatmaps and session recordings are included on all plans; pop-ups, multivariate tests and feature flags come with Pro."
   - q: "Is there a free alternative to Convert.com?"
-    a: "Pulse CRO offers a free plan that includes A/B tests, exit-intent popups, heatmaps, and full statistical significance reporting — billed on events (10,000/month free), not monthly tested users. GrowthBook is a free open-source alternative but requires developer implementation. Google Optimize (the most prominent free option) was discontinued in 2023."
+    a: "Yes. PulseCRO has a free plan (1 website, 1 live experience plus 1 heatmap, 10,000 events a month) that includes visual A/B tests, exit-intent popups and heatmaps. GrowthBook is free to self-host or on its cloud Starter plan, but it is built for developers and its visual editor is a paid feature. Google Optimize shut down in 2023."
   - q: "What are the best Convert.com alternatives for small businesses and startups?"
-    a: "The best Convert.com alternatives for startups are: Pulse CRO ($20/month — visual, no-code, India/SEA focused), VWO (enterprise pricing in the tens of thousands of rupees per month in India as of May 2026 — still enterprise, but below Convert.com), and GrowthBook (free open-source — developer-required). For teams that need a visual editor without enterprise pricing, Pulse CRO is the closest functional match at a fraction of the cost."
+    a: "PulseCRO (free plan, Pro at $20/month) for marketing teams that want visual A/B tests, popups and heatmaps without a developer. GrowthBook (free Starter, Pro at $40 per seat per month) for teams with engineers who want feature flags and warehouse-based analysis. Wingify (VWO and AB Tasty) and Optimizely are quote-based and aimed at larger companies."
   - q: "Can I use Convert.com for Shopify?"
-    a: "Convert.com works with Shopify via a JavaScript snippet but is not a Shopify-native integration. At $699/month minimum, it is rarely viable for independent Shopify merchants. Pulse CRO's Shopify integration installs via script tag, includes exit-intent and popup templates optimised for ecommerce conversion, and costs $20/month."
+    a: "Yes. Convert connects to Shopify through a custom Shopify app that adds its script to every page and can send checkout revenue into Convert. PulseCRO also works on Shopify by adding one snippet, with Pro at $20/month."
 ---
 
-Convert.com is a well-regarded A/B testing platform. It is reliable, privacy-forward, and used by serious CRO practitioners at enterprise companies and digital agencies.
+The main Convert.com alternatives in 2026 are **PulseCRO** (free plan, Pro $20/month: visual A/B tests, popups and heatmaps for small teams), **Wingify** (the merged VWO and AB Tasty, quote-based, for larger companies), **GrowthBook** (open source and free to self-host, built for developers) and **Optimizely** (quote-based enterprise). For reference, Convert.com itself starts at $399/month, or $299/month billed annually (checked December 2026).
 
-It also starts at $699/month.
-
-For the majority of startups, SaaS companies, and D2C brands evaluating A/B testing tools, that price point puts Convert.com out of reach — not because they cannot afford software, but because $699/month for an experimentation tool represents a significant commitment before you have validated your testing culture.
-
-This guide covers the best Convert.com alternatives in 2026, including what each tool does well, where it falls short, and how to pick the right one for your team.
+Convert.com is a solid tool. It is strong on privacy, includes heatmaps and session recordings on every plan, and lets you cancel monthly plans at any time. The reasons people look elsewhere are usually price and tested-user limits.
 
 ---
 
@@ -33,138 +31,108 @@ This guide covers the best Convert.com alternatives in 2026, including what each
 
 ### Price
 
-Convert.com's pricing structure (as of May 2026):
-- **Kickstart:** $699/month — up to 500K monthly tested users
-- **Expert:** $1,399/month — up to 1M monthly tested users  
-- **Enterprise:** Custom — above 1M monthly tested users
+Convert.com pricing (checked December 2026, [convert.com/pricing](https://www.convert.com/pricing/)):
 
-Annual commitments bring these down by roughly 15%. But even at annual pricing, $599/month is a significant entry point for conversion testing tools.
+- **Growth:** $399/month billed monthly, or $299/month billed annually ($3,588/year). 100,000 tested users a month.
+- **Pro:** $599/month billed monthly, or $420/month billed annually ($5,040/year). 100,000 tested users a month. Adds pop-ups, multivariate tests, feature flags and SSO.
+- **Enterprise:** Price on request, annual only. From 1 million tested users a month.
 
-Compare: Pulse CRO at $20/month, VWO's enterprise-leaning pricing in India, or GrowthBook's free open-source tier.
+Prices exclude tax. Growth and Pro have a 15-day free trial with no card.
 
-### Monthly Tested User (MTU) Caps
+### Tested-user limits
 
-Like VWO, Convert.com bills on a tested user model. As your traffic grows, your bill grows — potentially significantly at Series A and B traffic levels.
+Convert bills on monthly tested users. Going over costs extra ($399 per 100,000 on Growth, $699 per 250,000 on Pro and Enterprise), though you can switch overage charges off. If your traffic grows fast, the bill can grow with it.
 
-### Contract Structure
+### Features you may not need
 
-Convert.com typically sells annual contracts. For teams that want to test a tool for 60–90 days before committing, this is a barrier.
+Pop-ups are not on the Growth plan. If you mainly want simple page tests and a few popups, $399/month is a lot to start with.
 
 ---
 
 ## The Best Convert.com Alternatives in 2026
 
-### 1. Pulse CRO — Best for Non-Technical Teams and India/SEA Startups
+### 1. PulseCRO: Best for small marketing teams
 
-**Price:** Free plan available. Pro: $20/month (₹1,856). Pro Plus: $99/month.
+**Price:** Free $0 forever, no card. Pro $20/month (₹1,856) with a 14-day free trial, no card. Pro Plus $99/month (₹9,188).
 
-Pulse CRO is designed for marketing teams that need to run A/B tests without developer involvement. The visual editor lets you click on any element on your live site — headlines, buttons, images, layouts — and create an A and B variation without writing code.
+PulseCRO lets a marketer run A/B tests with a visual editor, add popups and lead forms, and see click and scroll heatmaps, all from one snippet. It works on WordPress (paste the snippet or use the [PulseCRO WordPress plugin](/help/install-on-wordpress/)), Shopify, Webflow, Wix or custom code, or through Google Tag Manager.
 
 **What it includes:**
-- Visual element picker for no-code A/B testing
-- Redirect URL tests (Pro)
-- Exit-intent popups (free on all plans)
-- Popup templates: 9 designs, 4 trigger types
-- Heatmaps (free)
-- Funnel analysis (Pro)
-- Banner templates (Pro)
-- Statistical significance: Bayesian + frequentist
-- Full reports on all plans — export requires Pro
-- No MTU billing — flat monthly price
+- A/B tests with a visual editor (Free); redirect tests, audience targeting and scheduling (Pro)
+- Exit-intent popups (Free), general popups (Free: time trigger only; Pro: all 4 triggers), slide-ins, banners (Pro) and inline lead forms with field-by-field drop-off
+- Click heatmaps with dead and rage clicks, plus scroll maps
+- Results with conversion rate per version and a range, the probability each version is best, a "not enough data yet" warning, and a deploy-winner button that unlocks at 95%
+- No cookies: the script keeps a random visitor ID and test assignments in localStorage, and consent mode can wait for Cookiebot, OneTrust, Google Consent Mode or your own banner
+- A small script: an A/B-only site downloads about 14 KB compressed
 
-**Best for:** Startups, SaaS companies, and D2C brands running front-end conversion experiments without engineering support. Particularly strong for India and SEA teams where ₹1,856/month versus Convert.com's ₹58,000+/month (as of May 2026) is a decisive difference.
+![A/B test results report (PulseCRO, demo data)](/help/images/reading-your-results-1.webp)
 
-**Where it falls short:** No agency multi-client dashboard. No SSO or SOC 2 certification (relevant for regulated enterprise buyers). No server-side experimentation.
+**Plan limits:** Free covers 1 website, 1 live experience plus 1 heatmap, 10,000 events a month and 1 team member. Pro covers 5 websites, 20 live experiences plus 1 heatmap, 200,000 events and 5 team members.
 
----
+**Where it falls short:** No session recordings (Convert includes them). Servers are in Bangalore, India, so teams that need EU-hosted data should look at Convert.
 
-### 2. VWO — Best Established Enterprise Alternative
-
-**Price:** Started at approximately ₹25,000–₹30,000/month for the India market (as of May 2026). Custom enterprise pricing at higher MTU volumes.
-
-VWO (Visual Website Optimizer) is the most direct Convert.com competitor — both tools target enterprise CRO teams and digital agencies. VWO includes a visual editor, heatmaps, session recordings, form analytics, and a conversion funnel builder.
-
-**Where it excels:** Broader feature set than Convert.com in some areas (session recording, form analytics). Strong agency tier. Indian-built product (Wingify/Delhi) with local support.
-
-**Where it falls short:** VWO's pricing and packaging have changed in recent years. MTU billing creates the same growth-trap as Convert.com. Still enterprise-priced for most Indian startups.
+See [how to run an A/B test in PulseCRO](/help/run-an-ab-test/).
 
 ---
 
-### 3. AB Tasty — Sales-Led, Limited Self-Serve
+### 2. Wingify (VWO + AB Tasty): Best for larger companies that want a full suite
 
-**Price:** Custom — sales-led pricing (as of May 2026).
+**Price:** Quote-based. Wingify's pricing page says "No fixed plans. Just a custom proposal built around your goals and scope." 30-day free trial, no card (checked December 2026).
 
-AB Tasty has long been a strong mid-market Convert.com alternative, but it is sold through a sales process rather than open self-serve sign-up. This makes it harder to evaluate independently.
+VWO and AB Tasty merged in 2026 and now operate under the Wingify brand; vwo.com and abtasty.com pricing pages redirect to [wingify.com/pricing](https://wingify.com/pricing/). Wingify says existing VWO and AB Tasty products keep running while they are combined. The suite covers web experimentation, personalization, feature experimentation, behavior analytics and user feedback, in Growth, Pro and Enterprise tiers.
 
-**Best for:** Teams already running AB Tasty on an existing contract. Not recommended as a new entry point — the sales friction and uncertain pricing trajectory make evaluation difficult.
+**Where it excels:** Very broad feature set in one place, and a long track record from both products.
 
----
-
-### 4. GrowthBook — Best Free Open-Source Option
-
-**Price:** Free to self-host. Cloud from $0 (limited) to $150+/month (as of May 2026).
-
-GrowthBook is an open-source feature flagging and A/B testing platform. If your engineering team is willing to self-host and manage the infrastructure, it is genuinely free.
-
-**Where it excels:** Feature flagging, data warehouse integration (BigQuery, Snowflake), server-side experiments, Bayesian + frequentist statistics.
-
-**Where it falls short:** Visual editing is limited compared with dedicated visual tools, and most experiments require developer implementation. Not appropriate for marketing teams that need to test independently.
+**Where it falls short:** No published prices and no free plan, so you have to talk to sales to know what you will pay. Pricing is based on monthly active users, depending on the product.
 
 ---
 
-### 5. Optimizely — The Other Enterprise Tier
+### 3. GrowthBook: Best free option for developers
 
-**Price:** Entry plans around $15,000/year (as of May 2026). Enterprise custom pricing.
+**Price:** Open-source self-hosted: free. Cloud Starter: free, up to 3 users and 1 project. Cloud Pro: $40 per seat per month, up to 30 users. Enterprise: custom (checked December 2026, [growthbook.io/pricing](https://www.growthbook.io/pricing)).
 
-Optimizely is firmly enterprise. Even its entry-level pricing is still above the threshold for most startups.
+GrowthBook is an open-source feature flag and A/B testing platform. It does not limit traffic on any plan, which makes it cheap at high volume.
 
-**Best for:** Enterprise companies with dedicated CRO teams, large experimentation programmes, and significant IT procurement budgets. Not a practical Convert.com alternative if cost is the reason you are looking.
+**Where it excels:** Feature flags, server-side experiments and analysis on top of your own data warehouse.
+
+**Where it falls short:** It is built for engineers. The AI visual editor is only on Pro and Enterprise, so the free plans need code for most tests. Its pricing page lists no popups or heatmaps.
 
 ---
 
-## Feature Comparison Table
+### 4. Optimizely: Enterprise experimentation
 
-Prices as of May 2026; check each vendor's site for current pricing.
+**Price:** Quote-based. Optimizely's pricing page lists no prices and asks you to request a custom quote (checked December 2026, [optimizely.com/pricing](https://www.optimizely.com/pricing/)).
 
-| Tool | Visual Editor | No-Code Tests | Price (entry) | MTU Billing | Popups | Heatmaps |
-|------|--------------|---------------|---------------|-------------|--------|----------|
-| Convert.com | ✅ | ✅ | $699/month | ✅ Yes | Limited | ❌ |
-| **Pulse CRO** | ✅ | ✅ | **$20/month** | ❌ Flat | ✅ 9 templates | ✅ |
-| VWO | ✅ | ✅ | ₹25,000/month | ✅ Yes | ✅ | ✅ |
-| AB Tasty | ✅ | ✅ | Custom (sales-led) | ✅ Yes | ✅ | ❌ |
-| GrowthBook | ❌ | ❌ | Free (self-hosted) | ❌ | ❌ | ❌ |
-| Optimizely | ✅ | ✅ | $15,000/year | ✅ Yes | ✅ | ❌ |
+Optimizely offers A/B, multi-page, feature and server-side testing, with a visual editor for web tests.
+
+**Best for:** Large companies with dedicated experimentation teams. If cost is why you are leaving Convert, Optimizely is unlikely to help.
+
+---
+
+## Comparison Table
+
+Prices checked December 2026 on each company's own pricing page.
+
+| Tool | Visual editor | Entry price | Free plan | Billed on |
+|------|---------------|-------------|-----------|-----------|
+| Convert.com | Yes | $399/month ($299 annual) | No (15-day trial) | Tested users |
+| **PulseCRO** | Yes (Free plan) | **$0; Pro $20/month** | Yes | Events per month |
+| Wingify (VWO + AB Tasty) | Yes | Custom quote | No (30-day trial) | Monthly active users |
+| GrowthBook | Pro and Enterprise only | $0; Pro $40/seat/month | Yes | Seats |
+| Optimizely | Yes | Custom quote | Not listed | Custom |
 
 ---
 
 ## How to Choose
 
-**Choose Pulse CRO if:**
-- Your marketing team needs to run experiments without dev tickets
-- Budget matters: ₹1,856/month versus ₹58,000+/month (Convert.com, as of May 2026)
-- You need front-end experimentation: landing pages, checkout flows, popups
-- You want to start without an annual contract
+**Choose PulseCRO if** a marketer, not a developer, will run the tests, you want popups and heatmaps in the same tool, and you want to start free.
 
-**Choose Convert.com if:**
-- You are at enterprise scale with a dedicated CRO team
-- You need multi-client agency management
-- Privacy compliance (GDPR/CCPA) tooling is a procurement requirement
-- Budget is not the constraint
+**Choose Convert.com if** you need EU hosting, compliance certifications, session recordings or multivariate tests, and the price fits your budget.
 
-**Choose VWO if:**
-- You need the broadest feature set (session recordings, form analytics) and have the budget
-- You prefer an India-origin product with local support
+**Choose Wingify if** you want one vendor for testing, personalization, analytics and feedback, and you are fine with a sales-led quote.
 
-**Choose GrowthBook if:**
-- Your engineering team will self-host and maintain the infrastructure
-- You need feature flagging and server-side experiments
+**Choose GrowthBook if** your engineers will set up tests in code and you want feature flags and warehouse-based analysis.
 
----
+**Choose Optimizely if** you are a large company with a dedicated experimentation team and an enterprise budget.
 
-## The Quick Version
-
-Convert.com is a premium tool built for enterprise CRO teams. If you are not an enterprise CRO team, you are likely overpaying for features you will not use and a contract structure that does not match your stage.
-
-Pulse CRO covers the core use case — visual A/B testing, popups, heatmaps — at $20/month with no MTU billing and no annual commitment.
-
-[Start free on Pulse CRO](https://app.pulsecro.com/auth/sign-up) and run your first experiment today.
+[Start free on PulseCRO](https://app.pulsecro.com/auth/sign-up). No card needed.

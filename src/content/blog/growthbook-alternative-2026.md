@@ -1,4 +1,5 @@
 ---
+draft: true # merged into /blog/growthbook-alternative/ (2026-12-08, Search Console: Google split "growthbook alternatives" between the two); URL redirects there
 title: "GrowthBook Alternative 2026: When Open Source A/B Testing Isn't Enough"
 description: "GrowthBook is a powerful open-source A/B testing platform. But it's not for everyone. Here's when to use a GrowthBook alternative — and what the best options are in 2026."
 pubDate: 2026-04-22
