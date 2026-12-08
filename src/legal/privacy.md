@@ -1,4 +1,4 @@
-Last updated: 2 December 2026
+Last updated: 8 December 2026
 
 PulseCRO ("we", "us") is operated by Pulse CRO, Guwahati, Assam, India. This policy
 explains what personal data we handle, why, and your choices. Questions: support@pulsecro.com.
@@ -25,7 +25,7 @@ explains what personal data we handle, why, and your choices. Questions: support
 | Emails we send you and your replies | Service and account messages | Contract, legitimate interest |
 
 **Cookies on app.pulsecro.com:** `access_token` (1 hour) and `refresh_token` (30 days) keep you signed in;
-`mfa_trust` (30 days) remembers a trusted browser for 2FA. All are strictly necessary.
+`mfa_trust` (30 days) remembers a trusted browser for 2FA. All are strictly necessary. `pcro_user` (1 year, on all of pulsecro.com) is set after you sign in and holds only the value "1", so our own website does not show you sign-up popups; it contains no account details, and you can delete it in your browser at any time.
 
 **Our marketing website (pulsecro.com)** uses Google Tag Manager and Cloudflare analytics to measure visits, and
 the PulseCRO snippet itself (we use our own product). Visitors from the EU/EEA, the UK and Switzerland are asked
