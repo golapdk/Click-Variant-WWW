@@ -83,7 +83,7 @@ While you are at it, check two things almost nobody checks until renewal:
 
 We are the obvious beneficiary of this argument, so here is the honest version rather than the flattering one.
 
-Pulse CRO covers the short list: A/B testing with a visual editor and no developer required, exit-intent popups, inline lead forms, and click heatmaps — four tools in one platform, at **₹1,856/month ($20)** on Pro, billed in INR with a GST invoice, with no MTU-based bill that spikes in October.
+Pulse CRO covers the short list: A/B testing with a visual editor and no developer required, exit-intent popups, inline lead forms, and click heatmaps — four tools in one platform, at **₹1,856/month ($20)** on Pro, billed in INR, with no MTU-based bill that spikes in October.
 
 What we do not have: server-side experimentation, feature flags, enterprise personalisation, a dedicated CRO consultant, or an SLA. If you genuinely need those, VWO and AB Tasty are reasonable places to buy them, and you should expect to pay enterprise money for them.
 

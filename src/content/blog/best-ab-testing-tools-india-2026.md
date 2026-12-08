@@ -15,7 +15,7 @@ faqs:
   - q: "Do Indian D2C Shopify brands need a paid A/B testing tool?"
     a: "Yes, for reliable results. Shopify's built-in analytics do not support controlled A/B testing (splitting traffic and measuring statistical significance). A dedicated tool like PulseCRO runs at ₹1,856/month and pays for itself with a single successful test."
   - q: "Does PulseCRO work with Rupee pricing and Indian payment methods?"
-    a: "PulseCRO's Pro plan is $20/month (approximately ₹1,856/month at current rates). Indian payment cards and UPI are accepted. GST invoicing support is in progress."
+    a: "PulseCRO's Pro plan is $20/month (approximately ₹1,856/month at current rates). Indian payment cards and UPI are accepted. We don't issue GST invoices at the moment."
 seoTitle: "Best A/B Testing Tools for Indian Startups (2026)"
 ---
 

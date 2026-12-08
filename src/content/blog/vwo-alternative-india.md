@@ -14,7 +14,7 @@ faqs:
   - q: "How much does PulseCRO cost in India?"
     a: "PulseCRO pricing in India: Free plan at ₹0/month (1 experiment, 10K events), Pro at ₹1,856/month (20 experiments, 200K events, 5 sites), Pro Plus at ₹9,188/month (unlimited everything + AI features). Compare to VWO India at roughly ₹15,000–80,000/month as of April 2026."
   - q: "Does PulseCRO support Indian payment methods?"
-    a: "PulseCRO supports INR pricing and Indian payment methods. GST invoicing support is being added. For teams needing GST invoices for B2B procurement, contact support@pulsecro.com."
+    a: "PulseCRO supports INR pricing and Indian payment methods. We don't issue GST invoices at the moment."
   - q: "Can Indian D2C brands on Shopify use PulseCRO?"
     a: "Yes. PulseCRO works with Shopify by adding a single JavaScript snippet to your theme. It supports A/B testing product pages, checkout flows, and landing pages. Exit-intent popups are free on all plans — particularly useful given how many Indian shoppers abandon their carts."
 ---
@@ -73,7 +73,7 @@ PulseCRO is built for exactly this moment. A/B testing with a visual editor, no 
 **Pros:**
 - Visual editor — run experiments without touching code
 - No sales call required. Sign up and start testing today
-- INR billing — no forex fluctuation, GST-ready invoices
+- INR billing — no forex fluctuation
 - Clean, fast interface built for speed
 - Support that responds, not a ticketing queue
 

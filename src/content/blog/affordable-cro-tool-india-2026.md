@@ -11,8 +11,8 @@ faqs:
     a: "PulseCRO is the most affordable full-featured CRO tool for Indian businesses at ₹1,856/month (Pro plan). It includes a visual A/B testing editor, exit-intent popups (free on all plans including free), heatmaps, and statistical significance reporting — with INR billing. VWO, the closest Indian-built alternative, starts at around ₹25,000/month (as of April 2026)."
   - q: "Is VWO still affordable for Indian startups in 2026?"
     a: "For most of them, no. VWO's pricing and packaging have changed in recent years and lean towards enterprise buyers; as of April 2026 its SMB plans start at around ₹25,000–30,000/month. For seed-stage startups and D2C brands, PulseCRO at ₹1,856/month is the affordable alternative built for the same market."
-  - q: "Does PulseCRO support INR billing and GST invoices?"
-    a: "Yes. PulseCRO bills in INR at ₹1,856/month for Pro and ₹9,188/month for Pro Plus. Select India as your billing country during checkout and you'll receive GST-compliant invoices automatically."
+  - q: "Does PulseCRO support INR billing?"
+    a: "Yes. PulseCRO bills in INR at ₹1,856/month for Pro and ₹9,188/month for Pro Plus. Select India as your billing country during checkout to pay in INR. We don't issue GST invoices at the moment."
   - q: "What does the PulseCRO free plan include?"
     a: "PulseCRO's free plan includes A/B testing with a visual editor, exit-intent popups, heatmap experiments, statistical significance (both Bayesian and frequentist), and full analytics reports — no credit card required. The exit-intent popup alone is worth the install: competitors like Privy (around $30/month) and Wisepops (around $49/month, as of April 2026) charge separately for this feature."
 ---

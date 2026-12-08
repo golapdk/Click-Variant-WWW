@@ -133,7 +133,7 @@ Convert.com is actively positioning as a VWO alternative. Their pricing starts a
 
 For Indian buyers, there are two practical questions that generic comparison posts miss:
 
-**Can I pay in INR?** PulseCRO accepts card payments. GST invoice support is in progress (Razorpay Rize registration underway).
+**Can I pay in INR?** Yes. Indian customers pay in INR through Razorpay. We don't issue GST invoices at the moment.
 
 **Does it work on Indian traffic with COD?** Yes. PulseCRO's script-based installation works on any page, including checkout pages on Shopify India, Razorpay Pages, and custom landing pages. COD-to-prepaid conversion tests are a strong use case.
 

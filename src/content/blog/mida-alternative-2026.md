@@ -85,7 +85,7 @@ That difference decides the comparison for most small and mid-market teams, beca
 | Auto-allocate to winner | ❌ | ✅ | ❌ |
 | Post-segmentation | ❌ | ✅ | ❌ |
 | One-click deploy winner | ❌ | ✅ | ❌ |
-| INR billing + GST invoice | ❌ | ❌ | ✅ |
+| INR billing | ❌ | ❌ | ✅ |
 
 Read that table honestly in both directions. Mida Growth has four capabilities we do not: server-side testing, automatic traffic allocation, post-segmentation, and one-click winner deployment. Those are real, they matter, and if you need them you should buy them.
 
@@ -97,7 +97,7 @@ $299/month is about ₹27,000/month. Pulse CRO Pro is **₹1,856/month**.
 
 For an Indian D2C brand or a seed-stage SaaS company, that is not a comparison between two line items. It is the difference between a tool you approve yourself and a tool that needs a conversation. And it sits inside a market where the alternatives have been moving the other way — VWO's free Starter plan has been discontinued, its Growth plan ran roughly $665–798/month at 100K MTU as of September 2026, and AB Tasty is generally quoted in the tens of thousands of dollars a year.
 
-There is also the billing detail that only matters if you are here: we bill in INR and produce a GST-compliant invoice. Mida, VWO and AB Tasty bill in USD. If you have ever had a finance team reject a foreign invoice in a month you needed the tool working, you know what that is worth.
+There is also the billing detail that only matters if you are here: we bill in INR, so there is no forex charge on your card. Mida, VWO and AB Tasty bill in USD.
 
 ## One thing to check before you buy either
 
