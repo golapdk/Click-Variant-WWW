@@ -22,7 +22,7 @@ Plans apply to a workspace. Manage yours under your profile menu → **Workspace
 | Team members | 1 | 5 | Unlimited |
 | Form submissions per form | 1,000 | 10,000 | Unlimited |
 
-Pro adds redirect tests, banner templates, audience rules, scheduling, all popup triggers, report export and sharing. Pro Plus adds AI auto-optimization and priority support. See [plans and pricing](https://pulsecro.com/plans-and-pricing/).
+Pro adds redirect tests, banner templates, audience rules, scheduling, all popup triggers, report export and sharing, and removes the small "Powered by PulseCRO" link from your popups, exit popups, slide-ins and banners. Pro Plus adds AI auto-optimization and priority support. See [plans and pricing](https://pulsecro.com/plans-and-pricing/).
 
 ## What happens at a limit
 
