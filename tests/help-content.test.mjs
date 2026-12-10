@@ -38,3 +38,10 @@ test('sidebar hides the browser arrow in Safari too (it draws its own)', () => {
 test('custom events and funnels say goals are added to a stopped experience', () => {
   for (const slug of ['custom-events', 'funnels']) assert.match(page(slug), /stopped/i, slug);
 });
+
+test('WordPress help: install from the WordPress.org directory first, zip as the fallback', () => {
+  const s = page('install-on-wordpress');
+  assert.match(s, /wordpress\.org\/plugins\/pulsecro\//);
+  assert.match(s, /search for \*\*PulseCRO\*\*/);
+  assert.ok(s.indexOf('wordpress.org/plugins/pulsecro') < s.indexOf('pulsecro-wordpress.zip'), 'directory before zip');
+});
