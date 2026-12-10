@@ -1,6 +1,6 @@
 ---
 title: "Choose where an experience runs"
-description: "Page targeting decides which pages; audience rules decide which visitors."
+description: "Choose where a PulseCRO experience runs: page targeting decides which pages it shows on, and audience rules decide which visitors see it."
 section: "Experiences"
 order: 10
 updatedDate: 2026-12-07

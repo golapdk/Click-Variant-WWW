@@ -1,6 +1,6 @@
 ---
 title: "Install PulseCRO on Webflow"
-description: "Add the PulseCRO snippet to your Webflow site's head code."
+description: "Add the PulseCRO snippet to your Webflow site's head code, publish the site, and check the snippet is found before you start your first test."
 section: "Install"
 order: 5
 updatedDate: 2026-12-07

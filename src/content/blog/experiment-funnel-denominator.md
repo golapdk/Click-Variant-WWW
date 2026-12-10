@@ -1,6 +1,6 @@
 ---
 title: "Pick the Right Denominator for Experiment Funnels"
-description: "Separate overall conversion lift from step-level diagnostics with a worked checkout example."
+description: "Separate overall conversion lift from step-level funnel diagnostics, with a worked checkout example showing which denominator to use and why."
 pubDate: 2026-12-07
 author: "Pulse CRO Team"
 tags: ["experimentation", "measurement"]

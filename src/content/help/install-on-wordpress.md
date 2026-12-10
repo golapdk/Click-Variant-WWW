@@ -1,6 +1,6 @@
 ---
 title: "Install PulseCRO on WordPress"
-description: "Add PulseCRO to a WordPress site with our plugin or with the free WPCode plugin."
+description: "Add PulseCRO to a WordPress site with our plugin or with the free WPCode plugin, then check the snippet is found before you start your first test."
 section: "Install"
 order: 2
 updatedDate: 2026-12-07

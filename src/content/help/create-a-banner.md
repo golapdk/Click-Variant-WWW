@@ -1,6 +1,6 @@
 ---
 title: "Create a banner"
-description: "Add a bar across the top or bottom of your pages for an announcement, offer or cookie notice."
+description: "Add a bar across the top or bottom of your pages for an announcement, offer or cookie notice, choose who sees it and track the clicks it gets."
 section: "Experiences"
 order: 8
 updatedDate: 2026-12-07

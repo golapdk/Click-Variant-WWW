@@ -1,6 +1,6 @@
 ---
 title: "Invite your team and choose their role"
-description: "Add people to your workspace as Admin, Editor or Viewer, and what each role can do."
+description: "Add people to your PulseCRO workspace as Admin, Editor or Viewer, what each role can see and change, and how to change or remove someone later."
 section: "Team and account"
 order: 3
 updatedDate: 2026-12-07

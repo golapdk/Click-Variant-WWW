@@ -1,6 +1,6 @@
 ---
 title: "Reading your results"
-description: "What conversion rate, uplift and P(Best) mean, when to call a winner and why PulseCRO says keep running."
+description: "What conversion rate, uplift and P(Best) mean in a PulseCRO report, when to call a winner, and why PulseCRO sometimes says to keep the test running."
 section: "Results"
 order: 1
 updatedDate: 2026-12-07

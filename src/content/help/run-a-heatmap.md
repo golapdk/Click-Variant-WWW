@@ -1,6 +1,6 @@
 ---
 title: "Run a heatmap (click and scroll map)"
-description: "Create a free heatmap experience and read where visitors click and how far they scroll."
+description: "Create a free heatmap experience in PulseCRO and read where visitors click and how far they scroll, to find what to fix or test first."
 section: "Experiences"
 order: 1
 updatedDate: 2026-12-07

@@ -1,6 +1,6 @@
 ---
 title: "Install PulseCRO with Google Tag Manager"
-description: "Add the PulseCRO snippet as a Custom HTML tag in Google Tag Manager."
+description: "Add the PulseCRO snippet as a Custom HTML tag in Google Tag Manager, set it to fire on all pages, publish the container and check it works."
 section: "Install"
 order: 4
 updatedDate: 2026-12-07

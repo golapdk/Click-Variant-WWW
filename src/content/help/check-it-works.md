@@ -1,6 +1,6 @@
 ---
 title: "Check that PulseCRO is working"
-description: "Make sure the snippet is found on your site before you start your first test."
+description: "Make sure the PulseCRO snippet is found on your site before you start your first test, and what to do if the check says it is missing."
 section: "Get started"
 order: 3
 start: 3

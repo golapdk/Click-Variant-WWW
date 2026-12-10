@@ -1,6 +1,6 @@
 ---
 title: "Create an exit-intent popup"
-description: "Show a popup when visitors move to leave the page, and see how many click or dismiss it."
+description: "Show a popup when visitors move to leave the page, with an offer or sign-up form, and see how many of them click it or dismiss it."
 section: "Experiences"
 order: 2
 updatedDate: 2026-12-07

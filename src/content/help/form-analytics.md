@@ -1,6 +1,6 @@
 ---
 title: "Form analytics: see where people give up on a form"
-description: "Track which form fields slow visitors down, where they drop off, and how many send the form."
+description: "Track which form fields slow visitors down, where they drop off and how many send the form, so you know exactly which field to fix first."
 section: "Experiences"
 order: 11
 updatedDate: 2026-12-07

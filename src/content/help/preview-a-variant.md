@@ -1,6 +1,6 @@
 ---
 title: "Preview a variant before going live"
-description: "Open your real page with a variant applied, without counting the visit in your results."
+description: "Open your real page with a variant applied before going live, and check it looks right, without counting your visit in the test's results."
 section: "Experiences"
 order: 6
 updatedDate: 2026-12-07

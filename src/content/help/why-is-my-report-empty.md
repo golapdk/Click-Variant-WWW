@@ -1,6 +1,6 @@
 ---
 title: "Why is my report empty or zero?"
-description: "The common reasons a report shows no visitors or no conversions, and how to fix each one."
+description: "The common reasons a PulseCRO report shows no visitors or no conversions, from a missing snippet to targeting rules, and how to fix each one."
 section: "Troubleshooting"
 order: 2
 updatedDate: 2026-12-07

@@ -1,6 +1,6 @@
 ---
 title: "Choose a Conversion Window for Your A/B Test"
-description: "Measure delayed purchases fairly by giving visitors in each experiment arm the same observation window."
+description: "Measure delayed purchases fairly by giving visitors in each experiment arm the same observation window, so slow buyers don't skew your A/B test."
 pubDate: 2026-12-07
 author: "Pulse CRO Team"
 tags: ["experimentation", "measurement"]

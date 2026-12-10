@@ -1,6 +1,6 @@
 ---
 title: "Where your data is stored"
-description: "Which servers and services hold PulseCRO data, and what each one is used for."
+description: "Which servers and services hold PulseCRO data, where they are, and what each one is used for, so you can answer your privacy and security questions."
 section: "Team and account"
 order: 20
 updatedDate: 2026-12-03

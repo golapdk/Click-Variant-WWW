@@ -1,6 +1,6 @@
 ---
 title: "Install PulseCRO on Shopify"
-description: "Add the PulseCRO snippet to your Shopify theme in a few clicks."
+description: "Add the PulseCRO snippet to your Shopify theme in a few clicks, then check it is found so you can run tests, popups and heatmaps on your store."
 section: "Install"
 order: 3
 updatedDate: 2026-12-07

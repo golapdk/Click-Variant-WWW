@@ -1,6 +1,6 @@
 ---
 title: "Which plan has which feature"
-description: "Features by plan: what Free includes and what needs Pro or Pro Plus."
+description: "Which PulseCRO plan has which feature: what the Free plan includes, and which features need Pro or Pro Plus, so you know when to upgrade."
 section: "Reference"
 order: 4
 updatedDate: 2026-12-07

@@ -7,8 +7,15 @@ import Footer from '../../components/Footer.astro';
 import { SECTIONS, startPath } from '../../lib/help-nav.mjs';
 const all = (await getCollection('help')).sort((a, b) => a.data.order - b.data.order || a.data.title.localeCompare(b.data.title));
 const start = startPath(all);
+const itemListSchema = {
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "PulseCRO help center",
+  "numberOfItems": all.length,
+  "itemListElement": all.map((h, i) => ({ "@type": "ListItem", "position": i + 1, "url": `https://pulsecro.com/help/${h.slug}/`, "name": h.data.title })),
+};
 ---
-<Layout title="Help center — PulseCRO" description="Short guides for PulseCRO: install the snippet, run a heatmap, popup or A/B test, and read your results." canonicalPath="/help/">
+<Layout title="Help center — PulseCRO" description="Short guides for PulseCRO: install the snippet on any site, run a heatmap, popup or A/B test, read your results and fix common problems." canonicalPath="/help/" structuredData={itemListSchema}>
   <Navbar />
   <main id="main-content">
     <section class="py-16 lg:py-20">

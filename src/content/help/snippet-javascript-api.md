@@ -1,6 +1,6 @@
 ---
 title: "JavaScript API for your site"
-description: "Every command your site's code can call on the PulseCRO snippet: custom events, consent, opt-out and revenue."
+description: "Every command your site's code can call on the PulseCRO snippet: custom events, consent, opt-out and revenue, with a short example for each one."
 section: "Reference"
 order: 1
 updatedDate: 2026-12-08

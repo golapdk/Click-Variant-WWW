@@ -1,6 +1,6 @@
 ---
 title: "Your first 10 minutes with PulseCRO"
-description: "Sign up, add your website, install the snippet and launch a free heatmap."
+description: "Your first steps with PulseCRO: sign up, add your website, install the snippet and launch a free heatmap to see where visitors click and scroll."
 section: "Get started"
 order: 2
 updatedDate: 2026-12-07

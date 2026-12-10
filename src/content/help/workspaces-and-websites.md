@@ -1,6 +1,6 @@
 ---
 title: "Workspaces and containers: how your account is organised"
-description: "A workspace is your team and plan. A container is one website. Here's how they fit together."
+description: "A workspace is your team and plan. A container is one website. Here's how workspaces and containers fit together in your PulseCRO account."
 section: "Team and account"
 order: 2
 updatedDate: 2026-12-07

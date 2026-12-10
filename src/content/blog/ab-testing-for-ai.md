@@ -1,6 +1,6 @@
 ---
 title: "A/B Testing for AI Agents: How to Optimize Your \"Agentic\" Workflows"
-description: "How do you test an AI agent? Learn how to A/B test prompts, model backends, and agent success rates in 2026."
+description: "How do you test an AI agent? Learn how to A/B test prompts, model backends and agent success rates in 2026, and which metrics show a real win."
 pubDate: 2026-04-26
 author: "PulseCRO Team"
 tags: ["a/b testing", "ai agents", "cro"]

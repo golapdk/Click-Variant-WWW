@@ -2,6 +2,11 @@ import { defineConfig } from 'astro/config';
 import tailwind from '@astrojs/tailwind';
 import sitemap from '@astrojs/sitemap';
 import { rehypeHelpImages } from './src/lib/rehype-help-images.mjs';
+import { strongTagSlugs } from './src/lib/strong-tags.mjs';
+
+// Tag pages with 5+ posts are indexable, so they belong in the sitemap; thin ones are noindex and stay out.
+const STRONG_TAGS = new Set(strongTagSlugs());
+const tagOf = (page) => (/\/blog\/tag\/([^/]+)\/?$/.exec(page) || [])[1];
 
 export default defineConfig({
   site: 'https://pulsecro.com',
@@ -10,9 +15,9 @@ export default defineConfig({
   integrations: [
     tailwind(),
     sitemap({
-      // Not listed: 404, the /pricing redirect, and tag pages (500+, most are thin and noindex; the strong ones
-      // are still linked from the blog). Listing noindex pages in a sitemap sends Google mixed signals.
-      filter: (page) => !page.includes('/404') && !page.includes('/blog/tag/') && !/\/pricing\/?$/.test(page) && !page.endsWith('/links/') && !/\/blog\/(multivariate\-testing\-vs\-ab\-testing\-2026|singapore\-ab\-testing\-tools\-comparison|no\-code\-ab\-testing\-tool|best\-ab\-testing\-tools\-india\-2026|growthbook\-alternative\-2026)\/?$/.test(page),
+      // Not listed: 404, the /pricing redirect, and thin tag pages (fewer than 5 posts, noindex).
+      // Listing noindex pages in a sitemap sends Google mixed signals; leaving indexable ones out is the opposite mistake.
+      filter: (page) => !page.includes('/404') && (!page.includes('/blog/tag/') || STRONG_TAGS.has(tagOf(page))) && !/pulsecro\.com\/pricing\/?$/.test(page) && !page.endsWith('/links/') && !/\/blog\/(multivariate\-testing\-vs\-ab\-testing\-2026|singapore\-ab\-testing\-tools\-comparison|no\-code\-ab\-testing\-tool|best\-ab\-testing\-tools\-india\-2026|growthbook\-alternative\-2026)\/?$/.test(page),
       serialize(item) {
         const url = item.url;
         let priority = 0.7;

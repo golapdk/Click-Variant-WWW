@@ -1,6 +1,6 @@
 ---
 title: "Wait for cookie consent before tracking"
-description: "Turn on consent mode so PulseCRO stores and sends nothing until a visitor agrees."
+description: "Turn on consent mode so PulseCRO stores and sends nothing until a visitor agrees, then tell the snippet when consent is given from your cookie banner."
 section: "Install"
 order: 9
 updatedDate: 2026-12-07

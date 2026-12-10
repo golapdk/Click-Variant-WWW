@@ -1,6 +1,6 @@
 ---
 title: "Track across subdomains"
-description: "Count one visitor across www.yoursite.com and app.yoursite.com, so tests and funnels can span both."
+description: "Count one visitor across www.yoursite.com and app.yoursite.com with PulseCRO, so your A/B tests, goals and funnels can span both subdomains."
 section: "Goals and tracking"
 order: 3
 updatedDate: 2026-12-07

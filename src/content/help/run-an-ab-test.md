@@ -1,6 +1,6 @@
 ---
 title: "Run an A/B test with the visual editor"
-description: "Create a variant of a page without code, choose what counts as success and start the test."
+description: "Run an A/B test with the PulseCRO visual editor: create a variant of a page without code, choose what counts as success and start the test."
 section: "Experiences"
 order: 4
 updatedDate: 2026-12-07

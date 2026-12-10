@@ -1,6 +1,6 @@
 ---
 title: "Add an inline lead form and get submissions"
-description: "Build a form in PulseCRO, place it on your page and view or export the leads."
+description: "Build a lead form in PulseCRO, place it inside your page's content, then view, export or send the submissions to your other tools."
 section: "Experiences"
 order: 3
 updatedDate: 2026-12-07

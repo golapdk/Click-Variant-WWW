@@ -1,7 +1,6 @@
+# App routes — never index the product dashboard
 User-agent: *
 Allow: /
-
-# App routes — never index the product dashboard
 Disallow: /auth/
 Disallow: /home/
 Disallow: /workspace/
@@ -12,33 +11,93 @@ Disallow: /not-authorized
 # Sitemap
 Sitemap: https://pulsecro.com/sitemap-index.xml
 
-# AI / LLM crawlers — welcome
+# AI / LLM crawlers — welcome (same app-route rules as everyone: a named group replaces the * group)
 User-agent: GPTBot
 Allow: /
+Disallow: /auth/
+Disallow: /home/
+Disallow: /workspace/
+Disallow: /profile/
+Disallow: /share/
+Disallow: /not-authorized
 
 User-agent: ChatGPT-User
 Allow: /
+Disallow: /auth/
+Disallow: /home/
+Disallow: /workspace/
+Disallow: /profile/
+Disallow: /share/
+Disallow: /not-authorized
 
 User-agent: Google-Extended
 Allow: /
+Disallow: /auth/
+Disallow: /home/
+Disallow: /workspace/
+Disallow: /profile/
+Disallow: /share/
+Disallow: /not-authorized
 
 User-agent: CCBot
 Allow: /
+Disallow: /auth/
+Disallow: /home/
+Disallow: /workspace/
+Disallow: /profile/
+Disallow: /share/
+Disallow: /not-authorized
 
 User-agent: anthropic-ai
 Allow: /
+Disallow: /auth/
+Disallow: /home/
+Disallow: /workspace/
+Disallow: /profile/
+Disallow: /share/
+Disallow: /not-authorized
 
 User-agent: Claude-Web
 Allow: /
+Disallow: /auth/
+Disallow: /home/
+Disallow: /workspace/
+Disallow: /profile/
+Disallow: /share/
+Disallow: /not-authorized
 
 User-agent: PerplexityBot
 Allow: /
+Disallow: /auth/
+Disallow: /home/
+Disallow: /workspace/
+Disallow: /profile/
+Disallow: /share/
+Disallow: /not-authorized
 
 User-agent: Applebot
 Allow: /
+Disallow: /auth/
+Disallow: /home/
+Disallow: /workspace/
+Disallow: /profile/
+Disallow: /share/
+Disallow: /not-authorized
 
 User-agent: Bingbot
 Allow: /
+Disallow: /auth/
+Disallow: /home/
+Disallow: /workspace/
+Disallow: /profile/
+Disallow: /share/
+Disallow: /not-authorized
 
 User-agent: Googlebot
 Allow: /
+Disallow: /auth/
+Disallow: /home/
+Disallow: /workspace/
+Disallow: /profile/
+Disallow: /share/
+Disallow: /not-authorized

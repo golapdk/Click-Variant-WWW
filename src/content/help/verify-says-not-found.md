@@ -1,6 +1,6 @@
 ---
 title: "Verify says the snippet is not found"
-description: "The common reasons PulseCRO cannot detect your snippet, and how to fix each one."
+description: "The common reasons PulseCRO cannot detect your snippet when you click Verify, such as caching or the wrong page, and how to fix each one."
 section: "Troubleshooting"
 order: 8
 updatedDate: 2026-12-02

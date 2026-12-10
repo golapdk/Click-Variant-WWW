@@ -1,6 +1,6 @@
 ---
 title: "Run a redirect (split URL) test"
-description: "Split visitors between two different pages and compare which one converts better."
+description: "Run a redirect (split URL) test: split visitors between two different pages, choose what counts as success and compare which page converts better."
 section: "Experiences"
 order: 5
 updatedDate: 2026-12-07

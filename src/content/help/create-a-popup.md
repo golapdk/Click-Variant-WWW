@@ -1,6 +1,6 @@
 ---
 title: "Create a popup"
-description: "Show an offer, sign-up form or message after a delay, a scroll, a click or when visitors go to leave."
+description: "Show an offer, sign-up form or message in a popup after a delay, a scroll, a click or when visitors go to leave, and see how many people respond."
 section: "Experiences"
 order: 7
 updatedDate: 2026-12-07

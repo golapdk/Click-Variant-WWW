@@ -1,6 +1,6 @@
 ---
 title: "Send leads to HubSpot, Mailchimp, Klaviyo or Brevo"
-description: "Add every popup, slide-in and form lead to your CRM or email list automatically."
+description: "Add every popup, slide-in and form lead to HubSpot, Mailchimp, Klaviyo or Brevo automatically with your own API key, and check the connection first."
 section: "Experiences"
 order: 5
 updatedDate: 2026-12-10

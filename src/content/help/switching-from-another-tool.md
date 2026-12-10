@@ -1,6 +1,6 @@
 ---
 title: "Switching from VWO, Hotjar or Google Optimize"
-description: "How to move your tests, popups and heatmaps to PulseCRO without losing what you learned."
+description: "How to move your tests, popups and heatmaps from VWO, Hotjar or Google Optimize to PulseCRO without losing what you learned from past tests."
 section: "Get started"
 order: 10
 updatedDate: 2026-12-03

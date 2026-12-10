@@ -1,6 +1,6 @@
 ---
 title: "What PulseCRO does and where to start"
-description: "The experiences you can run with PulseCRO, and why a heatmap is the best first one."
+description: "The experiences you can run with PulseCRO, from A/B tests to popups and heatmaps, and why a free heatmap is the best first one to start with."
 section: "Get started"
 order: 1
 updatedDate: 2026-12-02

@@ -1,6 +1,6 @@
 ---
 title: "Install PulseCRO on any HTML site"
-description: "Add the PulseCRO snippet to a website you or your developer can edit directly."
+description: "Add the PulseCRO snippet to any HTML website you or your developer can edit directly, where to paste it in the page, and how to check it works."
 section: "Install"
 order: 1
 updatedDate: 2026-12-07

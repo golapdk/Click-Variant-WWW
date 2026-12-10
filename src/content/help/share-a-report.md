@@ -1,6 +1,6 @@
 ---
 title: "Share a report"
-description: "Send a read-only link to a test's results to someone without a PulseCRO login."
+description: "Send a read-only link to a test's results to your team, a client or your boss, even if they don't have a PulseCRO login. Links work for 30 days."
 section: "Results"
 order: 3
 updatedDate: 2026-12-07

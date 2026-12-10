@@ -1,6 +1,6 @@
 ---
 title: "How many visitors you need, and declaring a winner"
-description: "Use Visitors needed and the sample size calculator to plan a test, then deploy the winner safely."
+description: "Use Visitors needed and the sample size calculator to plan an A/B test, know when you have enough data, then deploy the winner safely."
 section: "Results"
 order: 2
 updatedDate: 2026-12-07

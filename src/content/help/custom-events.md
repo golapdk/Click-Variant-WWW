@@ -1,6 +1,6 @@
 ---
 title: "Custom events: count anything your site's code knows"
-description: "Use pulsecro.track('name') to count sign-ups, purchases or any step PulseCRO can't see on the page."
+description: "Use pulsecro.track('name') to count sign-ups, purchases or any step PulseCRO can't see on the page, then use those events as goals in your tests."
 section: "Goals and tracking"
 order: 2
 updatedDate: 2026-12-08

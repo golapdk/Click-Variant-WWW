@@ -1,6 +1,6 @@
 ---
 title: "Webhooks and Slack: get told when a test starts, stops or wins"
-description: "Send experiment events to Slack or your own server, and check the signature."
+description: "Send experiment events to Slack or your own server when a test starts, stops or finds a winner, and check the signature to trust each message."
 section: "Experiences"
 order: 50
 updatedDate: 2026-12-07

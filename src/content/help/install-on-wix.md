@@ -1,6 +1,6 @@
 ---
 title: "Install PulseCRO on Wix"
-description: "Add the PulseCRO snippet to your Wix site with Custom code."
+description: "Add the PulseCRO snippet to your Wix site with Custom code, choose which pages it loads on, and check it is found before you start testing."
 section: "Install"
 order: 6
 updatedDate: 2026-12-07

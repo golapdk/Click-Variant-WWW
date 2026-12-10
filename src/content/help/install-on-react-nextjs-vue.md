@@ -1,6 +1,6 @@
 ---
 title: "Install PulseCRO on React, Next.js or Vue"
-description: "Add the PulseCRO snippet to a single-page app so it loads once and follows page changes."
+description: "Add the PulseCRO snippet to a React, Next.js or Vue single-page app so it loads once and follows page changes without a full page reload."
 section: "Install"
 order: 7
 updatedDate: 2026-12-07

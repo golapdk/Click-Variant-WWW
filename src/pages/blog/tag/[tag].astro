@@ -5,19 +5,25 @@ import Navbar from '../../../components/Navbar.astro';
 import Footer from '../../../components/Footer.astro';
 import BlogCard from '../../../components/BlogCard.astro';
 import { tagToSlug, slugToLabel } from '../../../utils/tags';
+import { MIN_TAG_POSTS } from '../../../lib/strong-tags.mjs';
 
 export async function getStaticPaths() {
   const allPosts = await getCollection('blog', ({ data }) => !data.draft);
-  const allTags = [...new Set(allPosts.flatMap(p => p.data.tags))];
+  // One page per slug: "a/b testing" and "ab testing" share /blog/tag/ab-testing/, so it lists the posts of both.
+  const bySlug = new Map<string, { label: string; posts: typeof allPosts }>();
+  for (const p of allPosts) for (const tag of p.data.tags) {
+    const slug = tagToSlug(tag);
+    const e = bySlug.get(slug) ?? { label: tag, posts: [] };
+    if (!e.posts.includes(p)) e.posts.push(p);
+    bySlug.set(slug, e);
+  }
 
-  return allTags.map(tag => ({
-    params: { tag: tagToSlug(tag) },
+  return [...bySlug].map(([slug, e]) => ({
+    params: { tag: slug },
     props: {
-      tagSlug: tagToSlug(tag),
-      tagLabel: tag,
-      posts: allPosts
-        .filter(p => p.data.tags.includes(tag))
-        .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()),
+      tagSlug: slug,
+      tagLabel: e.label,
+      posts: e.posts.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()),
     },
   }));
 }
@@ -26,13 +32,23 @@ const { tagSlug, tagLabel, posts } = Astro.props;
 
 const allPosts = await getCollection('blog', ({ data }) => !data.draft);
 const allTags = [...new Set(allPosts.flatMap(p => p.data.tags))].sort();
+
+// Category page: list its posts for search engines (Ahrefs: "Category page missing ItemList schema").
+const itemListSchema = {
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": `${tagLabel} — PulseCRO blog`,
+  "numberOfItems": posts.length,
+  "itemListElement": posts.map((p, i) => ({ "@type": "ListItem", "position": i + 1, "url": `https://pulsecro.com/blog/${p.slug}/`, "name": p.data.title })),
+};
 ---
 
 <Layout
   title={`${tagLabel} — Blog`}
-  description={`A/B testing and CRO articles tagged "${tagLabel}" from the PulseCRO blog.`}
+  description={`${posts.length} ${posts.length === 1 ? 'article' : 'articles'} about ${tagLabel} from the PulseCRO blog: practical A/B testing and conversion rate optimization guides for growing websites.`}
   canonicalPath={`/blog/tag/${tagSlug}/`}
-  noIndex={posts.length < 5}
+  noIndex={posts.length < MIN_TAG_POSTS}
+  structuredData={itemListSchema}
 >
   <Navbar />
 

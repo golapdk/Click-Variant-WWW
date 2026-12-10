@@ -1,6 +1,6 @@
 ---
 title: "Words we use"
-description: "Plain definitions of workspace, container, snippet, experience, variant, objective, event and session."
+description: "Plain definitions of the words PulseCRO uses: workspace, container, snippet, experience, variant, objective, event and session, in one place."
 section: "Get started"
 order: 3
 updatedDate: 2026-12-02

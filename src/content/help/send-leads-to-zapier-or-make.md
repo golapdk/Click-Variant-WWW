@@ -1,6 +1,6 @@
 ---
 title: "Send leads to Zapier or Make"
-description: "Send every popup, slide-in and form lead to Zapier or Make, and test it before a real visitor signs up."
+description: "Send every popup, slide-in and form lead to Zapier or Make with a webhook, and send a test lead before a real visitor signs up to check it works."
 section: "Experiences"
 order: 4
 updatedDate: 2026-12-10

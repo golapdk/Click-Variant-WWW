@@ -1,6 +1,6 @@
 ---
 title: "Goals: choose what counts as success"
-description: "What a goal (objective) is, the goal types, and how to add one to a test, popup or banner."
+description: "What a goal (objective) is in PulseCRO, the goal types you can choose from, and how to add one to an A/B test, popup or banner to measure success."
 section: "Goals and tracking"
 order: 1
 updatedDate: 2026-12-07

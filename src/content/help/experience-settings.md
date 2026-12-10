@@ -1,6 +1,6 @@
 ---
 title: "Experience settings, explained"
-description: "Every setting on an experience page, in one line each."
+description: "Every setting on a PulseCRO experience page, in one line each: targeting, audience, goals, traffic split and the options that decide when it runs."
 section: "Reference"
 order: 3
 updatedDate: 2026-12-07

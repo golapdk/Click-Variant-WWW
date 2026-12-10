@@ -1,6 +1,6 @@
 ---
 title: "Create a slide-in"
-description: "Show a small panel from a corner of the page, without covering the whole screen."
+description: "Show a small panel from a corner of the page, without covering the whole screen, for an offer, a sign-up form or a short message to visitors."
 section: "Experiences"
 order: 9
 updatedDate: 2026-12-07

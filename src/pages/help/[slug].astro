@@ -17,8 +17,34 @@ const { a, all } = Astro.props;
 const { Content, headings } = await a.render();
 const next = nextArticle(all, a);
 const updated = a.data.updatedDate.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
+const url = `https://pulsecro.com/help/${a.slug}/`;
+// Ahrefs: "Article page has no Article schema" / "dateModified missing". Help pages are how-to articles.
+const structuredData = [
+  {
+    "@context": "https://schema.org",
+    "@type": "TechArticle",
+    "headline": a.data.title,
+    "description": a.data.description,
+    "url": url,
+    "mainEntityOfPage": url,
+    "dateModified": a.data.updatedDate.toISOString(),
+    "datePublished": a.data.updatedDate.toISOString(),
+    "articleSection": a.data.section,
+    "inLanguage": "en",
+    "author": { "@type": "Organization", "name": "PulseCRO", "url": "https://pulsecro.com/" },
+    "publisher": { "@type": "Organization", "name": "PulseCRO", "url": "https://pulsecro.com/", "logo": { "@type": "ImageObject", "url": "https://pulsecro.com/favicon.svg" } },
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Help", "item": "https://pulsecro.com/help/" },
+      { "@type": "ListItem", "position": 2, "name": a.data.title, "item": url },
+    ],
+  },
+];
 ---
-<Layout title={a.data.title.length > 44 ? a.data.title : `${a.data.title} — PulseCRO Help`} description={a.data.description} canonicalPath={`/help/${a.slug}/`}>
+<Layout title={a.data.title.length > 44 ? a.data.title : `${a.data.title} — PulseCRO Help`} description={a.data.description} canonicalPath={`/help/${a.slug}/`} ogType="article" ogArticle={{ modifiedTime: a.data.updatedDate.toISOString() }} structuredData={structuredData}>
   <Navbar />
   <main id="main-content">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 lg:py-14 lg:grid lg:grid-cols-[240px_minmax(0,1fr)_200px] lg:gap-10">

@@ -1,6 +1,6 @@
 ---
 title: "Container settings, explained"
-description: "Every setting in a container's Settings, in one line each."
+description: "Every setting in a PulseCRO container's Settings page, in one line each: what it does, when to change it, and what happens if you leave it alone."
 section: "Reference"
 order: 2
 updatedDate: 2026-12-07

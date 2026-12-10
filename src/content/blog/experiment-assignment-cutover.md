@@ -1,6 +1,6 @@
 ---
 title: "Preserve Experiment Assignment During a Cutover"
-description: "Plan how to move experiments between tools without switching returning visitors between variants."
+description: "Plan how to move experiments from one testing tool to another without switching returning visitors between variants or spoiling your results."
 pubDate: 2026-12-07
 author: "Pulse CRO Team"
 tags: ["experimentation", "measurement"]
