@@ -31,3 +31,10 @@ test('tool events go through the helper', () => {
 test('privacy policy mentions Google Analytics on the sign-up page', () => {
   assert.match(src('src/legal/privacy.md'), /the sign-up page on app\.pulsecro\.com also uses Google Analytics/);
 });
+
+test('CRO 411: sign-up links inside PulseCRO popups (open shadow DOM) are found and tagged utm_medium=popup', () => {
+  assert.match(layout, /e\.composedPath \? e\.composedPath\(\)/);
+  assert.match(layout, /var inPopup = a\.getRootNode && a\.getRootNode\(\) !== document/);
+  assert.match(layout, /utm_medium: inPopup \? 'popup'/);
+  assert.match(layout, /cta_section: inPopup \? 'popup'/);
+});

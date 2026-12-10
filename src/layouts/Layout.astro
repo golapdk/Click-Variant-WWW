@@ -271,15 +271,19 @@ const schemas = [
       } catch (_) {} })();
       // One event for every sign-up / sign-in click, tagged with the section it came from (GA4: cta_click, plus sign_up_click).
       document.addEventListener('click', function (e) {
-        var a = e.target.closest && e.target.closest('a[href*="app.pulsecro.com/auth/"]'); if (!a) return;
+        // composedPath reaches links inside PulseCRO popups (open shadow DOM); e.target there is only the host.
+        var path = e.composedPath ? e.composedPath() : [e.target], a = null;
+        for (var i = 0; i < path.length && !a; i++) if (path[i].matches && path[i].matches('a[href*="app.pulsecro.com/auth/"]')) a = path[i];
+        if (!a) return;
+        var inPopup = a.getRootNode && a.getRootNode() !== document;
         // ... and pass it on the sign-up link (stored by the sign-up page); otherwise tag the page it came from.
         try {
           var url = new URL(a.href);
           if (url.pathname.indexOf('/auth/sign-up') === 0 && !url.searchParams.get('utm_source')) {
             var first = JSON.parse(sessionStorage.getItem('pcro_utm') || 'null');
-            var path = location.pathname.replace(/^\/|\/$/g, '') || 'home';
-            var tags = first || { utm_source: 'pulsecro.com', utm_medium: path.split('/')[0] === 'blog' ? 'blog' : path.split('/')[0] === 'help' ? 'help' : 'site', utm_campaign: path.slice(0, 100) };
-            if (first) tags.utm_content = path.slice(0, 100);
+            var page = location.pathname.replace(/^\/|\/$/g, '') || 'home';
+            var tags = first || { utm_source: 'pulsecro.com', utm_medium: inPopup ? 'popup' : page.split('/')[0] === 'blog' ? 'blog' : page.split('/')[0] === 'help' ? 'help' : 'site', utm_campaign: page.slice(0, 100) };
+            if (first) tags.utm_content = ((inPopup ? 'popup/' : '') + page).slice(0, 100);
             Object.keys(tags).forEach(function (k) { url.searchParams.set(k, tags[k]); });
           }
           // Analytics accepted here: the sign-up page may use Google Analytics too (it can't read our localStorage).
@@ -287,7 +291,7 @@ const schemas = [
           a.href = url.toString();
         } catch (_) {}
         var sec = a.closest('section[id], header, footer, [id="mobile-cta"]');
-        var info = { cta_section: sec ? (sec.id || sec.tagName.toLowerCase()) : 'other', cta_text: (a.textContent || '').trim().slice(0, 60), cta_page: location.pathname };
+        var info = { cta_section: inPopup ? 'popup' : sec ? (sec.id || sec.tagName.toLowerCase()) : 'other', cta_text: (a.textContent || '').trim().slice(0, 60), cta_page: location.pathname };
         window.pcroEvent('cta_click', info);
         if (a.href.indexOf('/auth/sign-up') !== -1) window.pcroEvent('sign_up_click', info);
       }, true);
