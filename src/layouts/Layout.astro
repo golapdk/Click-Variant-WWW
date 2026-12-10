@@ -136,6 +136,13 @@ const schemas = [
     <script is:inline>
       window.dataLayer = window.dataLayer || [];
       function gtag(){ dataLayer.push(arguments); }
+      // GTM here loads only the base Google tag (no event tags), so a dataLayer push alone never reaches GA4.
+      // Send events with gtag + send_to; keep the dataLayer push for GTM triggers.
+      window.pcroEvent = function (name, params) {
+        params = params || {};
+        dataLayer.push(Object.assign({ event: name }, params));
+        gtag('event', name, Object.assign({ send_to: 'G-2B16E5602M' }, params));
+      };
       gtag('consent', 'default', { analytics_storage: 'denied', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', wait_for_update: 2000 });
       (function () {
         var KEY = 'pulsecro_consent';
@@ -262,7 +269,7 @@ const schemas = [
         ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content'].forEach(function (k) { if (q.get(k)) u[k] = q.get(k).slice(0, 100); });
         if (u.utm_source && !sessionStorage.getItem('pcro_utm')) sessionStorage.setItem('pcro_utm', JSON.stringify(u));
       } catch (_) {} })();
-      // One event for every sign-up / sign-in click, tagged with the section it came from (GTM: event "cta_click").
+      // One event for every sign-up / sign-in click, tagged with the section it came from (GA4: cta_click, plus sign_up_click).
       document.addEventListener('click', function (e) {
         var a = e.target.closest && e.target.closest('a[href*="app.pulsecro.com/auth/"]'); if (!a) return;
         // ... and pass it on the sign-up link (stored by the sign-up page); otherwise tag the page it came from.
@@ -274,12 +281,15 @@ const schemas = [
             var tags = first || { utm_source: 'pulsecro.com', utm_medium: path.split('/')[0] === 'blog' ? 'blog' : path.split('/')[0] === 'help' ? 'help' : 'site', utm_campaign: path.slice(0, 100) };
             if (first) tags.utm_content = path.slice(0, 100);
             Object.keys(tags).forEach(function (k) { url.searchParams.set(k, tags[k]); });
-            a.href = url.toString();
           }
+          // Analytics accepted here: the sign-up page may use Google Analytics too (it can't read our localStorage).
+          if (url.pathname.indexOf('/auth/sign-up') === 0) { if (localStorage.getItem('pulsecro_consent') === 'granted') url.searchParams.set('pc', '1'); else url.searchParams.delete('pc'); }
+          a.href = url.toString();
         } catch (_) {}
         var sec = a.closest('section[id], header, footer, [id="mobile-cta"]');
-        window.dataLayer = window.dataLayer || [];
-        window.dataLayer.push({ event: 'cta_click', cta_section: sec ? (sec.id || sec.tagName.toLowerCase()) : 'other', cta_text: (a.textContent || '').trim().slice(0, 60), cta_page: location.pathname });
+        var info = { cta_section: sec ? (sec.id || sec.tagName.toLowerCase()) : 'other', cta_text: (a.textContent || '').trim().slice(0, 60), cta_page: location.pathname };
+        window.pcroEvent('cta_click', info);
+        if (a.href.indexOf('/auth/sign-up') !== -1) window.pcroEvent('sign_up_click', info);
       }, true);
     </script>
     <Fragment set:html={"<!--/email_off-->"} />

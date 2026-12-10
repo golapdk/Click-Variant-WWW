@@ -146,7 +146,7 @@ const breadcrumbSchema = {
       </div>
     </section>
     <script is:inline>
-      document.querySelectorAll('[data-download]').forEach(function (a) { a.addEventListener('click', function () { (window.dataLayer = window.dataLayer || []).push({ event: 'file_download_click', file: a.getAttribute('data-download') }); }); });
+      document.querySelectorAll('[data-download]').forEach(function (a) { a.addEventListener('click', function () { window.pcroEvent('file_download_click', { file: a.getAttribute('data-download') }); }); });
     </script>
 
     <!-- Conversion bridge: calculators → product -->

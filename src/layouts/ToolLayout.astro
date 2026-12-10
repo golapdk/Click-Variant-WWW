@@ -121,7 +121,7 @@ const {
     var used = false;
     document.addEventListener('input', function () {
       if (used) return; used = true;
-      (window.dataLayer = window.dataLayer || []).push({ event: 'tool_used', tool: tool, embed: embed });
+      window.pcroEvent('tool_used', { tool: tool, embed: embed });
     });
   })();
 </script>

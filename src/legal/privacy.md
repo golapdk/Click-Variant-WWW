@@ -30,7 +30,7 @@ explains what personal data we handle, why, and your choices. Questions: support
 **Our marketing website (pulsecro.com)** uses Google Tag Manager and Cloudflare analytics to measure visits, and
 the PulseCRO snippet itself (we use our own product). Visitors from the EU/EEA, the UK and Switzerland are asked
 first and can accept or decline; elsewhere these analytics run by default. Anyone can change the choice with
-"Cookie settings" in the footer. The choice is stored in your browser (localStorage), not in a cookie.
+"Cookie settings" in the footer. The choice is stored in your browser (localStorage), not in a cookie. If you accepted, the sign-up page on app.pulsecro.com also uses Google Analytics (the link to it carries "pc=1" so it knows); it is never used after you sign in.
 
 ## 3. Data about visitors of our customers' websites (processor)
 
