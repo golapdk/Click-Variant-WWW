@@ -41,3 +41,14 @@ test('security page has an "If you leave" section: remove the snippet, export, d
   assert.match(s, /Delete account/);
   assert.match(s, /remove the PulseCRO snippet/i);
 });
+
+test('founder photo: shown on About, small, and carries no hidden metadata (no EXIF/GPS)', async () => {
+  const { statSync } = await import('node:fs');
+  const s = src('src/pages/about-us.astro');
+  assert.match(s, /<img[^>]+src="\/founder-golap\.webp"[^>]+alt="Golap Hazarika[^"]*"/);
+  assert.match(s, /<img[^>]+founder-golap\.webp[^>]+width="\d+"[^>]+height="\d+"/);
+  const f = new URL('../public/founder-golap.webp', import.meta.url);
+  assert.ok(statSync(f).size < 60_000, 'photo under 60 KB');
+  const bytes = readFileSync(f).toString('latin1');
+  assert.doesNotMatch(bytes, /EXIF|GPS|Exif/);
+});
