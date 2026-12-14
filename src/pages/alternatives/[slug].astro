@@ -1,0 +1,91 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Navbar from '../../components/Navbar.astro';
+import CTASection from '../../components/CTASection.astro';
+import Footer from '../../components/Footer.astro';
+import { ALTERNATIVES } from '../../data/alternatives.mjs';
+
+export function getStaticPaths() {
+  return ALTERNATIVES.map((a) => ({ params: { slug: a.slug }, props: { a } }));
+}
+const { a } = Astro.props;
+const SIGNUP = `https://app.pulsecro.com/auth/sign-up?utm_source=site&utm_medium=alternatives&utm_campaign=${a.slug}`;
+
+const schema = [
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": a.faq.map((f) => ({ "@type": "Question", "name": f.q, "acceptedAnswer": { "@type": "Answer", "text": f.a } })),
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://pulsecro.com/" },
+      { "@type": "ListItem", "position": 2, "name": `${a.name} alternative`, "item": `https://pulsecro.com/alternatives/${a.slug}/` },
+    ],
+  },
+];
+const others = ALTERNATIVES.filter((x) => x.slug !== a.slug);
+---
+
+<Layout title={a.title} description={a.description} canonicalPath={`/alternatives/${a.slug}/`} structuredData={schema}>
+  <Navbar />
+  <main id="main-content">
+    <section class="bg-hero-gradient text-white py-16 lg:py-24">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <p class="text-sm font-semibold uppercase tracking-wider text-gray-300 mb-3">{a.name} alternative</p>
+        <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold mb-6">{a.title}</h1>
+        <p class="text-lg text-gray-300 leading-relaxed mb-8">{a.summary}</p>
+        <a href={SIGNUP} class="inline-flex items-center gap-2 px-6 py-3.5 text-base font-semibold text-white rounded-lg bg-brand-gradient">Start free, no credit card</a>
+      </div>
+    </section>
+
+    <section class="py-14 lg:py-20 bg-white">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-brand-navy mb-6">PulseCRO and {a.name}, side by side</h2>
+        <div class="overflow-x-auto rounded-xl border border-gray-200">
+          <table class="w-full text-left text-sm">
+            <thead class="bg-gray-50 text-gray-700">
+              <tr><th scope="col" class="p-4 font-semibold">Feature</th><th scope="col" class="p-4 font-semibold">PulseCRO</th><th scope="col" class="p-4 font-semibold">{a.name}</th></tr>
+            </thead>
+            <tbody class="divide-y divide-gray-100 text-gray-700">
+              {a.rows.map((r) => (
+                <tr><th scope="row" class="p-4 font-medium text-brand-navy">{r.feature}</th><td class="p-4">{r.us}</td><td class="p-4">{r.them}</td></tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p class="mt-3 text-xs text-gray-500">Based on public information, checked {a.checkedOn}. Products change, so check {a.name}'s own site for current details and prices.</p>
+      </div>
+    </section>
+
+    <section class="py-14 lg:py-16 bg-gray-50">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-8">
+        <div>
+          <h2 class="text-xl font-extrabold text-brand-navy mb-4">Choose PulseCRO if</h2>
+          <ul class="space-y-3 text-gray-700">{a.chooseUs.map((t) => <li class="flex gap-2"><span aria-hidden="true">✓</span><span>{t}</span></li>)}</ul>
+        </div>
+        <div>
+          <h2 class="text-xl font-extrabold text-brand-navy mb-4">Choose {a.name} if</h2>
+          <ul class="space-y-3 text-gray-700">{a.chooseThem.map((t) => <li class="flex gap-2"><span aria-hidden="true">•</span><span>{t}</span></li>)}</ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-14 lg:py-20 bg-white">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-brand-navy mb-6">Questions</h2>
+        <div class="space-y-6">
+          {a.faq.map((f) => (
+            <div><h3 class="text-lg font-bold text-brand-navy mb-1">{f.q}</h3><p class="text-gray-700 leading-relaxed">{f.a}</p></div>
+          ))}
+        </div>
+        <p class="mt-8 text-gray-700">Moving over? Read <a class="text-brand-purple underline" href="/help/switching-from-another-tool/">switching from another tool</a>. Also see: {others.map((o, i) => (<><a class="text-brand-purple underline" href={`/alternatives/${o.slug}/`}>{o.name} alternative</a>{i < others.length - 1 ? ', ' : '.'}</>))}</p>
+      </div>
+    </section>
+
+    <CTASection />
+  </main>
+  <Footer />
+</Layout>
