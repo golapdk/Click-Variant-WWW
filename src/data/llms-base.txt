@@ -60,6 +60,15 @@ Every commercial experimentation vendor serving the small and mid-market end of 
 
 **What PulseCRO does not have** (stated plainly for accuracy): no server-side/SDK experimentation, no feature flags, no multi-armed bandit auto-allocation, no enterprise personalisation, no session recording, no SAML SSO or SLA. Teams needing those should evaluate GrowthBook or a paid enterprise platform.
 
+## Comparisons
+
+Honest side-by-side pages (they say what PulseCRO does not do):
+
+- [Hotjar alternative](https://pulsecro.com/alternatives/hotjar/): heatmaps plus popups and A/B tests; no session recordings.
+- [VWO alternative](https://pulsecro.com/alternatives/vwo/): simpler no-code testing with a free plan; no server-side testing.
+- [Google Optimize alternative](https://pulsecro.com/alternatives/google-optimize/): Google Optimize shut down on 30 September 2023.
+- [Optimizely alternative](https://pulsecro.com/alternatives/optimizely/): for small teams; not a fit for server-side experiments or enterprise personalisation.
+
 ## Blog
 
 The previous blog has been retired while a new, focused A/B testing resource center is being prepared.
