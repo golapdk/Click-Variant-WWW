@@ -32,7 +32,7 @@ const formattedDate = pubDate.toLocaleDateString('en-US', {
     {tags.length > 0 && (
       <div class="flex flex-wrap gap-2 mb-3">
         {tags.slice(0, 3).map(tag => (
-          <a href={`/blog/tag/${tagToSlug(tag)}/`} class="px-2 py-0.5 text-xs font-medium text-brand-purple bg-purple-50 rounded-full capitalize hover:bg-purple-100 transition-colors">
+          <a href={`/blog/tag/${tagToSlug(tag)}/`} class="px-3 py-2 md:px-2 md:py-0.5 text-xs font-medium text-brand-purple bg-purple-50 rounded-full capitalize hover:bg-purple-100 transition-colors">
             {tag}
           </a>
         ))}
