@@ -9,12 +9,21 @@ import CTASection from '../components/CTASection.astro';
 const templates: { id: string; name: string; desc: string; for: string[] }[] = [{"id": "default", "name": "Default", "desc": "Headline + body + CTA", "for": ["agency"]}, {"id": "minimal", "name": "Minimal Dark", "desc": "Clean, dark, no image", "for": ["blog"]}, {"id": "countdown", "name": "Countdown", "desc": "Timer + urgency CTA", "for": ["store"]}, {"id": "newsletter", "name": "Newsletter", "desc": "Email capture with incentive", "for": ["store", "blog"]}, {"id": "free_trial", "name": "Free Trial", "desc": "No-credit-card trial offer", "for": ["saas"]}, {"id": "social_proof", "name": "Social Proof", "desc": "Trust + customer numbers", "for": ["store", "saas"]}, {"id": "coupon", "name": "Coupon Code", "desc": "Bold discount code reveal", "for": ["store"]}, {"id": "webinar", "name": "Webinar", "desc": "Event registration, dark", "for": ["saas", "agency"]}, {"id": "cart_abandon", "name": "Cart Recovery", "desc": "Recover abandoned carts", "for": ["store"]}, {"id": "lead_magnet", "name": "Lead Magnet", "desc": "Free resource download", "for": ["saas", "blog", "agency"]}, {"id": "demo", "name": "Book Demo", "desc": "B2B demo booking, blue", "for": ["saas", "agency"]}, {"id": "flash_sale", "name": "Flash Sale", "desc": "Urgent sale, bold red", "for": ["store"]}, {"id": "feedback", "name": "Feedback", "desc": "Quick exit survey", "for": ["saas", "blog", "agency"]}, {"id": "image_hero", "name": "Image Hero", "desc": "Full-bleed image, text at bottom", "for": ["store"]}, {"id": "image_lifestyle", "name": "Image Lifestyle", "desc": "Edge-to-edge, no border radius", "for": ["store"]}, {"id": "split_promo", "name": "Split Promo", "desc": "Image left, offer right", "for": ["store"]}, {"id": "split_newsletter", "name": "Split Subscribe", "desc": "Image left, email capture right", "for": ["blog"]}, {"id": "image_top_announce", "name": "Image Top", "desc": "Photo header, content below", "for": []}, {"id": "image_top_sale", "name": "Image Sale", "desc": "Photo header, sale offer below", "for": ["store"]}, {"id": "spin_win", "name": "Spin to Win", "desc": "Gamification wheel offer", "for": ["store"]}, {"id": "video_teaser", "name": "Video Teaser", "desc": "Play-button CTA, dark", "for": ["saas", "blog"]}, {"id": "testimonial", "name": "Testimonial", "desc": "Customer quote social proof", "for": ["saas", "agency"]}, {"id": "referral", "name": "Referral", "desc": "Give $20 · Get $20 invite", "for": ["store"]}, {"id": "community", "name": "Community", "desc": "Free community invite, dark", "for": ["blog"]}, {"id": "limited_stock", "name": "Limited Stock", "desc": "Scarcity badge + urgency", "for": ["store"]}, {"id": "content_upgrade", "name": "Content Upgrade", "desc": "Free checklist / PDF download", "for": ["blog"]}, {"id": "early_access", "name": "Early Access", "desc": "Waitlist / launch countdown", "for": ["saas"]}, {"id": "bundle_deal", "name": "Bundle Deal", "desc": "Buy 3 get 1 coupon layout", "for": ["store"]}, {"id": "app_download", "name": "App Download", "desc": "Mobile app install CTA", "for": ["saas"]}, {"id": "consultation", "name": "Consultation", "desc": "Free strategy call booking", "for": ["agency"]}, {"id": "loyalty_reward", "name": "Loyalty Reward", "desc": "Member-exclusive coupon", "for": ["store"]}];
 const industries: { key: string; label: string }[] = [{"key": "store", "label": "Online store"}, {"key": "saas", "label": "SaaS / software"}, {"key": "blog", "label": "Blog / content"}, {"key": "agency", "label": "Agency / services"}];
 const signup = (id: string) => `https://app.pulsecro.com/auth/sign-up?utm_source=pulsecro.com&utm_medium=template-library&utm_campaign=${id}`;
+const faqs = [
+  { q: 'What is an exit-intent popup?', a: 'A popup that appears when a visitor moves their cursor to leave the page. It is a good place for a discount, a lead magnet or a last question.' },
+  { q: 'Do exit popups work on phones?', a: 'Phones have no mouse leaving the window. There, the popup shows when a visitor scrolls back up quickly after reading, or comes back to your tab after switching away. It only appears after the delay you set.' },
+  { q: 'Is exit popup software free on PulseCRO?', a: 'Exit-intent popups are available on every plan, including Free, and all the templates on this page are included on the free plan. No credit card.' },
+  { q: 'Do I need a developer?', a: 'No. Paste one line of code into the head of your site, or add it with WordPress, Shopify or Google Tag Manager. Then build the popup in the visual editor and start it.' },
+  { q: 'How do I know the popup actually helps?', a: 'Under "Measure the lift" you can keep a share of visitors who never see the popup. PulseCRO then compares their results with everyone else, and you also see impressions, clicks, dismissals and the leads you collected.' },
+];
+const faqSchema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
 const label = (k: string) => industries.find(i => i.key === k)?.label ?? k;
 ---
 <Layout
-  title="31 Free Exit-Intent Popup Templates — PulseCRO"
-  description="31 ready-made exit-intent popup templates for online stores, SaaS, blogs and agencies: coupons, cart recovery, free trial, demo booking, lead magnets and more. Included on the free plan."
+  title="Exit Popup Software: 31 Free Templates — PulseCRO"
+  description="Exit popup software with 31 ready-made exit-intent templates for online stores, SaaS, blogs and agencies: coupons, cart recovery, free trial, demo booking and lead magnets. Included on the free plan."
   canonicalPath="/templates/"
+  structuredData={faqSchema}
 >
   <Navbar />
   <main id="main-content">
@@ -44,6 +53,15 @@ const label = (k: string) => industries.find(i => i.key === k)?.label ?? k;
           <a href="/tools/popup-copy-generator/" class="block bg-white rounded-2xl border border-gray-200 p-5 hover:border-brand-purple"><strong class="text-brand-navy">Need the words?</strong><br/>Popup copy generator: headlines, buttons and no-thanks lines.</a>
           <a href="/help/create-an-exit-intent-popup/" class="block bg-white rounded-2xl border border-gray-200 p-5 hover:border-brand-purple"><strong class="text-brand-navy">Create an exit-intent popup</strong><br/>Set the offer, timing and frequency in PulseCRO.</a>
           <a href="/help/ab-test-ideas/" class="block bg-white rounded-2xl border border-gray-200 p-5 hover:border-brand-purple"><strong class="text-brand-navy">A/B test ideas</strong><br/>12 tests worth running first, with what to measure.</a>
+        </div>
+      </div>
+    </section>
+    <section class="py-12 lg:py-16 bg-white">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-gray-700 leading-relaxed">
+        <h2 class="text-2xl font-extrabold text-brand-navy mb-3">What is exit popup software?</h2>
+        <p class="mb-8">Exit popup software shows a message to visitors who are about to leave your site: a discount, a free guide, a question about what stopped them. PulseCRO includes it on every plan, with {templates.length} templates to start from and a visual editor to change the words, colours and design.</p>
+        <div class="space-y-6">
+          {faqs.map(f => (<div><h3 class="font-bold text-brand-navy">{f.q}</h3><p>{f.a}</p></div>))}
         </div>
       </div>
     </section>
