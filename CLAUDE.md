@@ -20,7 +20,8 @@ No linter or test runner is configured.
 
 **Framework:** Astro 4 (static site generation, no JS framework)  
 **Styling:** Tailwind CSS 3 + `@tailwindcss/typography` for blog prose  
-**Content:** Astro Content Collections (`src/content/blog/`) — Markdown files with Zod-validated frontmatter  
+**Content:** Astro Content Collections (`src/content/blog/`) — new Markdown files with Zod-validated frontmatter; all legacy posts are preserved outside the publishing pipeline in `archive/blog-legacy/`
+
 **Font:** Inter Variable, self-hosted and preloaded (no external font requests)
 
 ### Key structure
@@ -40,8 +41,10 @@ src/
     blog/*.md                 # Blog posts (Markdown with frontmatter)
   utils/tags.ts               # tagToSlug / slugToLabel helpers
 public/
-  blog/images/                # Post hero images (referenced in frontmatter as /blog/images/...)
+  blog/images/                # New post hero images (legacy images are in archive/blog-legacy/public/images/)
 ```
+
+`archive/blog-legacy/` preserves all 220 legacy Markdown posts and 272 public blog assets, plus a SHA-256 manifest. It is not part of the content collection or public build.
 
 ### Layout.astro props
 

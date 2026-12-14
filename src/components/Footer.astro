@@ -1,6 +1,6 @@
 ---
 import Logo from './Logo.astro';
-// Footer: Product, Compare, Resources, Company, Legal, Contact. Only links that exist (no "coming soon" placeholders).
+// Footer: Product, Resources, Company, Legal, Contact. Only links that exist (no "coming soon" placeholders).
 const columns = [
   { title: 'Product', links: [
     { label: 'Features', href: '/#features' },
@@ -8,13 +8,6 @@ const columns = [
     { label: 'Plans & Pricing', href: '/plans-and-pricing/' },
     { label: 'Security', href: '/security/' },
     { label: 'Changelog & roadmap', href: '/changelog/' },
-  ] },
-  { title: 'Compare', links: [
-    { label: 'PulseCRO vs VWO', href: '/blog/pulsecro-vs-vwo-comparison/' },
-    { label: 'Hotjar alternative', href: '/blog/hotjar-alternative-india/' },
-    { label: 'Optimizely alternative', href: '/blog/optimizely-alternative-india-2026/' },
-    { label: 'AB Tasty alternative', href: '/blog/ab-tasty-alternative-2026/' },
-    { label: 'Google Optimize alternative', href: '/blog/google-optimize-alternative-2026/' },
   ] },
   { title: 'Resources', links: [
     { label: 'Help center', href: '/help/' },
@@ -43,7 +36,7 @@ const columns = [
 
 <footer class="bg-hero-gradient text-white" role="contentinfo">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-8">
-    <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-6 lg:gap-8 pb-12 border-b border-white/10">
+    <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-6 lg:gap-8 pb-12 border-b border-white/10">
       {columns.map(col => (
         <nav aria-label={`${col.title} links`}>
           <h3 class="text-sm font-semibold text-white mb-4 uppercase tracking-wider">{col.title}</h3>

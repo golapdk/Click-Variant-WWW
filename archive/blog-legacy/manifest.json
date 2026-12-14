@@ -1,0 +1,2957 @@
+{
+  "file_count": 492,
+  "files": [
+    {
+      "original_path": "src/content/blog/2026-04-13-ab-testing-for-saas-founders.md",
+      "archived_path": "archive/blog-legacy/content/2026-04-13-ab-testing-for-saas-founders.md",
+      "bytes": 11653,
+      "sha256": "dd2a03dfdd3882daf792eb82d0b3eceb782ad62742b11271c61125418c3abccb"
+    },
+    {
+      "original_path": "src/content/blog/2026-04-13-agentic-ai-ab-testing-2026.md",
+      "archived_path": "archive/blog-legacy/content/2026-04-13-agentic-ai-ab-testing-2026.md",
+      "bytes": 12501,
+      "sha256": "78808f2a5b070adcde2f9e159b39788f10309a61dfba9b433fe7039ef8d0f33c"
+    },
+    {
+      "original_path": "src/content/blog/2026-04-13-cheapest-ab-testing-tool-2026.md",
+      "archived_path": "archive/blog-legacy/content/2026-04-13-cheapest-ab-testing-tool-2026.md",
+      "bytes": 11450,
+      "sha256": "0b2924456f5bf6600f1d92c0956406c6d90d7b8b6a33ab03989431064c93b0c4"
+    },
+    {
+      "original_path": "src/content/blog/2026-04-13-shopify-ab-testing-2026.md",
+      "archived_path": "archive/blog-legacy/content/2026-04-13-shopify-ab-testing-2026.md",
+      "bytes": 13159,
+      "sha256": "6a65d882a0b57753a44acae837a2aa68b633e2834db4dcddb9245c318dca7ad5"
+    },
+    {
+      "original_path": "src/content/blog/2026-04-13-vwo-alternative-2026.md",
+      "archived_path": "archive/blog-legacy/content/2026-04-13-vwo-alternative-2026.md",
+      "bytes": 14622,
+      "sha256": "924961008f66214998feec81415c377fa20e88dec81429c2f36ac2bf8591fb3f"
+    },
+    {
+      "original_path": "src/content/blog/2026-04-17-ab-testing-mobile-apps-2026.md",
+      "archived_path": "archive/blog-legacy/content/2026-04-17-ab-testing-mobile-apps-2026.md",
+      "bytes": 12509,
+      "sha256": "d5b484da3939bd8f9bf56e704e3c7d8c00a189d369c032b344fe54eb186cde4c"
+    },
+    {
+      "original_path": "src/content/blog/2026-04-23-ab-testing-low-traffic-startups.md",
+      "archived_path": "archive/blog-legacy/content/2026-04-23-ab-testing-low-traffic-startups.md",
+      "bytes": 11703,
+      "sha256": "dca79b21f33f12aeb150e663dc54d2a80f8872c1416dcd21f3bb29ba42bbfe3d"
+    },
+    {
+      "original_path": "src/content/blog/2026-04-23-landing-page-optimization-india.md",
+      "archived_path": "archive/blog-legacy/content/2026-04-23-landing-page-optimization-india.md",
+      "bytes": 3767,
+      "sha256": "d50b0a496bb2a898c4a39973f5f1c33ab3a34529db34ea13d18055862da5ec35"
+    },
+    {
+      "original_path": "src/content/blog/2026-04-23-minimum-detectable-effect-ab-testing.md",
+      "archived_path": "archive/blog-legacy/content/2026-04-23-minimum-detectable-effect-ab-testing.md",
+      "bytes": 3769,
+      "sha256": "54ae2327a85d743b4ddab2daad13f2534abd91efd32617e36c5c3410a017be44"
+    },
+    {
+      "original_path": "src/content/blog/2026-04-23-redirect-url-testing-guide.md",
+      "archived_path": "archive/blog-legacy/content/2026-04-23-redirect-url-testing-guide.md",
+      "bytes": 3476,
+      "sha256": "8e752f254715613853bee6a37abf39629223e43700a608a2dc9c262f6602547f"
+    },
+    {
+      "original_path": "src/content/blog/2026-04-23-revenue-per-visitor-ab-testing.md",
+      "archived_path": "archive/blog-legacy/content/2026-04-23-revenue-per-visitor-ab-testing.md",
+      "bytes": 3817,
+      "sha256": "75212851d16f5cc51ddab8167790cdc195bb97aafb4075ccf2263934f84989f0"
+    },
+    {
+      "original_path": "src/content/blog/2026-04-24-ab-testing-for-startups-zero-engineering-budget.md",
+      "archived_path": "archive/blog-legacy/content/2026-04-24-ab-testing-for-startups-zero-engineering-budget.md",
+      "bytes": 6322,
+      "sha256": "a575cae3b7e50a8b0637c0156698d38065e03a6773fc3da2636814cb4403d627"
+    },
+    {
+      "original_path": "src/content/blog/2026-04-24-banner-testing-announcement-bars.md",
+      "archived_path": "archive/blog-legacy/content/2026-04-24-banner-testing-announcement-bars.md",
+      "bytes": 5639,
+      "sha256": "195c5a69464314ac6dfef2c849c749b87ec480dc98b028062f29630c81d71e1c"
+    },
+    {
+      "original_path": "src/content/blog/2026-04-24-best-cro-practices-indian-d2c.md",
+      "archived_path": "archive/blog-legacy/content/2026-04-24-best-cro-practices-indian-d2c.md",
+      "bytes": 6639,
+      "sha256": "3b15e07b63324fadc87131ac6176a328ab8c89300fd49632f10cef0e3bc53d59"
+    },
+    {
+      "original_path": "src/content/blog/2026-04-24-conversion-rate-optimization-checklist.md",
+      "archived_path": "archive/blog-legacy/content/2026-04-24-conversion-rate-optimization-checklist.md",
+      "bytes": 5167,
+      "sha256": "08144099c270a2f01ca26665bf39ba22086234fa006485cf2530178901e3b46c"
+    },
+    {
+      "original_path": "src/content/blog/2026-04-24-cro-agency-vs-cro-tool.md",
+      "archived_path": "archive/blog-legacy/content/2026-04-24-cro-agency-vs-cro-tool.md",
+      "bytes": 5291,
+      "sha256": "f4b12309054e347318e1e867d4af175065d8bd88aa4f1bf6b53d7ca5cfe0f652"
+    },
+    {
+      "original_path": "src/content/blog/2026-04-25-ab-test-calculator-guide.md",
+      "archived_path": "archive/blog-legacy/content/2026-04-25-ab-test-calculator-guide.md",
+      "bytes": 11553,
+      "sha256": "e45ee1b298ca79725a35cb422c75583c7ba23dd8b69ed00c843bb745982c3f1f"
+    },
+    {
+      "original_path": "src/content/blog/2026-04-25-ab-testing-saas-onboarding.md",
+      "archived_path": "archive/blog-legacy/content/2026-04-25-ab-testing-saas-onboarding.md",
+      "bytes": 10283,
+      "sha256": "1888a4e851263a0c0c2a505da4e2e13bfc52f636bf108985c7b18a92ed280472"
+    },
+    {
+      "original_path": "src/content/blog/2026-04-25-cro-audit-checklist-2026.md",
+      "archived_path": "archive/blog-legacy/content/2026-04-25-cro-audit-checklist-2026.md",
+      "bytes": 14362,
+      "sha256": "5535a8a4a9fe3341769b12ed9a61e60ae79728381743892e5c373e9d08a8fd35"
+    },
+    {
+      "original_path": "src/content/blog/2026-04-25-exit-intent-popup-examples.md",
+      "archived_path": "archive/blog-legacy/content/2026-04-25-exit-intent-popup-examples.md",
+      "bytes": 13511,
+      "sha256": "e14f8c406ef85f7187ddc537666938e081f501b44e88b7233bd1a31494f9ac80"
+    },
+    {
+      "original_path": "src/content/blog/2026-04-25-heatmap-tool-india-2026.md",
+      "archived_path": "archive/blog-legacy/content/2026-04-25-heatmap-tool-india-2026.md",
+      "bytes": 10430,
+      "sha256": "8faf3a9efc916d9d5dbed1515fdeef8fc6e203a8e7118565723131209c97bd0c"
+    },
+    {
+      "original_path": "src/content/blog/2026-04-27-ab-testing-fintech-india.md",
+      "archived_path": "archive/blog-legacy/content/2026-04-27-ab-testing-fintech-india.md",
+      "bytes": 13174,
+      "sha256": "3d4a9a02c65ae9d654f0bf3b53b3012db6b31f2f7e864f2e2ec5af379be4a907"
+    },
+    {
+      "original_path": "src/content/blog/2026-04-27-ab-testing-framework.md",
+      "archived_path": "archive/blog-legacy/content/2026-04-27-ab-testing-framework.md",
+      "bytes": 13225,
+      "sha256": "a5001303ed5d484b7e232268673e65fd18246207ace08643ad4af53f7b4d79be"
+    },
+    {
+      "original_path": "src/content/blog/2026-04-27-feature-flag-ab-testing.md",
+      "archived_path": "archive/blog-legacy/content/2026-04-27-feature-flag-ab-testing.md",
+      "bytes": 12578,
+      "sha256": "0f2d5424475aa436fa5fc7073e3664a1748c7ee9aec842af546036e25a3aae7c"
+    },
+    {
+      "original_path": "src/content/blog/2026-04-27-framer-ab-testing.md",
+      "archived_path": "archive/blog-legacy/content/2026-04-27-framer-ab-testing.md",
+      "bytes": 10538,
+      "sha256": "7491e3b82e4562db83a5f1e827cf6fe2dc4d6c2f17a5f1ed9f18a9ee7c1b14dd"
+    },
+    {
+      "original_path": "src/content/blog/2026-04-27-google-optimize-alternative-2026.md",
+      "archived_path": "archive/blog-legacy/content/2026-04-27-google-optimize-alternative-2026.md",
+      "bytes": 10133,
+      "sha256": "0c64013151a482f94ca26b141f4272fcd26ff0d9d710ccf7d3980da0f9761351"
+    },
+    {
+      "original_path": "src/content/blog/2026-04-27-website-testing-tool-india.md",
+      "archived_path": "archive/blog-legacy/content/2026-04-27-website-testing-tool-india.md",
+      "bytes": 13905,
+      "sha256": "2e58a9f516e6256acc1305fd4c32e36750ad9364c342c086c4b605565c41089a"
+    },
+    {
+      "original_path": "src/content/blog/2026-05-04-ab-testing-react-apps-2026.md",
+      "archived_path": "archive/blog-legacy/content/2026-05-04-ab-testing-react-apps-2026.md",
+      "bytes": 13655,
+      "sha256": "ce2f6391789aa53b5d3e2b1a76b7980c889f77fa2413a02995347fb2e72e4b5c"
+    },
+    {
+      "original_path": "src/content/blog/2026-05-04-cookieless-ab-testing-dpdp-india.md",
+      "archived_path": "archive/blog-legacy/content/2026-05-04-cookieless-ab-testing-dpdp-india.md",
+      "bytes": 13626,
+      "sha256": "f5d53c88dec0a605d2d1082aa7f0239511b58bee641afbd3101cb8e2fdd88df4"
+    },
+    {
+      "original_path": "src/content/blog/2026-05-04-cro-roi-calculator-guide.md",
+      "archived_path": "archive/blog-legacy/content/2026-05-04-cro-roi-calculator-guide.md",
+      "bytes": 10674,
+      "sha256": "59afa34e5af985fe287906558f90b8657657353f44d90d1cf57f0d504e004127"
+    },
+    {
+      "original_path": "src/content/blog/2026-05-04-first-click-testing-guide.md",
+      "archived_path": "archive/blog-legacy/content/2026-05-04-first-click-testing-guide.md",
+      "bytes": 10636,
+      "sha256": "53644069a527fc9a0b0b130e69e61366a8ca190e14232bad57b83b4000643e0e"
+    },
+    {
+      "original_path": "src/content/blog/2026-05-04-no-code-ab-testing-guide.md",
+      "archived_path": "archive/blog-legacy/content/2026-05-04-no-code-ab-testing-guide.md",
+      "bytes": 14792,
+      "sha256": "873349898cac6d67ae32c5c6dbce86f9e2dd15a33496bd6cf919465c41460d60"
+    },
+    {
+      "original_path": "src/content/blog/2026-05-05-convert-com-alternative-2026.md",
+      "archived_path": "archive/blog-legacy/content/2026-05-05-convert-com-alternative-2026.md",
+      "bytes": 9628,
+      "sha256": "a63cf7320eb521f7405eef8296e78bbe1df597cedcfd826e0fed83c9a7005c62"
+    },
+    {
+      "original_path": "src/content/blog/2026-05-05-funnel-analysis-ab-testing.md",
+      "archived_path": "archive/blog-legacy/content/2026-05-05-funnel-analysis-ab-testing.md",
+      "bytes": 11138,
+      "sha256": "fe3c7eecd23794e9e3ae0ab2d38f079ee40931d3c526316acf9440c476af0bc1"
+    },
+    {
+      "original_path": "src/content/blog/2026-05-05-growthbook-vs-pulsecro-comparison-2026.md",
+      "archived_path": "archive/blog-legacy/content/2026-05-05-growthbook-vs-pulsecro-comparison-2026.md",
+      "bytes": 10593,
+      "sha256": "ca5c2add8c5d6edcdf2d3f299d278813ee9140738880c0841b3f59cb8a65e841"
+    },
+    {
+      "original_path": "src/content/blog/2026-05-05-statsig-vs-pulsecro-marketing-2026.md",
+      "archived_path": "archive/blog-legacy/content/2026-05-05-statsig-vs-pulsecro-marketing-2026.md",
+      "bytes": 10546,
+      "sha256": "fefe5f3b3c463223567911e25244c727ad56e9a793ab7762e96cd4f70b778d97"
+    },
+    {
+      "original_path": "src/content/blog/2026-05-05-vwo-mtu-series-b-india.md",
+      "archived_path": "archive/blog-legacy/content/2026-05-05-vwo-mtu-series-b-india.md",
+      "bytes": 9347,
+      "sha256": "8c3ca1cbebe911fb71845d9f740a00d947a8fd0101a7807a65fb1d50707d3e5a"
+    },
+    {
+      "original_path": "src/content/blog/2026-05-06-ab-testing-insurance-india.md",
+      "archived_path": "archive/blog-legacy/content/2026-05-06-ab-testing-insurance-india.md",
+      "bytes": 10230,
+      "sha256": "4209d0394a04be2db344245d7d03a295157624d4bd085c8dc0ea019a7a7281e0"
+    },
+    {
+      "original_path": "src/content/blog/2026-05-06-conversion-rate-optimization-mumbai.md",
+      "archived_path": "archive/blog-legacy/content/2026-05-06-conversion-rate-optimization-mumbai.md",
+      "bytes": 8103,
+      "sha256": "7790ac0c15c47aab34f16f4be552223de49acd2efd261c3c57d7b095f8e2ae3f"
+    },
+    {
+      "original_path": "src/content/blog/2026-05-06-cro-checklist-india-2026.md",
+      "archived_path": "archive/blog-legacy/content/2026-05-06-cro-checklist-india-2026.md",
+      "bytes": 12509,
+      "sha256": "fec5472dfe7ca9448aa35e127b65f50450658c1396a87f411ab7614da4a6d958"
+    },
+    {
+      "original_path": "src/content/blog/2026-05-06-cro-tool-philippines-2026.md",
+      "archived_path": "archive/blog-legacy/content/2026-05-06-cro-tool-philippines-2026.md",
+      "bytes": 9968,
+      "sha256": "3efd0fdaaae5cd632230c4490c5f8406aaebb205dbe6b260f434852a5176e023"
+    },
+    {
+      "original_path": "src/content/blog/2026-05-06-vwo-vs-optimizely-india-2026.md",
+      "archived_path": "archive/blog-legacy/content/2026-05-06-vwo-vs-optimizely-india-2026.md",
+      "bytes": 9468,
+      "sha256": "323aec801fe2de912442ae7248bd48c40f903431cd311b97890bcc9453694a01"
+    },
+    {
+      "original_path": "src/content/blog/2026-05-07-cro-malaysia-2026.md",
+      "archived_path": "archive/blog-legacy/content/2026-05-07-cro-malaysia-2026.md",
+      "bytes": 14284,
+      "sha256": "e31cb4c3395f96f1ff960d911b3a198e8af01cf9dfd0f324ae17200c1aad7516"
+    },
+    {
+      "original_path": "src/content/blog/2026-05-07-fintech-cro-india-2026.md",
+      "archived_path": "archive/blog-legacy/content/2026-05-07-fintech-cro-india-2026.md",
+      "bytes": 15063,
+      "sha256": "dd5d9896b7bf902d4e7b15cc913f79d17bb786e1ac08c52fc384048a0cab209a"
+    },
+    {
+      "original_path": "src/content/blog/2026-05-07-health-wellness-cro-india-2026.md",
+      "archived_path": "archive/blog-legacy/content/2026-05-07-health-wellness-cro-india-2026.md",
+      "bytes": 15023,
+      "sha256": "2bc1ee6428949c86a5076850ceaae8890f976f012b951ca7c5c3aa5766ca359d"
+    },
+    {
+      "original_path": "src/content/blog/2026-05-07-hyderabad-cro-guide-2026.md",
+      "archived_path": "archive/blog-legacy/content/2026-05-07-hyderabad-cro-guide-2026.md",
+      "bytes": 12343,
+      "sha256": "2d40da40972c035cd034fd44006c6a0f10c3489bed3da5e7c3316d4b40e3f256"
+    },
+    {
+      "original_path": "src/content/blog/2026-05-07-vietnam-cro-2026.md",
+      "archived_path": "archive/blog-legacy/content/2026-05-07-vietnam-cro-2026.md",
+      "bytes": 13707,
+      "sha256": "bc2c590ed4a5a025a965c7c42b766f522a95eeaf9953f8e301d5910169563f09"
+    },
+    {
+      "original_path": "src/content/blog/aa-test-platform-migration.md",
+      "archived_path": "archive/blog-legacy/content/aa-test-platform-migration.md",
+      "bytes": 9104,
+      "sha256": "c241a745a72d3a76155ee5c70c9ebd2792aa4944647bfa0296d347a19af473bd"
+    },
+    {
+      "original_path": "src/content/blog/ab-tasty-alternative-2026.md",
+      "archived_path": "archive/blog-legacy/content/ab-tasty-alternative-2026.md",
+      "bytes": 7825,
+      "sha256": "83c6c4e541f5640dc802a4955929db1e0a33d53abe056f3e94c5e744525be9e3"
+    },
+    {
+      "original_path": "src/content/blog/ab-tasty-alternative-singapore-2026.md",
+      "archived_path": "archive/blog-legacy/content/ab-tasty-alternative-singapore-2026.md",
+      "bytes": 8286,
+      "sha256": "a69ab052b050d8850576278e2bdbf736bc116bf58b9b3ecca6397a83be228d71"
+    },
+    {
+      "original_path": "src/content/blog/ab-tasty-alternative-startups.md",
+      "archived_path": "archive/blog-legacy/content/ab-tasty-alternative-startups.md",
+      "bytes": 9632,
+      "sha256": "4e0468dd27c30bcb35e3bd6ce08edda10ab0b564eed4436b2e84d7db31afad69"
+    },
+    {
+      "original_path": "src/content/blog/ab-tasty-pricing-2026.md",
+      "archived_path": "archive/blog-legacy/content/ab-tasty-pricing-2026.md",
+      "bytes": 9610,
+      "sha256": "44979aff8c0d2a175978b20972d369420b6ea3267774ff36ae752db5e60a461b"
+    },
+    {
+      "original_path": "src/content/blog/ab-test-pricing-page-best-practices.md",
+      "archived_path": "archive/blog-legacy/content/ab-test-pricing-page-best-practices.md",
+      "bytes": 4902,
+      "sha256": "323df280394a37075f4feea2fd41d4ab86e7c3abc0fdca848205651a4adcc82b"
+    },
+    {
+      "original_path": "src/content/blog/ab-testing-b2b-saas-demo-pages.md",
+      "archived_path": "archive/blog-legacy/content/ab-testing-b2b-saas-demo-pages.md",
+      "bytes": 11811,
+      "sha256": "04505a9aca4a72bbbea21c8f614ea1472f50988b8c178dfe522c1bda67d9d4ad"
+    },
+    {
+      "original_path": "src/content/blog/ab-testing-csp-guide.md",
+      "archived_path": "archive/blog-legacy/content/ab-testing-csp-guide.md",
+      "bytes": 10431,
+      "sha256": "cfd227773f72aa17c7b03117d9caa4d383e39fd7a9d5ad33bf40067e9ae11193"
+    },
+    {
+      "original_path": "src/content/blog/ab-testing-ecommerce-guide.md",
+      "archived_path": "archive/blog-legacy/content/ab-testing-ecommerce-guide.md",
+      "bytes": 11555,
+      "sha256": "04f058698bc5b571cd2900cacbc4dc1dc5a02505c7a5dbe3ba947de4a070f4d9"
+    },
+    {
+      "original_path": "src/content/blog/ab-testing-edtech-india.md",
+      "archived_path": "archive/blog-legacy/content/ab-testing-edtech-india.md",
+      "bytes": 8214,
+      "sha256": "3cedf788c2063fb0d7eedf45a4d9665708d52c46fa6bc16bf2ce85e00f41ef87"
+    },
+    {
+      "original_path": "src/content/blog/ab-testing-flicker-core-web-vitals-2026.md",
+      "archived_path": "archive/blog-legacy/content/ab-testing-flicker-core-web-vitals-2026.md",
+      "bytes": 13394,
+      "sha256": "a3e1184cc9d3d630eefe1046ddf695adf1e3418ebecaa6d45db940903898fa5c"
+    },
+    {
+      "original_path": "src/content/blog/ab-testing-for-agencies.md",
+      "archived_path": "archive/blog-legacy/content/ab-testing-for-agencies.md",
+      "bytes": 10441,
+      "sha256": "289b525de8b4bc3352daca4a788d2880014985902ae7175cb9cec04fa7923845"
+    },
+    {
+      "original_path": "src/content/blog/ab-testing-for-ai.md",
+      "archived_path": "archive/blog-legacy/content/ab-testing-for-ai.md",
+      "bytes": 6313,
+      "sha256": "ac270597ccfcfe062aa90f1d1962bc9b8a259acbe2c25d76168376fa6fff85ba"
+    },
+    {
+      "original_path": "src/content/blog/ab-testing-for-startups-2026.md",
+      "archived_path": "archive/blog-legacy/content/ab-testing-for-startups-2026.md",
+      "bytes": 11647,
+      "sha256": "565888a13d28457d97ee6cf18802f26faa6b568ad72a916b6d0d972aa1625732"
+    },
+    {
+      "original_path": "src/content/blog/ab-testing-for-startups.md",
+      "archived_path": "archive/blog-legacy/content/ab-testing-for-startups.md",
+      "bytes": 6046,
+      "sha256": "f88886f7390787c569e1fe0377269f230580909a669049a76bb28365f9f30ab4"
+    },
+    {
+      "original_path": "src/content/blog/ab-testing-healthcare-india.md",
+      "archived_path": "archive/blog-legacy/content/ab-testing-healthcare-india.md",
+      "bytes": 11898,
+      "sha256": "8034be81f2fa6260f51280c5c00d4769da33d1d0908a29f6769ea7974a5c40b7"
+    },
+    {
+      "original_path": "src/content/blog/ab-testing-indian-d2c-brands.md",
+      "archived_path": "archive/blog-legacy/content/ab-testing-indian-d2c-brands.md",
+      "bytes": 9249,
+      "sha256": "5f772b4d947e8b84bda54567f009bfcc000938dfab3761a70c9e6577456c2af8"
+    },
+    {
+      "original_path": "src/content/blog/ab-testing-indian-gaming-apps-2026.md",
+      "archived_path": "archive/blog-legacy/content/ab-testing-indian-gaming-apps-2026.md",
+      "bytes": 12193,
+      "sha256": "95531bccb4f6faa1b11514f8f951fecef0f7b25a87cbfebc15fab4512fd574e6"
+    },
+    {
+      "original_path": "src/content/blog/ab-testing-mistakes-to-avoid.md",
+      "archived_path": "archive/blog-legacy/content/ab-testing-mistakes-to-avoid.md",
+      "bytes": 8713,
+      "sha256": "f539bcf85e8074996c86e7c88f9dceea0012221d5243669cfb1742f5aacd0854"
+    },
+    {
+      "original_path": "src/content/blog/ab-testing-sample-size-calculator.md",
+      "archived_path": "archive/blog-legacy/content/ab-testing-sample-size-calculator.md",
+      "bytes": 7373,
+      "sha256": "8bc3c7d82a7c9f0e64bee574e254092550864dbd22249f6aa990b20f69118bab"
+    },
+    {
+      "original_path": "src/content/blog/ab-testing-singapore-2026.md",
+      "archived_path": "archive/blog-legacy/content/ab-testing-singapore-2026.md",
+      "bytes": 11717,
+      "sha256": "4d1720a980de6c7aca42a000a8642ca4636733e9c8c74b0b94a9b1fa58e9b4b2"
+    },
+    {
+      "original_path": "src/content/blog/ab-testing-small-business-2026.md",
+      "archived_path": "archive/blog-legacy/content/ab-testing-small-business-2026.md",
+      "bytes": 9207,
+      "sha256": "11f49a38995916f14244dda37944b111662e4e652e896be2d96814f7b48b2689"
+    },
+    {
+      "original_path": "src/content/blog/ab-testing-subscription-d2c-brands.md",
+      "archived_path": "archive/blog-legacy/content/ab-testing-subscription-d2c-brands.md",
+      "bytes": 8032,
+      "sha256": "5c7af1fdd24cad09ea0ed8be257a4d3d2fb7fb72abaaa55a94d7073ee7cd4544"
+    },
+    {
+      "original_path": "src/content/blog/ab-testing-tool-data-export.md",
+      "archived_path": "archive/blog-legacy/content/ab-testing-tool-data-export.md",
+      "bytes": 7777,
+      "sha256": "6123242113e7f8a378bfb6df19e197221835af4058f8de36efa469976304648d"
+    },
+    {
+      "original_path": "src/content/blog/ab-testing-travel-booking-india-2026.md",
+      "archived_path": "archive/blog-legacy/content/ab-testing-travel-booking-india-2026.md",
+      "bytes": 14184,
+      "sha256": "37ce72d94e4effed632b750e877c92d0d2cec9730f3ebdc939836d2f20c82618"
+    },
+    {
+      "original_path": "src/content/blog/ab-testing-vs-session-recording.md",
+      "archived_path": "archive/blog-legacy/content/ab-testing-vs-session-recording.md",
+      "bytes": 4622,
+      "sha256": "6d1b66c3a4cb89d6b9300df9563c60541e04b8d3ad5b75c67b72f75e9a04b15a"
+    },
+    {
+      "original_path": "src/content/blog/ab-testing-without-developers-2026.md",
+      "archived_path": "archive/blog-legacy/content/ab-testing-without-developers-2026.md",
+      "bytes": 10520,
+      "sha256": "f9fb435c9131b1698b484712f04ee4376c7ca6c18a3e17300769ef4a63c0119a"
+    },
+    {
+      "original_path": "src/content/blog/affordable-ab-testing-2026.md",
+      "archived_path": "archive/blog-legacy/content/affordable-ab-testing-2026.md",
+      "bytes": 11689,
+      "sha256": "db71b8db61513cf347bb2e77aa11871b8c7978cd0cfe2e53dfa0b0a1ac4a2904"
+    },
+    {
+      "original_path": "src/content/blog/affordable-cro-tool-india-2026.md",
+      "archived_path": "archive/blog-legacy/content/affordable-cro-tool-india-2026.md",
+      "bytes": 7126,
+      "sha256": "1b9a3236d02538a9f86f27f4ea297a31821733b1cbadf0067202fd5fc4757aab"
+    },
+    {
+      "original_path": "src/content/blog/ahmedabad-gujarat-d2c-cro-guide-2026.md",
+      "archived_path": "archive/blog-legacy/content/ahmedabad-gujarat-d2c-cro-guide-2026.md",
+      "bytes": 11690,
+      "sha256": "16658be3968b94b019a600cc86a075979d99afcef2f419faf67ad4f93d700dff"
+    },
+    {
+      "original_path": "src/content/blog/ai-cro-tools-india-2026.md",
+      "archived_path": "archive/blog-legacy/content/ai-cro-tools-india-2026.md",
+      "bytes": 7446,
+      "sha256": "508d505fbc6df13a2098917250f2c083e3e3c25285a1dd913c7bf6c0913a8188"
+    },
+    {
+      "original_path": "src/content/blog/ai-split-testing-2026.md",
+      "archived_path": "archive/blog-legacy/content/ai-split-testing-2026.md",
+      "bytes": 12384,
+      "sha256": "91d0799fdea70f17e8c59f8a100aa40951eea2c993a28b49ab71ac8370130ba7"
+    },
+    {
+      "original_path": "src/content/blog/b2b-marketplace-cro-india-2026.md",
+      "archived_path": "archive/blog-legacy/content/b2b-marketplace-cro-india-2026.md",
+      "bytes": 12744,
+      "sha256": "63ebe1168eb2d911373142dc9647182155dc3534ea9dcdd4720d244170670374"
+    },
+    {
+      "original_path": "src/content/blog/b2b-saas-demo-page-ab-testing-2026.md",
+      "archived_path": "archive/blog-legacy/content/b2b-saas-demo-page-ab-testing-2026.md",
+      "bytes": 11686,
+      "sha256": "6f9063e1d6abc8ef3261afeb62a7276edf2302306ad8fce76e2e34de8d981683"
+    },
+    {
+      "original_path": "src/content/blog/b2b-saas-free-trial-optimization-2026.md",
+      "archived_path": "archive/blog-legacy/content/b2b-saas-free-trial-optimization-2026.md",
+      "bytes": 12240,
+      "sha256": "6926cbc8b567c403fb7fa53c2c78815c5a74c9c3d5bb785afffbb3fd8a20ed1f"
+    },
+    {
+      "original_path": "src/content/blog/b2b-saas-landing-page-ab-testing.md",
+      "archived_path": "archive/blog-legacy/content/b2b-saas-landing-page-ab-testing.md",
+      "bytes": 8908,
+      "sha256": "cab7e5cc29b3f7ec1cb156b7f13f18ece4aa2a5223dced8a678cb63dfe4dbf54"
+    },
+    {
+      "original_path": "src/content/blog/bangkok-thailand-cro-guide-2026.md",
+      "archived_path": "archive/blog-legacy/content/bangkok-thailand-cro-guide-2026.md",
+      "bytes": 10534,
+      "sha256": "2dd49cd5bd19caf3a25d31259a6839f1f3be50af1572b6c58cb9c3c51996d61b"
+    },
+    {
+      "original_path": "src/content/blog/best-ab-testing-tools-india-2026.md",
+      "archived_path": "archive/blog-legacy/content/best-ab-testing-tools-india-2026.md",
+      "bytes": 8346,
+      "sha256": "10392ed175619cda43d025ec5ab6b8898ebd9bb4d7ca72a40cf0a38a11f751dd"
+    },
+    {
+      "original_path": "src/content/blog/best-free-cro-tools-india-2026.md",
+      "archived_path": "archive/blog-legacy/content/best-free-cro-tools-india-2026.md",
+      "bytes": 9055,
+      "sha256": "3da8d8516bd6299a16c027cd0097744f86b4f5ae4ba970e40f55a29ccd489188"
+    },
+    {
+      "original_path": "src/content/blog/between-sizes-fit-advice-test.md",
+      "archived_path": "archive/blog-legacy/content/between-sizes-fit-advice-test.md",
+      "bytes": 6383,
+      "sha256": "f60f7847d2c4acf3121c4279bc7061fa6e1514e09d16867e790fe000888965f1"
+    },
+    {
+      "original_path": "src/content/blog/big-billion-days-conversion-optimization.md",
+      "archived_path": "archive/blog-legacy/content/big-billion-days-conversion-optimization.md",
+      "bytes": 9888,
+      "sha256": "8c9c851c7d29da66aab52aa5c9aa0ffaf66d5cdb4e972961050719f1c94bf9ba"
+    },
+    {
+      "original_path": "src/content/blog/bnpl-checkout-ab-testing-india-2026.md",
+      "archived_path": "archive/blog-legacy/content/bnpl-checkout-ab-testing-india-2026.md",
+      "bytes": 11257,
+      "sha256": "0a690b554b155498c2bcaa9fb8c21c65449d05685d721ee1a96fe8f3d048e4aa"
+    },
+    {
+      "original_path": "src/content/blog/cart-abandonment-recovery-india-2026.md",
+      "archived_path": "archive/blog-legacy/content/cart-abandonment-recovery-india-2026.md",
+      "bytes": 11148,
+      "sha256": "9377b98dbf615e9adf8e1ec49ba7ac98c0cc495b70620d0cd4e4f29c0f93b37f"
+    },
+    {
+      "original_path": "src/content/blog/checkout-ab-testing-d2c-india.md",
+      "archived_path": "archive/blog-legacy/content/checkout-ab-testing-d2c-india.md",
+      "bytes": 12395,
+      "sha256": "41828bce13a11acd87b4d5ded96bc3fe1e55850edd0751727557b28c8ef627ea"
+    },
+    {
+      "original_path": "src/content/blog/chennai-saas-cro-guide-2026.md",
+      "archived_path": "archive/blog-legacy/content/chennai-saas-cro-guide-2026.md",
+      "bytes": 11232,
+      "sha256": "bfdd50c1227f1fc44e6045465c414fb3b943219045d41aadff3e3a4b8e921274"
+    },
+    {
+      "original_path": "src/content/blog/cod-returns-cro-india-2026.md",
+      "archived_path": "archive/blog-legacy/content/cod-returns-cro-india-2026.md",
+      "bytes": 10592,
+      "sha256": "9f754303a469ff7a5033a006edd66162d102cd566229064f589f7920c24c081e"
+    },
+    {
+      "original_path": "src/content/blog/cod-to-prepaid-conversion-india-2026.md",
+      "archived_path": "archive/blog-legacy/content/cod-to-prepaid-conversion-india-2026.md",
+      "bytes": 11696,
+      "sha256": "08aeed599ef33f20f004cb25432da58d6bc0cfc0b66ee7dc80a739df8f3c4c1a"
+    },
+    {
+      "original_path": "src/content/blog/conversion-rate-optimization-bangalore.md",
+      "archived_path": "archive/blog-legacy/content/conversion-rate-optimization-bangalore.md",
+      "bytes": 11025,
+      "sha256": "d437b07d9e579c1f34227fcd9d834a467e3824fffa5b6b424bcc4c3d5ac91e03"
+    },
+    {
+      "original_path": "src/content/blog/conversion-rate-optimization-checklist.md",
+      "archived_path": "archive/blog-legacy/content/conversion-rate-optimization-checklist.md",
+      "bytes": 8033,
+      "sha256": "807e2d33ad7db663c153294d866470fc0ce069bb379a7eef302984382763a063"
+    },
+    {
+      "original_path": "src/content/blog/conversion-rate-optimization-india.md",
+      "archived_path": "archive/blog-legacy/content/conversion-rate-optimization-india.md",
+      "bytes": 7487,
+      "sha256": "406ade7cc22cb339005e2756524fb1af448e8eb679e228608c904cb852435513"
+    },
+    {
+      "original_path": "src/content/blog/cookieless-ab-testing-2026.md",
+      "archived_path": "archive/blog-legacy/content/cookieless-ab-testing-2026.md",
+      "bytes": 12137,
+      "sha256": "4759ac89a8687019be6e7d6dc64b58cbf9165270ae307810bf27dd5ecad02f36"
+    },
+    {
+      "original_path": "src/content/blog/coupon-popup-guide-2026.md",
+      "archived_path": "archive/blog-legacy/content/coupon-popup-guide-2026.md",
+      "bytes": 6731,
+      "sha256": "5e5fdee5f0da99fdb99d81532db3ce602bb2ad9635c777ee6a699742b2400361"
+    },
+    {
+      "original_path": "src/content/blog/cro-fintech-india-dpdp.md",
+      "archived_path": "archive/blog-legacy/content/cro-fintech-india-dpdp.md",
+      "bytes": 10224,
+      "sha256": "d08abea87c825a10608388f430cee3e323ed012ee9ee3886e052fe79c6460642"
+    },
+    {
+      "original_path": "src/content/blog/cro-indonesia-ecommerce-2026.md",
+      "archived_path": "archive/blog-legacy/content/cro-indonesia-ecommerce-2026.md",
+      "bytes": 10439,
+      "sha256": "1978c0fed640a66895c461a3eb0a45d540b44266be4c5d646f7809c9482e92b5"
+    },
+    {
+      "original_path": "src/content/blog/cro-saas-india-2026.md",
+      "archived_path": "archive/blog-legacy/content/cro-saas-india-2026.md",
+      "bytes": 12992,
+      "sha256": "7df148ca1ee1f16068a39d4be5021c1062eeac3410b458e1bbdd2e4e6d3edfce"
+    },
+    {
+      "original_path": "src/content/blog/cro-tool-southeast-asia-2026.md",
+      "archived_path": "archive/blog-legacy/content/cro-tool-southeast-asia-2026.md",
+      "bytes": 10725,
+      "sha256": "90bcc14bc4233ffe4e02aa3cc7d76d6938b79210dfaad033c41209b55c37092c"
+    },
+    {
+      "original_path": "src/content/blog/cro-tool-vendor-lock-in-2026.md",
+      "archived_path": "archive/blog-legacy/content/cro-tool-vendor-lock-in-2026.md",
+      "bytes": 12475,
+      "sha256": "339997f382e1d9e3af5669bae8bc6ab69e886e9d1a136eb9eebd86a3e351f3a4"
+    },
+    {
+      "original_path": "src/content/blog/cro-tools-comparison-india-2026.md",
+      "archived_path": "archive/blog-legacy/content/cro-tools-comparison-india-2026.md",
+      "bytes": 9412,
+      "sha256": "4c0888fdabfdadedd22cfa24b16bfd0f6f876a8f27e0240430b9e409f94737de"
+    },
+    {
+      "original_path": "src/content/blog/d2c-brand-aggregator-cro-2026.md",
+      "archived_path": "archive/blog-legacy/content/d2c-brand-aggregator-cro-2026.md",
+      "bytes": 10102,
+      "sha256": "a334e67123073704b9c88acc4f3ebbe6b005cc194e58b0cef5f8f8d6fefb73d3"
+    },
+    {
+      "original_path": "src/content/blog/deduplicate-purchase-events.md",
+      "archived_path": "archive/blog-legacy/content/deduplicate-purchase-events.md",
+      "bytes": 8968,
+      "sha256": "24fad964b31eae902c9b88a29a7e5ab81b9551eeebf45bcd5f1436829755c540"
+    },
+    {
+      "original_path": "src/content/blog/delhi-ncr-cro-guide-2026.md",
+      "archived_path": "archive/blog-legacy/content/delhi-ncr-cro-guide-2026.md",
+      "bytes": 13256,
+      "sha256": "ff71c31f6c678c42e74d41fa714fd9636f16be918c8bdd55c689c9cc26161f95"
+    },
+    {
+      "original_path": "src/content/blog/delivery-date-promise-ecommerce-conversion.md",
+      "archived_path": "archive/blog-legacy/content/delivery-date-promise-ecommerce-conversion.md",
+      "bytes": 7883,
+      "sha256": "270cc9798a6ae97d73b3164e420f886c4124de421bc81b7568d8ee0cbc3104ee"
+    },
+    {
+      "original_path": "src/content/blog/diwali-landing-page-ideas-ecommerce.md",
+      "archived_path": "archive/blog-legacy/content/diwali-landing-page-ideas-ecommerce.md",
+      "bytes": 10015,
+      "sha256": "064e03663077739cc7dfd2ef96b3dfc81671521c709935446eccfdf24e0ec1bd"
+    },
+    {
+      "original_path": "src/content/blog/ecommerce-checkout-optimization-india-2026.md",
+      "archived_path": "archive/blog-legacy/content/ecommerce-checkout-optimization-india-2026.md",
+      "bytes": 12763,
+      "sha256": "903589e04856325d109f18a9c9e3525f131918abe8c6f81809140bd5aaac24fa"
+    },
+    {
+      "original_path": "src/content/blog/ecommerce-code-freeze-checklist-india.md",
+      "archived_path": "archive/blog-legacy/content/ecommerce-code-freeze-checklist-india.md",
+      "bytes": 8072,
+      "sha256": "7b4bd3542e9fcfd0d28180f694a6ab66d3178bc35bfcfd0dbf239e612554ee22"
+    },
+    {
+      "original_path": "src/content/blog/ecommerce-conversion-rate-india-benchmark.md",
+      "archived_path": "archive/blog-legacy/content/ecommerce-conversion-rate-india-benchmark.md",
+      "bytes": 10282,
+      "sha256": "4354475b265e75f3e239d86b4ead68711772626dc61f3b570abcd864916d0b53"
+    },
+    {
+      "original_path": "src/content/blog/edtech-subscription-conversion-india.md",
+      "archived_path": "archive/blog-legacy/content/edtech-subscription-conversion-india.md",
+      "bytes": 8446,
+      "sha256": "c45f4cc2b2578a68bcd0f33e9d353ab1f4d0c671c6d1e122d9d65b1fb749e0a6"
+    },
+    {
+      "original_path": "src/content/blog/email-capture-popup-guide-2026.md",
+      "archived_path": "archive/blog-legacy/content/email-capture-popup-guide-2026.md",
+      "bytes": 7398,
+      "sha256": "87cc5302d974b22888c1f17dba184cb43a119a9775a89ead76f230a976b3cf1b"
+    },
+    {
+      "original_path": "src/content/blog/exit-intent-popup-ab-testing.md",
+      "archived_path": "archive/blog-legacy/content/exit-intent-popup-ab-testing.md",
+      "bytes": 11579,
+      "sha256": "77546a4f3f7bf34b794d99a4a648a99c60f446a708ba6abb9b9d29658fcbbbe0"
+    },
+    {
+      "original_path": "src/content/blog/exit-intent-popup-fashion-ecommerce-2026.md",
+      "archived_path": "archive/blog-legacy/content/exit-intent-popup-fashion-ecommerce-2026.md",
+      "bytes": 11996,
+      "sha256": "5b8ca29a0e0f7f499c46ec571a77660d23a9c968935c47bae4e5d3a6508b9479"
+    },
+    {
+      "original_path": "src/content/blog/exit-intent-popup-tools-2026.md",
+      "archived_path": "archive/blog-legacy/content/exit-intent-popup-tools-2026.md",
+      "bytes": 10075,
+      "sha256": "1e54f4f57d8aa774d769b6f3fa91d1ede38d2f7c70ef5d3d4b69cae790a40a27"
+    },
+    {
+      "original_path": "src/content/blog/experiment-assignment-cutover.md",
+      "archived_path": "archive/blog-legacy/content/experiment-assignment-cutover.md",
+      "bytes": 9071,
+      "sha256": "a18dd58b29c49eb1bc86d0407c32317477eb397b3562c45403c8ab266913f581"
+    },
+    {
+      "original_path": "src/content/blog/experiment-conversion-window.md",
+      "archived_path": "archive/blog-legacy/content/experiment-conversion-window.md",
+      "bytes": 8798,
+      "sha256": "da393e9bab3b32fbcf8f6b81c90b78489d88d5d95223e9a28c404028370c29c4"
+    },
+    {
+      "original_path": "src/content/blog/experiment-funnel-denominator.md",
+      "archived_path": "archive/blog-legacy/content/experiment-funnel-denominator.md",
+      "bytes": 8927,
+      "sha256": "1474f90f20657e7fc8112582c85896efdf761fbe4ef52f8142e08c3f48303e15"
+    },
+    {
+      "original_path": "src/content/blog/experimentation-platform-consolidation-2026.md",
+      "archived_path": "archive/blog-legacy/content/experimentation-platform-consolidation-2026.md",
+      "bytes": 11318,
+      "sha256": "591a8319fea3c1f55dbd3f9dba5e5b9e78317b7537137ff5be59b7c2c370c90e"
+    },
+    {
+      "original_path": "src/content/blog/festive-cart-abandonment-exit-intent-india.md",
+      "archived_path": "archive/blog-legacy/content/festive-cart-abandonment-exit-intent-india.md",
+      "bytes": 8436,
+      "sha256": "47bf0dad4670205ca3b109aa25106c471f6efb55d228ded426fff8654e2bb8cd"
+    },
+    {
+      "original_path": "src/content/blog/festive-sale-ab-test-deadline-2026.md",
+      "archived_path": "archive/blog-legacy/content/festive-sale-ab-test-deadline-2026.md",
+      "bytes": 11376,
+      "sha256": "e8e231c39e4636debbf9e2a1073221bf2223e435bc98ae393bee55bf5a2558fe"
+    },
+    {
+      "original_path": "src/content/blog/festive-sale-popup-examples-india-2026.md",
+      "archived_path": "archive/blog-legacy/content/festive-sale-popup-examples-india-2026.md",
+      "bytes": 10432,
+      "sha256": "5edf97bb800aa407af7f643d3cd6b80f4d45cb187d0dac7d0672f1a7ef5e8fc8"
+    },
+    {
+      "original_path": "src/content/blog/festive-season-analytics-measurement.md",
+      "archived_path": "archive/blog-legacy/content/festive-season-analytics-measurement.md",
+      "bytes": 8661,
+      "sha256": "74b05f27f826f6a7e0ca4af2b63559bfedbbde0fc376ee0ee42c5e61d58afdda"
+    },
+    {
+      "original_path": "src/content/blog/festive-season-cro-calendar-india-2026.md",
+      "archived_path": "archive/blog-legacy/content/festive-season-cro-calendar-india-2026.md",
+      "bytes": 12253,
+      "sha256": "f58e2f8d64aa0a7a8a121e250a4947156aa3e20b06e4e5b1988916e67c93994c"
+    },
+    {
+      "original_path": "src/content/blog/festive-traffic-test-baseline-2026.md",
+      "archived_path": "archive/blog-legacy/content/festive-traffic-test-baseline-2026.md",
+      "bytes": 10008,
+      "sha256": "0189e01332868e97567dfe574bf844c5dd7a1f732e51ad93be3a48ac2e620140"
+    },
+    {
+      "original_path": "src/content/blog/fintech-merchant-acquisition-cro-india-2026.md",
+      "archived_path": "archive/blog-legacy/content/fintech-merchant-acquisition-cro-india-2026.md",
+      "bytes": 12179,
+      "sha256": "eec3d6fabbd1b3a9dcbe85bf142ef523152d4836c7a16667bf8acfcea62449be"
+    },
+    {
+      "original_path": "src/content/blog/free-ab-testing-tool-2026.md",
+      "archived_path": "archive/blog-legacy/content/free-ab-testing-tool-2026.md",
+      "bytes": 11713,
+      "sha256": "d297332afdff1d2b76a297d8dbecf4ce4c3c1bcf104e2dfea5bdc2a105b4bd6e"
+    },
+    {
+      "original_path": "src/content/blog/free-trial-vs-demo-cta-b2b-saas.md",
+      "archived_path": "archive/blog-legacy/content/free-trial-vs-demo-cta-b2b-saas.md",
+      "bytes": 10570,
+      "sha256": "ffded7d89428b56923a07e9002acfc262ec592245af02830913f611ea20e0324"
+    },
+    {
+      "original_path": "src/content/blog/gift-wrap-cart-test.md",
+      "archived_path": "archive/blog-legacy/content/gift-wrap-cart-test.md",
+      "bytes": 6194,
+      "sha256": "9060af904b1c317d8b892355d10ec8aad4a2b9f0e61dc5c0a2b8be7a691f1938"
+    },
+    {
+      "original_path": "src/content/blog/google-optimize-alternative-2026.md",
+      "archived_path": "archive/blog-legacy/content/google-optimize-alternative-2026.md",
+      "bytes": 6905,
+      "sha256": "f51c82f6542888014e6d11fca147230ee6c99602b7c8cc6a340cd0a88159927e"
+    },
+    {
+      "original_path": "src/content/blog/google-tag-manager-ab-testing-2026.md",
+      "archived_path": "archive/blog-legacy/content/google-tag-manager-ab-testing-2026.md",
+      "bytes": 12244,
+      "sha256": "0e45c35d85a76f39de9adb1a06a8d1adff07d9468a7ad8841dd85731cc681a16"
+    },
+    {
+      "original_path": "src/content/blog/grocery-ecommerce-conversion-india-2026.md",
+      "archived_path": "archive/blog-legacy/content/grocery-ecommerce-conversion-india-2026.md",
+      "bytes": 8577,
+      "sha256": "250e39c30e785135bcb684d3a3e17370ce1c9a4e1899c30970e37cd75b45aea9"
+    },
+    {
+      "original_path": "src/content/blog/growthbook-alternative-2026.md",
+      "archived_path": "archive/blog-legacy/content/growthbook-alternative-2026.md",
+      "bytes": 7119,
+      "sha256": "95384b053cd5e85533677e1d7ea1083d2303146abec4fb0c5bc38c2263b343d6"
+    },
+    {
+      "original_path": "src/content/blog/growthbook-alternative.md",
+      "archived_path": "archive/blog-legacy/content/growthbook-alternative.md",
+      "bytes": 11243,
+      "sha256": "0f9504e068eb8b62dc2bc4e3f68c67b4c949797683cf94807e34686aef4d9eeb"
+    },
+    {
+      "original_path": "src/content/blog/heatmap-vs-session-recording.md",
+      "archived_path": "archive/blog-legacy/content/heatmap-vs-session-recording.md",
+      "bytes": 9301,
+      "sha256": "52826f3f9dddaed9cc35b8fcf19b2c3cdc86e0ce2777b89efba3dd1f6a403980"
+    },
+    {
+      "original_path": "src/content/blog/hotjar-alternative-india.md",
+      "archived_path": "archive/blog-legacy/content/hotjar-alternative-india.md",
+      "bytes": 8929,
+      "sha256": "87bfa9af2af5fe0bb219f8a2b6f5e6a8bc2ee0203002546ab01cbaf5d2cf2558"
+    },
+    {
+      "original_path": "src/content/blog/hotjar-contentsquare-migration-guide.md",
+      "archived_path": "archive/blog-legacy/content/hotjar-contentsquare-migration-guide.md",
+      "bytes": 12295,
+      "sha256": "ddeeabf735c36691e872bdc5a24a3b910986b01107556dad1fa9943fbb30f31f"
+    },
+    {
+      "original_path": "src/content/blog/hotjar-pricing-increase-2026.md",
+      "archived_path": "archive/blog-legacy/content/hotjar-pricing-increase-2026.md",
+      "bytes": 8162,
+      "sha256": "c9ffc88828b4fd0f409f489f0c929955bf046b973e741b257295c93659935c31"
+    },
+    {
+      "original_path": "src/content/blog/how-long-to-run-ab-test.md",
+      "archived_path": "archive/blog-legacy/content/how-long-to-run-ab-test.md",
+      "bytes": 10334,
+      "sha256": "87a9c287e5a268ee600ce96d95b01dfebee966f6c40cbc05abccfe730f5a1706"
+    },
+    {
+      "original_path": "src/content/blog/how-to-read-a-heatmap.md",
+      "archived_path": "archive/blog-legacy/content/how-to-read-a-heatmap.md",
+      "bytes": 12003,
+      "sha256": "8cb52f3ed16dbd74f4a342a65f9875c2f279ca8747449bba83f6d66894672c2c"
+    },
+    {
+      "original_path": "src/content/blog/in-stock-size-filter-test.md",
+      "archived_path": "archive/blog-legacy/content/in-stock-size-filter-test.md",
+      "bytes": 6269,
+      "sha256": "b6bafb9094e85c04a1eea4332b2ffaf6cc66484014364b00d8b660a168fe613b"
+    },
+    {
+      "original_path": "src/content/blog/is-hotjar-free-2026.md",
+      "archived_path": "archive/blog-legacy/content/is-hotjar-free-2026.md",
+      "bytes": 8072,
+      "sha256": "c751463277a31c730ef60d6736245ad4f6941c6001c7f724625112576cb1c951"
+    },
+    {
+      "original_path": "src/content/blog/jakarta-indonesia-cro-guide-2026.md",
+      "archived_path": "archive/blog-legacy/content/jakarta-indonesia-cro-guide-2026.md",
+      "bytes": 10843,
+      "sha256": "5b657d754bb518f9172595b29271194d616020f64d4716fad82a9ef21fa71bcb"
+    },
+    {
+      "original_path": "src/content/blog/kolkata-saas-cro-guide-2026.md",
+      "archived_path": "archive/blog-legacy/content/kolkata-saas-cro-guide-2026.md",
+      "bytes": 11228,
+      "sha256": "9a7c0df613d2790fd69ed7ccf5660ca76e8a7bf91e47301c0d31d6c797f17e01"
+    },
+    {
+      "original_path": "src/content/blog/landing-page-ab-testing-2026.md",
+      "archived_path": "archive/blog-legacy/content/landing-page-ab-testing-2026.md",
+      "bytes": 13490,
+      "sha256": "14931e405e46a39c12bb36d248b39ead50b371e6aebefe32bb903205b010c619"
+    },
+    {
+      "original_path": "src/content/blog/landing-page-ab-testing-guide.md",
+      "archived_path": "archive/blog-legacy/content/landing-page-ab-testing-guide.md",
+      "bytes": 14104,
+      "sha256": "25651c4fc6a39a979b93ba42121728a07f25329a9d4ea519b1da9de0b2799957"
+    },
+    {
+      "original_path": "src/content/blog/lead-form-ab-testing-2026.md",
+      "archived_path": "archive/blog-legacy/content/lead-form-ab-testing-2026.md",
+      "bytes": 6832,
+      "sha256": "e636f843fb17510171cd8d2ba21c1dabd2ec638dddfe618fcdb63754cf6cfc68"
+    },
+    {
+      "original_path": "src/content/blog/microsoft-clarity-data-retention-limit.md",
+      "archived_path": "archive/blog-legacy/content/microsoft-clarity-data-retention-limit.md",
+      "bytes": 7862,
+      "sha256": "215824799330a8bc4f5e0973eeded59890ae33cbd7a448fafd289df4432bb20d"
+    },
+    {
+      "original_path": "src/content/blog/microsoft-clarity-pulse-cro-integration-2026.md",
+      "archived_path": "archive/blog-legacy/content/microsoft-clarity-pulse-cro-integration-2026.md",
+      "bytes": 12846,
+      "sha256": "c172695ec5b77b6410805127058addb5f17055e269925fb79d1d7b1c386df2b9"
+    },
+    {
+      "original_path": "src/content/blog/microsoft-clarity-vs-hotjar-2026.md",
+      "archived_path": "archive/blog-legacy/content/microsoft-clarity-vs-hotjar-2026.md",
+      "bytes": 9071,
+      "sha256": "ff3cd02c0021f3ee32973954e5bd4bdb8a7a39de8241d6a33002263c8a14bad1"
+    },
+    {
+      "original_path": "src/content/blog/mida-alternative-2026.md",
+      "archived_path": "archive/blog-legacy/content/mida-alternative-2026.md",
+      "bytes": 10874,
+      "sha256": "95a8ca5213ba5e4e37f65219726925b84fe3aa7843899f0718bb70b4d3f2d9bb"
+    },
+    {
+      "original_path": "src/content/blog/mixed-cart-preorder-test.md",
+      "archived_path": "archive/blog-legacy/content/mixed-cart-preorder-test.md",
+      "bytes": 6323,
+      "sha256": "714364f4e6394feb26abe383a2d90e92787239ff257693b139a43f29a718e0e7"
+    },
+    {
+      "original_path": "src/content/blog/mobile-ab-testing-india-2026.md",
+      "archived_path": "archive/blog-legacy/content/mobile-ab-testing-india-2026.md",
+      "bytes": 12570,
+      "sha256": "568e2e22711baa40cd60d04c2ffcd5603cea01f317cfb9d6afca56835cb0fd09"
+    },
+    {
+      "original_path": "src/content/blog/mobile-app-onboarding-ab-testing-india-2026.md",
+      "archived_path": "archive/blog-legacy/content/mobile-app-onboarding-ab-testing-india-2026.md",
+      "bytes": 11889,
+      "sha256": "bdef77e9b4315e8301ad345c5674d82592c1cdbd49b446cf053af89db75b9b96"
+    },
+    {
+      "original_path": "src/content/blog/mobile-exit-intent-popup-india-2026.md",
+      "archived_path": "archive/blog-legacy/content/mobile-exit-intent-popup-india-2026.md",
+      "bytes": 6974,
+      "sha256": "f8a3d5a3fbfa4b7b820d3adc05de40b83f86a78b5cdc697a2016ec3e7c09fbc9"
+    },
+    {
+      "original_path": "src/content/blog/mobile-first-cro-india-2026.md",
+      "archived_path": "archive/blog-legacy/content/mobile-first-cro-india-2026.md",
+      "bytes": 13397,
+      "sha256": "65a893505f84cd548e0173ae0e77dc1d9a605b55d47a0d00660d53206c42c403"
+    },
+    {
+      "original_path": "src/content/blog/monogram-preview-test.md",
+      "archived_path": "archive/blog-legacy/content/monogram-preview-test.md",
+      "bytes": 6289,
+      "sha256": "e8fdad990ad0c8fdb02cda06d9fbdffb8e4bd1a1ff8dc1312fb7913fa71be0d8"
+    },
+    {
+      "original_path": "src/content/blog/multi-armed-bandit-vs-ab-testing.md",
+      "archived_path": "archive/blog-legacy/content/multi-armed-bandit-vs-ab-testing.md",
+      "bytes": 7418,
+      "sha256": "ab90ad78898c10aea04eede02735bd89d30f77068f01287996ee8069c69c134f"
+    },
+    {
+      "original_path": "src/content/blog/multi-language-ab-testing-india-2026.md",
+      "archived_path": "archive/blog-legacy/content/multi-language-ab-testing-india-2026.md",
+      "bytes": 10756,
+      "sha256": "088f49a882b38303852b5c7abb0ccd1d09b1f460d2a0be0f3dcd5aa9991bf84e"
+    },
+    {
+      "original_path": "src/content/blog/multivariate-testing-vs-ab-testing-2026.md",
+      "archived_path": "archive/blog-legacy/content/multivariate-testing-vs-ab-testing-2026.md",
+      "bytes": 10132,
+      "sha256": "eda46589644699a4bf83e81ff729188b9a34df9c75275c5d2764ac9898866cd7"
+    },
+    {
+      "original_path": "src/content/blog/multivariate-testing-vs-ab-testing.md",
+      "archived_path": "archive/blog-legacy/content/multivariate-testing-vs-ab-testing.md",
+      "bytes": 11489,
+      "sha256": "22634b2043d5508cf2e4423ab47744488de760fb11b626b4e3ea13a3bf00f41e"
+    },
+    {
+      "original_path": "src/content/blog/navratri-dussehra-ecommerce-prep-2026.md",
+      "archived_path": "archive/blog-legacy/content/navratri-dussehra-ecommerce-prep-2026.md",
+      "bytes": 8639,
+      "sha256": "85079a4e8792dd38d38401a1ccfae2b6189375d2e66a856db0d575fca00926f1"
+    },
+    {
+      "original_path": "src/content/blog/need-it-now-vs-planned-premium-shopper.md",
+      "archived_path": "archive/blog-legacy/content/need-it-now-vs-planned-premium-shopper.md",
+      "bytes": 8235,
+      "sha256": "5b3dbce0a31887b0ef3382d311f7dc417e5dbe4b3ff3e4287df17ff09d415af2"
+    },
+    {
+      "original_path": "src/content/blog/no-code-ab-testing-tool.md",
+      "archived_path": "archive/blog-legacy/content/no-code-ab-testing-tool.md",
+      "bytes": 9868,
+      "sha256": "1ec829ee496bf900641563ed764c47b7605b50656ab4cd710b90d20208f48bfe"
+    },
+    {
+      "original_path": "src/content/blog/onboarding-funnel-optimization.md",
+      "archived_path": "archive/blog-legacy/content/onboarding-funnel-optimization.md",
+      "bytes": 11515,
+      "sha256": "1e8e42adc739422f70e50b7d6eabacf65006c693319db883495f26f2d345e515"
+    },
+    {
+      "original_path": "src/content/blog/optimizely-alternative-india-2026.md",
+      "archived_path": "archive/blog-legacy/content/optimizely-alternative-india-2026.md",
+      "bytes": 9267,
+      "sha256": "6c98ba9c01f8ff249a4888492dc89e2a6f30dab1bd1b724cb0df226780deae39"
+    },
+    {
+      "original_path": "src/content/blog/optimizely-alternative-startups-2026.md",
+      "archived_path": "archive/blog-legacy/content/optimizely-alternative-startups-2026.md",
+      "bytes": 9861,
+      "sha256": "3aec152089a0505826a0c75176951013cda36c99a8e3d2ea4623c42dbdc8d417"
+    },
+    {
+      "original_path": "src/content/blog/popup-ab-testing-guide.md",
+      "archived_path": "archive/blog-legacy/content/popup-ab-testing-guide.md",
+      "bytes": 10838,
+      "sha256": "b269adeaaac55943ba02f1b17c0e7ad983d3306c55305febad00b323373cfc50"
+    },
+    {
+      "original_path": "src/content/blog/popup-template-builder-guide-2026.md",
+      "archived_path": "archive/blog-legacy/content/popup-template-builder-guide-2026.md",
+      "bytes": 13264,
+      "sha256": "f1fcfdb7dc2ce54b9bae1c9b5d42059a339a712cfbd71c0830098ba77af298a6"
+    },
+    {
+      "original_path": "src/content/blog/popup-template-guide.md",
+      "archived_path": "archive/blog-legacy/content/popup-template-guide.md",
+      "bytes": 10533,
+      "sha256": "e7989f67de1aef9dec5dbfa33c27a882c2770810179fe492121b3883ff46f985"
+    },
+    {
+      "original_path": "src/content/blog/popup-template-shopify-india.md",
+      "archived_path": "archive/blog-legacy/content/popup-template-shopify-india.md",
+      "bytes": 11270,
+      "sha256": "af685df56dd5b76618f4abbc3d8a9d48621ca1454fae529c4654423930edff65"
+    },
+    {
+      "original_path": "src/content/blog/popup-trigger-types-guide-2026.md",
+      "archived_path": "archive/blog-legacy/content/popup-trigger-types-guide-2026.md",
+      "bytes": 8152,
+      "sha256": "390401f9e42594e7d5a68030e82757ca1d3b55f8fad4557b29c1f546acdbe6b0"
+    },
+    {
+      "original_path": "src/content/blog/post-festive-cro-analysis.md",
+      "archived_path": "archive/blog-legacy/content/post-festive-cro-analysis.md",
+      "bytes": 8353,
+      "sha256": "9907408610e6ed8dcdff3fcc640c751dec14b63063356070f3db3363303ee576"
+    },
+    {
+      "original_path": "src/content/blog/posthog-alternative-marketers.md",
+      "archived_path": "archive/blog-legacy/content/posthog-alternative-marketers.md",
+      "bytes": 11269,
+      "sha256": "ab5397ff93dbaf4ec15ced9ae37bdaa8c6b0f017773620675dc6f8b2adbde4d0"
+    },
+    {
+      "original_path": "src/content/blog/proptech-cro-india.md",
+      "archived_path": "archive/blog-legacy/content/proptech-cro-india.md",
+      "bytes": 11035,
+      "sha256": "cc9e55890a5a279140d85b4eaff3d626af24b1062754b33e8c9edf25743e37b1"
+    },
+    {
+      "original_path": "src/content/blog/pulsecro-vs-vwo-comparison.md",
+      "archived_path": "archive/blog-legacy/content/pulsecro-vs-vwo-comparison.md",
+      "bytes": 8328,
+      "sha256": "6a928c71f938d496405f74b4ef3a36ee7444c601846e99213e630547ec04149a"
+    },
+    {
+      "original_path": "src/content/blog/pune-saas-cro-guide-2026.md",
+      "archived_path": "archive/blog-legacy/content/pune-saas-cro-guide-2026.md",
+      "bytes": 11148,
+      "sha256": "a59aba8f6f9e52a210c885e4466b7f1ed5b7a9e1459a1376c2603a39b6174ab1"
+    },
+    {
+      "original_path": "src/content/blog/quick-commerce-landing-page-optimization-india.md",
+      "archived_path": "archive/blog-legacy/content/quick-commerce-landing-page-optimization-india.md",
+      "bytes": 10822,
+      "sha256": "a7fa4fe47408b1654ed72a35348392f865090d12213fd1d9212105e31de0ca19"
+    },
+    {
+      "original_path": "src/content/blog/quick-commerce-under-500-conversion.md",
+      "archived_path": "archive/blog-legacy/content/quick-commerce-under-500-conversion.md",
+      "bytes": 8345,
+      "sha256": "0fd49320b79a58fcf0c3ab832a618be61a751351f1b310d6d3705649357f3532"
+    },
+    {
+      "original_path": "src/content/blog/quick-commerce-vs-own-website-d2c.md",
+      "archived_path": "archive/blog-legacy/content/quick-commerce-vs-own-website-d2c.md",
+      "bytes": 13212,
+      "sha256": "e90f67d80921f577511e401889cfb6b925fbbc2e3b8512f7cd7bc8cc940d95d8"
+    },
+    {
+      "original_path": "src/content/blog/raksha-bandhan-ecommerce-conversion-2026.md",
+      "archived_path": "archive/blog-legacy/content/raksha-bandhan-ecommerce-conversion-2026.md",
+      "bytes": 14973,
+      "sha256": "e21cab0b2bff6a4b03985d797c8d8e9b4d3cf90b952fad10f63d997de094dba1"
+    },
+    {
+      "original_path": "src/content/blog/rto-reduction-checkout-design-india.md",
+      "archived_path": "archive/blog-legacy/content/rto-reduction-checkout-design-india.md",
+      "bytes": 8936,
+      "sha256": "ad560faa4740217fa37d114121399c5bfc658d47ddcbf01254d044dc3dde0774"
+    },
+    {
+      "original_path": "src/content/blog/saas-hiring-page-ab-testing-india-2026.md",
+      "archived_path": "archive/blog-legacy/content/saas-hiring-page-ab-testing-india-2026.md",
+      "bytes": 12170,
+      "sha256": "930c474e140e8a6cf380fd5064652c64ee3a908817131cd4873d2358b0360823"
+    },
+    {
+      "original_path": "src/content/blog/saas-pricing-page-ab-test.md",
+      "archived_path": "archive/blog-legacy/content/saas-pricing-page-ab-test.md",
+      "bytes": 12640,
+      "sha256": "42b483ab4ff93894a77fb56cc1aada792910e7ecceb0b930080f6dc9885a9ac2"
+    },
+    {
+      "original_path": "src/content/blog/saas-pricing-page-ab-testing-india-2026.md",
+      "archived_path": "archive/blog-legacy/content/saas-pricing-page-ab-testing-india-2026.md",
+      "bytes": 11596,
+      "sha256": "52e9b74b0c800d2feccd81c1b4bbe446f96f43dc1b89f34b245a1182290838b3"
+    },
+    {
+      "original_path": "src/content/blog/saas-validation-testing.md",
+      "archived_path": "archive/blog-legacy/content/saas-validation-testing.md",
+      "bytes": 4757,
+      "sha256": "3bd11537e903e7d76df9f8ff5635191fa0811ff2f53347216054a22e48180942"
+    },
+    {
+      "original_path": "src/content/blog/shopify-ab-testing-india.md",
+      "archived_path": "archive/blog-legacy/content/shopify-ab-testing-india.md",
+      "bytes": 6733,
+      "sha256": "244bc37fe8355bcbfb93249a09efc33330e7c03d198d13279a7a744a567ce046"
+    },
+    {
+      "original_path": "src/content/blog/shopify-exit-intent-popup-free.md",
+      "archived_path": "archive/blog-legacy/content/shopify-exit-intent-popup-free.md",
+      "bytes": 9160,
+      "sha256": "703afde714fb260cc0060cd7187f8d860e484e90daf3ca360f3b3d7c4fcf024d"
+    },
+    {
+      "original_path": "src/content/blog/singapore-ab-testing-tools-comparison.md",
+      "archived_path": "archive/blog-legacy/content/singapore-ab-testing-tools-comparison.md",
+      "bytes": 10461,
+      "sha256": "22e7ceb0b38fc9fc81bf5f1e5b335e20c46f507a5adcadbdce498f61c1ad1ee5"
+    },
+    {
+      "original_path": "src/content/blog/social-proof-popup-guide-2026.md",
+      "archived_path": "archive/blog-legacy/content/social-proof-popup-guide-2026.md",
+      "bytes": 6450,
+      "sha256": "4e20e6929d34937fac3bd6cbbf1baf5f6b81b2263d07ae16c42c191c42207293"
+    },
+    {
+      "original_path": "src/content/blog/split-testing-vs-ab-testing.md",
+      "archived_path": "archive/blog-legacy/content/split-testing-vs-ab-testing.md",
+      "bytes": 9358,
+      "sha256": "e1a94a17237a6133f33d542b20313b726dbf08773fb48d289a156e23cba26bc7"
+    },
+    {
+      "original_path": "src/content/blog/statistical-significance-ab-testing.md",
+      "archived_path": "archive/blog-legacy/content/statistical-significance-ab-testing.md",
+      "bytes": 11632,
+      "sha256": "6c9458271f069c5ff4e5e460884051355f825362c6369946264c4f375149498e"
+    },
+    {
+      "original_path": "src/content/blog/statsig-alternative-2026.md",
+      "archived_path": "archive/blog-legacy/content/statsig-alternative-2026.md",
+      "bytes": 12690,
+      "sha256": "7a780a902c83fda504c7b7a1f5464cd4065259a4ff2ed7ff32145104ac480901"
+    },
+    {
+      "original_path": "src/content/blog/switching-ab-testing-tools-checklist.md",
+      "archived_path": "archive/blog-legacy/content/switching-ab-testing-tools-checklist.md",
+      "bytes": 8334,
+      "sha256": "813437730065a9e13284c9312e1323d4e0a60344c9dd448d8d49056d2197514e"
+    },
+    {
+      "original_path": "src/content/blog/thailand-ecommerce-cro-checklist.md",
+      "archived_path": "archive/blog-legacy/content/thailand-ecommerce-cro-checklist.md",
+      "bytes": 10528,
+      "sha256": "eb03196a8ba71e890bb19f80b960ba63ceec303cf430699c557994584b678d67"
+    },
+    {
+      "original_path": "src/content/blog/tier-2-city-ecommerce-conversion-india.md",
+      "archived_path": "archive/blog-legacy/content/tier-2-city-ecommerce-conversion-india.md",
+      "bytes": 10060,
+      "sha256": "3131935858ba2775fe6014f2d33a1aba1e271543d7dc43762cb01addd1e71798"
+    },
+    {
+      "original_path": "src/content/blog/upi-autopay-subscription-conversion.md",
+      "archived_path": "archive/blog-legacy/content/upi-autopay-subscription-conversion.md",
+      "bytes": 10589,
+      "sha256": "283d81b7116beb7b3eb2af2f925584000e98d13392d23954db7fc2c25d671537"
+    },
+    {
+      "original_path": "src/content/blog/upi-default-payment-checkout-test.md",
+      "archived_path": "archive/blog-legacy/content/upi-default-payment-checkout-test.md",
+      "bytes": 8464,
+      "sha256": "7e763bbfaaad2c70c9e59f8a643d957d147a2ee38f55b29518a1c1d37d8c387a"
+    },
+    {
+      "original_path": "src/content/blog/upi-payment-ab-testing.md",
+      "archived_path": "archive/blog-legacy/content/upi-payment-ab-testing.md",
+      "bytes": 11256,
+      "sha256": "065d5675a5a689b467e55d735f5596597649599aa01241afe351a57574d266c9"
+    },
+    {
+      "original_path": "src/content/blog/video-popup-guide-2026.md",
+      "archived_path": "archive/blog-legacy/content/video-popup-guide-2026.md",
+      "bytes": 9466,
+      "sha256": "af8bc6e21ee2cda0d86b81eb1c074b99c6cb0e22e9c654c27921c9ab1960d836"
+    },
+    {
+      "original_path": "src/content/blog/visual-ab-testing-2026.md",
+      "archived_path": "archive/blog-legacy/content/visual-ab-testing-2026.md",
+      "bytes": 11067,
+      "sha256": "ce23c26d45bb2a75548d355db8f3ea8c37ff73274e40ee003e8b48d5f3bb7758"
+    },
+    {
+      "original_path": "src/content/blog/vwo-ab-tasty-merger-india-2026.md",
+      "archived_path": "archive/blog-legacy/content/vwo-ab-tasty-merger-india-2026.md",
+      "bytes": 10492,
+      "sha256": "5c8a78bb1690b0bc51d955db5dbe96d1ffe68a1a4a6d03d575e1e382780c6a49"
+    },
+    {
+      "original_path": "src/content/blog/vwo-alternative-india-2026.md",
+      "archived_path": "archive/blog-legacy/content/vwo-alternative-india-2026.md",
+      "bytes": 10169,
+      "sha256": "43b0cc8b61945ede2f2dff88a76f16a53a55c78899a477093fb772228860ad67"
+    },
+    {
+      "original_path": "src/content/blog/vwo-alternative-india.md",
+      "archived_path": "archive/blog-legacy/content/vwo-alternative-india.md",
+      "bytes": 12929,
+      "sha256": "57eb7ac5a956f97570d9debc3db12f80270a69f87f5f30856fb9707924aa8497"
+    },
+    {
+      "original_path": "src/content/blog/vwo-free-plan-discontinued-alternatives-2026.md",
+      "archived_path": "archive/blog-legacy/content/vwo-free-plan-discontinued-alternatives-2026.md",
+      "bytes": 7636,
+      "sha256": "54da3eb6067e0eeb84ee8dee5064631bba66ab079b0c483da7db35eb34ea59e5"
+    },
+    {
+      "original_path": "src/content/blog/vwo-modular-pricing-cost-2026.md",
+      "archived_path": "archive/blog-legacy/content/vwo-modular-pricing-cost-2026.md",
+      "bytes": 6349,
+      "sha256": "a6d73d0799dc341c9d33120b61b40837f37420d89a13a8f5261c4d56ee8afddf"
+    },
+    {
+      "original_path": "src/content/blog/vwo-mtu-billing-guide.md",
+      "archived_path": "archive/blog-legacy/content/vwo-mtu-billing-guide.md",
+      "bytes": 9835,
+      "sha256": "81210653b27b3a84df8a8fd9187a78ba672952cd276c28ab4d68b1fadeb8ac19"
+    },
+    {
+      "original_path": "src/content/blog/vwo-mtu-limit-reached.md",
+      "archived_path": "archive/blog-legacy/content/vwo-mtu-limit-reached.md",
+      "bytes": 10121,
+      "sha256": "aa17988e0d5ef03a0ec106b4ce44cd9e8a71971b21c60eb8e875be651d816714"
+    },
+    {
+      "original_path": "src/content/blog/vwo-pricing-2026-mtu-cap.md",
+      "archived_path": "archive/blog-legacy/content/vwo-pricing-2026-mtu-cap.md",
+      "bytes": 9292,
+      "sha256": "eb1ff6f1bc60adb5a1ccf7402be4716fa7f6180db86252d8df2b5dd527c2be1f"
+    },
+    {
+      "original_path": "src/content/blog/vwo-renewal-negotiation-guide-2026.md",
+      "archived_path": "archive/blog-legacy/content/vwo-renewal-negotiation-guide-2026.md",
+      "bytes": 6588,
+      "sha256": "ac92eb0a45c49832314855ac67feb871fcdc77d3d51c771af0400ec5bf1d7432"
+    },
+    {
+      "original_path": "src/content/blog/vwo-renewal-price-india-2026.md",
+      "archived_path": "archive/blog-legacy/content/vwo-renewal-price-india-2026.md",
+      "bytes": 9756,
+      "sha256": "f227a57830f8e6d93b53bad61069e802fde87495fb58582410d8848349185a4c"
+    },
+    {
+      "original_path": "src/content/blog/vwo-renewal-shock-guide-2026.md",
+      "archived_path": "archive/blog-legacy/content/vwo-renewal-shock-guide-2026.md",
+      "bytes": 8708,
+      "sha256": "5dee7832514be03a38fdbd54d5469385a6e9833e89b696db3e4c5895fa04cb0f"
+    },
+    {
+      "original_path": "src/content/blog/webflow-ab-testing.md",
+      "archived_path": "archive/blog-legacy/content/webflow-ab-testing.md",
+      "bytes": 10299,
+      "sha256": "8f4ec88be4c9c55223519281766a9c16a2d71c1f382fe7e823f138ea640c864e"
+    },
+    {
+      "original_path": "src/content/blog/website-survey-popup-guide-2026.md",
+      "archived_path": "archive/blog-legacy/content/website-survey-popup-guide-2026.md",
+      "bytes": 6239,
+      "sha256": "32a0c03e5ebf5d0ebbeb4b443f0224354c579668a6a7771c42157c44e7b6e9cd"
+    },
+    {
+      "original_path": "src/content/blog/what-to-ab-test-first.md",
+      "archived_path": "archive/blog-legacy/content/what-to-ab-test-first.md",
+      "bytes": 7910,
+      "sha256": "b80991bfde0d826f3c6dacbeef77a03c2ad09b0189b52496a0542d802ae3e228"
+    },
+    {
+      "original_path": "src/content/blog/whatsapp-vs-web-checkout-india.md",
+      "archived_path": "archive/blog-legacy/content/whatsapp-vs-web-checkout-india.md",
+      "bytes": 4519,
+      "sha256": "a13457f8f9c0752e7e4a979ed7c041b2e63def307fcdd1dd0ff1f0f536d38abf"
+    },
+    {
+      "original_path": "src/content/blog/wordpress-ab-testing.md",
+      "archived_path": "archive/blog-legacy/content/wordpress-ab-testing.md",
+      "bytes": 11475,
+      "sha256": "aba77b8da4368d1a8251d429551ed2de1084e9a2e1928a1c30e58b9a3e30354c"
+    },
+    {
+      "original_path": "public/blog/.DS_Store",
+      "archived_path": "archive/blog-legacy/public/.DS_Store",
+      "bytes": 6148,
+      "sha256": "b8c91b3630e836c089d46db054e19f6ec960dada2742e308a446bdde26f04b78"
+    },
+    {
+      "original_path": "public/blog/images/.DS_Store",
+      "archived_path": "archive/blog-legacy/public/images/.DS_Store",
+      "bytes": 6148,
+      "sha256": "d751b7ea2ac43c2d82a2325a487940e0ac1f7a323ebc7519c95c3ebdd2856a6f"
+    },
+    {
+      "original_path": "public/blog/images/2026-04-13-ab-testing-for-saas-founders-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/2026-04-13-ab-testing-for-saas-founders-og.jpg",
+      "bytes": 35993,
+      "sha256": "e889c1283b92bc3cf1d223da272db9b1be84df0bcc3651b60efd2807174401f8"
+    },
+    {
+      "original_path": "public/blog/images/2026-04-13-ab-testing-for-saas-founders.webp",
+      "archived_path": "archive/blog-legacy/public/images/2026-04-13-ab-testing-for-saas-founders.webp",
+      "bytes": 18638,
+      "sha256": "fadb730cc54a72ee8fd104697576d985d6faf5ec312a99ed4b4aed6695cb464f"
+    },
+    {
+      "original_path": "public/blog/images/2026-04-13-agentic-ai-ab-testing-2026-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/2026-04-13-agentic-ai-ab-testing-2026-og.jpg",
+      "bytes": 30871,
+      "sha256": "081e8db9dae780b22569a3ba065b89713fc53baffd376ab9e37980b1f8f52c2b"
+    },
+    {
+      "original_path": "public/blog/images/2026-04-13-agentic-ai-ab-testing-2026.webp",
+      "archived_path": "archive/blog-legacy/public/images/2026-04-13-agentic-ai-ab-testing-2026.webp",
+      "bytes": 13846,
+      "sha256": "44f823e84e81abea9fed80a088104e82719fa2d271e1a22852755ecbbae92226"
+    },
+    {
+      "original_path": "public/blog/images/2026-04-13-cheapest-ab-testing-tool-2026-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/2026-04-13-cheapest-ab-testing-tool-2026-og.jpg",
+      "bytes": 56544,
+      "sha256": "75a26c6524950ca72eea42a7cc185abec4dbdf99a35eca65c076943c3e5d9dda"
+    },
+    {
+      "original_path": "public/blog/images/2026-04-13-cheapest-ab-testing-tool-2026.webp",
+      "archived_path": "archive/blog-legacy/public/images/2026-04-13-cheapest-ab-testing-tool-2026.webp",
+      "bytes": 35820,
+      "sha256": "7717f1897a7b90e5eec8ecf9bfec42bfed654a9738619a9410598552c8c672f4"
+    },
+    {
+      "original_path": "public/blog/images/2026-04-13-shopify-ab-testing-2026-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/2026-04-13-shopify-ab-testing-2026-og.jpg",
+      "bytes": 66042,
+      "sha256": "37e32c0d78a4672593fdd6c0ca1a761f878f0d7af1b707d8afbf0c295cad2aee"
+    },
+    {
+      "original_path": "public/blog/images/2026-04-13-shopify-ab-testing-2026.webp",
+      "archived_path": "archive/blog-legacy/public/images/2026-04-13-shopify-ab-testing-2026.webp",
+      "bytes": 36328,
+      "sha256": "cc2941f5b600cef9a246a604e66881b6bb786fae9bbce0757c47adb38f560612"
+    },
+    {
+      "original_path": "public/blog/images/2026-04-13-vwo-alternative-2026-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/2026-04-13-vwo-alternative-2026-og.jpg",
+      "bytes": 89023,
+      "sha256": "80264825c41ad9840e1e4597b1c27913b311cd34daa641be05c5d7f175ffae6c"
+    },
+    {
+      "original_path": "public/blog/images/2026-04-13-vwo-alternative-2026.webp",
+      "archived_path": "archive/blog-legacy/public/images/2026-04-13-vwo-alternative-2026.webp",
+      "bytes": 57244,
+      "sha256": "1ff4b3c467c9dd6b2d60a7efd2e5aa57e45e814d880aa2a7b2a9961f7fd6a6ab"
+    },
+    {
+      "original_path": "public/blog/images/2026-04-17-ab-testing-mobile-apps-2026-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/2026-04-17-ab-testing-mobile-apps-2026-og.jpg",
+      "bytes": 71245,
+      "sha256": "9eea7fb4b536a632f6ef3d83f43c2efe765b4d6d8324e2fd19bf3e1c58e30e48"
+    },
+    {
+      "original_path": "public/blog/images/2026-04-17-ab-testing-mobile-apps-2026.webp",
+      "archived_path": "archive/blog-legacy/public/images/2026-04-17-ab-testing-mobile-apps-2026.webp",
+      "bytes": 43572,
+      "sha256": "e2ccbf62d7cd7ab54727dc892344b817045aef626ed2b0f7bccb4d6dc0cab13f"
+    },
+    {
+      "original_path": "public/blog/images/ab-tasty-alternative-2026-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/ab-tasty-alternative-2026-og.jpg",
+      "bytes": 93356,
+      "sha256": "6e38a1970c6974618428c91bdace3bc86a3029f34996941c8e3726560faf94a9"
+    },
+    {
+      "original_path": "public/blog/images/ab-tasty-alternative-2026.webp",
+      "archived_path": "archive/blog-legacy/public/images/ab-tasty-alternative-2026.webp",
+      "bytes": 58506,
+      "sha256": "3c2fa464a23e7943fe00cabde4e3c4bd38690eb09a7be6cbeb392a9e143f8a8b"
+    },
+    {
+      "original_path": "public/blog/images/ab-tasty-alternative-startups-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/ab-tasty-alternative-startups-og.jpg",
+      "bytes": 72963,
+      "sha256": "910f3c751684dcf1d0190accf21132f23b95080f18e333b8819e281b76ce71aa"
+    },
+    {
+      "original_path": "public/blog/images/ab-tasty-alternative-startups.webp",
+      "archived_path": "archive/blog-legacy/public/images/ab-tasty-alternative-startups.webp",
+      "bytes": 52294,
+      "sha256": "0051fa23bb79b612477a73dac16d3efde9f5373fe4705d80ce33d3b96ce0800e"
+    },
+    {
+      "original_path": "public/blog/images/ab-test-calculator-guide-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/ab-test-calculator-guide-og.jpg",
+      "bytes": 104663,
+      "sha256": "59b2f451f58ea32192b5cddac2ac4ec73c8ebbd242b5c4f75e14bec156227caf"
+    },
+    {
+      "original_path": "public/blog/images/ab-test-calculator-guide.webp",
+      "archived_path": "archive/blog-legacy/public/images/ab-test-calculator-guide.webp",
+      "bytes": 75544,
+      "sha256": "3552b5915415dd42d6d997c7778063724c0d9707a5bd22d75caa9d3e990e1447"
+    },
+    {
+      "original_path": "public/blog/images/ab-test-pricing-page-best-practices-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/ab-test-pricing-page-best-practices-og.jpg",
+      "bytes": 105607,
+      "sha256": "f168d8d037184ee68db7a7de8bf007b1da0c1e30906f21051c2c3ec308b0b9f4"
+    },
+    {
+      "original_path": "public/blog/images/ab-test-pricing-page-best-practices.webp",
+      "archived_path": "archive/blog-legacy/public/images/ab-test-pricing-page-best-practices.webp",
+      "bytes": 81972,
+      "sha256": "a757d64a86343f23633de0055aecd1192be39be392b9b316b5b64437d6d0ecc1"
+    },
+    {
+      "original_path": "public/blog/images/ab-testing-b2b-saas-demo-pages-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/ab-testing-b2b-saas-demo-pages-og.jpg",
+      "bytes": 83209,
+      "sha256": "952d1c357de07a2e5a380dfc26175f5b3f983236c5d388c903e70e6a21a166c0"
+    },
+    {
+      "original_path": "public/blog/images/ab-testing-b2b-saas-demo-pages.webp",
+      "archived_path": "archive/blog-legacy/public/images/ab-testing-b2b-saas-demo-pages.webp",
+      "bytes": 52840,
+      "sha256": "39be64048158190c27cc9dfe8976811e51a66ec923477eab4c2e7efc1c803f65"
+    },
+    {
+      "original_path": "public/blog/images/ab-testing-ecommerce-guide-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/ab-testing-ecommerce-guide-og.jpg",
+      "bytes": 77346,
+      "sha256": "220534125843bfe013a22e37c6a4c05c88f4c13804c721af70695e9645bbe477"
+    },
+    {
+      "original_path": "public/blog/images/ab-testing-ecommerce-guide.webp",
+      "archived_path": "archive/blog-legacy/public/images/ab-testing-ecommerce-guide.webp",
+      "bytes": 39826,
+      "sha256": "2ab5a34b986970d35a641b67890728e109f4e43a22a06929efea6adb85f69810"
+    },
+    {
+      "original_path": "public/blog/images/ab-testing-edtech-india-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/ab-testing-edtech-india-og.jpg",
+      "bytes": 93356,
+      "sha256": "6e38a1970c6974618428c91bdace3bc86a3029f34996941c8e3726560faf94a9"
+    },
+    {
+      "original_path": "public/blog/images/ab-testing-edtech-india.webp",
+      "archived_path": "archive/blog-legacy/public/images/ab-testing-edtech-india.webp",
+      "bytes": 58506,
+      "sha256": "3c2fa464a23e7943fe00cabde4e3c4bd38690eb09a7be6cbeb392a9e143f8a8b"
+    },
+    {
+      "original_path": "public/blog/images/ab-testing-fintech-india-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/ab-testing-fintech-india-og.jpg",
+      "bytes": 78741,
+      "sha256": "ac1551c84b8876e99815db0b7bca975fe2651110adf2227580d6ba8f95dab24f"
+    },
+    {
+      "original_path": "public/blog/images/ab-testing-fintech-india.webp",
+      "archived_path": "archive/blog-legacy/public/images/ab-testing-fintech-india.webp",
+      "bytes": 63996,
+      "sha256": "5541f20fc11b3adffeaad3202d2e8d1d193ca0372e836c834d6b069400764be8"
+    },
+    {
+      "original_path": "public/blog/images/ab-testing-for-agencies-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/ab-testing-for-agencies-og.jpg",
+      "bytes": 75941,
+      "sha256": "e91f7a7d53114f43c1bc0af9eb9f64f033b4e8f178ab44e2db553405006336e9"
+    },
+    {
+      "original_path": "public/blog/images/ab-testing-for-agencies.webp",
+      "archived_path": "archive/blog-legacy/public/images/ab-testing-for-agencies.webp",
+      "bytes": 37944,
+      "sha256": "e80bc80150adf56934da7a1a82da7247e37a71299a2cdac8d73e0e791a79299d"
+    },
+    {
+      "original_path": "public/blog/images/ab-testing-for-ai-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/ab-testing-for-ai-og.jpg",
+      "bytes": 93743,
+      "sha256": "f6bd0442c7eb157c9b733759d02c4ba129d3d400c2c63acfa0e93bb44e3e1aa2"
+    },
+    {
+      "original_path": "public/blog/images/ab-testing-for-ai.webp",
+      "archived_path": "archive/blog-legacy/public/images/ab-testing-for-ai.webp",
+      "bytes": 73176,
+      "sha256": "9217f033a542c2bc92fb4163f5a4f340e1f51399a7fa63f7c3ce905b1a323903"
+    },
+    {
+      "original_path": "public/blog/images/ab-testing-for-startups-2026-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/ab-testing-for-startups-2026-og.jpg",
+      "bytes": 74982,
+      "sha256": "62902fb8fff40bdb4de19a2b8f4d56ec7eb5ffa3abb346ac1a8a756bdd5b51f3"
+    },
+    {
+      "original_path": "public/blog/images/ab-testing-for-startups-2026.webp",
+      "archived_path": "archive/blog-legacy/public/images/ab-testing-for-startups-2026.webp",
+      "bytes": 38360,
+      "sha256": "67aa648f2a76fde308ca690573d468a339d83bb3e189534291371a439c3f3998"
+    },
+    {
+      "original_path": "public/blog/images/ab-testing-for-startups-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/ab-testing-for-startups-og.jpg",
+      "bytes": 49877,
+      "sha256": "1c0f59e646fbc5dea5bfdabe878c2b84290b61b0cb6123c483b139b0af89d4ba"
+    },
+    {
+      "original_path": "public/blog/images/ab-testing-for-startups-zero-engineering-budget-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/ab-testing-for-startups-zero-engineering-budget-og.jpg",
+      "bytes": 90599,
+      "sha256": "5e90ea5004ca7b4bd9b532eabb295c1daf5d0fd7f1879bbca9b903654c73aa88"
+    },
+    {
+      "original_path": "public/blog/images/ab-testing-for-startups-zero-engineering-budget.webp",
+      "archived_path": "archive/blog-legacy/public/images/ab-testing-for-startups-zero-engineering-budget.webp",
+      "bytes": 52918,
+      "sha256": "15a7a4b82fecb762e4c264d66f71c46dedfd8d8f5f34cc2aa02355febca7445d"
+    },
+    {
+      "original_path": "public/blog/images/ab-testing-for-startups.webp",
+      "archived_path": "archive/blog-legacy/public/images/ab-testing-for-startups.webp",
+      "bytes": 24644,
+      "sha256": "96baaa71352adb0711aab63164323c1d96ed2b4fa22c4f8801c9855f5aa7519f"
+    },
+    {
+      "original_path": "public/blog/images/ab-testing-framework-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/ab-testing-framework-og.jpg",
+      "bytes": 42231,
+      "sha256": "9ee6565f015b669c73d6c49568a159c535d35d99eaac5419256c140037a195f2"
+    },
+    {
+      "original_path": "public/blog/images/ab-testing-framework.webp",
+      "archived_path": "archive/blog-legacy/public/images/ab-testing-framework.webp",
+      "bytes": 28904,
+      "sha256": "0db1cca90c3b9400dbb5ce8e539d23b240c910cf7b9618d90f62e1e8ac74fcd0"
+    },
+    {
+      "original_path": "public/blog/images/ab-testing-healthcare-india-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/ab-testing-healthcare-india-og.jpg",
+      "bytes": 68472,
+      "sha256": "f8e33b5988578722e02f0d7583ed0d6367ac408a981ba05849bc51489f01f588"
+    },
+    {
+      "original_path": "public/blog/images/ab-testing-healthcare-india.webp",
+      "archived_path": "archive/blog-legacy/public/images/ab-testing-healthcare-india.webp",
+      "bytes": 50426,
+      "sha256": "45043163a284b885256f4d9dc69a6b6d301d250d59c1c4bc8f5fb54502574adc"
+    },
+    {
+      "original_path": "public/blog/images/ab-testing-indian-d2c-brands-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/ab-testing-indian-d2c-brands-og.jpg",
+      "bytes": 101394,
+      "sha256": "3e5c316da70ac3fa1b8d69c7dae707e359d04c23bba370b2d91ecf3739e51032"
+    },
+    {
+      "original_path": "public/blog/images/ab-testing-indian-d2c-brands.webp",
+      "archived_path": "archive/blog-legacy/public/images/ab-testing-indian-d2c-brands.webp",
+      "bytes": 73738,
+      "sha256": "c85fa7ec3a713d3b5ce92923c50175affba963d89ff213ffaf02b8da319e7c1e"
+    },
+    {
+      "original_path": "public/blog/images/ab-testing-indian-gaming-apps-2026-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/ab-testing-indian-gaming-apps-2026-og.jpg",
+      "bytes": 113939,
+      "sha256": "c4341d9f028a8afeb395a9f9b214b25c3790fbc8ca27b9540fdb08aad288e78c"
+    },
+    {
+      "original_path": "public/blog/images/ab-testing-indian-gaming-apps-2026.webp",
+      "archived_path": "archive/blog-legacy/public/images/ab-testing-indian-gaming-apps-2026.webp",
+      "bytes": 92510,
+      "sha256": "9d47872c662dff7acf628b8e6e4962443c566c26f089a4945d39f627686be21e"
+    },
+    {
+      "original_path": "public/blog/images/ab-testing-insurance-india-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/ab-testing-insurance-india-og.jpg",
+      "bytes": 77879,
+      "sha256": "3b14b80627b331b150590ad25d2f8aeb3dbaa029017b0afe543b09d011642d09"
+    },
+    {
+      "original_path": "public/blog/images/ab-testing-insurance-india.webp",
+      "archived_path": "archive/blog-legacy/public/images/ab-testing-insurance-india.webp",
+      "bytes": 55952,
+      "sha256": "5a41254f8bdac8f49d77c9b6e8210e3cd947c2269c1b84eefe3fa4781915c82b"
+    },
+    {
+      "original_path": "public/blog/images/ab-testing-low-traffic-startups-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/ab-testing-low-traffic-startups-og.jpg",
+      "bytes": 93910,
+      "sha256": "484f9a416cdfb1ed0c15cc7ec1b376dd36360c4d2419eef33a4487be3f1528f1"
+    },
+    {
+      "original_path": "public/blog/images/ab-testing-low-traffic-startups.webp",
+      "archived_path": "archive/blog-legacy/public/images/ab-testing-low-traffic-startups.webp",
+      "bytes": 52554,
+      "sha256": "924aee9e51248e560d510519d762d7c6ee20390e512b7cced3855133c57795ea"
+    },
+    {
+      "original_path": "public/blog/images/ab-testing-mistakes-to-avoid-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/ab-testing-mistakes-to-avoid-og.jpg",
+      "bytes": 19324,
+      "sha256": "ad5b1d4fe279e73609b6f5fafde46a373a7a3dd2ede4663b97e54b3e53939ddd"
+    },
+    {
+      "original_path": "public/blog/images/ab-testing-mistakes-to-avoid.webp",
+      "archived_path": "archive/blog-legacy/public/images/ab-testing-mistakes-to-avoid.webp",
+      "bytes": 8290,
+      "sha256": "9f4b09eab0db7a97508fa893f0cd8d9d72d288a9572dc9f6e57abaff8a84bc2c"
+    },
+    {
+      "original_path": "public/blog/images/ab-testing-react-apps-2026-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/ab-testing-react-apps-2026-og.jpg",
+      "bytes": 101244,
+      "sha256": "8bb936fe3c43c2929ac2660955d60ba23661c455091678e670082407d7409285"
+    },
+    {
+      "original_path": "public/blog/images/ab-testing-react-apps-2026.webp",
+      "archived_path": "archive/blog-legacy/public/images/ab-testing-react-apps-2026.webp",
+      "bytes": 88264,
+      "sha256": "41519375c865e0ac131ba841555259547d3fc73b1560e57e383cdd5b872a1a19"
+    },
+    {
+      "original_path": "public/blog/images/ab-testing-saas-onboarding-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/ab-testing-saas-onboarding-og.jpg",
+      "bytes": 95964,
+      "sha256": "63c2470ab5fad54e399fb7dbcedfc671722fd3d1022dfedfced50736f680c788"
+    },
+    {
+      "original_path": "public/blog/images/ab-testing-saas-onboarding.webp",
+      "archived_path": "archive/blog-legacy/public/images/ab-testing-saas-onboarding.webp",
+      "bytes": 64154,
+      "sha256": "9280b8b8a13a93982d3c76c590398f0bda21c1b6df8bbb6a04efa91b5129b816"
+    },
+    {
+      "original_path": "public/blog/images/ab-testing-sample-size-calculator-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/ab-testing-sample-size-calculator-og.jpg",
+      "bytes": 38114,
+      "sha256": "d09f26dd1e28acf8d18be09c575f079ce46570ef86a2d68ef88c793e976e4cbf"
+    },
+    {
+      "original_path": "public/blog/images/ab-testing-sample-size-calculator.webp",
+      "archived_path": "archive/blog-legacy/public/images/ab-testing-sample-size-calculator.webp",
+      "bytes": 13726,
+      "sha256": "e79572c5543141ad381762ede656070767bb2267375eacdc38567173ba5dbe76"
+    },
+    {
+      "original_path": "public/blog/images/ab-testing-singapore-2026-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/ab-testing-singapore-2026-og.jpg",
+      "bytes": 53336,
+      "sha256": "cdaa28fa8fc1e1452a667d8deeb3189e8d19e3bcb8357fa4a89975b5c7cfc235"
+    },
+    {
+      "original_path": "public/blog/images/ab-testing-singapore-2026.webp",
+      "archived_path": "archive/blog-legacy/public/images/ab-testing-singapore-2026.webp",
+      "bytes": 34858,
+      "sha256": "53bc833c27b9000ae15d9c915717e5d572912d133f8ff1e5bf486578cdf77af2"
+    },
+    {
+      "original_path": "public/blog/images/ab-testing-small-business-2026-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/ab-testing-small-business-2026-og.jpg",
+      "bytes": 136564,
+      "sha256": "edaf8618d74db9c6fbaee5758ac725c2cd77bbc0a9407046741ff96d6d315315"
+    },
+    {
+      "original_path": "public/blog/images/ab-testing-small-business-2026.webp",
+      "archived_path": "archive/blog-legacy/public/images/ab-testing-small-business-2026.webp",
+      "bytes": 93172,
+      "sha256": "61cee0c26942a35dbff4cdb1ec1f623849b77c5fbf3a8539ca50092b0ecb44da"
+    },
+    {
+      "original_path": "public/blog/images/ab-testing-subscription-d2c-brands-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/ab-testing-subscription-d2c-brands-og.jpg",
+      "bytes": 101394,
+      "sha256": "3e5c316da70ac3fa1b8d69c7dae707e359d04c23bba370b2d91ecf3739e51032"
+    },
+    {
+      "original_path": "public/blog/images/ab-testing-subscription-d2c-brands.webp",
+      "archived_path": "archive/blog-legacy/public/images/ab-testing-subscription-d2c-brands.webp",
+      "bytes": 73738,
+      "sha256": "c85fa7ec3a713d3b5ce92923c50175affba963d89ff213ffaf02b8da319e7c1e"
+    },
+    {
+      "original_path": "public/blog/images/ab-testing-vs-session-recording-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/ab-testing-vs-session-recording-og.jpg",
+      "bytes": 81838,
+      "sha256": "62a2b8ca81126103b2eafc9ea0123d0c2e66b731c816e20e36fab416747effd0"
+    },
+    {
+      "original_path": "public/blog/images/ab-testing-vs-session-recording.webp",
+      "archived_path": "archive/blog-legacy/public/images/ab-testing-vs-session-recording.webp",
+      "bytes": 52792,
+      "sha256": "4ae854cb77d4eacddf497c4d0ff10eb115b9eb5610e9617e72da8e2de2aa2575"
+    },
+    {
+      "original_path": "public/blog/images/ab-testing-without-developers-2026-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/ab-testing-without-developers-2026-og.jpg",
+      "bytes": 91972,
+      "sha256": "95fe65ee4ef4425e8713f0456a7493fab67c6f81247677b9e26702a64c8448b2"
+    },
+    {
+      "original_path": "public/blog/images/ab-testing-without-developers-2026.webp",
+      "archived_path": "archive/blog-legacy/public/images/ab-testing-without-developers-2026.webp",
+      "bytes": 56230,
+      "sha256": "3bdaa1a5415566f223a3131545ebfa69e3e9aee4f90c7e104ac6ce775b72b09a"
+    },
+    {
+      "original_path": "public/blog/images/affordable-ab-testing-2026-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/affordable-ab-testing-2026-og.jpg",
+      "bytes": 84618,
+      "sha256": "b394b3005a032fa2233944bd4d4d470278fde666470f888b341457f0c5546943"
+    },
+    {
+      "original_path": "public/blog/images/affordable-ab-testing-2026.webp",
+      "archived_path": "archive/blog-legacy/public/images/affordable-ab-testing-2026.webp",
+      "bytes": 49144,
+      "sha256": "953ffbeaaded4af817d56659880588394951ce3185f8f15acc44a478e6adc6a4"
+    },
+    {
+      "original_path": "public/blog/images/affordable-cro-tool-india-2026-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/affordable-cro-tool-india-2026-og.jpg",
+      "bytes": 54048,
+      "sha256": "a484ca7fafd4c42ca9b5554c194a70545460d054ea35056a40df9f9b64e0e38e"
+    },
+    {
+      "original_path": "public/blog/images/affordable-cro-tool-india-2026.webp",
+      "archived_path": "archive/blog-legacy/public/images/affordable-cro-tool-india-2026.webp",
+      "bytes": 39874,
+      "sha256": "56110147faea2e9d68dc142955dbb1cc915b122b9caa86bd9a3f3b8cfdb50144"
+    },
+    {
+      "original_path": "public/blog/images/b2b-saas-demo-page-ab-testing-2026-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/b2b-saas-demo-page-ab-testing-2026-og.jpg",
+      "bytes": 78700,
+      "sha256": "b29d5e223037379d5c02e21a343cc0228300662f33c0262d505190fd78b1ee78"
+    },
+    {
+      "original_path": "public/blog/images/b2b-saas-demo-page-ab-testing-2026.webp",
+      "archived_path": "archive/blog-legacy/public/images/b2b-saas-demo-page-ab-testing-2026.webp",
+      "bytes": 55520,
+      "sha256": "19e9c774791b7f589a9cfb93ed3906bf51caff8514ad42e3ce2720e2f7b3b5dc"
+    },
+    {
+      "original_path": "public/blog/images/b2b-saas-landing-page-ab-testing-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/b2b-saas-landing-page-ab-testing-og.jpg",
+      "bytes": 87320,
+      "sha256": "79aad726c6c01868128f70d54c87d8c7ed1581943e00a2db0bddb6d608bb630c"
+    },
+    {
+      "original_path": "public/blog/images/b2b-saas-landing-page-ab-testing.webp",
+      "archived_path": "archive/blog-legacy/public/images/b2b-saas-landing-page-ab-testing.webp",
+      "bytes": 55644,
+      "sha256": "bc161488baa3b27f8dc405351006cfa2ba1c40b8fe109af6b2ca6e35aee00727"
+    },
+    {
+      "original_path": "public/blog/images/bangkok-thailand-cro-guide-2026-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/bangkok-thailand-cro-guide-2026-og.jpg",
+      "bytes": 144080,
+      "sha256": "76b0fcbca2b3e38d24e0fa50321784e124ac186498cb9f34f4ea2a1a58169515"
+    },
+    {
+      "original_path": "public/blog/images/bangkok-thailand-cro-guide-2026.webp",
+      "archived_path": "archive/blog-legacy/public/images/bangkok-thailand-cro-guide-2026.webp",
+      "bytes": 135222,
+      "sha256": "f3a10de66cca6390533ce9ddd9dda807ccfa95e2a7a5c39ef2dabc078da0057f"
+    },
+    {
+      "original_path": "public/blog/images/banner-testing-announcement-bars-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/banner-testing-announcement-bars-og.jpg",
+      "bytes": 94327,
+      "sha256": "dc8cd4404ba394519bd2e29fa4139165d877737eff0e99be5c803cd886d1bb5e"
+    },
+    {
+      "original_path": "public/blog/images/banner-testing-announcement-bars.webp",
+      "archived_path": "archive/blog-legacy/public/images/banner-testing-announcement-bars.webp",
+      "bytes": 62904,
+      "sha256": "55339323faffc5cbbc59c79ece236e666e6f35f399a360e358f5379c193c41af"
+    },
+    {
+      "original_path": "public/blog/images/best-ab-testing-tools-india-2026-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/best-ab-testing-tools-india-2026-og.jpg",
+      "bytes": 94276,
+      "sha256": "f8fa9797332ae752f727bf6c33603995013cabd74914ea8e73cf72f91bad8a5a"
+    },
+    {
+      "original_path": "public/blog/images/best-ab-testing-tools-india-2026.webp",
+      "archived_path": "archive/blog-legacy/public/images/best-ab-testing-tools-india-2026.webp",
+      "bytes": 65356,
+      "sha256": "3bc3ebc49b74c61bcc9103e4f2cb13c0e235c1833ae86ab56d0fbbfe02c49f7d"
+    },
+    {
+      "original_path": "public/blog/images/best-cro-practices-indian-d2c-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/best-cro-practices-indian-d2c-og.jpg",
+      "bytes": 97250,
+      "sha256": "c5a382eb221e5d58078c481bcdde2cde6b6c73faed03701840cea16e02fdcb87"
+    },
+    {
+      "original_path": "public/blog/images/best-cro-practices-indian-d2c.webp",
+      "archived_path": "archive/blog-legacy/public/images/best-cro-practices-indian-d2c.webp",
+      "bytes": 74042,
+      "sha256": "e8e9937bae0d5049fd4350f060bbc7520e0d8452203f205ba47e1a2bce1d51f5"
+    },
+    {
+      "original_path": "public/blog/images/bnpl-checkout-ab-testing-india-2026-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/bnpl-checkout-ab-testing-india-2026-og.jpg",
+      "bytes": 105596,
+      "sha256": "8afd30166e773171e4b0e721270494a6c2e9ac8fc48e272581e0ab58ed4ecb13"
+    },
+    {
+      "original_path": "public/blog/images/bnpl-checkout-ab-testing-india-2026.webp",
+      "archived_path": "archive/blog-legacy/public/images/bnpl-checkout-ab-testing-india-2026.webp",
+      "bytes": 81072,
+      "sha256": "e5826ba32e94ab820f15d371f17e74c30b0adf663c0606908fe1fb140febc58d"
+    },
+    {
+      "original_path": "public/blog/images/cart-abandonment-recovery-india-2026-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/cart-abandonment-recovery-india-2026-og.jpg",
+      "bytes": 107791,
+      "sha256": "c929bf719b4ddd3d6f02f8bfb8594ef62bcc93c74178f847486baaefbf7c6991"
+    },
+    {
+      "original_path": "public/blog/images/cart-abandonment-recovery-india-2026.webp",
+      "archived_path": "archive/blog-legacy/public/images/cart-abandonment-recovery-india-2026.webp",
+      "bytes": 98012,
+      "sha256": "3de95d44be2df16d47608477719a3ba09370976d28e47fd86cfbbc432e63e12a"
+    },
+    {
+      "original_path": "public/blog/images/checkout-ab-testing-d2c-india-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/checkout-ab-testing-d2c-india-og.jpg",
+      "bytes": 78539,
+      "sha256": "5613247ab0c130cda298e9cf28141823f75514b257e9ac2c626923c528342bb1"
+    },
+    {
+      "original_path": "public/blog/images/checkout-ab-testing-d2c-india.webp",
+      "archived_path": "archive/blog-legacy/public/images/checkout-ab-testing-d2c-india.webp",
+      "bytes": 61632,
+      "sha256": "cc0bf4fc2f8cb4952a8468fd38875c1a99cd57a0537eaf3ce5acb8a6901bb582"
+    },
+    {
+      "original_path": "public/blog/images/chennai-saas-cro-guide-2026-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/chennai-saas-cro-guide-2026-og.jpg",
+      "bytes": 78965,
+      "sha256": "dbc671be1fafbd3407ce3a1c985a8d2f0f70a1e056d6305e0bd74babfb994b44"
+    },
+    {
+      "original_path": "public/blog/images/chennai-saas-cro-guide-2026.webp",
+      "archived_path": "archive/blog-legacy/public/images/chennai-saas-cro-guide-2026.webp",
+      "bytes": 58204,
+      "sha256": "df044bdcf48c20a08d554fb26dac789f07654589b8f3ca957552e885f9a1184e"
+    },
+    {
+      "original_path": "public/blog/images/cod-to-prepaid-conversion-india-2026-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/cod-to-prepaid-conversion-india-2026-og.jpg",
+      "bytes": 87236,
+      "sha256": "07efc0b4a12ef568c736bf7826153b79bc4e9c64827242ce8e15edff6236def9"
+    },
+    {
+      "original_path": "public/blog/images/cod-to-prepaid-conversion-india-2026.webp",
+      "archived_path": "archive/blog-legacy/public/images/cod-to-prepaid-conversion-india-2026.webp",
+      "bytes": 63338,
+      "sha256": "f5073b0b1a0fcba40b765394f7f3ab513d6f82e302b69df31dc171462273538a"
+    },
+    {
+      "original_path": "public/blog/images/conversion-optimization-test-checklist-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/conversion-optimization-test-checklist-og.jpg",
+      "bytes": 123604,
+      "sha256": "7041f61c59b9e114d9057f358a93b7cafa36a1115914c08804abbcb0eff2f0c9"
+    },
+    {
+      "original_path": "public/blog/images/conversion-optimization-test-checklist.webp",
+      "archived_path": "archive/blog-legacy/public/images/conversion-optimization-test-checklist.webp",
+      "bytes": 77698,
+      "sha256": "b490d4774de81752ca1a0ae5cdfa42cc65db54c68a8c9d221b2104aa60975a83"
+    },
+    {
+      "original_path": "public/blog/images/conversion-rate-optimization-bangalore-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/conversion-rate-optimization-bangalore-og.jpg",
+      "bytes": 132344,
+      "sha256": "b2b0b41d381cbf04cb8edc19ea9310fb4994c2e7e98f2f654b1d70c58a777855"
+    },
+    {
+      "original_path": "public/blog/images/conversion-rate-optimization-bangalore.webp",
+      "archived_path": "archive/blog-legacy/public/images/conversion-rate-optimization-bangalore.webp",
+      "bytes": 122988,
+      "sha256": "d4863838b4a12c2198a5129a1dd669f8a77694e7cfb848d3fdcbfa3ac65a6cf0"
+    },
+    {
+      "original_path": "public/blog/images/conversion-rate-optimization-checklist-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/conversion-rate-optimization-checklist-og.jpg",
+      "bytes": 36233,
+      "sha256": "cca58b847ecec711a19e1f3355a27546cd6b043686fc094b094db01510de6f1c"
+    },
+    {
+      "original_path": "public/blog/images/conversion-rate-optimization-checklist.webp",
+      "archived_path": "archive/blog-legacy/public/images/conversion-rate-optimization-checklist.webp",
+      "bytes": 11654,
+      "sha256": "96d537247c02da5f0b9e09aaabc0c1360c83e10e4f9c52df20f83032b33f8780"
+    },
+    {
+      "original_path": "public/blog/images/conversion-rate-optimization-india-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/conversion-rate-optimization-india-og.jpg",
+      "bytes": 45357,
+      "sha256": "62c689245b64c7d538da607002f6261aa55a6e4ad6b6dfaf2fad41018b1dc301"
+    },
+    {
+      "original_path": "public/blog/images/conversion-rate-optimization-india.webp",
+      "archived_path": "archive/blog-legacy/public/images/conversion-rate-optimization-india.webp",
+      "bytes": 29202,
+      "sha256": "39c9a5d90be0769b24fa7580a6136194bc4efee023cbb3aa1a8a445e4cb162dd"
+    },
+    {
+      "original_path": "public/blog/images/conversion-rate-optimization-mumbai-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/conversion-rate-optimization-mumbai-og.jpg",
+      "bytes": 81772,
+      "sha256": "f74990fe351596e30c888627c37da339121473bec458c6a61b316f802072df23"
+    },
+    {
+      "original_path": "public/blog/images/conversion-rate-optimization-mumbai.webp",
+      "archived_path": "archive/blog-legacy/public/images/conversion-rate-optimization-mumbai.webp",
+      "bytes": 62284,
+      "sha256": "fe46f61a8f6176f8418fe00f1e4c0aadf61e855299d63506cb2435c6251bc8e2"
+    },
+    {
+      "original_path": "public/blog/images/convert-com-alternative-2026-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/convert-com-alternative-2026-og.jpg",
+      "bytes": 72186,
+      "sha256": "320714bce583b60a36f09c73a1ae0e9024da8281ea32cc37377c053eafeb5dd6"
+    },
+    {
+      "original_path": "public/blog/images/convert-com-alternative-2026.webp",
+      "archived_path": "archive/blog-legacy/public/images/convert-com-alternative-2026.webp",
+      "bytes": 48694,
+      "sha256": "8e06877b4bb6ed8970c591c47ee73e3993a7cfe0928a484ab67a3ec5d6b0f429"
+    },
+    {
+      "original_path": "public/blog/images/cookieless-ab-testing-2026-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/cookieless-ab-testing-2026-og.jpg",
+      "bytes": 84278,
+      "sha256": "6a35b2f4ab7dd879527058db67fe2b4e5024db0c140d55b28a741908f28ed345"
+    },
+    {
+      "original_path": "public/blog/images/cookieless-ab-testing-2026.webp",
+      "archived_path": "archive/blog-legacy/public/images/cookieless-ab-testing-2026.webp",
+      "bytes": 46950,
+      "sha256": "d291115e7a53659f22c1cda17c9373511c5df274763fa342773cebd83cf38d8e"
+    },
+    {
+      "original_path": "public/blog/images/cookieless-ab-testing-dpdp-india-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/cookieless-ab-testing-dpdp-india-og.jpg",
+      "bytes": 124641,
+      "sha256": "90fdbfb4d2633e42f99d45686580b5491db022f4d1d4ad99caf9d0992fdf6091"
+    },
+    {
+      "original_path": "public/blog/images/cookieless-ab-testing-dpdp-india.webp",
+      "archived_path": "archive/blog-legacy/public/images/cookieless-ab-testing-dpdp-india.webp",
+      "bytes": 105410,
+      "sha256": "eb8c7a2976d6cee76485248c5b2613be57a4a32bf7a52cfdfe14a3c241e625b1"
+    },
+    {
+      "original_path": "public/blog/images/cro-agency-vs-cro-tool-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/cro-agency-vs-cro-tool-og.jpg",
+      "bytes": 83787,
+      "sha256": "0e43648e72fcf03712d63f744503b3049e14aa701c8235512fc4fa981b636c7e"
+    },
+    {
+      "original_path": "public/blog/images/cro-agency-vs-cro-tool.webp",
+      "archived_path": "archive/blog-legacy/public/images/cro-agency-vs-cro-tool.webp",
+      "bytes": 48436,
+      "sha256": "b68698fa120e70c5623695a0ce8d22531f12ba581a026ac05a7d0bae8ca05299"
+    },
+    {
+      "original_path": "public/blog/images/cro-audit-checklist-2026-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/cro-audit-checklist-2026-og.jpg",
+      "bytes": 102430,
+      "sha256": "b299743268a4f4ccde74e581ad7f6d6ab7913f841bebf39e4a191ee3b89a8cb5"
+    },
+    {
+      "original_path": "public/blog/images/cro-audit-checklist-2026.webp",
+      "archived_path": "archive/blog-legacy/public/images/cro-audit-checklist-2026.webp",
+      "bytes": 69208,
+      "sha256": "a44ba6c95948657631cda26e439cf2b1cde624a6d887ab07f2b5090784f1efde"
+    },
+    {
+      "original_path": "public/blog/images/cro-checklist-india-2026-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/cro-checklist-india-2026-og.jpg",
+      "bytes": 110252,
+      "sha256": "1b0e3cec131c7992ebe49e80548f7683e3774a367a8e6af838f1d0b19498f8f1"
+    },
+    {
+      "original_path": "public/blog/images/cro-checklist-india-2026.webp",
+      "archived_path": "archive/blog-legacy/public/images/cro-checklist-india-2026.webp",
+      "bytes": 86340,
+      "sha256": "56c9c459f3eea95028a5b1b66b4b0574f2bf6ec89298d6939a4c3e875b2f4140"
+    },
+    {
+      "original_path": "public/blog/images/cro-fintech-india-dpdp-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/cro-fintech-india-dpdp-og.jpg",
+      "bytes": 54946,
+      "sha256": "a38b5770796bd89bde79f3515f75eaf15625f7ca43e775b4eacb0fe465b40a60"
+    },
+    {
+      "original_path": "public/blog/images/cro-fintech-india-dpdp.webp",
+      "archived_path": "archive/blog-legacy/public/images/cro-fintech-india-dpdp.webp",
+      "bytes": 36522,
+      "sha256": "989cc78864dbdf1d5c147310d84945bf5b0268f6e09b01a1799607727293fe5f"
+    },
+    {
+      "original_path": "public/blog/images/cro-indonesia-ecommerce-2026-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/cro-indonesia-ecommerce-2026-og.jpg",
+      "bytes": 96767,
+      "sha256": "aa6590ca6370a3d8ba62e58e173251b787f72e962d38dffc0d97bb431e99a5fa"
+    },
+    {
+      "original_path": "public/blog/images/cro-indonesia-ecommerce-2026.webp",
+      "archived_path": "archive/blog-legacy/public/images/cro-indonesia-ecommerce-2026.webp",
+      "bytes": 83410,
+      "sha256": "c979e0659615e4a3f08fc09464cba62a2628778e27d67a2187b4dfc5a2a6b2da"
+    },
+    {
+      "original_path": "public/blog/images/cro-malaysia-2026-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/cro-malaysia-2026-og.jpg",
+      "bytes": 70516,
+      "sha256": "a7efd903d52a3696e5bf24d4a12410c322ad5413d699c9501ceebc19911e198b"
+    },
+    {
+      "original_path": "public/blog/images/cro-malaysia-2026.webp",
+      "archived_path": "archive/blog-legacy/public/images/cro-malaysia-2026.webp",
+      "bytes": 44390,
+      "sha256": "148789edb0d572bb50f2a6bc384a0ecfce71f7f7353fc2a517fd22301b9fb761"
+    },
+    {
+      "original_path": "public/blog/images/cro-roi-calculator-guide-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/cro-roi-calculator-guide-og.jpg",
+      "bytes": 74413,
+      "sha256": "b53e9a7d8ba5576e2e8f8f5e71104f54271c1b23e1d97842dda0201541f72360"
+    },
+    {
+      "original_path": "public/blog/images/cro-roi-calculator-guide.webp",
+      "archived_path": "archive/blog-legacy/public/images/cro-roi-calculator-guide.webp",
+      "bytes": 52308,
+      "sha256": "283f046e2865a7fb814b01cf8fa1c45608f7237a22b532cf388067941cd265b6"
+    },
+    {
+      "original_path": "public/blog/images/cro-saas-india-2026-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/cro-saas-india-2026-og.jpg",
+      "bytes": 67007,
+      "sha256": "3c5e94bec305664f76345f1419e65ee5714304ba82847e47dcca1979731a8e27"
+    },
+    {
+      "original_path": "public/blog/images/cro-saas-india-2026.webp",
+      "archived_path": "archive/blog-legacy/public/images/cro-saas-india-2026.webp",
+      "bytes": 49542,
+      "sha256": "74091401d9670d1cd8e69538189011296f3d9c8a0d034feeecb4c87f749adc6e"
+    },
+    {
+      "original_path": "public/blog/images/cro-tool-philippines-2026-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/cro-tool-philippines-2026-og.jpg",
+      "bytes": 79563,
+      "sha256": "44acf80a8f24c267115aafc51dfd34daf8d141820e0d9ab97d72037c9bbc04fe"
+    },
+    {
+      "original_path": "public/blog/images/cro-tool-philippines-2026.webp",
+      "archived_path": "archive/blog-legacy/public/images/cro-tool-philippines-2026.webp",
+      "bytes": 54130,
+      "sha256": "a4b26e159f8ff97191248b73bb780fe84d4a46f19b298bf1bd69c52aed34aa3b"
+    },
+    {
+      "original_path": "public/blog/images/cro-tool-southeast-asia-2026-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/cro-tool-southeast-asia-2026-og.jpg",
+      "bytes": 67157,
+      "sha256": "e86a7042b7d5b1f1f37a29cdf9ac4e04dd0fcc5e0dc5e9d570c3cd4182baaa53"
+    },
+    {
+      "original_path": "public/blog/images/cro-tool-southeast-asia-2026.webp",
+      "archived_path": "archive/blog-legacy/public/images/cro-tool-southeast-asia-2026.webp",
+      "bytes": 35928,
+      "sha256": "574ed6772107710f4ba11a5f6fd287dd208a8c7693a5f48d7f8c35e1cfb47a55"
+    },
+    {
+      "original_path": "public/blog/images/d2c-brand-aggregator-cro-2026-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/d2c-brand-aggregator-cro-2026-og.jpg",
+      "bytes": 83865,
+      "sha256": "93a33671be6d5de14d5a8bb649ead254267c5ea7ddb606e58826b8ee02384f1b"
+    },
+    {
+      "original_path": "public/blog/images/d2c-brand-aggregator-cro-2026.webp",
+      "archived_path": "archive/blog-legacy/public/images/d2c-brand-aggregator-cro-2026.webp",
+      "bytes": 67372,
+      "sha256": "5ae212e93a1602560a3f997507ce8b998a7900561407514f4b7cfc550f345af1"
+    },
+    {
+      "original_path": "public/blog/images/ecommerce-conversion-rate-india-benchmark-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/ecommerce-conversion-rate-india-benchmark-og.jpg",
+      "bytes": 48932,
+      "sha256": "e4c67dbb6f0b25e9a8fd4262f0aa107b1b12434f8b5380452a0798ef4db848ed"
+    },
+    {
+      "original_path": "public/blog/images/ecommerce-conversion-rate-india-benchmark.webp",
+      "archived_path": "archive/blog-legacy/public/images/ecommerce-conversion-rate-india-benchmark.webp",
+      "bytes": 31184,
+      "sha256": "744e907f4411e0758cfdc8364fa11ab295d3e81c081985dcff0cbf60257fe418"
+    },
+    {
+      "original_path": "public/blog/images/edtech-subscription-conversion-india-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/edtech-subscription-conversion-india-og.jpg",
+      "bytes": 71810,
+      "sha256": "a838910453273a15896eaf4be2a0ffbb351d087918f4ddf68af46049055294fa"
+    },
+    {
+      "original_path": "public/blog/images/edtech-subscription-conversion-india.webp",
+      "archived_path": "archive/blog-legacy/public/images/edtech-subscription-conversion-india.webp",
+      "bytes": 49296,
+      "sha256": "865436b7a69ea8c73deb8a0ae11fd6211501240b47a2d0036ae891c7b74a8b87"
+    },
+    {
+      "original_path": "public/blog/images/exit-intent-popup-ab-testing-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/exit-intent-popup-ab-testing-og.jpg",
+      "bytes": 101519,
+      "sha256": "8730dd2996018391080e19523b8a7f8f5ce0c48e125227f41554babfebaa682a"
+    },
+    {
+      "original_path": "public/blog/images/exit-intent-popup-ab-testing.webp",
+      "archived_path": "archive/blog-legacy/public/images/exit-intent-popup-ab-testing.webp",
+      "bytes": 70868,
+      "sha256": "95ae9ace73f3e9cd977ad2397ec7e7488eaa0443247a3da2f07bc99566e2fcd7"
+    },
+    {
+      "original_path": "public/blog/images/exit-intent-popup-examples-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/exit-intent-popup-examples-og.jpg",
+      "bytes": 124223,
+      "sha256": "8159f78bc9db6f2564a9f93f8a7ae4db124d8aa57f905a247919160bb78c0b91"
+    },
+    {
+      "original_path": "public/blog/images/exit-intent-popup-examples.webp",
+      "archived_path": "archive/blog-legacy/public/images/exit-intent-popup-examples.webp",
+      "bytes": 96278,
+      "sha256": "50c7ba0ba069b34efb3360a7bf8f7777d4017d818f1bbd1035e08de3684efdf4"
+    },
+    {
+      "original_path": "public/blog/images/exit-intent-popup-tools-2026-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/exit-intent-popup-tools-2026-og.jpg",
+      "bytes": 51293,
+      "sha256": "34f2e4834690113422f85c50b23259ec3b5173d3f6b68b43a582abe8557a0687"
+    },
+    {
+      "original_path": "public/blog/images/exit-intent-popup-tools-2026.webp",
+      "archived_path": "archive/blog-legacy/public/images/exit-intent-popup-tools-2026.webp",
+      "bytes": 19904,
+      "sha256": "0d242af59eb724bcbb0e8a6d8e6fde4ed051dd45503f2c9333861a2e9f44625a"
+    },
+    {
+      "original_path": "public/blog/images/feature-flag-ab-testing-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/feature-flag-ab-testing-og.jpg",
+      "bytes": 100856,
+      "sha256": "d810387a139d8510661c698fe3368ef73212dbde0ffa9ce61dead41494765ac0"
+    },
+    {
+      "original_path": "public/blog/images/feature-flag-ab-testing.webp",
+      "archived_path": "archive/blog-legacy/public/images/feature-flag-ab-testing.webp",
+      "bytes": 82112,
+      "sha256": "2459de6f06007deeecd9f2fd612cb2f0f1019300749c00c7a5d976b7f0605db1"
+    },
+    {
+      "original_path": "public/blog/images/fintech-cro-india-2026-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/fintech-cro-india-2026-og.jpg",
+      "bytes": 66495,
+      "sha256": "6fb541b8659e6aa6e2b02c56ce907387ed5b062e335599f20d9899fbb78891d4"
+    },
+    {
+      "original_path": "public/blog/images/fintech-cro-india-2026.webp",
+      "archived_path": "archive/blog-legacy/public/images/fintech-cro-india-2026.webp",
+      "bytes": 40618,
+      "sha256": "1a3cb03a249dd8a46e3da87181215f2409eeda60c1154e094425676fea238787"
+    },
+    {
+      "original_path": "public/blog/images/first-click-testing-guide-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/first-click-testing-guide-og.jpg",
+      "bytes": 77441,
+      "sha256": "51f47718ed54edfa71a182cbbc3c65b8831648c1cb1884803900554ef9862d24"
+    },
+    {
+      "original_path": "public/blog/images/first-click-testing-guide.webp",
+      "archived_path": "archive/blog-legacy/public/images/first-click-testing-guide.webp",
+      "bytes": 63388,
+      "sha256": "c205e7dd1c534c02712e034aebd9f8c533f1fab048be4de0de99533af5feb09c"
+    },
+    {
+      "original_path": "public/blog/images/framer-ab-testing-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/framer-ab-testing-og.jpg",
+      "bytes": 45490,
+      "sha256": "a13a401df456518191449d72ad78bc7f6b4adc1d4595f0f575db112b03e5924c"
+    },
+    {
+      "original_path": "public/blog/images/framer-ab-testing.webp",
+      "archived_path": "archive/blog-legacy/public/images/framer-ab-testing.webp",
+      "bytes": 25954,
+      "sha256": "f24499952b2722d348dcf3cf4a95acd25719cb73a37efff9fb38cc4c9169f3d5"
+    },
+    {
+      "original_path": "public/blog/images/free-ab-testing-tool-2026-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/free-ab-testing-tool-2026-og.jpg",
+      "bytes": 71759,
+      "sha256": "55bb1d2e6992c8f6addef4992d6e78640e23758aee16ac39bf193ff530385b6c"
+    },
+    {
+      "original_path": "public/blog/images/free-ab-testing-tool-2026.webp",
+      "archived_path": "archive/blog-legacy/public/images/free-ab-testing-tool-2026.webp",
+      "bytes": 37666,
+      "sha256": "6a2d8039aad9b95bca059b990ae9d1713c1dc67444ef58051a27285c750d25c8"
+    },
+    {
+      "original_path": "public/blog/images/free-trial-vs-demo-cta-b2b-saas-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/free-trial-vs-demo-cta-b2b-saas-og.jpg",
+      "bytes": 94202,
+      "sha256": "d2eda8bd7fac693c794bfde784b227cd7863cdb568272128451f9be05003217d"
+    },
+    {
+      "original_path": "public/blog/images/free-trial-vs-demo-cta-b2b-saas.webp",
+      "archived_path": "archive/blog-legacy/public/images/free-trial-vs-demo-cta-b2b-saas.webp",
+      "bytes": 68166,
+      "sha256": "966b8734f1345771ff1217a45a8bf94dd13d8bcc960de940a1f341d6503d79e1"
+    },
+    {
+      "original_path": "public/blog/images/funnel-analysis-ab-testing-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/funnel-analysis-ab-testing-og.jpg",
+      "bytes": 56562,
+      "sha256": "5bac64253beb93c220c307330b51cd4e7635830768b5c6e494ebe621e3edda9a"
+    },
+    {
+      "original_path": "public/blog/images/funnel-analysis-ab-testing.webp",
+      "archived_path": "archive/blog-legacy/public/images/funnel-analysis-ab-testing.webp",
+      "bytes": 36366,
+      "sha256": "b31de2d00ebc0befbcdf3e6370c3d525a4099795b4970943b503aa113333f679"
+    },
+    {
+      "original_path": "public/blog/images/google-optimize-alternative-2026-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/google-optimize-alternative-2026-og.jpg",
+      "bytes": 32362,
+      "sha256": "3db443912705cb1bf3a95f43ae6c5aab0ad09a087c46cdadc7d76b64d02f4fad"
+    },
+    {
+      "original_path": "public/blog/images/google-optimize-alternative-2026.webp",
+      "archived_path": "archive/blog-legacy/public/images/google-optimize-alternative-2026.webp",
+      "bytes": 11626,
+      "sha256": "712dece1247bb42ccc7c607f1df351983d2dd8c13562f9d518e38a3e74ac8e79"
+    },
+    {
+      "original_path": "public/blog/images/google-tag-manager-ab-testing-2026-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/google-tag-manager-ab-testing-2026-og.jpg",
+      "bytes": 114261,
+      "sha256": "d9601a1b3728f09e53591c177d057a366a2130e3135e58a123ecc599379f2eea"
+    },
+    {
+      "original_path": "public/blog/images/google-tag-manager-ab-testing-2026.webp",
+      "archived_path": "archive/blog-legacy/public/images/google-tag-manager-ab-testing-2026.webp",
+      "bytes": 96358,
+      "sha256": "2664b66280a9f4acf0908a7107bf9f96b78a40506217469b7aae7e268d2ab676"
+    },
+    {
+      "original_path": "public/blog/images/growthbook-alternative-2026-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/growthbook-alternative-2026-og.jpg",
+      "bytes": 79642,
+      "sha256": "6c16f8b5b60973ec8dc083cedfcf43a63b51cc931dac46dc39b27bad415a988f"
+    },
+    {
+      "original_path": "public/blog/images/growthbook-alternative-2026.webp",
+      "archived_path": "archive/blog-legacy/public/images/growthbook-alternative-2026.webp",
+      "bytes": 46132,
+      "sha256": "8a2626ea2a88564383fade898fce7ba85eab4ff46200718fc7868996970a1cad"
+    },
+    {
+      "original_path": "public/blog/images/growthbook-alternative-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/growthbook-alternative-og.jpg",
+      "bytes": 68649,
+      "sha256": "7a2b1d976af9d9df6fb50a8b085d2d944ed7423756648c6be94b462f732df728"
+    },
+    {
+      "original_path": "public/blog/images/growthbook-alternative.webp",
+      "archived_path": "archive/blog-legacy/public/images/growthbook-alternative.webp",
+      "bytes": 38136,
+      "sha256": "913a12a616f29fa4c467fa142fdefcba0a0e44e47dd08830f169943548f7d051"
+    },
+    {
+      "original_path": "public/blog/images/growthbook-vs-pulsecro-comparison-2026-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/growthbook-vs-pulsecro-comparison-2026-og.jpg",
+      "bytes": 61272,
+      "sha256": "e800640602c6b2f84db38ecdb21b69f37537762daa69ea1cc6c8fba065e32c82"
+    },
+    {
+      "original_path": "public/blog/images/growthbook-vs-pulsecro-comparison-2026.webp",
+      "archived_path": "archive/blog-legacy/public/images/growthbook-vs-pulsecro-comparison-2026.webp",
+      "bytes": 41256,
+      "sha256": "70922fe05d70ac9d38b3113840b950f01f7566d5ba0507bc3593d41f19a562b0"
+    },
+    {
+      "original_path": "public/blog/images/health-wellness-cro-india-2026-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/health-wellness-cro-india-2026-og.jpg",
+      "bytes": 99503,
+      "sha256": "365fa962413b0143eababf1ea65ea93e8c8a0ac2833b50d93ea4751b000a2dab"
+    },
+    {
+      "original_path": "public/blog/images/health-wellness-cro-india-2026.webp",
+      "archived_path": "archive/blog-legacy/public/images/health-wellness-cro-india-2026.webp",
+      "bytes": 71704,
+      "sha256": "9cf17826ee271fec2d99e38c8f2c76a439ad67db77c64acea764d0f6d304ba90"
+    },
+    {
+      "original_path": "public/blog/images/heatmap-tool-india-2026-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/heatmap-tool-india-2026-og.jpg",
+      "bytes": 84840,
+      "sha256": "4db53f5db43d6fd4078a907188acc9976e94ef35eb3da7b4289004eb1b2017d9"
+    },
+    {
+      "original_path": "public/blog/images/heatmap-tool-india-2026.webp",
+      "archived_path": "archive/blog-legacy/public/images/heatmap-tool-india-2026.webp",
+      "bytes": 57368,
+      "sha256": "80a11f840f6b3517a7dce00713a7aebdf628a3fe33fbd0f58c03e21c67798c87"
+    },
+    {
+      "original_path": "public/blog/images/heatmap-vs-session-recording-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/heatmap-vs-session-recording-og.jpg",
+      "bytes": 47149,
+      "sha256": "c25beb7ddfb8538e5b2cd9e9bb678da38397f80b9def9258cc1c063b9c80c2af"
+    },
+    {
+      "original_path": "public/blog/images/heatmap-vs-session-recording.webp",
+      "archived_path": "archive/blog-legacy/public/images/heatmap-vs-session-recording.webp",
+      "bytes": 23418,
+      "sha256": "07c1d1eb6766853ce44f273d3993ec600cbbfc37c7e75f193f99ee428948ed0b"
+    },
+    {
+      "original_path": "public/blog/images/hotjar-alternative-india-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/hotjar-alternative-india-og.jpg",
+      "bytes": 94276,
+      "sha256": "f8fa9797332ae752f727bf6c33603995013cabd74914ea8e73cf72f91bad8a5a"
+    },
+    {
+      "original_path": "public/blog/images/hotjar-alternative-india.webp",
+      "archived_path": "archive/blog-legacy/public/images/hotjar-alternative-india.webp",
+      "bytes": 65356,
+      "sha256": "3bc3ebc49b74c61bcc9103e4f2cb13c0e235c1833ae86ab56d0fbbfe02c49f7d"
+    },
+    {
+      "original_path": "public/blog/images/how-long-to-run-ab-test-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/how-long-to-run-ab-test-og.jpg",
+      "bytes": 53579,
+      "sha256": "9612285b623fe6cc1e61fc34be81cd99d5f9e6c058bfc60b9d1f1d0667220f65"
+    },
+    {
+      "original_path": "public/blog/images/how-long-to-run-ab-test.webp",
+      "archived_path": "archive/blog-legacy/public/images/how-long-to-run-ab-test.webp",
+      "bytes": 30888,
+      "sha256": "0215a72bd63ca084608f067cc0b3395611a3f501515c4db61e2867b3fe241045"
+    },
+    {
+      "original_path": "public/blog/images/hyderabad-cro-guide-2026-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/hyderabad-cro-guide-2026-og.jpg",
+      "bytes": 61142,
+      "sha256": "36b8e91a1929fbc4c32e42af6e4875b7d6a28c0c7500c8b72c67f9db08143308"
+    },
+    {
+      "original_path": "public/blog/images/hyderabad-cro-guide-2026.webp",
+      "archived_path": "archive/blog-legacy/public/images/hyderabad-cro-guide-2026.webp",
+      "bytes": 37386,
+      "sha256": "335951ff89f42b8b66f1e09698090def1efee6c4ea7e1773bbee3c054c73a522"
+    },
+    {
+      "original_path": "public/blog/images/jakarta-indonesia-cro-guide-2026-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/jakarta-indonesia-cro-guide-2026-og.jpg",
+      "bytes": 107317,
+      "sha256": "bc3c9641ad62ef8309ee33c557726ca1ee7465ed0bba9ffcdf904800180e18e4"
+    },
+    {
+      "original_path": "public/blog/images/jakarta-indonesia-cro-guide-2026.webp",
+      "archived_path": "archive/blog-legacy/public/images/jakarta-indonesia-cro-guide-2026.webp",
+      "bytes": 91158,
+      "sha256": "35c375239aff9dfeab2bdcbc54f3a9dbb850651c7a17521bc9c07f7ab13d0252"
+    },
+    {
+      "original_path": "public/blog/images/landing-page-ab-testing-2026-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/landing-page-ab-testing-2026-og.jpg",
+      "bytes": 105971,
+      "sha256": "fe81bb43fd7de4d91d77699b550c0a4f086f414e5b220e33dba1a2e6d272bd16"
+    },
+    {
+      "original_path": "public/blog/images/landing-page-ab-testing-2026.webp",
+      "archived_path": "archive/blog-legacy/public/images/landing-page-ab-testing-2026.webp",
+      "bytes": 58274,
+      "sha256": "bd552076fd2461397ee767d08a7704633e333f64d69985bf97a8dd8c9b475ec8"
+    },
+    {
+      "original_path": "public/blog/images/landing-page-ab-testing-guide-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/landing-page-ab-testing-guide-og.jpg",
+      "bytes": 37475,
+      "sha256": "c288b57d59eb903bafb82c6bc92b7bfe083ba8025271999fd0df4eed4dcb5239"
+    },
+    {
+      "original_path": "public/blog/images/landing-page-ab-testing-guide.webp",
+      "archived_path": "archive/blog-legacy/public/images/landing-page-ab-testing-guide.webp",
+      "bytes": 16152,
+      "sha256": "088c097de29e3b333cfd67b22b551cbebfd168d366421ed78b24028e2ed6b765"
+    },
+    {
+      "original_path": "public/blog/images/landing-page-optimization-india-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/landing-page-optimization-india-og.jpg",
+      "bytes": 81931,
+      "sha256": "c31aade2f0c4202b87fc499576e02bd77c45b0d0824900e87eb0305f144091fa"
+    },
+    {
+      "original_path": "public/blog/images/landing-page-optimization-india.webp",
+      "archived_path": "archive/blog-legacy/public/images/landing-page-optimization-india.webp",
+      "bytes": 48028,
+      "sha256": "d60c72484060cd74428ef687892648a4256e3cf238c6e0d0b0101cad8244669d"
+    },
+    {
+      "original_path": "public/blog/images/minimum-detectable-effect-ab-testing-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/minimum-detectable-effect-ab-testing-og.jpg",
+      "bytes": 99154,
+      "sha256": "ed45dc69de34f62ded6c793dd6b99b4359b14260cfa650d64dd79f75e5fab7b4"
+    },
+    {
+      "original_path": "public/blog/images/minimum-detectable-effect-ab-testing.webp",
+      "archived_path": "archive/blog-legacy/public/images/minimum-detectable-effect-ab-testing.webp",
+      "bytes": 59438,
+      "sha256": "a536b2feb5d67ddff6881c961377a21d3f6a9006c3d7b35973d1fd0349e2ec3b"
+    },
+    {
+      "original_path": "public/blog/images/mobile-ab-testing-india-2026-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/mobile-ab-testing-india-2026-og.jpg",
+      "bytes": 86646,
+      "sha256": "8fcdae4de36987d7d293e000911456241fcad8430c68ed9e3e2316de05516a14"
+    },
+    {
+      "original_path": "public/blog/images/mobile-ab-testing-india-2026.webp",
+      "archived_path": "archive/blog-legacy/public/images/mobile-ab-testing-india-2026.webp",
+      "bytes": 48502,
+      "sha256": "cbb271215116c3591d5d8345334f2f51a5806d380dec596741d281cce4dbeeef"
+    },
+    {
+      "original_path": "public/blog/images/multi-language-ab-testing-india-2026-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/multi-language-ab-testing-india-2026-og.jpg",
+      "bytes": 103772,
+      "sha256": "8b7c42e7c8f4f9ded6ea0ce525ab4f424216e74cb19e5e0b1ff91783d8f028ac"
+    },
+    {
+      "original_path": "public/blog/images/multi-language-ab-testing-india-2026.webp",
+      "archived_path": "archive/blog-legacy/public/images/multi-language-ab-testing-india-2026.webp",
+      "bytes": 81994,
+      "sha256": "e7abdf2ee662ab1c2b85810566a89304621b67ba32d80364a143cb641dc995db"
+    },
+    {
+      "original_path": "public/blog/images/multivariate-testing-vs-ab-testing-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/multivariate-testing-vs-ab-testing-og.jpg",
+      "bytes": 80917,
+      "sha256": "fd1dce55eade6322789e56fafe40cca82ffba3a5ce566f2604d0f72f444569e5"
+    },
+    {
+      "original_path": "public/blog/images/multivariate-testing-vs-ab-testing.webp",
+      "archived_path": "archive/blog-legacy/public/images/multivariate-testing-vs-ab-testing.webp",
+      "bytes": 40042,
+      "sha256": "bc29ec4f88da1f5559bc1041eab3e16d917580e6dd2185f6fef27553d60e6d6e"
+    },
+    {
+      "original_path": "public/blog/images/no-code-ab-testing-guide-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/no-code-ab-testing-guide-og.jpg",
+      "bytes": 92134,
+      "sha256": "d635b41fa9a14b47c3d36495154a53b861a1c9906daee7c8b91f30b4cf1db083"
+    },
+    {
+      "original_path": "public/blog/images/no-code-ab-testing-guide.webp",
+      "archived_path": "archive/blog-legacy/public/images/no-code-ab-testing-guide.webp",
+      "bytes": 68680,
+      "sha256": "a9b3319d19371bf45351ccb1f2fefb48ebd3bd2cb3641584ba4406a561273013"
+    },
+    {
+      "original_path": "public/blog/images/no-code-ab-testing-tool-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/no-code-ab-testing-tool-og.jpg",
+      "bytes": 87320,
+      "sha256": "79aad726c6c01868128f70d54c87d8c7ed1581943e00a2db0bddb6d608bb630c"
+    },
+    {
+      "original_path": "public/blog/images/no-code-ab-testing-tool.webp",
+      "archived_path": "archive/blog-legacy/public/images/no-code-ab-testing-tool.webp",
+      "bytes": 55644,
+      "sha256": "bc161488baa3b27f8dc405351006cfa2ba1c40b8fe109af6b2ca6e35aee00727"
+    },
+    {
+      "original_path": "public/blog/images/onboarding-funnel-optimization-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/onboarding-funnel-optimization-og.jpg",
+      "bytes": 66403,
+      "sha256": "72dfb12472fc18fb134c15f09077687d09956024f2547df258cbeda5fc110877"
+    },
+    {
+      "original_path": "public/blog/images/onboarding-funnel-optimization.webp",
+      "archived_path": "archive/blog-legacy/public/images/onboarding-funnel-optimization.webp",
+      "bytes": 31332,
+      "sha256": "dae9d7f836cf981f96f8d7a4e56d6354cad2eff4af7edfcb7aa8f509995b496f"
+    },
+    {
+      "original_path": "public/blog/images/optimizely-alternative-india-2026-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/optimizely-alternative-india-2026-og.jpg",
+      "bytes": 95611,
+      "sha256": "2986f2e7ab36dd4257fc1842a726e5d85051afb9957c07ead37034b9280c5275"
+    },
+    {
+      "original_path": "public/blog/images/optimizely-alternative-india-2026.webp",
+      "archived_path": "archive/blog-legacy/public/images/optimizely-alternative-india-2026.webp",
+      "bytes": 69754,
+      "sha256": "d5bd23cbc58daf04d05f13cfa4fedd9850e6d7e7d6ba1554fd9c4b9e40abf194"
+    },
+    {
+      "original_path": "public/blog/images/optimizely-alternative-startups-2026-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/optimizely-alternative-startups-2026-og.jpg",
+      "bytes": 71674,
+      "sha256": "ea6d1505311220ba560749236d8c8cbe0508470231f21af2807523d3090c812a"
+    },
+    {
+      "original_path": "public/blog/images/optimizely-alternative-startups-2026.webp",
+      "archived_path": "archive/blog-legacy/public/images/optimizely-alternative-startups-2026.webp",
+      "bytes": 45800,
+      "sha256": "60a71a55f1ce89951d0f6039640b7f76bb37d0b22b0fb45ce1b9857aa300546e"
+    },
+    {
+      "original_path": "public/blog/images/popup-ab-testing-guide-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/popup-ab-testing-guide-og.jpg",
+      "bytes": 55212,
+      "sha256": "b91dd9150478e8f345638539403001e4cdcf295a999b29e1d3928a048014e983"
+    },
+    {
+      "original_path": "public/blog/images/popup-ab-testing-guide.webp",
+      "archived_path": "archive/blog-legacy/public/images/popup-ab-testing-guide.webp",
+      "bytes": 21592,
+      "sha256": "c327f43168d69cd16d5f1370a62609b540d8adfb8772af600c505c1be266f1b0"
+    },
+    {
+      "original_path": "public/blog/images/popup-template-builder-guide-2026-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/popup-template-builder-guide-2026-og.jpg",
+      "bytes": 84990,
+      "sha256": "4c3c46c52095a0497dfbb35e0c28f67675a9c8fcd6879bba66159e9d6c50e9c8"
+    },
+    {
+      "original_path": "public/blog/images/popup-template-builder-guide-2026.webp",
+      "archived_path": "archive/blog-legacy/public/images/popup-template-builder-guide-2026.webp",
+      "bytes": 50452,
+      "sha256": "799bf9b60fd50b06cb6d7ace3201754cb3ef688989c63db2a21284a89105a0d4"
+    },
+    {
+      "original_path": "public/blog/images/popup-template-guide-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/popup-template-guide-og.jpg",
+      "bytes": 101519,
+      "sha256": "8730dd2996018391080e19523b8a7f8f5ce0c48e125227f41554babfebaa682a"
+    },
+    {
+      "original_path": "public/blog/images/popup-template-guide.webp",
+      "archived_path": "archive/blog-legacy/public/images/popup-template-guide.webp",
+      "bytes": 70868,
+      "sha256": "95ae9ace73f3e9cd977ad2397ec7e7488eaa0443247a3da2f07bc99566e2fcd7"
+    },
+    {
+      "original_path": "public/blog/images/popup-template-shopify-india-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/popup-template-shopify-india-og.jpg",
+      "bytes": 58749,
+      "sha256": "14584175545da246fa2804daf12de0547ffbb67944b7fd643f6efa4fd080b7bb"
+    },
+    {
+      "original_path": "public/blog/images/popup-template-shopify-india.webp",
+      "archived_path": "archive/blog-legacy/public/images/popup-template-shopify-india.webp",
+      "bytes": 54248,
+      "sha256": "ac36dddaf6d5c9126661d04246616805300901b44e0d0aa6d2c4de96806ea614"
+    },
+    {
+      "original_path": "public/blog/images/posthog-alternative-marketers-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/posthog-alternative-marketers-og.jpg",
+      "bytes": 75397,
+      "sha256": "785ac739d96496b8cf08892e1a1958902eb3f2296c8fd988a2d7f3206526211d"
+    },
+    {
+      "original_path": "public/blog/images/posthog-alternative-marketers.webp",
+      "archived_path": "archive/blog-legacy/public/images/posthog-alternative-marketers.webp",
+      "bytes": 40928,
+      "sha256": "c28f28c522d097cd7a41dd877b8114119dfd355e0dcb3f0e2c978885d474b666"
+    },
+    {
+      "original_path": "public/blog/images/proptech-cro-india-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/proptech-cro-india-og.jpg",
+      "bytes": 124357,
+      "sha256": "1b3c7bccea61558a87c77a63a5fe7cae4076becbaa768ba8c707c48ee15c3af4"
+    },
+    {
+      "original_path": "public/blog/images/proptech-cro-india.webp",
+      "archived_path": "archive/blog-legacy/public/images/proptech-cro-india.webp",
+      "bytes": 109848,
+      "sha256": "b023da247a79a6b8828e2806e9a6f307b06ec44124da54f30da12f63cfd95619"
+    },
+    {
+      "original_path": "public/blog/images/pulsecro-vs-vwo-comparison-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/pulsecro-vs-vwo-comparison-og.jpg",
+      "bytes": 75440,
+      "sha256": "cad8a7d558597170e0ffe8e2ccffcbcca44e12069405cde16a48f3c711476a45"
+    },
+    {
+      "original_path": "public/blog/images/pulsecro-vs-vwo-comparison.webp",
+      "archived_path": "archive/blog-legacy/public/images/pulsecro-vs-vwo-comparison.webp",
+      "bytes": 53246,
+      "sha256": "17d7b0d2fc308306f2f8b36d415ed57151911b03340621527491469500030a1b"
+    },
+    {
+      "original_path": "public/blog/images/pune-saas-cro-guide-2026-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/pune-saas-cro-guide-2026-og.jpg",
+      "bytes": 101255,
+      "sha256": "77f5fc12282efb6d93e1625d7612e70b54de7d3a2f2cf89ec0baa4c302ce29c1"
+    },
+    {
+      "original_path": "public/blog/images/pune-saas-cro-guide-2026.webp",
+      "archived_path": "archive/blog-legacy/public/images/pune-saas-cro-guide-2026.webp",
+      "bytes": 70632,
+      "sha256": "8d58b4c3c718ef55dd0a856432ffe620ecaad9ef8c07659e843d0c3ffa6ebd6d"
+    },
+    {
+      "original_path": "public/blog/images/redirect-url-testing-guide-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/redirect-url-testing-guide-og.jpg",
+      "bytes": 121391,
+      "sha256": "ac76e6b15a22892c9a2262dd3c21a6f6da1fa5d3a490111fdc604f7fa86c565b"
+    },
+    {
+      "original_path": "public/blog/images/redirect-url-testing-guide.webp",
+      "archived_path": "archive/blog-legacy/public/images/redirect-url-testing-guide.webp",
+      "bytes": 83336,
+      "sha256": "97a70f3ff5f27336633ce89cd3d52b8b8110ceb7e96b99b299cdd31b493cfb74"
+    },
+    {
+      "original_path": "public/blog/images/revenue-per-visitor-ab-testing-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/revenue-per-visitor-ab-testing-og.jpg",
+      "bytes": 101140,
+      "sha256": "461d4d55c059e6162566ca2832c96bd6691796fb0cf4be5700f648442b5cac68"
+    },
+    {
+      "original_path": "public/blog/images/revenue-per-visitor-ab-testing.webp",
+      "archived_path": "archive/blog-legacy/public/images/revenue-per-visitor-ab-testing.webp",
+      "bytes": 62272,
+      "sha256": "b555e35fed8b1c457f7ddcfce2c7cca245b9faa514cf43d65187140dd5ef31e1"
+    },
+    {
+      "original_path": "public/blog/images/saas-pricing-page-ab-test-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/saas-pricing-page-ab-test-og.jpg",
+      "bytes": 87985,
+      "sha256": "44ab7b71831ac82b41f236c4c6277c49296aab92b4002568ab521a800f9b9aa1"
+    },
+    {
+      "original_path": "public/blog/images/saas-pricing-page-ab-test.webp",
+      "archived_path": "archive/blog-legacy/public/images/saas-pricing-page-ab-test.webp",
+      "bytes": 55734,
+      "sha256": "552992aa89acfe1cd419ae48e03d2887d9c1b497e29a56d48bdc785018498602"
+    },
+    {
+      "original_path": "public/blog/images/saas-pricing-page-ab-testing-india-2026-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/saas-pricing-page-ab-testing-india-2026-og.jpg",
+      "bytes": 84082,
+      "sha256": "2c4c5d9822e49a0fb63b5880b557dd3013711fbcff79089914757b353818d9e7"
+    },
+    {
+      "original_path": "public/blog/images/saas-pricing-page-ab-testing-india-2026.webp",
+      "archived_path": "archive/blog-legacy/public/images/saas-pricing-page-ab-testing-india-2026.webp",
+      "bytes": 58654,
+      "sha256": "29834c8d38036cc33514502ad04460ce47c6d0ec8db8c9e00a174f20d722a09b"
+    },
+    {
+      "original_path": "public/blog/images/saas-validation-testing-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/saas-validation-testing-og.jpg",
+      "bytes": 86346,
+      "sha256": "3b2f270d9740575b8f618a9936376b3e446edf2601607a15c80920c305f3fa95"
+    },
+    {
+      "original_path": "public/blog/images/saas-validation-testing.webp",
+      "archived_path": "archive/blog-legacy/public/images/saas-validation-testing.webp",
+      "bytes": 64132,
+      "sha256": "5afc91dd224f067c1a2b8656ee4bf517ce621d4bacc867eca93ececc1929590f"
+    },
+    {
+      "original_path": "public/blog/images/shopify-ab-testing-india-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/shopify-ab-testing-india-og.jpg",
+      "bytes": 73354,
+      "sha256": "9d2b8b54c9a7c8807bd96c747d7a96370adb9820a7b5a6215b9e67a791be1716"
+    },
+    {
+      "original_path": "public/blog/images/shopify-ab-testing-india.webp",
+      "archived_path": "archive/blog-legacy/public/images/shopify-ab-testing-india.webp",
+      "bytes": 45824,
+      "sha256": "01ff7964ac3b3b50a87d74db53e9f34237998771f6b30a546935d7101410fbd7"
+    },
+    {
+      "original_path": "public/blog/images/shopify-exit-intent-popup-free-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/shopify-exit-intent-popup-free-og.jpg",
+      "bytes": 64536,
+      "sha256": "c4a0a13f499aa204bd514734a7c93eef679c246ce6f32d5f380f4a8c641e600e"
+    },
+    {
+      "original_path": "public/blog/images/shopify-exit-intent-popup-free.webp",
+      "archived_path": "archive/blog-legacy/public/images/shopify-exit-intent-popup-free.webp",
+      "bytes": 30552,
+      "sha256": "aebf174ea467b58362dd1d8e81fdb78ce3dc89d957b1987c7d821eb1d1e0477e"
+    },
+    {
+      "original_path": "public/blog/images/split-testing-vs-ab-testing-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/split-testing-vs-ab-testing-og.jpg",
+      "bytes": 66836,
+      "sha256": "d1c4a309a06b1908f60332bb5349692d4ee68669b89fef6670d106c4c306808b"
+    },
+    {
+      "original_path": "public/blog/images/split-testing-vs-ab-testing.webp",
+      "archived_path": "archive/blog-legacy/public/images/split-testing-vs-ab-testing.webp",
+      "bytes": 43468,
+      "sha256": "bb1b0bccba74b45041bca82469b1b35d06a79ef6fc133ac8ae601227390a6321"
+    },
+    {
+      "original_path": "public/blog/images/statistical-significance-ab-testing-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/statistical-significance-ab-testing-og.jpg",
+      "bytes": 57821,
+      "sha256": "66fb48f113606e885e31cd3b3f1b56f7af2498a4eadda24621ae47629f1f14f0"
+    },
+    {
+      "original_path": "public/blog/images/statistical-significance-ab-testing.webp",
+      "archived_path": "archive/blog-legacy/public/images/statistical-significance-ab-testing.webp",
+      "bytes": 25822,
+      "sha256": "059ddf92474ecbfaa07f3a24aa62a8be8e6036a0608c1791b6d2c99539525bfd"
+    },
+    {
+      "original_path": "public/blog/images/statsig-alternative-2026-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/statsig-alternative-2026-og.jpg",
+      "bytes": 86878,
+      "sha256": "e42db42be93d33436e1c45f13dca82a1deee9070dc1a802db5363c66aad32dcf"
+    },
+    {
+      "original_path": "public/blog/images/statsig-alternative-2026.webp",
+      "archived_path": "archive/blog-legacy/public/images/statsig-alternative-2026.webp",
+      "bytes": 53358,
+      "sha256": "0df070b9ce872534a62910cd296e7c6746cbd8eb6fa27a46d002040f11038601"
+    },
+    {
+      "original_path": "public/blog/images/statsig-vs-pulsecro-marketing-2026-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/statsig-vs-pulsecro-marketing-2026-og.jpg",
+      "bytes": 104491,
+      "sha256": "46ecb4add09ffdfb19ce083a9ead7c6f2c66539c18d607da157dd7da8ad4aca6"
+    },
+    {
+      "original_path": "public/blog/images/statsig-vs-pulsecro-marketing-2026.webp",
+      "archived_path": "archive/blog-legacy/public/images/statsig-vs-pulsecro-marketing-2026.webp",
+      "bytes": 76758,
+      "sha256": "af27e78df6f811ef6a7177c5e4259d6528a9aee68409552f03f4ff2b61121c93"
+    },
+    {
+      "original_path": "public/blog/images/upi-payment-ab-testing-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/upi-payment-ab-testing-og.jpg",
+      "bytes": 81681,
+      "sha256": "b384b44b46f3623f2d2331e679075448c08c9d9723fcf892e38b5e6d6ada1bbf"
+    },
+    {
+      "original_path": "public/blog/images/upi-payment-ab-testing.webp",
+      "archived_path": "archive/blog-legacy/public/images/upi-payment-ab-testing.webp",
+      "bytes": 56786,
+      "sha256": "b7426f8da4322de8005224b4a31169a6cc9f085e8adb1789e3f32ecb9bbfef07"
+    },
+    {
+      "original_path": "public/blog/images/vietnam-cro-2026-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/vietnam-cro-2026-og.jpg",
+      "bytes": 90172,
+      "sha256": "63192ac58f08a2458075d658e5d908f3e7631158ef6cb6405430a2e5dad1fc0d"
+    },
+    {
+      "original_path": "public/blog/images/vietnam-cro-2026.webp",
+      "archived_path": "archive/blog-legacy/public/images/vietnam-cro-2026.webp",
+      "bytes": 60924,
+      "sha256": "2aa2ffd7fe6107799feb248ae7561c4ae1548afc3eb179734bdcef5ad22f305d"
+    },
+    {
+      "original_path": "public/blog/images/visual-ab-testing-2026-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/visual-ab-testing-2026-og.jpg",
+      "bytes": 124492,
+      "sha256": "0d45420329c2cf319d04c9ccf228faaec783bf56fd093513c8142e14234f4ef6"
+    },
+    {
+      "original_path": "public/blog/images/visual-ab-testing-2026.webp",
+      "archived_path": "archive/blog-legacy/public/images/visual-ab-testing-2026.webp",
+      "bytes": 92532,
+      "sha256": "503d944559afe9b2f217d527aa5ba593969e70576ed59f7880d38cabd7c7b787"
+    },
+    {
+      "original_path": "public/blog/images/vwo-alternative-india-2026-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/vwo-alternative-india-2026-og.jpg",
+      "bytes": 104507,
+      "sha256": "c5b854a51549fe1c7e7e66d2fc532daf057c13606ef9f965fba67919c3583ed6"
+    },
+    {
+      "original_path": "public/blog/images/vwo-alternative-india-2026.webp",
+      "archived_path": "archive/blog-legacy/public/images/vwo-alternative-india-2026.webp",
+      "bytes": 70462,
+      "sha256": "c6986f441074451a43b04dac254663b3fb50b9fde8f385c6d6b0cfd0104e559e"
+    },
+    {
+      "original_path": "public/blog/images/vwo-alternative-india-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/vwo-alternative-india-og.jpg",
+      "bytes": 97065,
+      "sha256": "7452cdf820f43fc7bdc3e171379e76881078212bd14ad3d68cea36e26924c11c"
+    },
+    {
+      "original_path": "public/blog/images/vwo-alternative-india.webp",
+      "archived_path": "archive/blog-legacy/public/images/vwo-alternative-india.webp",
+      "bytes": 58164,
+      "sha256": "75c0c39e2193edb48caee5783ac7f741654889136faa583416692a18203a94d0"
+    },
+    {
+      "original_path": "public/blog/images/vwo-mtu-billing-guide-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/vwo-mtu-billing-guide-og.jpg",
+      "bytes": 100601,
+      "sha256": "ba26bcb8576e60afdc7324617981d9e2c6b86f8778000301dd4511e8ec8ecae3"
+    },
+    {
+      "original_path": "public/blog/images/vwo-mtu-billing-guide.webp",
+      "archived_path": "archive/blog-legacy/public/images/vwo-mtu-billing-guide.webp",
+      "bytes": 79718,
+      "sha256": "bac4cdf9f3a445ee148460c5463c4558b79e37c15edc6b089d3acfedcaba22b2"
+    },
+    {
+      "original_path": "public/blog/images/vwo-mtu-series-b-india-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/vwo-mtu-series-b-india-og.jpg",
+      "bytes": 61997,
+      "sha256": "2be563fd9591ec45f90e53bd1db3fe7dd415e05429f75ac4bea0fd664e16ba10"
+    },
+    {
+      "original_path": "public/blog/images/vwo-mtu-series-b-india.webp",
+      "archived_path": "archive/blog-legacy/public/images/vwo-mtu-series-b-india.webp",
+      "bytes": 43704,
+      "sha256": "b9a3565411679175f0fad2ba9015e091d7f9624cf372a6f3942af9a0e45232a4"
+    },
+    {
+      "original_path": "public/blog/images/vwo-pricing-2026-mtu-cap-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/vwo-pricing-2026-mtu-cap-og.jpg",
+      "bytes": 39713,
+      "sha256": "e7399b0ef34634a61366aeb596d2b023757cbcafafcd76f30761136b2a6d3fe2"
+    },
+    {
+      "original_path": "public/blog/images/vwo-pricing-2026-mtu-cap.webp",
+      "archived_path": "archive/blog-legacy/public/images/vwo-pricing-2026-mtu-cap.webp",
+      "bytes": 26426,
+      "sha256": "9ea59e73128bec994f8b63aedb16c2963a10ad8e5667b1ade8002a3d24139868"
+    },
+    {
+      "original_path": "public/blog/images/vwo-renewal-price-india-2026-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/vwo-renewal-price-india-2026-og.jpg",
+      "bytes": 83001,
+      "sha256": "6f1817450cde4560fe477e86f58f82bf7b8bab2cc87458b97af2d482d4597f40"
+    },
+    {
+      "original_path": "public/blog/images/vwo-renewal-price-india-2026.webp",
+      "archived_path": "archive/blog-legacy/public/images/vwo-renewal-price-india-2026.webp",
+      "bytes": 66342,
+      "sha256": "157073cf8a9aefa2f7ea9af0ebd373d42cad6cef3bbf85b59f8801882d751e2a"
+    },
+    {
+      "original_path": "public/blog/images/vwo-vs-optimizely-india-2026-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/vwo-vs-optimizely-india-2026-og.jpg",
+      "bytes": 110163,
+      "sha256": "5735ebbe6c71052675ccfb36bdbee169f5bc495feebd90c42fcf0035e206c7e8"
+    },
+    {
+      "original_path": "public/blog/images/vwo-vs-optimizely-india-2026.webp",
+      "archived_path": "archive/blog-legacy/public/images/vwo-vs-optimizely-india-2026.webp",
+      "bytes": 79714,
+      "sha256": "eca2c596bc252d115e4f68c2398e25a960ce5f9fc64a3a754ffd308162287002"
+    },
+    {
+      "original_path": "public/blog/images/webflow-ab-testing-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/webflow-ab-testing-og.jpg",
+      "bytes": 69740,
+      "sha256": "15a59a4c350c62c29be24e9c2250630e7283b9d2ea13bc9f374651cfa2baea19"
+    },
+    {
+      "original_path": "public/blog/images/webflow-ab-testing.webp",
+      "archived_path": "archive/blog-legacy/public/images/webflow-ab-testing.webp",
+      "bytes": 38408,
+      "sha256": "d760fcbe96649b8e680c9d19c27c5ebddba858f93b82c4a3f85ae08f0d8d5620"
+    },
+    {
+      "original_path": "public/blog/images/website-testing-tool-india-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/website-testing-tool-india-og.jpg",
+      "bytes": 60425,
+      "sha256": "cb37ce3d854e97be15ae14da38ad76ed2f902af95d473c9c56467d6b6f5ef684"
+    },
+    {
+      "original_path": "public/blog/images/website-testing-tool-india.webp",
+      "archived_path": "archive/blog-legacy/public/images/website-testing-tool-india.webp",
+      "bytes": 42794,
+      "sha256": "4b9dbe5ffd044014c3af04d5e12feec755d540e6afce1435de7b8438c581e027"
+    },
+    {
+      "original_path": "public/blog/images/what-to-ab-test-first-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/what-to-ab-test-first-og.jpg",
+      "bytes": 14404,
+      "sha256": "dd0d4ed76f71609049fdf121416447a8bb1477978747b7a5289d221178b2b8b1"
+    },
+    {
+      "original_path": "public/blog/images/what-to-ab-test-first.webp",
+      "archived_path": "archive/blog-legacy/public/images/what-to-ab-test-first.webp",
+      "bytes": 6442,
+      "sha256": "4263ba2d49fa3e0f4bc6caf3d5db095683bd2ac87f69478959a3f98985ca1bdf"
+    },
+    {
+      "original_path": "public/blog/images/whatsapp-vs-web-checkout-india-og.jpg",
+      "archived_path": "archive/blog-legacy/public/images/whatsapp-vs-web-checkout-india-og.jpg",
+      "bytes": 109205,
+      "sha256": "9e8d0b484930330d54ac839f3504d87d5c4fb40ec788880e2d9aad26302d780d"
+    },
+    {
+      "original_path": "public/blog/images/whatsapp-vs-web-checkout-india.webp",
+      "archived_path": "archive/blog-legacy/public/images/whatsapp-vs-web-checkout-india.webp",
+      "bytes": 96786,
+      "sha256": "b31938be696fe56ffed2b4fe945d492d8548172ee5f242bada6cd3fdb0449773"
+    }
+  ]
+}

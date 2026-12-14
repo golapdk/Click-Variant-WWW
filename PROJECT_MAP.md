@@ -36,7 +36,7 @@
 | `request-demo.astro` | `/request-demo/` | Redirects to `https://app.pulsecro.com/auth/sign-up` |
 | `privacy.astro` | `/privacy/` | Privacy Policy (last updated Jan 2025) |
 | `terms.astro` | `/terms/` | Terms of Service (last updated Jan 2025) |
-| `blog/index.astro` | `/blog/` | Blog listing — featured post highlight, sticky tag filter bar, 3-column card grid of all 81 posts |
+| `blog/index.astro` | `/blog/` | Blog listing — currently shows a fresh-start empty state; featured post, tag filters, and card grid return when new posts are added |
 | `blog/[slug].astro` | `/blog/[slug]/` | Dynamic post page — renders Markdown content, FAQs accordion, related articles, related tools sidebar |
 | `blog/tag/[tag].astro` | `/blog/tag/[tag]/` | Tag archive — filtered post list for each unique tag |
 | `tools/index.astro` | `/tools/` | Free tools hub — 5 calculator cards with descriptions |
@@ -70,7 +70,7 @@
 | File/Dir | What it does |
 |----------|-------------|
 | `config.ts` | Zod schema for the `blog` collection. Fields: `title` (req), `description` (req), `pubDate` (req date), `updatedDate` (opt), `author` (default "PulseCRO Team"), `tags` (default []), `image` (opt path), `imageAlt` (opt), `draft` (default false — excluded from all queries), `faqs` (opt `[{q,a}]` array → FAQPage JSON-LD) |
-| `blog/*.md` | **81 blog posts** (17 dated April 2026 + 64 undated). Topics: A/B testing guides, alternatives (VWO, Optimizely, GrowthBook, AB Tasty, PostHog), regional SEO (India, Singapore, SEA), verticals (SaaS, e-commerce, fintech, EdTech), feature deep-dives (exit-intent, heatmaps, forms), strategy & best practices |
+| `blog/*.md` | New blog posts only. The collection is intentionally empty while the blog is rebuilt. All 220 legacy Markdown files, including drafts, are preserved in `archive/blog-legacy/content/` |
 
 ---
 
@@ -91,7 +91,7 @@
 | `og-image.svg` | Default OpenGraph preview image (1200×630) |
 | `robots.txt` | Crawl directives |
 | `help/images/*.webp` + `sizes.json` | Help page screenshots (made by `npm run docs:shots`) |
-| `blog/images/*.png|jpg` | ~70 featured images referenced in blog frontmatter as `/blog/images/<filename>` |
+| `blog/images/*` | New featured images only. The 272 legacy public blog assets are preserved in `archive/blog-legacy/public/` |
 
 ---
 
@@ -101,7 +101,7 @@ Not in `public/` any more: they are built. **Do not create `public/llms.txt`** (
 
 | Path | What it is |
 |------|-----------|
-| `src/data/llms-base.txt` | Hand-written top of `/llms.txt` (policy, product facts, **Latest Blog Posts** list — edit here when adding a blog post) |
+| `src/data/llms-base.txt` | Hand-written top of `/llms.txt` (policy, product facts, and current blog status; no legacy article URLs) |
 | `src/pages/llms.txt.ts` | `/llms.txt` = `llms-base.txt` + an auto list of every help page |
 | `src/pages/llms-full.txt.ts` | `/llms-full.txt` = full text of every help page |
 | `src/pages/help/[slug].md.ts` | `/help/<slug>.md` = one help page as markdown |
@@ -184,13 +184,12 @@ Per-page extras passed via `structuredData` prop:
 
 | Metric | Count |
 |--------|-------|
-| Total published posts | 81 |
-| Dated posts (April 2026) | 17 |
-| Undated posts | 64 |
-| Unique tags (approx.) | ~40 |
-| Featured images | ~70 |
+| Live posts | 0 |
+| Archived Markdown files (including drafts) | 220 |
+| Archived public assets | 272 |
+| Live tag archives | 0 |
 
-**Major tag groups:** `a-b-testing`, `cro`, `saas`, `ecommerce`, `india`, `singapore`, `startups`, `exit-intent`, `heatmaps`, `forms`, `analytics`, `ai`, `alternatives`, `fintech`, `edtech`
+The blog is being rebuilt around the A/B testing topical map. Legacy content and images remain available for review in `archive/blog-legacy/`; `manifest.json` records every original path and SHA-256 hash.
 
 ---
 
@@ -201,6 +200,6 @@ Per-page extras passed via `structuredData` prop:
 | Pages | 15 |
 | Components | 10 |
 | Layouts | 2 |
-| Blog posts | 81 |
+| Live blog posts | 0 (220 legacy Markdown files archived) |
 | Free tools | 5 |
 | Pricing tiers | 3 (Free / Pro $20 / Pro Plus $99) |
