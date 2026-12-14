@@ -28,3 +28,8 @@ test('page has a sign-up call to action and a meta description of at least 110 c
 test('the homepage report caption links to the demo report', () => {
   assert.match(src('src/components/Hero.astro'), /href="\/demo-report\/"/);
 });
+
+test('grid children can shrink on narrow phones (no sideways scroll at 320px)', () => {
+  assert.match(page, /<figure class="min-w-0">/);
+  assert.match(page, /<div class="min-w-0">\s*<h2/);
+});
