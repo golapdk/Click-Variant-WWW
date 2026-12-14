@@ -6,8 +6,8 @@ import { ALTERNATIVES } from '../src/data/alternatives.mjs';
 
 const src = (p) => readFileSync(new URL(`../${p}`, import.meta.url), 'utf8');
 
-test('three alternatives pages exist: hotjar, vwo, google-optimize', () => {
-  assert.deepEqual(ALTERNATIVES.map((a) => a.slug).sort(), ['google-optimize', 'hotjar', 'vwo']);
+test('alternatives pages exist: hotjar, vwo, google-optimize, optimizely', () => {
+  assert.deepEqual(ALTERNATIVES.map((a) => a.slug).sort(), ['google-optimize', 'hotjar', 'optimizely', 'vwo']);
 });
 
 for (const a of ALTERNATIVES) {

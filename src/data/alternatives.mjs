@@ -101,6 +101,39 @@ export const ALTERNATIVES = [
       { q: 'Is it really free?', a: 'The free plan covers one website, one live experiment and one heatmap, with no credit card. You pay only if you need more.' },
     ],
   },
+  {
+    slug: 'optimizely',
+    name: 'Optimizely',
+    checkedOn: CHECKED,
+    title: 'Optimizely alternative for small teams: free A/B testing',
+    description: 'Looking for an Optimizely alternative without a sales call? PulseCRO is a no-code A/B testing, heatmap and popup tool with a free plan and clear prices.',
+    summary: 'Optimizely is an enterprise experimentation and personalisation platform, built for large teams with developers and a budget to match. PulseCRO covers the part most small teams actually need: a visual editor, A/B tests, heatmaps, exit-intent popups and lead forms, live in minutes, with a free plan.',
+    chooseThem: [
+      'You need server-side experiments, feature flags or advanced personalisation across many products.',
+      'You have a dedicated experimentation team, developers and an enterprise budget.',
+    ],
+    chooseUs: [
+      'You are a small or mid-size team that wants to launch a first test this week, without a sales call or a developer.',
+      'You want to see the price before you sign up: free, then $20 or $99 a month (about ₹1,856 or ₹9,188).',
+      'You want heatmaps, popups and tests in one place, with results that say plainly when the data is not solid yet.',
+    ],
+    rows: [
+      { feature: 'Visual editor for A/B tests', us: 'Yes', them: 'Yes' },
+      { feature: 'Server-side testing and feature flags', us: 'No', them: 'Yes, on their developer products' },
+      { feature: 'Advanced personalisation', us: 'No', them: 'Yes' },
+      { feature: 'Heatmaps', us: 'Yes', them: 'Check their current products' },
+      { feature: 'Exit-intent popups and lead forms', us: 'Yes, free templates', them: 'Check their current products' },
+      { feature: 'Free plan', us: 'Yes, no credit card', them: 'Check their site' },
+      { feature: 'Pricing', us: 'Published: free, $20 or $99 a month', them: 'Check their site; plans are usually quoted by sales' },
+      { feature: 'Typical setup', us: 'Minutes, self-serve', them: 'Usually guided by their team' },
+    ],
+    faq: [
+      { q: 'Is PulseCRO an Optimizely alternative?', a: 'For website A/B tests, heatmaps and popups, yes. For server-side experiments, feature flags and enterprise personalisation, Optimizely is the broader platform and PulseCRO is not a replacement.' },
+      { q: 'What does PulseCRO cost compared with Optimizely?', a: 'PulseCRO is free for one website, then $20 or $99 a month. For Optimizely, check their current pricing, because plans change and are often quoted by their sales team.' },
+      { q: 'Can I move my experiments over?', a: 'Experiments are rebuilt in the PulseCRO visual editor, which usually takes minutes per test. Keep your old tool live until the new one has data.' },
+      { q: 'Do I need a developer?', a: 'No. Install one snippet, then build and launch tests in the visual editor.' },
+    ],
+  },
 ];
 
 export const SIGNUP_URL = SIGNUP;
