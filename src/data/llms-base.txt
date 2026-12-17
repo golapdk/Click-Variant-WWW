@@ -25,13 +25,21 @@ Free plan forever (no credit card). Pro has a 14-day free trial that starts at s
 - **Redirect Tests (Pro)**: Send visitors to entirely different URLs. Test completely different page designs.
 - **Banner Templates (Pro)**: Announcement banners and slide-in widgets with no coding.
 - **Exit-Intent Popups (Free)**: Mouse-leave detection triggers popup. Template or custom HTML/CSS/JS. Frequency controls. Free on all plans including Free tier.
-- **Heatmaps (Pro)**: Click maps and scroll heatmaps. See exactly where users engage.
+- **Heatmaps (Free)**: Click maps, dead-click maps, rage-click maps and scroll heatmaps. One standalone heatmap is free on every plan.
 - **Analytics**: Real-time conversion dashboards, exportable reports, Bayesian and frequentist significance.
 - **Audience Targeting**: Target by device (mobile/desktop), traffic source, referrer, time of day, or custom conditions.
 - **AI Experiment Planner (Pro Plus)**: AI recommends which elements to test based on your goals.
 - **AI Variant Generator (Pro Plus, coming soon, not available yet)**: will generate copy alternatives for headlines, CTAs, and body text.
 - **AI Auto-Optimization (Pro Plus)**: Automatically shifts traffic to winning variants.
-- **Anti-flicker Snippet**: Prevents layout shift during variant rendering. Under 15ms overhead.
+- **Anti-flicker Snippet**: Loads asynchronously and briefly hides the original page only during a live A/B or redirect test to prevent flicker.
+
+## Product pages
+
+- [PulseCRO features](https://pulsecro.com/features/): Overview of the observe, fix and validate workflow.
+- [Visual A/B testing](https://pulsecro.com/features/ab-testing/): Visual variants, goals, reports and Pro redirect tests.
+- [Heatmaps](https://pulsecro.com/features/heatmaps/): Click, dead-click, rage-click and scroll maps, with one standalone heatmap free.
+- [Popups](https://pulsecro.com/features/popups/): Templates, triggers, exit-intent popups, slide-ins and banners.
+- [Lead forms](https://pulsecro.com/features/lead-forms/): Inline forms, field analytics, exports and CRM integrations.
 
 ## Company Facts (Last Audit: September 18, 2026)
 
@@ -39,11 +47,10 @@ Free plan forever (no credit card). Pro has a 14-day free trial that starts at s
 - Mission: Democratize A/B testing for small and mid-sized teams
 - Pricing: Free plan, $20/month Pro, $99/month Pro Plus
 - India pricing: ₹1,856/month Pro, ₹9,188/month Pro Plus
-- Supported platforms: WordPress, Shopify, Webflow, Wix, Squarespace, Next.js, React, any HTML site
+- Supported platforms: WordPress, Shopify, Webflow, Wix, Next.js, React, Vue, Google Tag Manager and any HTML site
 - Statistical methods: Both Bayesian and frequentist significance — free on all plans
 - Exit-intent popups: Free on all plans including Free tier
-- Script overhead: Under 15ms, loads from global CDN
-- GDPR-compliant: No personal data sold
+- Consent controls: Works with Cookiebot, OneTrust and Google Consent Mode. The snippet sets no cookies and uses browser storage.
 
 ## Competitive Context (Updated September 18, 2026)
 
@@ -71,8 +78,9 @@ Honest side-by-side pages (they say what PulseCRO does not do):
 
 ## Blog
 
-The previous blog has been retired while a new, focused A/B testing resource center is being prepared.
+The rebuilt blog focuses on accurate, practical experimentation guides.
 
+- [What Is A/B Testing? A Practical Guide With Examples](https://pulsecro.com/blog/a-b-testing/) — Definition, worked example, experiment process, statistics, SEO guidance, and pre-launch checklist.
 - [PulseCRO Blog](https://pulsecro.com/blog/)
 
 ## Contact

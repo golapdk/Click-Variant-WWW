@@ -1,0 +1,247 @@
+---
+import type { FeatureDetail } from '../data/features';
+import { featureSummaries } from '../data/features';
+
+interface Props {
+  page: FeatureDetail;
+}
+
+const { page } = Astro.props;
+const signup = 'https://app.pulsecro.com/auth/sign-up';
+const stepColors = ['bg-pulse-cyan', 'bg-pulse-signal', 'bg-pulse-amber'];
+const related = featureSummaries.filter((feature) => feature.slug !== page.slug);
+const lowerName = page.slug === 'ab-testing' ? 'A/B testing' : page.name.toLowerCase();
+---
+
+<section class="bg-pulse-ice">
+  <div class="mx-auto max-w-7xl px-4 py-10 sm:px-6 sm:py-14 lg:px-8 lg:py-20">
+    <nav aria-label="Breadcrumb" class="flex items-center gap-2 text-sm text-pulse-ink/70">
+      <a href="/features/" class="font-medium text-pulse-cobalt hover:underline">Features</a>
+      <span aria-hidden="true">/</span>
+      <span>{page.name}</span>
+    </nav>
+    <div class="mt-8 grid items-center gap-12 lg:grid-cols-[0.94fr_1.06fr] lg:gap-16">
+      <div>
+        <h1 class="max-w-2xl text-4xl font-extrabold leading-[1.06] tracking-[-0.035em] text-pulse-ink text-balance sm:text-5xl lg:text-[58px]">{page.headline}</h1>
+        <p class="mt-6 max-w-xl text-lg leading-relaxed text-pulse-ink/70 sm:text-xl">{page.intro}</p>
+        <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+          <a href={signup} class="inline-flex items-center justify-center rounded-xl bg-pulse-signal px-7 py-3.5 font-semibold text-pulse-ink shadow-lg shadow-pulse-signal/20 transition-colors hover:bg-pulse-amber">Start free</a>
+          <a href={page.secondaryAction.href} class="inline-flex items-center justify-center rounded-xl border border-pulse-cobalt/30 bg-white px-7 py-3.5 font-semibold text-pulse-cobalt transition-colors hover:bg-pulse-cobalt/5">{page.secondaryAction.label}</a>
+        </div>
+        <ul class="mt-6 flex flex-wrap gap-x-5 gap-y-2 text-sm text-pulse-ink/70">
+          {['Free plan available', 'No credit card', 'One snippet installation'].map((item) => (
+            <li class="flex items-center gap-2">
+              <svg aria-hidden="true" class="h-4 w-4 text-pulse-cobalt" fill="none" viewBox="0 0 20 20" stroke="currentColor" stroke-width="2"><path d="m4 10 4 4 8-8"/></svg>
+              {item}
+            </li>
+          ))}
+        </ul>
+      </div>
+      <figure class="min-w-0">
+        <div class="rounded-2xl bg-pulse-cyan/20 p-4 shadow-[0_24px_70px_-32px_rgba(23,37,84,0.5)] sm:p-6">
+          <img
+            src={page.image.src}
+            alt={page.image.alt}
+            width={page.image.width}
+            height={page.image.height}
+            fetchpriority="high"
+            class={`w-full rounded-xl bg-white ${page.image.portrait ? 'mx-auto max-h-[540px] object-contain' : ''}`}
+          />
+        </div>
+        <figcaption class="mt-4 text-sm leading-relaxed text-pulse-ink/70">{page.imageCaption}</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<nav aria-label="On this page" class="border-b border-pulse-ink/10 bg-white">
+  <div class="mx-auto flex max-w-7xl gap-6 overflow-x-auto px-4 text-sm font-medium text-pulse-ink/70 sm:px-6 lg:px-8">
+    <a href="#capabilities" class="shrink-0 py-4 hover:text-pulse-cobalt">Capabilities</a>
+    <a href="#use-cases" class="shrink-0 py-4 hover:text-pulse-cobalt">Use cases</a>
+    <a href="#how-it-works" class="shrink-0 py-4 hover:text-pulse-cobalt">How it works</a>
+    <a href="#plans" class="shrink-0 py-4 hover:text-pulse-cobalt">Plans</a>
+    <a href="#limitations" class="shrink-0 py-4 hover:text-pulse-cobalt">Limitations</a>
+    <a href="#faq" class="shrink-0 py-4 hover:text-pulse-cobalt">FAQs</a>
+  </div>
+</nav>
+
+<section id="capabilities" class="scroll-mt-24 bg-white py-16 sm:py-20 lg:py-24">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div class="max-w-3xl">
+      <h2 class="text-3xl font-extrabold tracking-[-0.025em] text-pulse-ink text-balance sm:text-4xl">What you can do with {lowerName}</h2>
+      <p class="mt-4 text-lg leading-relaxed text-pulse-ink/70">The practical controls for improving a live page, without adding another specialist to your team.</p>
+    </div>
+    <div class="mt-12 grid gap-x-10 gap-y-8 md:grid-cols-2">
+      {page.capabilities.map((item) => (
+        <article class="border-t-2 border-pulse-cobalt/20 pt-5">
+          <h3 class="text-xl font-bold text-pulse-ink">{item.title}</h3>
+          <p class="mt-3 leading-relaxed text-pulse-ink/70">{item.text}</p>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>
+
+<section id="use-cases" class="scroll-mt-24 bg-pulse-ice py-16 sm:py-20 lg:py-24">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div class="max-w-3xl">
+      <h2 class="text-3xl font-extrabold tracking-[-0.025em] text-pulse-ink text-balance sm:text-4xl">Useful jobs for a small team</h2>
+      <p class="mt-4 text-lg leading-relaxed text-pulse-ink/70">Start with a specific problem on an important page, not a long list of campaigns.</p>
+    </div>
+    <div class="mt-12 grid gap-x-10 gap-y-8 md:grid-cols-2">
+      {page.useCases.map((item) => (
+        <article class="border-t border-pulse-ink/15 pt-5">
+          <h3 class="text-lg font-bold text-pulse-ink">{item.title}</h3>
+          <p class="mt-2 leading-relaxed text-pulse-ink/70">{item.text}</p>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>
+
+<section id="how-it-works" class="scroll-mt-24 bg-pulse-ink py-16 text-white sm:py-20 lg:py-24">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div class="max-w-3xl">
+      <h2 class="text-3xl font-extrabold tracking-[-0.025em] text-balance sm:text-4xl">From setup to a useful answer in three steps</h2>
+      <p class="mt-4 text-lg leading-relaxed text-white/75">A straightforward workflow that keeps the page, the goal and the result connected.</p>
+    </div>
+    <ol class="mt-12 grid gap-8 lg:grid-cols-3">
+      {page.steps.map((step, index) => (
+        <li class="border-t border-white/20 pt-6">
+          <span class={`flex h-9 w-9 items-center justify-center rounded-xl ${stepColors[index]} font-bold text-pulse-ink`}>{index + 1}</span>
+          <h3 class="mt-5 text-xl font-bold">{step.title}</h3>
+          <p class="mt-3 leading-relaxed text-white/75">{step.text}</p>
+        </li>
+      ))}
+    </ol>
+  </div>
+</section>
+
+<section id="plans" class="scroll-mt-24 bg-white py-16 sm:py-20 lg:py-24">
+  <div class="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
+    <div class="max-w-3xl">
+      <h2 class="text-3xl font-extrabold tracking-[-0.025em] text-pulse-ink text-balance sm:text-4xl">What your plan includes</h2>
+      <p class="mt-4 text-lg leading-relaxed text-pulse-ink/70">Start free, then upgrade for the specific capability or allowance you need.</p>
+    </div>
+    <div class="mt-10 space-y-4 md:hidden">
+      {page.planRows.map((row) => (
+        <article class="rounded-xl border border-pulse-ink/10 p-4">
+          <h3 class="font-semibold text-pulse-ink">{row.feature}</h3>
+          <dl class="mt-4 grid grid-cols-3 gap-3 text-xs leading-relaxed">
+            <div class="min-w-0">
+              <dt class="font-semibold text-pulse-ink/70">Free</dt>
+              <dd class="mt-1 text-pulse-ink/80">{row.free}</dd>
+            </div>
+            <div class="min-w-0 rounded-lg bg-pulse-cobalt/5 p-2">
+              <dt class="font-semibold text-pulse-cobalt">Pro</dt>
+              <dd class="mt-1 font-medium text-pulse-cobalt">{row.pro}</dd>
+            </div>
+            <div class="min-w-0 rounded-lg bg-pulse-signal/10 p-2">
+              <dt class="font-semibold text-pulse-ink">Pro Plus</dt>
+              <dd class="mt-1 text-pulse-ink/80">{row.plus}</dd>
+            </div>
+          </dl>
+        </article>
+      ))}
+    </div>
+    <div class="mt-10 hidden overflow-x-auto rounded-2xl border border-pulse-ink/10 md:block" tabindex="0" role="region" aria-label={`${page.name} plan comparison`}>
+      <table class="w-full min-w-[680px] border-collapse text-left text-sm">
+        <thead>
+          <tr class="bg-pulse-ink text-white">
+            <th scope="col" class="px-5 py-4 font-semibold">Feature or limit</th>
+            <th scope="col" class="px-5 py-4 font-semibold">Free</th>
+            <th scope="col" class="bg-pulse-cobalt px-5 py-4 font-semibold">Pro</th>
+            <th scope="col" class="bg-pulse-signal px-5 py-4 font-semibold text-pulse-ink">Pro Plus</th>
+          </tr>
+        </thead>
+        <tbody>
+          {page.planRows.map((row) => (
+            <tr class="border-t border-pulse-ink/10 even:bg-pulse-ice/70">
+              <th scope="row" class="px-5 py-4 font-semibold text-pulse-ink">{row.feature}</th>
+              <td class="px-5 py-4 text-pulse-ink/70">{row.free}</td>
+              <td class="bg-pulse-cobalt/5 px-5 py-4 font-medium text-pulse-cobalt">{row.pro}</td>
+              <td class="px-5 py-4 text-pulse-ink/80">{row.plus}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    <p class="mt-5 text-sm leading-relaxed text-pulse-ink/70">Plans and limits can change. <a href="/plans-and-pricing/" class="font-semibold text-pulse-cobalt underline underline-offset-4">Check current plans and pricing</a>.</p>
+  </div>
+</section>
+
+<section id="limitations" class="scroll-mt-24 bg-pulse-ice py-16 sm:py-20 lg:py-24">
+  <div class="mx-auto grid max-w-7xl gap-10 px-4 sm:px-6 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16 lg:px-8">
+    <div>
+      <h2 class="text-3xl font-extrabold tracking-[-0.025em] text-pulse-ink text-balance sm:text-4xl">Know before you choose</h2>
+      <p class="mt-4 text-lg leading-relaxed text-pulse-ink/70">The right tool depends on the work you need to do. These limits are part of the decision.</p>
+    </div>
+    <ul class="space-y-5">
+      {page.limitations.map((item) => (
+        <li class="flex gap-3 leading-relaxed text-pulse-ink/80">
+          <svg aria-hidden="true" class="mt-1 h-5 w-5 flex-none text-pulse-cobalt" fill="none" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.8"><circle cx="10" cy="10" r="8"/><path d="M10 6v5m0 3v.01"/></svg>
+          <span>{item}</span>
+        </li>
+      ))}
+    </ul>
+  </div>
+</section>
+
+<section class="bg-white py-16 sm:py-20">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div class="grid gap-12 lg:grid-cols-2 lg:gap-16">
+      <div>
+        <h2 class="text-3xl font-extrabold tracking-[-0.025em] text-pulse-ink text-balance">Guides and tools for the next step</h2>
+        <div class="mt-8 border-t border-pulse-ink/15">
+          {page.resources.map((resource) => (
+            <a href={resource.href} class="group flex items-center justify-between gap-5 border-b border-pulse-ink/10 py-4 font-semibold text-pulse-cobalt">
+              <span class="group-hover:underline group-hover:underline-offset-4">{resource.label}</span>
+              <svg aria-hidden="true" class="h-4 w-4 flex-none" fill="none" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.8"><path d="M4 10h12m-5-5 5 5-5 5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          ))}
+        </div>
+      </div>
+      <div>
+        <h2 class="text-3xl font-extrabold tracking-[-0.025em] text-pulse-ink text-balance">Explore the rest of PulseCRO</h2>
+        <div class="mt-8 border-t border-pulse-ink/15">
+          {related.map((feature) => (
+            <a href={`/features/${feature.slug}/`} class="group border-b border-pulse-ink/10 py-4 block">
+              <span class="font-semibold text-pulse-ink group-hover:text-pulse-cobalt">{feature.name}</span>
+              <span class="mt-1 block text-sm leading-relaxed text-pulse-ink/70">{feature.outcome}</span>
+            </a>
+          ))}
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="scroll-mt-24 bg-pulse-ice py-16 sm:py-20 lg:py-24">
+  <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+    <h2 class="text-3xl font-extrabold tracking-[-0.025em] text-pulse-ink text-balance sm:text-4xl">Questions about {lowerName}</h2>
+    <div class="mt-10 border-t border-pulse-ink/15">
+      {page.faqs.map((faq, index) => (
+        <details class="group border-b border-pulse-ink/10" open={index === 0}>
+          <summary class="flex cursor-pointer list-none items-center justify-between gap-6 py-6 text-left text-lg font-bold text-pulse-ink">
+            {faq.q}
+            <svg aria-hidden="true" class="h-5 w-5 flex-none text-pulse-cobalt transition-transform group-open:rotate-45" fill="none" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.8"><path d="M10 4v12M4 10h12"/></svg>
+          </summary>
+          <p class="max-w-[72ch] pb-6 pr-8 leading-relaxed text-pulse-ink/70">{faq.a}</p>
+        </details>
+      ))}
+    </div>
+  </div>
+</section>
+
+<section class="bg-white pb-16 pt-16 sm:pb-20 sm:pt-20">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div class="rounded-2xl bg-pulse-ink px-6 py-12 text-center shadow-[0_24px_60px_-32px_rgba(23,37,84,0.65)] sm:px-10">
+      <h2 class="mx-auto max-w-3xl text-3xl font-extrabold tracking-[-0.025em] text-white text-balance sm:text-4xl">Start with one important page.</h2>
+      <p class="mx-auto mt-4 max-w-2xl text-lg leading-relaxed text-white/75">Try {lowerName} on the free plan. No credit card and no developer for everyday changes.</p>
+      <div class="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
+        <a href={signup} class="inline-flex items-center justify-center rounded-xl bg-pulse-signal px-7 py-3.5 font-semibold text-pulse-ink transition-colors hover:bg-pulse-amber">Start free</a>
+        <a href="/plans-and-pricing/" class="inline-flex items-center justify-center rounded-xl border border-white/30 px-7 py-3.5 font-semibold text-white transition-colors hover:bg-white/10">Compare plans</a>
+      </div>
+    </div>
+  </div>
+</section>

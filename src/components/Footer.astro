@@ -3,7 +3,7 @@ import Logo from './Logo.astro';
 // Footer: Product, Resources, Company, Legal, Contact. Only links that exist (no "coming soon" placeholders).
 const columns = [
   { title: 'Product', links: [
-    { label: 'Features', href: '/#features' },
+    { label: 'Features', href: '/features/' },
     { label: 'Integrations', href: '/#integrations' },
     { label: 'Plans & Pricing', href: '/plans-and-pricing/' },
     { label: 'Security', href: '/security/' },
@@ -48,7 +48,7 @@ const columns = [
             {col.links.map(link => (
               <li>
                 {link.href
-                  ? <a href={link.href} class="block py-1.5 text-sm text-white/75 hover:text-white transition-colors">{link.label}</a>
+                  ? <a href={link.href} class={`block py-1.5 text-sm text-white/75 hover:text-white transition-colors ${link.label.includes('@') ? 'break-all' : ''}`}>{link.label}</a>
                   : <span class="block py-1.5 text-sm text-white/60">{link.label}</span>
                 }
               </li>

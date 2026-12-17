@@ -1,0 +1,52 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Navbar from '../../components/Navbar.astro';
+import FeatureDetail from '../../components/FeatureDetail.astro';
+import Footer from '../../components/Footer.astro';
+import { featurePages } from '../../data/features';
+
+export function getStaticPaths() {
+  return featurePages.map((page) => ({
+    params: { feature: page.slug },
+    props: { page },
+  }));
+}
+
+const { page } = Astro.props;
+const canonicalPath = `/features/${page.slug}/`;
+const pageUrl = `https://pulsecro.com${canonicalPath}`;
+const pageSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  name: page.seoTitle,
+  description: page.description,
+  url: pageUrl,
+  isPartOf: { '@type': 'WebSite', name: 'PulseCRO', url: 'https://pulsecro.com/' },
+};
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://pulsecro.com/' },
+    { '@type': 'ListItem', position: 2, name: 'Features', item: 'https://pulsecro.com/features/' },
+    { '@type': 'ListItem', position: 3, name: page.name, item: pageUrl },
+  ],
+};
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: page.faqs.map((faq) => ({
+    '@type': 'Question',
+    name: faq.q,
+    acceptedAnswer: { '@type': 'Answer', text: faq.a },
+  })),
+};
+---
+
+<Layout title={page.seoTitle} description={page.description} canonicalPath={canonicalPath} structuredData={[pageSchema, breadcrumbSchema, faqSchema]}>
+  <Navbar />
+  <main id="main-content">
+    <FeatureDetail page={page} />
+  </main>
+  <Footer />
+</Layout>

@@ -1,0 +1,222 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Navbar from '../../components/Navbar.astro';
+import Footer from '../../components/Footer.astro';
+import { featureSummaries } from '../../data/features';
+
+const title = 'CRO Features: Heatmaps, A/B Tests, Popups & Forms';
+const description = 'Explore PulseCRO heatmaps, visual A/B testing, popups and lead forms in one no-code platform. Start free with no credit card and no developer for everyday changes.';
+const signup = 'https://app.pulsecro.com/auth/sign-up';
+const faqs = [
+  { q: 'What does PulseCRO include?', a: 'PulseCRO includes click, dead-click, rage-click and scroll heatmaps, visual A/B tests, redirect tests on Pro, popups, exit-intent popups, inline lead forms, slide-ins and banners. Plan limits and advanced options vary.' },
+  { q: 'Can I start with a free plan?', a: 'Yes. Free includes one website, one live experience plus one standalone heatmap and 10,000 events per month. No credit card is required. You can upgrade only when you need more capacity or advanced features.' },
+  { q: 'Do I need a developer?', a: 'You need to install the PulseCRO snippet once, using a platform guide or Google Tag Manager. Everyday visual edits, heatmaps, popups and forms do not require a developer. Custom event tracking can require code.' },
+  { q: 'Can I use the features together?', a: 'Yes. Start with a heatmap to find friction, use a popup or form to address it, then run an A/B test when you have enough traffic to compare page versions reliably.' },
+];
+const itemListSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'ItemList',
+  name: 'PulseCRO features',
+  numberOfItems: featureSummaries.length,
+  itemListElement: featureSummaries.map((feature, index) => ({
+    '@type': 'ListItem',
+    position: index + 1,
+    name: feature.name,
+    url: `https://pulsecro.com/features/${feature.slug}/`,
+  })),
+};
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://pulsecro.com/' },
+    { '@type': 'ListItem', position: 2, name: 'Features', item: 'https://pulsecro.com/features/' },
+  ],
+};
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((faq) => ({
+    '@type': 'Question',
+    name: faq.q,
+    acceptedAnswer: { '@type': 'Answer', text: faq.a },
+  })),
+};
+---
+
+<Layout title={title} description={description} canonicalPath="/features/" structuredData={[itemListSchema, breadcrumbSchema, faqSchema]}>
+  <Navbar />
+  <main id="main-content">
+    <section class="bg-pulse-ice">
+      <div class="mx-auto max-w-7xl px-4 py-14 sm:px-6 sm:py-20 lg:px-8 lg:py-20">
+        <nav aria-label="Breadcrumb" class="mb-8 flex items-center gap-2 text-sm text-pulse-ink/70">
+          <a href="/" class="font-medium text-pulse-cobalt hover:underline">Home</a>
+          <span aria-hidden="true">/</span>
+          <span>Features</span>
+        </nav>
+        <div class="grid items-center gap-12 lg:grid-cols-[0.94fr_1.06fr] lg:gap-16">
+          <div>
+            <h1 class="max-w-2xl text-4xl font-extrabold leading-[1.05] tracking-[-0.035em] text-pulse-ink text-balance sm:text-5xl lg:text-[60px]">Everything you need to improve the page you already have.</h1>
+            <p class="mt-6 max-w-xl text-lg leading-relaxed text-pulse-ink/70 sm:text-xl">Heatmaps, visual A/B tests, popups and lead forms in one no-code dashboard. Find friction, act on it and learn what works without stitching together separate tools.</p>
+            <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+              <a href={signup} class="inline-flex items-center justify-center rounded-xl bg-pulse-signal px-7 py-3.5 font-semibold text-pulse-ink shadow-lg shadow-pulse-signal/20 transition-colors hover:bg-pulse-amber">Start free</a>
+              <a href="#feature-list" class="inline-flex items-center justify-center rounded-xl border border-pulse-cobalt/30 bg-white px-7 py-3.5 font-semibold text-pulse-cobalt transition-colors hover:bg-pulse-cobalt/5">Explore the features</a>
+            </div>
+            <ul class="mt-6 flex flex-wrap gap-x-5 gap-y-2 text-sm text-pulse-ink/70">
+              {['Free plan available', 'No credit card', 'One snippet installation'].map((item) => (
+                <li class="flex items-center gap-2">
+                  <svg aria-hidden="true" class="h-4 w-4 text-pulse-cobalt" fill="none" viewBox="0 0 20 20" stroke="currentColor" stroke-width="2"><path d="m4 10 4 4 8-8"/></svg>
+                  {item}
+                </li>
+              ))}
+            </ul>
+          </div>
+          <figure>
+            <div class="rounded-2xl bg-pulse-cyan/20 p-4 shadow-[0_24px_70px_-32px_rgba(23,37,84,0.5)] sm:p-6">
+              <img src="/images/app/popup-editor.webp" alt="PulseCRO visual popup editor with a live preview" width="1248" height="880" fetchpriority="high" class="w-full rounded-xl bg-white" />
+            </div>
+            <figcaption class="mt-4 text-sm leading-relaxed text-pulse-ink/70">Edit and preview an on-site experience visually in PulseCRO.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="feature-list" class="scroll-mt-24 bg-white py-16 sm:py-20 lg:py-24">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl">
+          <h2 class="text-3xl font-extrabold tracking-[-0.025em] text-pulse-ink text-balance sm:text-4xl">Choose the job before the tool</h2>
+          <p class="mt-4 text-lg leading-relaxed text-pulse-ink/70">Each feature answers a different question. Start with the problem you can see on your website.</p>
+        </div>
+        <div class="mt-12 border-t-2 border-pulse-ink/15">
+          {featureSummaries.map((feature) => (
+            <article class="grid gap-5 border-b border-pulse-ink/10 py-8 md:grid-cols-[0.65fr_1.35fr_auto] md:items-center">
+              <h3 class="text-2xl font-extrabold text-pulse-ink"><a href={`/features/${feature.slug}/`} class="hover:text-pulse-cobalt">{feature.name}</a></h3>
+              <div>
+                <p class="text-lg font-semibold leading-relaxed text-pulse-ink">{feature.outcome}</p>
+                <p class="mt-2 leading-relaxed text-pulse-ink/70">{feature.description}</p>
+                <p class="mt-2 text-sm font-medium text-pulse-cobalt">{feature.action}</p>
+              </div>
+              <a href={`/features/${feature.slug}/`} class="inline-flex w-fit items-center gap-2 rounded-xl border border-pulse-cobalt/30 px-5 py-3 text-sm font-semibold text-pulse-cobalt transition-colors hover:bg-pulse-cobalt/5">
+                Explore {feature.slug === 'ab-testing' ? 'A/B testing' : feature.name.toLowerCase()}
+                <svg aria-hidden="true" class="h-4 w-4" fill="none" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.8"><path d="M4 10h12m-5-5 5 5-5 5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-pulse-ink py-16 text-white sm:py-20 lg:py-24">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl">
+          <h2 class="text-3xl font-extrabold tracking-[-0.025em] text-balance sm:text-4xl">One connected way to improve a page</h2>
+          <p class="mt-4 text-lg leading-relaxed text-white/75">Use the features separately, or follow the complete observe, fix and validate workflow.</p>
+        </div>
+        <div class="mt-12 grid gap-8 lg:grid-cols-3">
+          <article class="border-t border-white/20 pt-6">
+            <span class="flex h-9 w-9 items-center justify-center rounded-xl bg-pulse-cyan font-bold text-pulse-ink">1</span>
+            <h3 class="mt-5 text-2xl font-bold">Observe</h3>
+            <p class="mt-3 leading-relaxed text-white/75">Use click, dead-click, rage-click and scroll maps to find what visitors use, ignore and misunderstand.</p>
+            <a href="/features/heatmaps/" class="mt-5 inline-block font-semibold text-pulse-cyan underline decoration-pulse-cyan/40 underline-offset-4 hover:decoration-pulse-cyan">Explore heatmaps</a>
+          </article>
+          <article class="border-t border-white/20 pt-6">
+            <span class="flex h-9 w-9 items-center justify-center rounded-xl bg-pulse-signal font-bold text-pulse-ink">2</span>
+            <h3 class="mt-5 text-2xl font-bold">Fix</h3>
+            <p class="mt-3 leading-relaxed text-white/75">Edit a page visually, add a useful offer or place an inline form where visitors are already engaged.</p>
+            <div class="mt-5 flex flex-wrap gap-x-5 gap-y-2">
+              <a href="/features/popups/" class="font-semibold text-pulse-signal underline decoration-pulse-signal/40 underline-offset-4 hover:decoration-pulse-signal">Explore popups</a>
+              <a href="/features/lead-forms/" class="font-semibold text-pulse-signal underline decoration-pulse-signal/40 underline-offset-4 hover:decoration-pulse-signal">Explore lead forms</a>
+            </div>
+          </article>
+          <article class="border-t border-white/20 pt-6">
+            <span class="flex h-9 w-9 items-center justify-center rounded-xl bg-pulse-amber font-bold text-pulse-ink">3</span>
+            <h3 class="mt-5 text-2xl font-bold">Validate</h3>
+            <p class="mt-3 leading-relaxed text-white/75">Split traffic, choose a business goal and compare versions with reports that say when the evidence is not ready.</p>
+            <a href="/features/ab-testing/" class="mt-5 inline-block font-semibold text-pulse-amber underline decoration-pulse-amber/40 underline-offset-4 hover:decoration-pulse-amber">Explore A/B testing</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-white py-16 sm:py-20 lg:py-24">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="grid gap-12 lg:grid-cols-[0.85fr_1.15fr] lg:gap-16">
+          <div>
+            <h2 class="text-3xl font-extrabold tracking-[-0.025em] text-pulse-ink text-balance sm:text-4xl">Start small without outgrowing the workflow.</h2>
+            <p class="mt-5 text-lg leading-relaxed text-pulse-ink/70">The free plan gives you a real place to begin. Upgrade for more capacity, targeting, redirect tests and integrations, not just to unlock the basic workflow.</p>
+            <a href="/plans-and-pricing/" class="mt-7 inline-block font-semibold text-pulse-cobalt underline decoration-pulse-cobalt/30 underline-offset-4 hover:decoration-pulse-cobalt">Compare plans and limits</a>
+          </div>
+          <div class="grid gap-x-8 gap-y-7 sm:grid-cols-2">
+            {[
+              { title: 'One installation', text: 'Add the snippet with WordPress, Shopify, Google Tag Manager or your platform’s settings.' },
+              { title: 'Leads always saved', text: 'Form and popup leads remain saved even when your monthly event allowance is reached.' },
+              { title: 'Reports with restraint', text: 'See when a result is meaningful and when the right decision is to keep collecting data.' },
+              { title: 'Your existing stack', text: 'Export results and leads, or connect GA4, your CRM and automation tools on supported plans.' },
+            ].map((item) => (
+              <article class="border-t border-pulse-ink/15 pt-5">
+                <h3 class="text-lg font-bold text-pulse-ink">{item.title}</h3>
+                <p class="mt-2 leading-relaxed text-pulse-ink/70">{item.text}</p>
+              </article>
+            ))}
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-pulse-ice py-16 sm:py-20 lg:py-24">
+      <div class="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl">
+          <h2 class="text-3xl font-extrabold tracking-[-0.025em] text-pulse-ink text-balance sm:text-4xl">A practical starting point for any small team</h2>
+          <p class="mt-4 text-lg leading-relaxed text-pulse-ink/70">Use this sequence if you are not sure which feature to try first.</p>
+        </div>
+        <ol class="mt-10 border-t border-pulse-ink/15">
+          {[
+            { title: 'Start one heatmap on your highest-value page', text: 'Choose a product, pricing, landing or contact page with enough visits to reveal patterns.' },
+            { title: 'Fix the clearest source of friction', text: 'Move buried information, clarify a misleading element or simplify the next action.' },
+            { title: 'Add a relevant way to convert', text: 'Use a restrained popup or inline form that matches the page and the visitor’s intent.' },
+            { title: 'Test the next meaningful change', text: 'When traffic is ready, compare page versions against a primary business objective.' },
+          ].map((item, index) => (
+            <li class="flex gap-4 border-b border-pulse-ink/10 py-5">
+              <span class="flex h-8 w-8 flex-none items-center justify-center rounded-full bg-pulse-cobalt text-sm font-bold text-white">{index + 1}</span>
+              <div>
+                <h3 class="text-lg font-bold text-pulse-ink">{item.title}</h3>
+                <p class="mt-2 leading-relaxed text-pulse-ink/70">{item.text}</p>
+              </div>
+            </li>
+          ))}
+        </ol>
+      </div>
+    </section>
+
+    <section class="bg-white py-16 sm:py-20 lg:py-24">
+      <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+        <h2 class="text-3xl font-extrabold tracking-[-0.025em] text-pulse-ink text-balance sm:text-4xl">Questions about PulseCRO features</h2>
+        <div class="mt-10 border-t border-pulse-ink/15">
+          {faqs.map((faq, index) => (
+            <details class="group border-b border-pulse-ink/10" open={index === 0}>
+              <summary class="flex cursor-pointer list-none items-center justify-between gap-6 py-6 text-left text-lg font-bold text-pulse-ink">
+                {faq.q}
+                <svg aria-hidden="true" class="h-5 w-5 flex-none text-pulse-cobalt transition-transform group-open:rotate-45" fill="none" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.8"><path d="M10 4v12M4 10h12"/></svg>
+              </summary>
+              <p class="max-w-[72ch] pb-6 pr-8 leading-relaxed text-pulse-ink/70">{faq.a}</p>
+            </details>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-white pb-16 sm:pb-20 lg:pb-24">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="rounded-2xl bg-pulse-ink px-6 py-12 text-center shadow-[0_24px_60px_-32px_rgba(23,37,84,0.65)] sm:px-10 sm:py-16">
+          <h2 class="mx-auto max-w-3xl text-3xl font-extrabold tracking-[-0.025em] text-white text-balance sm:text-4xl">Start with one page. Learn something useful.</h2>
+          <p class="mx-auto mt-4 max-w-2xl text-lg leading-relaxed text-white/75">Your first live experience and standalone heatmap are free. No credit card required.</p>
+          <div class="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
+            <a href={signup} class="inline-flex items-center justify-center rounded-xl bg-pulse-signal px-7 py-3.5 font-semibold text-pulse-ink transition-colors hover:bg-pulse-amber">Start free</a>
+            <a href="/demo-report/" class="inline-flex items-center justify-center rounded-xl border border-white/30 px-7 py-3.5 font-semibold text-white transition-colors hover:bg-white/10">See an example report</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <Footer />
+</Layout>
