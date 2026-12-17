@@ -50,7 +50,7 @@ const plans = [
       { label: 'AI optimization', ok: false },
     ],
     cta: 'Start free',
-    ctaStyle: 'border border-gray-300 text-gray-700 hover:bg-gray-50',
+    ctaStyle: 'border border-gray-300 text-pulse-ink/80 hover:bg-pulse-ice',
   },
   {
     name: 'Pro',
@@ -59,9 +59,9 @@ const plans = [
     inr: '₹1,856',
     period: 'per month',
     tagline: 'For growing teams',
-    color: 'from-[#943ff0] to-[#7c3aed]',
-    cardBorder: 'border-[#943ff0]',
-    cardShadow: 'shadow-xl shadow-purple-200',
+    color: 'from-pulse-cobalt to-pulse-cobalt',
+    cardBorder: 'border-pulse-cobalt',
+    cardShadow: 'shadow-xl shadow-pulse-cobalt/20',
     popular: true,
     includes: [
       { label: '20 live experiments + 1 heatmap', ok: true },
@@ -92,7 +92,7 @@ const plans = [
       { label: 'AI optimization', ok: false },
     ],
     cta: 'Try Pro free for 14 days',
-    ctaStyle: 'bg-gradient-to-r from-[#943ff0] to-[#7c3aed] text-white hover:opacity-90 shadow-md',
+    ctaStyle: 'bg-pulse-cobalt text-white hover:bg-pulse-ink shadow-md',
   },
   {
     name: 'Pro Plus',
@@ -101,8 +101,8 @@ const plans = [
     inr: '₹9,188',
     period: 'per month',
     tagline: 'Unlimited power + AI',
-    color: 'from-[#f15162] to-[#f4705a]',
-    cardBorder: 'border-gray-100',
+    color: 'from-pulse-signal to-pulse-amber',
+    cardBorder: 'border-pulse-signal/40',
     cardShadow: 'shadow-sm',
     popular: false,
     includes: [
@@ -121,7 +121,7 @@ const plans = [
       { label: 'Priority support', ok: true },
     ],
     cta: 'Start free, then upgrade',
-    ctaStyle: 'bg-gradient-to-r from-[#f15162] to-[#f4705a] text-white hover:opacity-90 shadow-md',
+    ctaStyle: 'bg-pulse-signal text-pulse-ink hover:bg-pulse-amber shadow-md',
   },
 ];
 
@@ -277,38 +277,38 @@ import CompareTable from '../components/CompareTable.astro';
   <main id="main-content">
 
     <!-- Hero -->
-    <section class="relative overflow-hidden py-20 lg:py-28 bg-hero-gradient">
+    <section class="relative overflow-hidden py-20 lg:py-28 bg-pulse-ink">
       <div class="absolute inset-0 pointer-events-none">
-        <div class="absolute -top-32 -right-32 w-96 h-96 rounded-full" style="background: radial-gradient(circle, rgba(148,63,240,0.25) 0%, transparent 70%)"></div>
-        <div class="absolute -bottom-32 -left-32 w-96 h-96 rounded-full" style="background: radial-gradient(circle, rgba(241,81,98,0.15) 0%, transparent 70%)"></div>
+        <div class="absolute -top-32 -right-32 w-96 h-96 rounded-full" style="background: radial-gradient(circle, rgba(66,234,255,0.18) 0%, transparent 70%)"></div>
+        <div class="absolute -bottom-32 -left-32 w-96 h-96 rounded-full" style="background: radial-gradient(circle, rgba(255,126,66,0.18) 0%, transparent 70%)"></div>
       </div>
       <div class="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-white">
         <div class="inline-flex items-center gap-2 bg-white/10 border border-white/20 rounded-full px-4 py-1.5 mb-6">
-          <span class="text-xs font-semibold text-[#bf82ff] uppercase tracking-wider">Transparent Pricing</span>
+          <span class="text-xs font-semibold text-pulse-cyan uppercase tracking-wider">Transparent Pricing</span>
         </div>
         <h1 class="text-3xl sm:text-4xl lg:text-6xl font-extrabold mb-5 leading-tight">
           Simple pricing.<br/>
-          <span style="background: linear-gradient(125deg,#f15162,#f4705a); -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text;">No surprises.</span>
+          <span class="text-pulse-signal">No surprises.</span>
         </h1>
-        <p class="text-lg text-gray-300 mb-4 max-w-xl mx-auto">
+        <p class="text-lg text-white/75 mb-4 max-w-xl mx-auto">
           Start free. Upgrade as you grow. Try Pro free for 14 days — no credit card needed.
         </p>
-        <p class="text-sm text-gray-400 max-w-sm mx-auto mb-4">
+        <p class="text-sm text-white/60 max-w-sm mx-auto mb-4">
           Cancel any time. Your plan runs until the end of the month you paid for. No lock-in: paid plans export results and leads as CSV.
         </p>
-        <p class="text-xs text-gray-500 mb-4">Prices last updated: 2 December 2026</p>
+        <p class="text-xs text-white/55 mb-4">Prices last updated: 2 December 2026</p>
 
         <!-- Visual plan selector hint -->
         <div class="flex flex-wrap justify-center gap-4 mt-8">
           {[
             { name: 'Free', color: '#6b7280', price: '$0' },
-            { name: 'Pro', color: '#943ff0', price: '$20/mo' },
-            { name: 'Pro Plus', color: '#f15162', price: '$99/mo' },
+            { name: 'Pro', color: '#0047AB', price: '$20/mo' },
+            { name: 'Pro Plus', color: '#FF7E42', price: '$99/mo' },
           ].map(p => (
             <div class="flex items-center gap-2 bg-white/10 border border-white/20 rounded-xl px-5 py-2.5">
               <div class="w-2.5 h-2.5 rounded-full flex-shrink-0" style={`background:${p.color}`}></div>
               <span class="text-sm font-semibold text-white">{p.name}</span>
-              <span class="text-sm text-gray-300">{p.price}</span>
+              <span class="text-sm text-white/75">{p.price}</span>
             </div>
           ))}
         </div>
@@ -316,7 +316,7 @@ import CompareTable from '../components/CompareTable.astro';
     </section>
 
     <!-- Pricing cards -->
-    <section class="py-20 bg-gray-50">
+    <section class="py-20 bg-pulse-ice">
       <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="flex justify-center mb-10" role="group" aria-label="Currency">
           <div class="inline-flex rounded-xl bg-white border border-gray-200 p-1 text-sm font-semibold">
@@ -329,7 +329,7 @@ import CompareTable from '../components/CompareTable.astro';
             <div class={`relative rounded-2xl bg-white border-2 flex flex-col ${plan.cardBorder} ${plan.cardShadow} ${plan.popular ? 'lg:scale-[1.02]' : ''}`}>
               {plan.popular && (
                 <div class="absolute -top-4 left-1/2 -translate-x-1/2">
-                  <span class="text-white text-xs font-bold px-5 py-1.5 rounded-full shadow-lg" style="background: linear-gradient(to right, #943ff0, #7c3aed)">⭐ Best for most sites</span>
+                  <span class="text-white text-xs font-bold px-5 py-1.5 rounded-full shadow-lg" style="background: linear-gradient(to right, #0047AB, #0047AB)">⭐ Best for most sites</span>
                 </div>
               )}
 
@@ -338,25 +338,25 @@ import CompareTable from '../components/CompareTable.astro';
                 <div class="flex items-center gap-3 mb-5">
                   <div class={`w-12 h-12 rounded-xl bg-gradient-to-br ${plan.color} flex items-center justify-center text-xl shadow-md`}>{plan.icon}</div>
                   <div>
-                    <div class="text-xl font-extrabold text-[#29294c]">{plan.name}</div>
-                    <div class="text-xs text-gray-500">{plan.tagline}</div>
+                    <div class="text-xl font-extrabold text-pulse-ink">{plan.name}</div>
+                    <div class="text-xs text-pulse-ink/70">{plan.tagline}</div>
                   </div>
                 </div>
 
                 <!-- Price -->
                 <div class="flex items-baseline gap-1.5 mb-1">
-                  <span class="text-5xl font-black text-[#29294c]" data-usd={plan.price} data-inr={plan.inr}>{plan.price}</span>
-                  {plan.period !== 'forever' && <span class="text-sm text-gray-500">/{plan.period}</span>}
-                  {plan.period === 'forever' && <span class="text-sm text-gray-500">/ forever</span>}
+                  <span class="text-5xl font-black text-pulse-ink" data-usd={plan.price} data-inr={plan.inr}>{plan.price}</span>
+                  {plan.period !== 'forever' && <span class="text-sm text-pulse-ink/70">/{plan.period}</span>}
+                  {plan.period === 'forever' && <span class="text-sm text-pulse-ink/70">/ forever</span>}
                 </div>
                 {plan.name === 'Pro' && (
-                  <p class="text-xs text-gray-500">Billed monthly · Cancel anytime · 14-day free trial</p>
+                  <p class="text-xs text-pulse-ink/70">Billed monthly · Cancel anytime · 14-day free trial</p>
                 )}
                 {plan.name === 'Pro Plus' && (
-                  <p class="text-xs text-gray-500">Billed monthly · Cancel anytime · Upgrade from Billing</p>
+                  <p class="text-xs text-pulse-ink/70">Billed monthly · Cancel anytime · Upgrade from Billing</p>
                 )}
                 {plan.name === 'Free' && (
-                  <p class="text-xs text-gray-500">No credit card · No time limit</p>
+                  <p class="text-xs text-pulse-ink/70">No credit card · No time limit</p>
                 )}
 
                 <a href={`https://app.pulsecro.com/auth/sign-up?${plan.name === 'Pro' ? 'plan=pro&' : ''}utm_source=site&utm_medium=pricing`} data-pcro-plan={planSlug(plan.name)} class={`mt-5 block w-full text-center py-3 text-sm font-semibold rounded-xl transition-all ${plan.ctaStyle}`}>
@@ -365,13 +365,13 @@ import CompareTable from '../components/CompareTable.astro';
               </div>
 
               <div class="p-7 flex-1">
-                <div class="text-xs font-semibold text-gray-500 uppercase tracking-wider mb-4">What's included</div>
+                <div class="text-xs font-semibold text-pulse-ink/70 uppercase tracking-wider mb-4">What's included</div>
                 <ul class="space-y-2.5">
                   {plan.includes.map(item => (
-                    <li class={`items-center gap-2.5 text-sm ${item.ok ? 'flex text-gray-700' : 'hidden sm:flex text-gray-350'}`}>
+                    <li class={`items-center gap-2.5 text-sm ${item.ok ? 'flex text-pulse-ink/80' : 'hidden sm:flex text-gray-350'}`}>
                       {item.ok ? (
                         <span class={`flex-shrink-0 w-4 h-4 rounded-full flex items-center justify-center bg-gradient-to-br ${plan.color}`}>
-                          <svg aria-hidden="true" class="w-2.5 h-2.5 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                          <svg aria-hidden="true" class={`w-2.5 h-2.5 ${plan.name === 'Pro Plus' ? 'text-pulse-ink' : 'text-white'}`} fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
                         </span>
                       ) : (
                         <span class="flex-shrink-0 w-4 h-4 rounded-full bg-gray-100 flex items-center justify-center">
@@ -386,8 +386,8 @@ import CompareTable from '../components/CompareTable.astro';
             </div>
           ))}
         </div>
-        <p class="text-center text-sm text-gray-600 mt-10">Agency or need more than Pro Plus? <a href="/request-demo/" class="font-semibold text-[#943ff0] hover:underline">Talk to us</a> about many client websites and custom terms.</p>
-        <p class="text-center text-xs text-gray-500 mt-2">Payments are processed securely by Razorpay. Indian customers are billed in rupees.</p>
+        <p class="text-center text-sm text-pulse-ink/70 mt-10">Agency or need more than Pro Plus? <a href="/request-demo/" class="font-semibold text-pulse-cobalt hover:underline">Talk to us</a> about many client websites and custom terms.</p>
+        <p class="text-center text-xs text-pulse-ink/70 mt-2">Payments are processed securely by Razorpay. Indian customers are billed in rupees.</p>
       </div>
     </section>
     <script is:inline>
@@ -396,7 +396,7 @@ import CompareTable from '../components/CompareTable.astro';
         var tz = ''; try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
         function set(cur) {
           document.querySelectorAll('[data-usd]').forEach(function (el) { el.textContent = el.getAttribute('data-' + cur); });
-          document.querySelectorAll('.cur-btn').forEach(function (b) { var on = b.getAttribute('data-cur') === cur; b.classList.toggle('bg-[#943ff0]', on); b.classList.toggle('text-white', on); b.setAttribute('aria-pressed', on); });
+          document.querySelectorAll('.cur-btn').forEach(function (b) { var on = b.getAttribute('data-cur') === cur; b.classList.toggle('bg-pulse-cobalt', on); b.classList.toggle('text-white', on); b.setAttribute('aria-pressed', on); });
         }
         document.querySelectorAll('.cur-btn').forEach(function (b) { b.addEventListener('click', function () { set(b.getAttribute('data-cur')); }); });
         set(/^Asia\/(Kolkata|Calcutta)$/.test(tz) ? 'inr' : 'usd');
@@ -407,16 +407,16 @@ import CompareTable from '../components/CompareTable.astro';
     <section class="py-14 bg-white">
       <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="rounded-2xl border border-gray-200 p-6 sm:p-8">
-          <h2 class="text-2xl font-extrabold text-[#29294c] mb-2">Which plan fits your traffic?</h2>
-          <p class="text-sm text-gray-600 mb-5">Page views per month on the pages where you'll run tests or popups (not your whole site).</p>
+          <h2 class="text-2xl font-extrabold text-pulse-ink mb-2">Which plan fits your traffic?</h2>
+          <p class="text-sm text-pulse-ink/70 mb-5">Page views per month on the pages where you'll run tests or popups (not your whole site).</p>
           <div class="flex flex-wrap items-center gap-3">
             <input id="pv" type="number" min="0" step="500" value="3000" inputmode="numeric"
                    class="w-40 rounded-xl border border-gray-300 px-4 py-2.5 text-base" aria-label="Page views per month" />
-            <span class="text-sm text-gray-500">page views / month</span>
+            <span class="text-sm text-pulse-ink/70">page views / month</span>
           </div>
-          <p id="pv-out" class="mt-5 text-base text-gray-800" aria-live="polite"></p>
-          <p class="mt-2 text-xs text-gray-500">Rough guide: about 2 events per page view. Over the limit your site keeps working; we just stop recording until next month.</p>
-          <p class="mt-4 text-sm text-gray-600">Have a founder or promo code? Sign up free, then redeem it in <strong>Settings → Billing</strong>.</p>
+          <p id="pv-out" class="mt-5 text-base text-pulse-ink" aria-live="polite"></p>
+          <p class="mt-2 text-xs text-pulse-ink/70">Rough guide: about 2 events per page view. Over the limit your site keeps working; we just stop recording until next month.</p>
+          <p class="mt-4 text-sm text-pulse-ink/70">Have a founder or promo code? Sign up free, then redeem it in <strong>Settings → Billing</strong>.</p>
         </div>
       </div>
     </section>
@@ -436,17 +436,17 @@ import CompareTable from '../components/CompareTable.astro';
     <section class="py-20 bg-white">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center mb-14">
-          <h2 class="text-3xl sm:text-4xl font-extrabold text-[#29294c] mb-3">What you can do on each plan</h2>
-          <p class="text-gray-500 max-w-xl mx-auto">Pick the right fit for your team size and testing goals.</p>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-pulse-ink mb-3">What you can do on each plan</h2>
+          <p class="text-pulse-ink/70 max-w-xl mx-auto">Pick the right fit for your team size and testing goals.</p>
         </div>
 
         <!-- Visual plan cards with use-cases -->
         <div class="grid md:grid-cols-3 gap-8 mb-16">
           <!-- Free use case -->
-          <div class="rounded-2xl bg-gray-50 border border-gray-100 p-7">
-            <div class="text-xs font-bold uppercase tracking-widest text-gray-600 mb-3">Free plan · Best for</div>
-            <h3 class="text-lg font-extrabold text-[#29294c] mb-4">Solo founders & personal projects</h3>
-            <ul class="space-y-3 text-sm text-gray-600">
+          <div class="rounded-2xl bg-pulse-ice border border-gray-100 p-7">
+            <div class="text-xs font-bold uppercase tracking-widest text-pulse-ink/70 mb-3">Free plan · Best for</div>
+            <h3 class="text-lg font-extrabold text-pulse-ink mb-4">Solo founders & personal projects</h3>
+            <ul class="space-y-3 text-sm text-pulse-ink/70">
               {['Test a landing page headline with A/B', 'Add an exit-intent popup to capture leads', 'Embed a lead form (up to 3 fields, 1K submissions)', 'Track click behaviour with a free heatmap'].map(u => (
                 <li class="flex items-start gap-2">
                   <span class="text-base">→</span> {u}
@@ -457,74 +457,74 @@ import CompareTable from '../components/CompareTable.astro';
             <div class="mt-6 rounded-xl bg-white border border-gray-200 p-4">
               <div class="flex items-center gap-2 mb-3">
                 <div class="w-2 h-2 rounded-full bg-green-400"></div>
-                <span class="text-xs text-gray-500 font-mono">1 experiment running</span>
+                <span class="text-xs text-pulse-ink/70 font-mono">1 experiment running</span>
               </div>
               <div class="space-y-1.5">
                 <div class="h-2 bg-gray-200 rounded w-full"></div>
                 <div class="h-2 bg-gray-200 rounded w-3/4"></div>
                 <div class="h-6 rounded bg-gray-100 mt-2 flex items-center px-2">
                   <div class="h-1.5 bg-green-300 rounded" style="width:38%"></div>
-                  <span class="text-xs text-gray-600 ml-auto">Basic</span>
+                  <span class="text-xs text-pulse-ink/70 ml-auto">Basic</span>
                 </div>
               </div>
             </div>
           </div>
 
           <!-- Pro use case -->
-          <div class="rounded-2xl border-2 border-[#943ff0] bg-purple-50/30 p-7">
-            <div class="text-xs font-bold uppercase tracking-widest text-[#943ff0] mb-3">Pro · $20/mo · Best for</div>
-            <h3 class="text-lg font-extrabold text-[#29294c] mb-4">Marketing teams & growing SaaS</h3>
-            <ul class="space-y-3 text-sm text-gray-600">
+          <div class="rounded-2xl border-2 border-pulse-cobalt bg-pulse-cobalt/5 p-7">
+            <div class="text-xs font-bold uppercase tracking-widest text-pulse-cobalt mb-3">Pro · $20/mo · Best for</div>
+            <h3 class="text-lg font-extrabold text-pulse-ink mb-4">Marketing teams & growing SaaS</h3>
+            <ul class="space-y-3 text-sm text-pulse-ink/70">
               {['Run 20 simultaneous experiments across 5 sites', 'Unlimited form fields + 10K submissions per form', 'Multi-step forms, CAPTCHA, webhooks', 'Heatmaps, audience targeting, scheduled tests', 'Redirect URL tests & banner templates', 'Export & share reports with stakeholders'].map(u => (
                 <li class="flex items-start gap-2">
-                  <span class="text-[#943ff0]">→</span> {u}
+                  <span class="text-pulse-cobalt">→</span> {u}
                 </li>
               ))}
             </ul>
             <!-- Mini mockup -->
-            <div class="mt-6 rounded-xl bg-white border border-purple-100 p-4">
+            <div class="mt-6 rounded-xl bg-white border border-pulse-cobalt/15 p-4">
               <div class="flex items-center justify-between mb-3">
-                <span class="text-xs text-gray-500 font-mono">20 experiments</span>
-                <span class="text-xs bg-purple-100 text-[#943ff0] font-semibold px-2 py-0.5 rounded-full">Full reports</span>
+                <span class="text-xs text-pulse-ink/70 font-mono">20 experiments</span>
+                <span class="text-xs bg-pulse-cobalt/10 text-pulse-cobalt font-semibold px-2 py-0.5 rounded-full">Full reports</span>
               </div>
               <div class="space-y-1.5">
                 <div class="flex items-center gap-2">
-                  <div class="h-2 bg-[#943ff0] rounded flex-1" style="width:68%"></div>
-                  <span class="text-xs text-gray-600">68% CR ↑</span>
+                  <div class="h-2 bg-pulse-cobalt rounded flex-1" style="width:68%"></div>
+                  <span class="text-xs text-pulse-ink/70">68% CR ↑</span>
                 </div>
-                <div class="h-2 bg-purple-200 rounded w-full"></div>
-                <div class="h-6 rounded bg-purple-50 mt-2 flex items-center px-2 gap-1">
-                  <span class="text-xs text-[#943ff0] font-semibold">🏆 Winner declared</span>
+                <div class="h-2 bg-pulse-cobalt/20 rounded w-full"></div>
+                <div class="h-6 rounded bg-pulse-ice mt-2 flex items-center px-2 gap-1">
+                  <span class="text-xs text-pulse-cobalt font-semibold">🏆 Winner declared</span>
                 </div>
               </div>
             </div>
           </div>
 
           <!-- Pro Plus use case -->
-          <div class="rounded-2xl bg-orange-50/30 border border-orange-100 p-7">
-            <div class="text-xs font-bold uppercase tracking-widest text-[#f15162] mb-3">Pro Plus · $99/mo · Best for</div>
-            <h3 class="text-lg font-extrabold text-[#29294c] mb-4">Agencies & high-traffic businesses</h3>
-            <ul class="space-y-3 text-sm text-gray-600">
+          <div class="rounded-2xl bg-pulse-signal/5 border border-pulse-signal/20 p-7">
+            <div class="text-xs font-bold uppercase tracking-widest text-pulse-ink mb-3">Pro Plus · $99/mo · Best for</div>
+            <h3 class="text-lg font-extrabold text-pulse-ink mb-4">Agencies & high-traffic businesses</h3>
+            <ul class="space-y-3 text-sm text-pulse-ink/70">
               {['Unlimited everything — no caps', 'AI auto-optimization shifts traffic to winners', 'AI experiment planner suggests what to test', 'AI variant generation — coming soon', 'Manage unlimited client websites', 'Priority support'].map(u => (
                 <li class="flex items-start gap-2">
-                  <span class="text-[#f15162]">→</span> {u}
+                  <span class="text-pulse-ink">→</span> {u}
                 </li>
               ))}
             </ul>
             <!-- Mini mockup -->
-            <div class="mt-6 rounded-xl bg-white border border-orange-100 p-4">
+            <div class="mt-6 rounded-xl bg-white border border-pulse-signal/20 p-4">
               <div class="flex items-center justify-between mb-3">
-                <span class="text-xs text-gray-500 font-mono">∞ experiments</span>
-                <span class="text-xs bg-orange-100 text-[#f15162] font-semibold px-2 py-0.5 rounded-full">✨ AI active</span>
+                <span class="text-xs text-pulse-ink/70 font-mono">∞ experiments</span>
+                <span class="text-xs bg-pulse-signal/15 text-pulse-ink font-semibold px-2 py-0.5 rounded-full">✨ AI active</span>
               </div>
               <div class="space-y-1.5">
                 <div class="flex items-center gap-2">
-                  <div class="h-2 rounded flex-1" style="background:linear-gradient(to right,#f15162,#f4705a);width:85%"></div>
-                  <span class="text-xs text-gray-600">Auto-optimized</span>
+                  <div class="h-2 rounded flex-1" style="background:linear-gradient(to right,#FF7E42,#FFB343);width:85%"></div>
+                  <span class="text-xs text-pulse-ink/70">Auto-optimized</span>
                 </div>
-                <div class="h-2 bg-orange-200 rounded w-full"></div>
-                <div class="h-6 rounded bg-orange-50 mt-2 flex items-center px-2 gap-1">
-                  <span class="text-xs text-[#f15162] font-semibold">🤖 AI suggested 3 new tests</span>
+                <div class="h-2 bg-pulse-signal/20 rounded w-full"></div>
+                <div class="h-6 rounded bg-pulse-signal/5 mt-2 flex items-center px-2 gap-1">
+                  <span class="text-xs text-pulse-ink font-semibold">🤖 AI suggested 3 new tests</span>
                 </div>
               </div>
             </div>
@@ -533,31 +533,31 @@ import CompareTable from '../components/CompareTable.astro';
 
         <!-- Full comparison table -->
         <div class="rounded-2xl border border-gray-100 shadow-sm overflow-hidden">
-          <div class="px-8 py-5 border-b border-gray-100 bg-gray-50/50 flex items-center justify-between">
-            <h3 class="text-lg font-bold text-[#29294c]">Full feature comparison</h3>
+          <div class="px-8 py-5 border-b border-gray-100 bg-pulse-ice/50 flex items-center justify-between">
+            <h3 class="text-lg font-bold text-pulse-ink">Full feature comparison</h3>
             <div class="hidden md:grid grid-cols-3 gap-4 w-72 text-center">
-              <span class="text-sm font-bold text-gray-500">Free</span>
-              <span class="text-sm font-bold text-[#943ff0] bg-violet-100 px-3 py-1 rounded-lg">Pro ⭐</span>
-              <span class="text-sm font-bold text-[#f15162]">Pro Plus</span>
+              <span class="text-sm font-bold text-pulse-ink/70">Free</span>
+              <span class="text-sm font-bold text-pulse-cobalt bg-pulse-cobalt/15 px-3 py-1 rounded-lg">Pro ⭐</span>
+              <span class="text-sm font-bold text-pulse-ink">Pro Plus</span>
             </div>
           </div>
           <div class="overflow-x-auto">
             <table class="w-full text-sm">
               <thead class="md:hidden">
-                <tr class="border-b border-gray-100 bg-gray-50">
-                  <th class="text-left px-6 py-3 text-xs font-semibold text-gray-500">Feature</th>
-                  <th class="text-center px-3 py-3 text-xs font-bold text-gray-500">Free</th>
-                  <th class="text-center px-3 py-3 text-xs font-bold text-[#943ff0] bg-violet-50">Pro ⭐</th>
-                  <th class="text-center px-3 py-3 text-xs font-bold text-[#f15162]">Pro+</th>
+                <tr class="border-b border-gray-100 bg-pulse-ice">
+                  <th class="text-left px-6 py-3 text-xs font-semibold text-pulse-ink/70">Feature</th>
+                  <th class="text-center px-3 py-3 text-xs font-bold text-pulse-ink/70">Free</th>
+                  <th class="text-center px-3 py-3 text-xs font-bold text-pulse-cobalt bg-pulse-cobalt/5">Pro ⭐</th>
+                  <th class="text-center px-3 py-3 text-xs font-bold text-pulse-ink">Pro+</th>
                 </tr>
               </thead>
               <tbody class="divide-y divide-gray-50">
                 {comparison.map((row, i) => (
-                  <tr class={i % 2 === 0 ? 'bg-white' : 'bg-gray-50/40'}>
-                    <td class="px-6 md:px-8 py-3.5 font-medium text-gray-700">{row.feature}</td>
-                    <td class="text-center px-4 py-3.5 text-gray-500">{row.free}</td>
-                    <td class="text-center px-4 py-3.5 font-medium text-[#943ff0] bg-violet-50 border-x border-violet-100">{row.pro}</td>
-                    <td class="text-center px-4 py-3.5 font-semibold text-[#29294c]">{row.plus}</td>
+                  <tr class={i % 2 === 0 ? 'bg-white' : 'bg-pulse-ice/40'}>
+                    <td class="px-6 md:px-8 py-3.5 font-medium text-pulse-ink/80">{row.feature}</td>
+                    <td class="text-center px-4 py-3.5 text-pulse-ink/70">{row.free}</td>
+                    <td class="text-center px-4 py-3.5 font-medium text-pulse-cobalt bg-pulse-cobalt/5 border-x border-pulse-cobalt/15">{row.pro}</td>
+                    <td class="text-center px-4 py-3.5 font-semibold text-pulse-ink">{row.plus}</td>
                   </tr>
                 ))}
               </tbody>
@@ -568,15 +568,15 @@ import CompareTable from '../components/CompareTable.astro';
     </section>
 
     <!-- AI features spotlight (Pro Plus) -->
-    <section class="py-20 bg-gray-50 border-y border-gray-100">
+    <section class="py-20 bg-pulse-ice border-y border-gray-100">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="grid lg:grid-cols-2 gap-12 items-center">
           <div>
-            <div class="inline-flex items-center gap-2 bg-orange-100 rounded-full px-4 py-1.5 mb-4">
-              <span class="text-xs font-bold text-[#f15162] uppercase tracking-wider">✨ Pro Plus exclusive</span>
+            <div class="inline-flex items-center gap-2 bg-pulse-signal/15 rounded-full px-4 py-1.5 mb-4">
+              <span class="text-xs font-bold text-pulse-ink uppercase tracking-wider">✨ Pro Plus exclusive</span>
             </div>
-            <h2 class="text-3xl sm:text-4xl font-extrabold text-[#29294c] mb-5">
-              AI that optimizes your tests<br/><span style="background:linear-gradient(125deg,#f15162,#f4705a);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">while you sleep</span>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-pulse-ink mb-5">
+              AI that optimizes your tests<br/><span class="text-pulse-cobalt">while you sleep</span>
             </h2>
             <div class="space-y-5">
               {[
@@ -584,11 +584,11 @@ import CompareTable from '../components/CompareTable.astro';
                 { icon: '🧠', title: 'AI Experiment Planner', desc: 'Analyzes your site and tells you what to test next — high-impact pages, under-tested elements, and prioritized recommendations.' },
                 { icon: '✍️', title: 'AI Variant Generation', desc: 'Coming soon — will generate multiple copy and design variations for headlines, CTAs, and descriptions ready to test in one click.' },
               ].map(f => (
-                <div class="flex items-start gap-4 bg-white rounded-xl p-4 border border-orange-50 shadow-sm">
+                <div class="flex items-start gap-4 bg-white rounded-xl p-4 border border-pulse-signal/10 shadow-sm">
                   <div class="text-2xl flex-shrink-0">{f.icon}</div>
                   <div>
-                    <div class="text-sm font-bold text-[#29294c] mb-1">{f.title}</div>
-                    <div class="text-sm text-gray-500 leading-relaxed">{f.desc}</div>
+                    <div class="text-sm font-bold text-pulse-ink mb-1">{f.title}</div>
+                    <div class="text-sm text-pulse-ink/70 leading-relaxed">{f.desc}</div>
                   </div>
                 </div>
               ))}
@@ -596,36 +596,36 @@ import CompareTable from '../components/CompareTable.astro';
           </div>
           <!-- AI dashboard mockup -->
           <div class="bg-white rounded-2xl border border-gray-100 shadow-lg overflow-hidden">
-            <div class="bg-gradient-to-r from-[#f15162] to-[#f4705a] px-5 py-3 flex items-center gap-3">
+            <div class="bg-gradient-to-r from-[#FF7E42] to-[#FFB343] px-5 py-3 flex items-center gap-3">
               <div class="flex gap-1.5"><div class="w-2.5 h-2.5 rounded-full bg-white/40"></div><div class="w-2.5 h-2.5 rounded-full bg-white/40"></div><div class="w-2.5 h-2.5 rounded-full bg-white/40"></div></div>
-              <span class="text-white text-xs font-semibold">AI Optimization Dashboard</span>
+              <span class="text-pulse-ink text-xs font-semibold">AI Optimization Dashboard</span>
             </div>
             <div class="p-5 space-y-4">
-              <div class="bg-orange-50 rounded-xl p-4 border border-orange-100">
-                <div class="text-xs font-bold text-[#f15162] mb-2">🤖 Auto-Optimizer active</div>
+              <div class="bg-pulse-signal/5 rounded-xl p-4 border border-pulse-signal/20">
+                <div class="text-xs font-bold text-pulse-ink mb-2">🤖 Auto-Optimizer active</div>
                 <div class="space-y-2">
                   <div class="flex items-center justify-between text-xs">
-                    <span class="text-gray-500">Control</span>
-                    <span class="text-gray-600">30% traffic</span>
+                    <span class="text-pulse-ink/70">Control</span>
+                    <span class="text-pulse-ink/70">30% traffic</span>
                   </div>
                   <div class="w-full bg-gray-100 rounded-full h-2"><div class="h-2 rounded-full bg-gray-300" style="width:30%"></div></div>
                   <div class="flex items-center justify-between text-xs">
-                    <span class="text-[#f15162] font-semibold">Variant A 🏆</span>
-                    <span class="text-[#f15162] font-semibold">70% traffic</span>
+                    <span class="text-pulse-ink font-semibold">Variant A 🏆</span>
+                    <span class="text-pulse-ink font-semibold">70% traffic</span>
                   </div>
-                  <div class="w-full bg-gray-100 rounded-full h-2"><div class="h-2 rounded-full bg-gradient-to-r from-[#f15162] to-[#f4705a]" style="width:70%"></div></div>
+                  <div class="w-full bg-gray-100 rounded-full h-2"><div class="h-2 rounded-full bg-gradient-to-r from-[#FF7E42] to-[#FFB343]" style="width:70%"></div></div>
                 </div>
               </div>
-              <div class="bg-purple-50 rounded-xl p-4 border border-purple-100">
-                <div class="text-xs font-bold text-[#943ff0] mb-2">🧠 AI Planner suggests</div>
-                <ul class="space-y-1.5 text-xs text-gray-600">
-                  <li class="flex items-center gap-2"><span class="text-[#943ff0]">●</span> Test pricing page CTA (High impact)</li>
-                  <li class="flex items-center gap-2"><span class="text-orange-400">●</span> Test hero headline (Medium impact)</li>
+              <div class="bg-pulse-ice rounded-xl p-4 border border-pulse-cobalt/15">
+                <div class="text-xs font-bold text-pulse-cobalt mb-2">🧠 AI Planner suggests</div>
+                <ul class="space-y-1.5 text-xs text-pulse-ink/70">
+                  <li class="flex items-center gap-2"><span class="text-pulse-cobalt">●</span> Test pricing page CTA (High impact)</li>
+                  <li class="flex items-center gap-2"><span class="text-pulse-signal">●</span> Test hero headline (Medium impact)</li>
                   <li class="flex items-center gap-2"><span class="text-blue-400">●</span> Test checkout flow (Medium impact)</li>
                 </ul>
               </div>
-              <div class="bg-gray-50 rounded-xl p-4 border border-gray-100">
-                <div class="text-xs font-bold text-gray-600 mb-2">✍️ AI variants <span class="font-normal text-gray-400">(coming soon)</span></div>
+              <div class="bg-pulse-ice rounded-xl p-4 border border-gray-100">
+                <div class="text-xs font-bold text-pulse-ink/70 mb-2">✍️ AI variants <span class="font-normal text-gray-400">(coming soon)</span></div>
                 <div class="space-y-2 text-xs">
                   <div class="bg-white rounded-lg px-3 py-2 border border-gray-200">"Start your free A/B test today"</div>
                   <div class="bg-white rounded-lg px-3 py-2 border border-gray-200">"Double your conversions with data"</div>
@@ -644,19 +644,19 @@ import CompareTable from '../components/CompareTable.astro';
     <section class="py-20 bg-white">
       <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center mb-12">
-          <h2 class="text-3xl font-extrabold text-[#29294c] mb-3">Frequently asked questions</h2>
-          <p class="text-gray-500">Still have questions? <a href="mailto:support@pulsecro.com" class="text-[#943ff0] hover:underline">Email our team</a>.</p>
+          <h2 class="text-3xl font-extrabold text-pulse-ink mb-3">Frequently asked questions</h2>
+          <p class="text-pulse-ink/70">Still have questions? <a href="mailto:support@pulsecro.com" class="text-pulse-cobalt hover:underline">Email our team</a>.</p>
         </div>
         <div class="space-y-3">
           {faqItems.map(item => (
-            <details class="group bg-gray-50 border border-gray-100 rounded-xl overflow-hidden">
-              <summary class="flex items-center justify-between px-6 py-4 cursor-pointer text-sm font-semibold text-[#29294c] list-none">
+            <details class="group bg-pulse-ice border border-gray-100 rounded-xl overflow-hidden">
+              <summary class="flex items-center justify-between px-6 py-4 cursor-pointer text-sm font-semibold text-pulse-ink list-none">
                 {item.q}
-                <svg aria-hidden="true" class="w-5 h-5 text-gray-600 group-open:rotate-180 transition-transform flex-shrink-0 ml-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <svg aria-hidden="true" class="w-5 h-5 text-pulse-ink/70 group-open:rotate-180 transition-transform flex-shrink-0 ml-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
                 </svg>
               </summary>
-              <div class="px-6 pb-5 text-sm text-gray-600 leading-relaxed border-t border-gray-100 pt-4">{item.a}</div>
+              <div class="px-6 pb-5 text-sm text-pulse-ink/70 leading-relaxed border-t border-gray-100 pt-4">{item.a}</div>
             </details>
           ))}
         </div>

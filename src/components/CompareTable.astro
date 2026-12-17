@@ -16,15 +16,15 @@ const rows = [
 ---
 <section id="compare" class="py-16 bg-white">
   <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-    <h2 class="text-3xl font-extrabold text-[#29294c] mb-2 text-center">PulseCRO vs VWO, Hotjar, OptinMonster</h2>
-    <p class="text-center text-gray-600 mb-8">One tool instead of two or three. Prices checked on {CHECKED}; click a name for that vendor's current pricing.</p>
+    <h2 class="text-3xl font-extrabold text-pulse-ink mb-2 text-center">PulseCRO vs VWO, Hotjar, OptinMonster</h2>
+    <p class="text-center text-pulse-ink/70 mb-8">One tool instead of two or three. Prices checked on {CHECKED}; click a name for that vendor's current pricing.</p>
     <div class="overflow-x-auto">
       <table class="w-full min-w-[640px] text-sm border-collapse">
         <thead>
           <tr class="border-b border-gray-200">
-            <th class="text-left py-3 pr-4 font-semibold text-gray-500"></th>
+            <th class="text-left py-3 pr-4 font-semibold text-pulse-ink/70"></th>
             {cols.map((c, i) => (
-              <th class={`text-left py-3 px-3 font-bold ${i === 0 ? 'text-[#943ff0]' : 'text-[#29294c]'}`}>
+              <th class={`text-left py-3 px-3 font-bold ${i === 0 ? 'text-pulse-cobalt' : 'text-pulse-ink'}`}>
                 <a href={c.href} class="hover:underline" {...(i ? { target: '_blank', rel: 'noopener nofollow' } : {})}>{c.name}</a>
               </th>
             ))}
@@ -33,17 +33,17 @@ const rows = [
         <tbody>
           {rows.map(r => (
             <tr class="border-b border-gray-100">
-              <td class="py-3 pr-4 text-gray-700 font-medium">{r.label}</td>
-              {r.v.map((x, i) => <td class={`py-3 px-3 ${x === '✓' ? 'text-green-700 font-bold' : 'text-gray-500'} ${i === 0 ? 'bg-violet-50' : ''}`}>{x}</td>)}
+              <td class="py-3 pr-4 text-pulse-ink/80 font-medium">{r.label}</td>
+              {r.v.map((x, i) => <td class={`py-3 px-3 ${x === '✓' ? 'text-pulse-cobalt font-bold' : 'text-pulse-ink/70'} ${i === 0 ? 'bg-pulse-cobalt/5' : ''}`}>{x}</td>)}
             </tr>
           ))}
           <tr>
-            <td class="py-3 pr-4 text-gray-700 font-medium">Starting price</td>
-            {cols.map((c, i) => <td class={`py-3 px-3 text-gray-700 ${i === 0 ? 'bg-violet-50 font-semibold' : ''}`}>{c.price}</td>)}
+            <td class="py-3 pr-4 text-pulse-ink/80 font-medium">Starting price</td>
+            {cols.map((c, i) => <td class={`py-3 px-3 text-pulse-ink/80 ${i === 0 ? 'bg-pulse-cobalt/5 font-semibold' : ''}`}>{c.price}</td>)}
           </tr>
         </tbody>
       </table>
     </div>
-    <p class="text-xs text-gray-500 mt-4">Competitor prices and features change; check their pages before you buy. VWO's own pricing is shown after sign-up or by sales. Compare <a href="/plans-and-pricing/" class="underline">PulseCRO plans and pricing</a>.</p>
+    <p class="text-xs text-pulse-ink/70 mt-4">Competitor prices and features change; check their pages before you buy. VWO's own pricing is shown after sign-up or by sales. Compare <a href="/plans-and-pricing/" class="underline">PulseCRO plans and pricing</a>.</p>
   </div>
 </section>
