@@ -1,234 +1,584 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import Navbar from '../components/Navbar.astro';
-import Hero from '../components/Hero.astro';
-import TryPreview from '../components/TryPreview.astro';
-import ProductsSection from '../components/ProductsSection.astro';
-import IntegrationsSection from '../components/IntegrationsSection.astro';
-import CTASection from '../components/CTASection.astro';
-import PricingFaqSection from '../components/PricingFaqSection.astro';
-import FirstWeekSection from '../components/FirstWeekSection.astro';
-import ProblemSection from '../components/ProblemSection.astro';
-import FourJobs from '../components/FourJobs.astro';
-import AiAndSecurity from '../components/AiAndSecurity.astro';
-import { faqs } from '../data/home-faq';
 import Footer from '../components/Footer.astro';
+import { faqs } from '../data/home-faq';
+
+const signup = 'https://app.pulsecro.com/auth/sign-up';
+
+const problems = [
+  {
+    title: 'You can see the drop-off, but not the reason',
+    text: 'Analytics tells you visitors left. It doesn’t show which button they missed, which section they ignored, or where they stopped scrolling.',
+  },
+  {
+    title: 'Every small change waits for a developer',
+    text: 'A new headline, offer or lead form becomes another task in the queue when all you want to do is improve the page.',
+  },
+  {
+    title: 'The tools meant to help feel built for someone else',
+    text: 'Enterprise experimentation platforms add complexity. Separate heatmap, popup and testing tools add more dashboards and subscriptions.',
+  },
+];
+
+const firstWeek = [
+  {
+    day: 'Day 1',
+    title: 'Start a heatmap',
+    text: 'Install PulseCRO once and choose your most important page. Start collecting clicks and scroll depth alongside your other work.',
+  },
+  {
+    day: 'Day 2',
+    title: 'Catch leaving visitors',
+    text: 'Choose a popup template, write one relevant offer and publish it. Your heatmap and popup can run together on the free plan.',
+  },
+  {
+    day: 'Days 3–6',
+    title: 'Look for friction',
+    text: 'Find the buttons people miss, the elements they click by mistake and the content they never reach. Fix the obvious problems first.',
+  },
+  {
+    day: 'Day 7',
+    title: 'Decide what to test',
+    text: 'Choose one meaningful change, one conversion goal and one hypothesis. When your traffic is ready, let an A/B test evaluate it.',
+  },
+];
+
+const resources = [
+  {
+    title: 'Free Heatmap Setup',
+    text: 'Get the exact steps to start a click and scroll heatmap on your most important page.',
+    href: '/tools/free-heatmap/',
+  },
+  {
+    title: 'A/B Testing Calculators',
+    text: 'Estimate your required sample, test duration, statistical significance and potential revenue uplift.',
+    href: '/tools/',
+  },
+  {
+    title: 'Popup Templates and Copy Generator',
+    text: 'Start with a practical template and generate headline, button and supporting-copy ideas.',
+    href: '/templates/',
+  },
+  {
+    title: 'Landing Page Grader',
+    text: 'Check your page against 12 conversion essentials and see what to fix next.',
+    href: '/tools/landing-page-grader/',
+  },
+];
+
+const plans = [
+  {
+    name: 'Free',
+    price: '$0',
+    suffix: 'forever',
+    description: 'For your first conversion improvements.',
+    features: ['1 website', '1 live experience plus 1 heatmap', '10,000 events per month', 'Visual A/B testing, heatmaps and basic forms'],
+    cta: 'Start free',
+    href: signup,
+    featured: false,
+  },
+  {
+    name: 'Pro',
+    price: '$20',
+    suffix: 'per month',
+    description: 'For businesses ready to run more campaigns and tests.',
+    features: ['5 websites', '20 live experiences plus 1 heatmap', '200,000 events per month', 'Redirect tests, targeting and shareable reports'],
+    cta: 'Try Pro free for 14 days',
+    href: signup,
+    featured: true,
+  },
+  {
+    name: 'Pro Plus',
+    price: '$99',
+    suffix: 'per month',
+    description: 'For teams that want unlimited usage and AI assistance.',
+    features: ['Unlimited websites and experiences', 'Unlimited events and heatmap clicks', 'AI experiment planner', 'AI auto-optimization and priority support'],
+    cta: 'See Pro Plus',
+    href: '/plans-and-pricing/',
+    featured: false,
+  },
+];
+
+const goodFit = [
+  'You want to improve a marketing website or online store.',
+  'You need visual, client-side A/B testing.',
+  'You want heatmaps, lead capture and testing in one product.',
+  'You prefer transparent self-service pricing.',
+  'You don’t have a developer available for every page change.',
+];
+
+const notFit = [
+  'Server-side experiments or feature flags.',
+  'Session recordings.',
+  'Mobile-app experimentation.',
+  'SAML single sign-on or a guaranteed uptime SLA.',
+];
 
 const speakableSchema = {
-  "@context": "https://schema.org",
-  "@type": "WebPage",
-  "name": "PulseCRO — No-code CRO Platform",
-  "url": "https://pulsecro.com/",
-  "speakable": {
-    "@type": "SpeakableSpecification",
-    "cssSelector": ["h1", "h2", ".speakable"]
-  }
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  name: 'PulseCRO: CRO for small businesses',
+  url: 'https://pulsecro.com/',
+  speakable: {
+    '@type': 'SpeakableSpecification',
+    cssSelector: ['h1', 'h2', '.speakable'],
+  },
 };
 
 const softwareSchema = {
-  "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
-  "name": "PulseCRO",
-  "applicationCategory": "BusinessApplication",
-  "operatingSystem": "Web",
-  "url": "https://pulsecro.com",
-  "description": "No-code conversion rate optimization (CRO) platform. Run A/B tests, deploy exit-intent popups, capture leads with inline forms, and track clicks with heatmaps — all on any website without touching your code.",
-  "screenshot": "https://pulsecro.com/og-image.jpg",
-  "featureList": [
-    "Visual point-and-click editor",
-    "A/B and multivariate testing",
-    "Redirect URL tests",
-    "Exit-intent popups (free on all plans)",
-    "Inline lead capture forms with analytics",
-    "Multi-step forms with progress indicator",
-    "Form field completion analytics",
-    "GDPR consent fields",
-    "Webhooks and email notifications on form submit",
-    "Standalone heatmaps (free on all plans)",
-    "Heatmap overlay on A/B test results",
-    "Banner templates",
-    "Audience targeting rules",
-    "Scheduled experiments",
-    "Funnel analysis",
-    "Share and export reports",
-    "AI experiment planner",
-    "AI auto-optimization",
-    "Anti-flicker snippet"
+  '@context': 'https://schema.org',
+  '@type': 'SoftwareApplication',
+  name: 'PulseCRO',
+  applicationCategory: 'BusinessApplication',
+  operatingSystem: 'Web',
+  url: 'https://pulsecro.com',
+  description: 'No-code conversion rate optimization for small businesses. Use heatmaps, visual A/B tests, popups and lead forms to turn more existing traffic into leads and sales.',
+  screenshot: 'https://pulsecro.com/images/app/ab-report.webp',
+  featureList: [
+    'Visual point-and-click editor',
+    'A/B testing',
+    'Redirect URL tests',
+    'Exit-intent popups',
+    'Inline lead capture forms with analytics',
+    'Multi-step forms',
+    'Click and scroll heatmaps',
+    'Audience targeting rules',
+    'Funnel analysis',
+    'Share and export reports',
+    'AI experiment planner',
+    'AI auto-optimization',
+    'Anti-flicker snippet',
   ],
-  "offers": [
+  offers: [
     {
-      "@type": "Offer",
-      "name": "Free",
-      "price": "0",
-      "priceCurrency": "USD",
-      "description": "1 website, 1 live experiment + 1 heatmap, 10,000 events/month"
+      '@type': 'Offer',
+      name: 'Free',
+      price: '0',
+      priceCurrency: 'USD',
+      description: '1 website, 1 live experience + 1 heatmap, 10,000 events/month',
     },
     {
-      "@type": "Offer",
-      "name": "Pro",
-      "price": "20",
-      "priceCurrency": "USD",
-      "billingIncrement": "monthly",
-      "description": "5 workspaces, 5 websites, 20 live experiments + 1 heatmap, 200,000 events/month, 14-day free trial"
+      '@type': 'Offer',
+      name: 'Pro',
+      price: '20',
+      priceCurrency: 'USD',
+      billingIncrement: 'monthly',
+      description: '5 websites, 20 live experiences + 1 heatmap, 200,000 events/month, 14-day free trial',
     },
     {
-      "@type": "Offer",
-      "name": "Pro Plus",
-      "price": "99",
-      "priceCurrency": "USD",
-      "billingIncrement": "monthly",
-      "description": "Unlimited everything plus AI features: auto-optimization and experiment planner."
-    }
-  ]
+      '@type': 'Offer',
+      name: 'Pro Plus',
+      price: '99',
+      priceCurrency: 'USD',
+      billingIncrement: 'monthly',
+      description: 'Unlimited usage plus AI auto-optimization and experiment planner.',
+    },
+  ],
 };
+
 const faqSchema = {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": faqs.map(f => ({ "@type": "Question", "name": f.q, "acceptedAnswer": { "@type": "Answer", "text": f.a } })),
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((faq) => ({
+    '@type': 'Question',
+    name: faq.q,
+    acceptedAnswer: { '@type': 'Answer', text: faq.a },
+  })),
 };
 ---
 
 <Layout
-  title="Heatmaps, Popups & A/B Testing, No Code"
-  description="PulseCRO is the all-in-one CRO platform. Run A/B tests, deploy exit-intent popups, capture leads with inline forms, and track behavior with heatmaps — all without code. Free plan includes heatmaps and popups."
+  title="CRO for Small Businesses: Heatmaps & A/B Tests"
+  description="Turn more visitors into leads and sales with heatmaps, A/B testing, popups and lead forms. No developer needed. Start free with no credit card required."
   canonicalPath="/"
   structuredData={[softwareSchema, speakableSchema, faqSchema]}
 >
   <Navbar />
   <main id="main-content">
-    <Hero />
-    <TryPreview />
-    <ProblemSection />
+    <section class="bg-pulse-ice overflow-hidden">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20 lg:py-24">
+        <div class="grid lg:grid-cols-[0.92fr_1.08fr] gap-12 lg:gap-14 items-center">
+          <div class="max-w-2xl">
+            <h1 class="text-4xl sm:text-5xl lg:text-[64px] lg:leading-[1.02] font-extrabold tracking-[-0.035em] text-pulse-ink text-balance">
+              Turn more of your existing traffic into leads and sales.
+            </h1>
+            <p class="mt-6 text-lg sm:text-xl text-pulse-ink/70 leading-relaxed max-w-xl">
+              PulseCRO shows you where visitors get stuck and lets you fix it yourself. No developer required. Launch a heatmap or popup today, then A/B test your changes when your traffic is ready.
+            </p>
+            <div class="mt-8 flex flex-col sm:flex-row gap-3">
+              <a href={signup} class="inline-flex items-center justify-center px-7 py-3.5 rounded-xl bg-pulse-signal text-pulse-ink font-semibold shadow-lg shadow-pulse-signal/20 hover:bg-pulse-amber transition-colors">
+                Start free
+              </a>
+              <a href="/demo-report/" class="inline-flex items-center justify-center px-7 py-3.5 rounded-xl bg-white text-pulse-ink font-semibold border border-gray-300 hover:border-pulse-cobalt transition-colors">
+                See an example report
+              </a>
+            </div>
+            <ul class="mt-6 flex flex-wrap gap-x-5 gap-y-2 text-sm text-pulse-ink/70">
+              {['Free forever plan', 'No credit card', 'One simple installation'].map((item) => (
+                <li class="flex items-center gap-2">
+                  <svg aria-hidden="true" class="w-4 h-4 text-pulse-cobalt" fill="none" viewBox="0 0 20 20" stroke="currentColor" stroke-width="2"><path d="m4 10 4 4 8-8"/></svg>
+                  {item}
+                </li>
+              ))}
+            </ul>
+          </div>
 
-    <!-- How it works -->
-    <section id="how-it-works" class="py-20 lg:py-28 bg-brand-navy text-white scroll-mt-20">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="text-center mb-14">
-          <div class="inline-flex items-center gap-2 bg-white/10 border border-white/20 rounded-full px-4 py-1.5 mb-4">
-            <span class="text-xs font-semibold text-gray-300 uppercase tracking-wider">How it works</span>
-          </div>
-          <h2 class="text-3xl sm:text-4xl font-extrabold mb-4">
-            Install to <span class="gradient-text">first insight</span> in minutes
-          </h2>
-          <p class="text-gray-300 max-w-xl mx-auto">Three steps. No engineers. No waiting.</p>
-        </div>
-        <div class="grid lg:grid-cols-3 gap-8 lg:gap-6">
-          <!-- Step 1 -->
-          <div class="relative">
-            <div class="bg-white/5 border border-white/10 rounded-2xl p-6 h-full">
-              <div class="w-10 h-10 rounded-xl bg-brand-gradient flex items-center justify-center text-white font-bold text-lg mb-5 shadow-lg">1</div>
-              <h3 class="text-lg font-bold mb-2">Install one snippet</h3>
-              <p class="text-sm text-gray-300 leading-relaxed mb-5">Paste one line of JS into your site's &lt;head&gt; — or use our Google Tag Manager integration. Works on any site.</p>
-              <!-- Code mockup -->
-              <div class="hidden md:block bg-gray-900 rounded-xl p-4 border border-white/10 font-mono text-xs">
-                <div class="text-gray-500 mb-2">{'<!-- Copy yours from the dashboard, paste into <head> -->'}</div>
-                <div><span class="text-blue-400">&lt;script</span></div>
-                <div class="pl-4 text-gray-300">… your one-line snippet …</div>
-                <div><span class="text-blue-400">&gt;</span><span class="text-blue-400">&lt;/script&gt;</span></div>
-                <div class="mt-3 flex items-center gap-2">
-                  <div class="w-2 h-2 rounded-full bg-green-400 animate-pulse"></div>
-                  <span class="text-green-400 text-xs">Connected · Tracking active</span>
+          <div class="relative rounded-2xl bg-pulse-cyan/20 p-4 sm:p-7 lg:p-8 shadow-[0_24px_70px_-32px_rgba(23,37,84,0.5)]">
+            <div class="flex items-center justify-between gap-4 mb-4 text-xs text-pulse-ink">
+              <span class="font-semibold">Experiment report</span>
+              <span class="rounded-full bg-white px-3 py-1 font-medium">Example data</span>
+            </div>
+            <div class="rounded-xl bg-white p-5 sm:p-6 shadow-[0_14px_36px_-18px_rgba(23,37,84,0.35)]">
+              <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-3">
+                <div>
+                  <p class="text-sm font-semibold text-pulse-cobalt">Homepage CTA test</p>
+                  <p class="mt-1 text-2xl font-extrabold tracking-[-0.02em] text-pulse-ink">Variant B is the winner.</p>
                 </div>
+                <span class="inline-flex w-fit items-center gap-1.5 rounded-full bg-pulse-cyan/25 px-3 py-1.5 text-xs font-bold text-pulse-ink">
+                  <svg aria-hidden="true" class="h-3.5 w-3.5" fill="none" viewBox="0 0 20 20" stroke="currentColor" stroke-width="2.2"><path d="m4 10 4 4 8-8"/></svg>
+                  Winner
+                </span>
               </div>
-            </div>
-            <!-- Arrow (hidden on mobile) -->
-            <div class="hidden lg:flex absolute -right-3 top-1/2 -translate-y-1/2 z-10 w-6 h-6 bg-white/10 rounded-full items-center justify-center">
-              <svg class="w-3 h-3 text-gray-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
-            </div>
-          </div>
-          <!-- Step 2 -->
-          <div class="relative">
-            <div class="bg-white/5 border border-white/10 rounded-2xl p-6 h-full">
-              <div class="w-10 h-10 rounded-xl bg-brand-gradient flex items-center justify-center text-white font-bold text-lg mb-5 shadow-lg">2</div>
-              <h3 class="text-lg font-bold mb-2">Build any experiment visually</h3>
-              <p class="text-sm text-gray-300 leading-relaxed mb-5">Click to edit any element for an A/B test, design a popup, build a lead form, or set up a heatmap. No code required — everything updates live.</p>
-              <!-- Editor mockup -->
-              <div class="hidden md:block bg-gray-800 rounded-xl overflow-hidden border border-white/10">
-                <div class="bg-gray-700 px-3 py-2 flex items-center gap-2 text-xs">
-                  <div class="flex gap-1">
-                    <div class="w-2 h-2 rounded-full bg-red-400"></div>
-                    <div class="w-2 h-2 rounded-full bg-yellow-400"></div>
-                    <div class="w-2 h-2 rounded-full bg-green-400"></div>
-                  </div>
-                  <span class="text-gray-300 font-mono text-xs flex-1">yoursite.com</span>
-                  <span class="text-brand-coral text-xs font-semibold">● Editing</span>
-                </div>
-                <div class="p-3">
-                  <div class="bg-white/10 rounded-lg px-2 py-1.5 mb-2 border-2 border-brand-coral/60">
-                    <span class="text-xs text-white font-medium">Get started — it's free!</span>
-                  </div>
-                  <div class="w-3/4 h-1.5 bg-white/10 rounded mb-1.5"></div>
-                  <div class="w-1/2 h-1.5 bg-white/10 rounded mb-3"></div>
-                  <div class="flex gap-2 text-xs">
-                    <div class="bg-brand-coral/80 text-white rounded px-2.5 py-1 text-xs font-medium">Start Free Trial</div>
-                    <div class="border border-white/20 text-gray-300 rounded px-2.5 py-1 text-xs">See Demo</div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="hidden lg:flex absolute -right-3 top-1/2 -translate-y-1/2 z-10 w-6 h-6 bg-white/10 rounded-full items-center justify-center">
-              <svg class="w-3 h-3 text-gray-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+              <table class="mt-6 w-full border-collapse text-left text-sm">
+                <caption class="sr-only">Example A/B test results with Variant B as the winner</caption>
+                <thead>
+                  <tr class="text-xs text-pulse-ink/70">
+                    <th scope="col" class="pb-3 font-medium">Variant</th>
+                    <th scope="col" class="pb-3 text-right font-medium">Conversion rate</th>
+                    <th scope="col" class="pb-3 text-right font-medium">P(Best)</th>
+                  </tr>
+                </thead>
+                <tbody class="text-pulse-ink">
+                  <tr class="border-t border-pulse-ink/10">
+                    <th scope="row" class="py-4 font-medium">Original</th>
+                    <td class="py-4 text-right font-semibold">7.9%</td>
+                    <td class="py-4 text-right">0%</td>
+                  </tr>
+                  <tr class="bg-pulse-cyan/15 font-semibold">
+                    <th scope="row" class="rounded-l-lg px-2 py-4">Variant B <span class="block text-xs font-medium text-pulse-cobalt">+58.2% uplift</span></th>
+                    <td class="py-4 text-right">12.5%</td>
+                    <td class="rounded-r-lg py-4 pl-2 text-right text-pulse-cobalt">100%</td>
+                  </tr>
+                </tbody>
+              </table>
+              <p class="mt-4 border-t border-pulse-ink/10 pt-4 text-xs text-pulse-ink/70">125 vs 79 conversions · 1,000 sessions per variant</p>
             </div>
           </div>
-          <!-- Step 3 -->
-          <div>
-            <div class="bg-white/5 border border-white/10 rounded-2xl p-6 h-full">
-              <div class="w-10 h-10 rounded-xl bg-brand-gradient flex items-center justify-center text-white font-bold text-lg mb-5 shadow-lg">3</div>
-              <h3 class="text-lg font-bold mb-2">Watch results in real time</h3>
-              <p class="text-sm text-gray-300 leading-relaxed mb-5">As visitors arrive, your dashboard fills with conversion data. PulseCRO shows you which variant wins — and when to stop.</p>
-              <!-- Results mockup -->
-              <div class="hidden md:block bg-gray-800 rounded-xl p-3 border border-white/10 space-y-2">
-                <p class="text-[10px] text-gray-400 text-right">Example data</p>
-                <div class="flex items-center justify-between text-xs mb-1">
-                  <span class="text-gray-300">Live experiment</span>
-                  <span class="text-green-400 font-semibold">● 2,847 visitors</span>
-                </div>
-                <div class="bg-gray-700/50 rounded-lg p-2.5 flex items-center justify-between">
-                  <div class="flex items-center gap-2">
-                    <div class="w-1.5 h-1.5 rounded-full bg-gray-400"></div>
-                    <span class="text-xs text-gray-300">Control</span>
-                  </div>
-                  <div class="flex items-center gap-3">
-                    <div class="w-16 h-1.5 bg-gray-600 rounded-full"><div class="h-full w-1/3 bg-gray-400 rounded-full"></div></div>
-                    <span class="text-xs text-gray-300 w-8 text-right">3.2%</span>
-                  </div>
-                </div>
-                <div class="bg-green-500/10 border border-green-500/30 rounded-lg p-2.5 flex items-center justify-between">
-                  <div class="flex items-center gap-2">
-                    <div class="w-1.5 h-1.5 rounded-full bg-green-400"></div>
-                    <span class="text-xs text-green-300 font-semibold">Variant A 🏆</span>
-                  </div>
-                  <div class="flex items-center gap-3">
-                    <div class="w-16 h-1.5 bg-green-900 rounded-full"><div class="h-full w-3/5 bg-green-400 rounded-full"></div></div>
-                    <span class="text-xs text-green-300 font-bold w-8 text-right">5.8%</span>
-                  </div>
-                </div>
-                <div class="text-center pt-1">
-                  <span class="text-green-400 text-xs font-bold">+81.2% conversion lift · 96% confidence</span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="text-center mt-12">
-          <a href="https://app.pulsecro.com/auth/sign-up" class="inline-flex items-center gap-2 px-7 py-3.5 text-base font-semibold text-white rounded-xl bg-brand-gradient hover:opacity-90 transition-opacity shadow-lg shadow-brand-coral/30">
-            Start free
-            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/></svg>
-          </a>
-          <p class="text-xs text-gray-500 mt-3">No credit card · Free plan available · Live in 2 minutes</p>
         </div>
       </div>
     </section>
 
-    <FourJobs />
-    <ProductsSection />
-    <FirstWeekSection />
+    <section class="py-20 lg:py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl">
+          <h2 class="text-3xl sm:text-4xl font-extrabold tracking-[-0.025em] text-pulse-ink text-balance">You paid for the visit. Make it count.</h2>
+          <p class="mt-4 text-lg text-pulse-ink/70 leading-relaxed">SEO, ads and social media bring people to your website. But getting the visit is only half the job.</p>
+        </div>
+        <div class="mt-12 grid md:grid-cols-3 gap-8 lg:gap-12">
+          {problems.map((problem) => (
+            <article class="border-t-2 border-gray-200 pt-6">
+              <h3 class="text-xl font-bold leading-snug text-pulse-ink">{problem.title}</h3>
+              <p class="mt-3 text-pulse-ink/70 leading-relaxed">{problem.text}</p>
+            </article>
+          ))}
+        </div>
+        <p class="mt-12 max-w-3xl text-xl sm:text-2xl font-semibold leading-snug text-pulse-ink">
+          PulseCRO gives small teams one practical way to see the problem, launch a fix and measure the result.
+        </p>
+      </div>
+    </section>
 
-    <IntegrationsSection />
-    <AiAndSecurity />
+    <section id="features" class="py-20 lg:py-24 bg-pulse-ink text-white scroll-mt-20">
+      <span id="how-it-works" class="block scroll-mt-24"></span>
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-2 gap-6 lg:gap-12 items-end">
+          <h2 class="text-3xl sm:text-4xl font-extrabold tracking-[-0.025em] text-balance">See the problem. Launch the fix. Test the result.</h2>
+          <p class="text-lg text-white/75 leading-relaxed lg:max-w-lg lg:justify-self-end">One dashboard takes you from an observed issue to a measured improvement, without adding another specialist to your team.</p>
+        </div>
 
-    <PricingFaqSection />
-    <CTASection />
+        <div class="mt-12 grid lg:grid-cols-3 gap-6">
+          <article id="feature-heatmaps" class="rounded-2xl bg-white/[0.06] border border-white/15 p-7 scroll-mt-24">
+            <div class="w-10 h-10 rounded-xl bg-pulse-cyan text-pulse-ink flex items-center justify-center font-bold">1</div>
+            <h3 class="mt-6 text-2xl font-bold">See where visitors get stuck</h3>
+            <p class="mt-3 text-white/75 leading-relaxed">Use click and scroll heatmaps to find ignored CTAs, confusing elements and content visitors never reach. Filter by desktop, tablet or mobile.</p>
+            <a href="/help/run-a-heatmap/" class="mt-6 inline-block font-semibold text-white underline decoration-white/40 underline-offset-4 hover:decoration-white">Explore Heatmaps</a>
+          </article>
+
+          <article id="feature-visual-editor" class="rounded-2xl bg-white/[0.06] border border-white/15 p-7 scroll-mt-24">
+            <span id="feature-popups" class="block scroll-mt-24"></span>
+            <span id="feature-forms" class="block scroll-mt-24"></span>
+            <div class="w-10 h-10 rounded-xl bg-pulse-signal text-pulse-ink flex items-center justify-center font-bold">2</div>
+            <h3 class="mt-6 text-2xl font-bold">Make the change yourself</h3>
+            <p class="mt-3 text-white/75 leading-relaxed">Edit a headline or CTA in the visual editor. Add an exit-intent popup, announcement, slide-in or lead form without rebuilding your website.</p>
+            <div class="mt-6 flex flex-wrap gap-x-5 gap-y-2">
+              <a href="/help/create-a-popup/" class="font-semibold text-white underline decoration-white/40 underline-offset-4 hover:decoration-white">Explore Popups</a>
+              <a href="/help/add-an-inline-lead-form/" class="font-semibold text-white underline decoration-white/40 underline-offset-4 hover:decoration-white">Explore Lead Forms</a>
+            </div>
+          </article>
+
+          <article id="feature-ab-testing" class="rounded-2xl bg-white/[0.06] border border-white/15 p-7 scroll-mt-24">
+            <span id="feature-analytics" class="block scroll-mt-24"></span>
+            <div class="w-10 h-10 rounded-xl bg-pulse-amber text-pulse-ink flex items-center justify-center font-bold">3</div>
+            <h3 class="mt-6 text-2xl font-bold">Let the numbers guide you</h3>
+            <p class="mt-3 text-white/75 leading-relaxed">Run an A/B or redirect test, choose the conversion that matters and compare the versions. PulseCRO tells you when there’s a winner and when it’s too early to call.</p>
+            <a href="/help/run-an-ab-test/" class="mt-6 inline-block font-semibold text-white underline decoration-white/40 underline-offset-4 hover:decoration-white">Explore A/B Testing</a>
+          </article>
+        </div>
+
+        <div class="mt-8 rounded-2xl border border-white/15 px-6 py-5">
+          <p class="text-white/85 leading-relaxed"><strong class="text-white">Not enough traffic for a reliable test yet?</strong> Start with heatmaps, popups and lead capture. You don’t need to force every improvement into an experiment.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-20 lg:py-24 bg-pulse-ice">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-3xl sm:text-4xl font-extrabold tracking-[-0.025em] text-pulse-ink">What do you want more of?</h2>
+        <div class="mt-10 grid lg:grid-cols-2 gap-6">
+          <article class="rounded-2xl bg-pulse-ink text-white p-7 sm:p-10 flex flex-col">
+            <h3 class="text-3xl font-extrabold tracking-[-0.02em]">More online sales</h3>
+            <p class="mt-4 text-lg text-white/75">Turn more product-page and cart visits into orders.</p>
+            <ul class="mt-8 space-y-4 text-white/85 flex-1">
+              {[
+                'See where shoppers hesitate or stop scrolling.',
+                'Show an offer when someone is about to leave.',
+                'Test product-page messages, CTAs and promotions.',
+                'Measure orders, revenue and average order value by variant.',
+              ].map((item) => (
+                <li class="flex gap-3">
+                  <svg aria-hidden="true" class="mt-1 w-5 h-5 flex-none text-pulse-cyan" fill="none" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.8"><path d="m4 10 4 4 8-8"/></svg>
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+            <div class="mt-9">
+              <a href={`${signup}?utm_source=site&utm_medium=homepage&utm_campaign=ecommerce`} class="inline-flex items-center justify-center rounded-xl bg-pulse-cyan px-6 py-3 font-semibold text-pulse-ink hover:bg-pulse-amber transition-colors">Start free for ecommerce</a>
+              <p class="mt-4 text-sm text-white/65">Shopify · WooCommerce · WordPress · Custom websites</p>
+            </div>
+          </article>
+
+          <article class="rounded-2xl bg-white border border-gray-200 p-7 sm:p-10 flex flex-col">
+            <h3 class="text-3xl font-extrabold tracking-[-0.02em] text-pulse-ink">More leads and enquiries</h3>
+            <p class="mt-4 text-lg text-pulse-ink/70">Turn more website visits into calls, demo requests and sign-ups.</p>
+            <ul class="mt-8 space-y-4 text-pulse-ink/80 flex-1">
+              {[
+                'Add targeted lead forms without editing your website code.',
+                'See which form fields cause people to drop off.',
+                'Capture leaving visitors with a useful offer or resource.',
+                'Test landing-page headlines, CTAs and form placements.',
+              ].map((item) => (
+                <li class="flex gap-3">
+                  <svg aria-hidden="true" class="mt-1 w-5 h-5 flex-none text-pulse-cobalt" fill="none" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.8"><path d="m4 10 4 4 8-8"/></svg>
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+            <div class="mt-9">
+              <a href={`${signup}?utm_source=site&utm_medium=homepage&utm_campaign=lead-generation`} class="inline-flex items-center justify-center rounded-xl bg-pulse-signal px-6 py-3 font-semibold text-pulse-ink hover:bg-pulse-amber transition-colors">Start free for lead generation</a>
+              <p class="mt-4 text-sm text-pulse-ink/70">Services · Agencies · B2B websites · SaaS marketing sites</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="first-week" class="py-20 lg:py-24 bg-white scroll-mt-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl">
+          <h2 class="text-3xl sm:text-4xl font-extrabold tracking-[-0.025em] text-pulse-ink text-balance">Start small. Learn something useful in your first week.</h2>
+          <p class="mt-4 text-lg text-pulse-ink/70">You don’t need a CRO specialist or a long implementation project. Start with one important page.</p>
+        </div>
+        <ol class="mt-12 grid md:grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-10">
+          {firstWeek.map((item, index) => (
+            <li class="relative border-t-2 border-gray-200 pt-6">
+              <div class="flex items-center gap-3">
+                <span class="w-8 h-8 rounded-full bg-pulse-ink text-white text-sm font-bold flex items-center justify-center">{index + 1}</span>
+                <span class="text-sm font-semibold text-pulse-ink/70">{item.day}</span>
+              </div>
+              <h3 class="mt-5 text-xl font-bold text-pulse-ink">{item.title}</h3>
+              <p class="mt-3 text-pulse-ink/70 leading-relaxed">{item.text}</p>
+            </li>
+          ))}
+        </ol>
+        <div class="mt-12 flex flex-col sm:flex-row sm:items-center gap-4">
+          <a href={signup} class="inline-flex items-center justify-center rounded-xl bg-pulse-signal px-7 py-3.5 font-semibold text-pulse-ink hover:bg-pulse-amber transition-colors">Start your first week free</a>
+          <p class="text-sm text-pulse-ink/70">No credit card. No migration. No new website required.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-20 lg:py-24 bg-pulse-ice">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-[1.08fr_0.92fr] gap-12 lg:gap-16 items-center">
+          <figure>
+            <div class="rounded-2xl bg-white p-3 sm:p-5 shadow-[0_24px_60px_-32px_rgba(23,37,84,0.45)]">
+              <img src="/images/app/ab-report.webp" alt="Example PulseCRO report with overlapping conversion ranges and an inconclusive result" width="1100" height="933" loading="lazy" class="w-full rounded-lg" />
+            </div>
+            <figcaption class="mt-4 text-sm text-pulse-ink/70">A real PulseCRO report from a demo store using example data. Not a customer case study.</figcaption>
+          </figure>
+          <div>
+            <h2 class="text-3xl sm:text-4xl font-extrabold tracking-[-0.025em] text-pulse-ink text-balance">A testing tool that knows when not to call a winner.</h2>
+            <p class="mt-5 text-lg text-pulse-ink/70 leading-relaxed">Early results can look convincing even when they’re mostly noise. PulseCRO shows the conversion rates, uncertainty and probability behind the result, then says <strong class="text-pulse-ink">“too early to call”</strong> when the evidence isn’t strong enough.</p>
+            <ul class="mt-7 space-y-4 text-pulse-ink/80">
+              {[
+                'See conversions and conversion rates for every variant.',
+                'Understand the result without being a statistician.',
+                'Keep “Deploy winner” locked until the report passes its confidence requirement.',
+              ].map((item) => (
+                <li class="flex gap-3">
+                  <svg aria-hidden="true" class="mt-1 w-5 h-5 flex-none text-pulse-cobalt" fill="none" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.8"><path d="m4 10 4 4 8-8"/></svg>
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+            <a href="/demo-report/" class="mt-8 inline-flex items-center justify-center rounded-xl bg-pulse-ink px-6 py-3 font-semibold text-white hover:bg-pulse-cobalt transition-colors">Explore the example report</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="integrations" class="py-20 lg:py-24 bg-white scroll-mt-20">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h2 class="text-3xl sm:text-4xl font-extrabold tracking-[-0.025em] text-pulse-ink text-balance">Works with the website you already have.</h2>
+        <p class="mt-5 max-w-3xl mx-auto text-lg text-pulse-ink/70 leading-relaxed">Install PulseCRO once using our WordPress plugin, your Shopify theme, Google Tag Manager or a single JavaScript snippet. Then create and manage everything from your PulseCRO dashboard.</p>
+        <ul class="mt-10 flex flex-wrap justify-center gap-3">
+          {[
+            { name: 'WordPress', href: '/help/install-on-wordpress/' },
+            { name: 'Shopify', href: '/help/install-on-shopify/' },
+            { name: 'Google Tag Manager', href: '/help/install-with-google-tag-manager/' },
+            { name: 'Webflow', href: '/help/install-on-webflow/' },
+            { name: 'Wix', href: '/help/install-on-wix/' },
+            { name: 'React, Next.js and Vue', href: '/help/install-on-react-nextjs-vue/' },
+            { name: 'Any HTML website', href: '/help/install-on-any-website/' },
+          ].map((platform) => (
+            <li>
+              <a href={platform.href} class="block rounded-xl border border-gray-300 bg-white px-4 py-2.5 text-sm font-semibold text-pulse-ink hover:border-pulse-cobalt hover:bg-gray-50 transition-colors">{platform.name}</a>
+            </li>
+          ))}
+        </ul>
+        <p class="mt-8 text-pulse-ink/70">No platform migration. No developer needed for everyday experiments and campaigns.</p>
+      </div>
+    </section>
+
+    <section class="py-20 lg:py-24 bg-pulse-ice">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-[0.8fr_1.2fr] gap-10 lg:gap-16">
+          <div>
+            <h2 class="text-3xl sm:text-4xl font-extrabold tracking-[-0.025em] text-pulse-ink text-balance">Try the workflow before you create an account.</h2>
+            <p class="mt-4 text-lg text-pulse-ink/70">Practical tools for finding friction, planning a test and improving your next campaign.</p>
+            <a href="/tools/" class="mt-7 inline-block font-semibold text-pulse-cobalt underline decoration-pulse-cobalt/30 underline-offset-4 hover:decoration-pulse-cobalt">Explore all free tools</a>
+          </div>
+          <div class="grid sm:grid-cols-2 gap-x-8">
+            {resources.map((resource) => (
+              <a href={resource.href} class="group border-t-2 border-gray-300 py-6 hover:border-pulse-cobalt transition-colors">
+                <h3 class="text-lg font-bold text-pulse-ink group-hover:text-pulse-cobalt transition-colors">{resource.title}</h3>
+                <p class="mt-2 text-pulse-ink/70 leading-relaxed">{resource.text}</p>
+                <span class="mt-4 inline-block text-sm font-semibold text-pulse-cobalt">Open resource</span>
+              </a>
+            ))}
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-20 lg:py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl">
+          <h2 class="text-3xl sm:text-4xl font-extrabold tracking-[-0.025em] text-pulse-ink text-balance">Start free. Upgrade when you need to do more.</h2>
+          <p class="mt-4 text-lg text-pulse-ink/70">Public prices, monthly billing and no sales call required.</p>
+        </div>
+        <div class="mt-12 grid lg:grid-cols-3 gap-6">
+          {plans.map((plan) => (
+            <article class={`rounded-2xl p-7 flex flex-col ${plan.featured ? 'bg-pulse-cobalt text-white shadow-[0_24px_50px_-28px_rgba(23,37,84,0.65)]' : 'bg-pulse-ice text-pulse-ink border border-gray-200'}`}>
+              <h3 class="text-2xl font-bold">{plan.name}</h3>
+              <div class="mt-5 flex items-baseline gap-2">
+                <span class="text-4xl font-extrabold tracking-[-0.03em]">{plan.price}</span>
+                <span class={plan.featured ? 'text-white/75' : 'text-pulse-ink/70'}>{plan.suffix}</span>
+              </div>
+              <p class={`mt-4 leading-relaxed ${plan.featured ? 'text-white/75' : 'text-pulse-ink/70'}`}>{plan.description}</p>
+              <ul class={`mt-7 space-y-3 flex-1 ${plan.featured ? 'text-white/85' : 'text-pulse-ink/80'}`}>
+                {plan.features.map((feature) => (
+                  <li class="flex gap-3">
+                    <svg aria-hidden="true" class={`mt-1 w-4 h-4 flex-none ${plan.featured ? 'text-pulse-cyan' : 'text-pulse-cobalt'}`} fill="none" viewBox="0 0 20 20" stroke="currentColor" stroke-width="2"><path d="m4 10 4 4 8-8"/></svg>
+                    <span>{feature}</span>
+                  </li>
+                ))}
+              </ul>
+              <a href={plan.href} class={`mt-8 inline-flex items-center justify-center rounded-xl px-5 py-3 text-center font-semibold transition-colors ${plan.featured ? 'bg-pulse-signal text-pulse-ink hover:bg-pulse-amber' : 'bg-pulse-ink text-white hover:bg-pulse-cobalt'}`}>{plan.cta}</a>
+            </article>
+          ))}
+        </div>
+        <div class="mt-8 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 text-sm text-pulse-ink/70">
+          <p>No credit card for Free or the Pro trial. Monthly billing. Cancel any time.</p>
+          <a href="/plans-and-pricing/" class="font-semibold text-pulse-cobalt underline decoration-pulse-cobalt/30 underline-offset-4 hover:decoration-pulse-cobalt">Compare all plans and limits</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-20 lg:py-24 bg-pulse-ice">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl">
+          <h2 class="text-3xl sm:text-4xl font-extrabold tracking-[-0.025em] text-pulse-ink text-balance">Built for small teams, not every experimentation use case.</h2>
+          <p class="mt-4 text-lg text-pulse-ink/70">We’d rather help you choose the right tool than sell you the wrong one.</p>
+        </div>
+        <div class="mt-12 grid lg:grid-cols-2 gap-10 lg:gap-16">
+          <div>
+            <h3 class="text-2xl font-bold text-pulse-ink">PulseCRO is a good fit if you:</h3>
+            <ul class="mt-6 space-y-4 text-pulse-ink/80">
+              {goodFit.map((item) => (
+                <li class="flex gap-3">
+                  <svg aria-hidden="true" class="mt-1 w-5 h-5 flex-none text-pulse-cobalt" fill="none" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.8"><path d="m4 10 4 4 8-8"/></svg>
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+          <div class="lg:border-l lg:border-gray-300 lg:pl-16">
+            <h3 class="text-2xl font-bold text-pulse-ink">Choose another tool if you need:</h3>
+            <ul class="mt-6 space-y-4 text-pulse-ink/80">
+              {notFit.map((item) => (
+                <li class="flex gap-3">
+                  <svg aria-hidden="true" class="mt-1 w-5 h-5 flex-none text-gray-400" fill="none" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.8"><path d="m5 5 10 10M15 5 5 15"/></svg>
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-20 lg:py-24 bg-white">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-3xl sm:text-4xl font-extrabold tracking-[-0.025em] text-pulse-ink">Questions before you start</h2>
+        <div class="mt-10 border-t border-gray-200">
+          {faqs.map((faq, index) => (
+            <details class="group border-b border-gray-200" open={index === 0}>
+              <summary class="flex cursor-pointer list-none items-center justify-between gap-6 py-6 text-left text-lg font-bold text-pulse-ink marker:hidden">
+                {faq.q}
+                <svg aria-hidden="true" class="w-5 h-5 flex-none text-pulse-ink/70 transition-transform group-open:rotate-45" fill="none" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.8"><path d="M10 4v12M4 10h12"/></svg>
+              </summary>
+              <p class="pb-6 pr-8 text-pulse-ink/70 leading-relaxed">{faq.a}{faq.q === 'Will PulseCRO slow down my website?' && <> <a href="/help/flicker-and-page-speed/" class="text-pulse-cobalt underline underline-offset-4">Read the page-speed guide</a>.</>}</p>
+            </details>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="pb-20 lg:pb-24 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="rounded-2xl bg-pulse-ink px-6 py-12 sm:px-10 sm:py-16 text-center shadow-[0_24px_60px_-32px_rgba(23,37,84,0.65)]">
+          <h2 class="mx-auto max-w-3xl text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-[-0.03em] text-white text-balance">Start with one page. Make one meaningful improvement.</h2>
+          <p class="mx-auto mt-5 max-w-2xl text-lg text-white/75 leading-relaxed">See what visitors do, fix what gets in their way and learn what works. Your first heatmap and conversion experience are free.</p>
+          <div class="mt-8 flex flex-col sm:flex-row justify-center gap-3">
+            <a href={signup} class="inline-flex items-center justify-center rounded-xl bg-pulse-signal px-7 py-3.5 font-semibold text-pulse-ink hover:bg-pulse-amber transition-colors">Start free</a>
+            <a href="/tools/" class="inline-flex items-center justify-center rounded-xl border border-white/30 px-7 py-3.5 font-semibold text-white hover:bg-white/10 transition-colors">Explore the free tools</a>
+          </div>
+          <p class="mt-6 text-sm text-white/65">Free forever plan · No credit card · No developer required</p>
+        </div>
+      </div>
+    </section>
   </main>
   <Footer />
 </Layout>

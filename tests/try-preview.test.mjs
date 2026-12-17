@@ -7,9 +7,14 @@ const src = (p) => readFileSync(new URL(`../${p}`, import.meta.url), 'utf8');
 const has = (p) => existsSync(new URL(`../${p}`, import.meta.url));
 const c = has('src/components/TryPreview.astro') ? src('src/components/TryPreview.astro') : '';
 
-test('component exists and is placed on the homepage', () => {
-  assert.ok(c, 'src/components/TryPreview.astro is missing');
-  assert.match(src('src/pages/index.astro'), /<TryPreview\s*\/>/);
+test('homepage uses the small-business narrative and real product proof', () => {
+  const page = src('src/pages/index.astro');
+  assert.match(page, /Turn more of your existing traffic into leads and sales/);
+  assert.match(page, /\/images\/app\/ab-report\.webp/);
+  assert.match(page, /Example data/);
+  assert.match(page, /Variant B is the winner/);
+  assert.match(page, /125 vs 79 conversions/);
+  assert.doesNotMatch(page, /81\.2% conversion lift/);
 });
 
 test('it is labelled as an illustration, not real data', () => {

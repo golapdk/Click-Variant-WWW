@@ -10,6 +10,14 @@ export default {
           coral:  '#d61f39',
           orange: '#d94527',
         },
+        pulse: {
+          ink:    '#172554',
+          cobalt: '#0047AB',
+          signal: '#FF7E42',
+          amber:  '#FFB343',
+          cyan:   '#42EAFF',
+          ice:    '#F5F9FF',
+        },
       },
       fontFamily: {
         sans: ['Inter Variable', 'Inter', 'system-ui', 'sans-serif'],

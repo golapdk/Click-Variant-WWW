@@ -13,10 +13,9 @@ const { class: cls = '', height = 'h-14', light = false } = Astro.props;
   style="text-decoration: none;"
   aria-label="PulseCRO — home"
 >
-  <img
-    src="/logo.webp"
-    alt="Pulse CRO"
-    width="362" height="112"
-    class={`${height} w-auto flex-shrink-0`}
-  />
+  {light ? (
+    <img src="/logo-light.webp" alt="Pulse CRO" width="362" height="112" class={`${height} w-auto flex-shrink-0`} />
+  ) : (
+    <img src="/logo.webp" alt="Pulse CRO" width="362" height="112" class={`${height} w-auto flex-shrink-0`} />
+  )}
 </a>

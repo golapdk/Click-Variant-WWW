@@ -7,7 +7,7 @@
     "start": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "test": "node --test 'tests/*.test.mjs'",
+    "test": "node --test tests",
     "prebuild": "node scripts/check-help.mjs",
     "check:help-links": "node scripts/check-help-links.mjs",
     "docs:shots": "node scripts/docs-screenshots/take.mjs"

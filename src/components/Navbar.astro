@@ -34,7 +34,7 @@ const navLinks = [
             <div class="relative" data-dropdown>
               <button
                 id={`dropdown-${i}-btn`}
-                class="flex items-center gap-1 px-3 py-3 text-sm font-medium text-gray-700 hover:text-brand-navy rounded-lg hover:bg-gray-50 transition-colors"
+                class="flex items-center gap-1 px-3 py-3 text-sm font-medium text-gray-700 hover:text-pulse-ink rounded-lg hover:bg-gray-50 transition-colors"
                 aria-haspopup="menu"
                 aria-expanded="false"
                 aria-controls={`dropdown-${i}-menu`}
@@ -61,7 +61,7 @@ const navLinks = [
                 {link.children.map(child => (
                   <a
                     href={child.href}
-                    class="block px-4 py-3 text-sm text-gray-700 hover:text-brand-navy hover:bg-gray-50 transition-colors"
+                    class="block px-4 py-3 text-sm text-gray-700 hover:text-pulse-ink hover:bg-gray-50 transition-colors"
                     role="menuitem"
                     tabindex="-1"
                   >
@@ -73,7 +73,7 @@ const navLinks = [
           ) : (
             <a
               href={link.href}
-              class="px-3 py-3 text-sm font-medium text-gray-700 hover:text-brand-navy rounded-lg hover:bg-gray-50 transition-colors"
+              class="px-3 py-3 text-sm font-medium text-gray-700 hover:text-pulse-ink rounded-lg hover:bg-gray-50 transition-colors"
             >
               {link.label}
             </a>
@@ -83,16 +83,16 @@ const navLinks = [
 
       <!-- Desktop CTA -->
       <div class="hidden lg:flex items-center gap-3">
-        <a href="https://app.pulsecro.com/auth/sign-in" class="px-3 py-3 text-sm font-medium text-brand-navy hover:text-brand-purple transition-colors rounded-lg">
+        <a href="https://app.pulsecro.com/auth/sign-in" class="px-3 py-3 text-sm font-medium text-pulse-ink hover:text-pulse-cobalt transition-colors rounded-lg">
           Sign In
         </a>
-        <a href="https://app.pulsecro.com/auth/sign-up" class="px-4 py-3 text-sm font-semibold text-white rounded-lg bg-brand-gradient hover:opacity-90 transition-opacity shadow-sm">
+        <a href="https://app.pulsecro.com/auth/sign-up" class="px-4 py-3 text-sm font-semibold text-pulse-ink rounded-lg bg-pulse-signal hover:bg-pulse-amber hover:opacity-90 transition-opacity shadow-sm">
           Start free
         </a>
       </div>
 
       <!-- Mobile: Start free always visible + menu button -->
-      <a href="https://app.pulsecro.com/auth/sign-up" class="lg:hidden ml-auto mr-2 px-4 py-3 text-sm font-semibold text-white rounded-lg bg-brand-gradient hover:opacity-90">Start free</a>
+      <a href="https://app.pulsecro.com/auth/sign-up" class="lg:hidden ml-auto mr-2 px-4 py-3 text-sm font-semibold text-pulse-ink rounded-lg bg-pulse-signal hover:bg-pulse-amber hover:opacity-90">Start free</a>
       <button
         id="mobile-menu-btn"
         class="lg:hidden p-2 rounded-lg text-gray-600 hover:bg-gray-50"
@@ -110,7 +110,7 @@ const navLinks = [
   <!-- Mobile Menu — children shown flat under a section label -->
   <div id="mobile-menu" class="lg:hidden hidden border-t border-gray-100 bg-white px-4 pb-4" aria-label="Navigation menu">
     <nav class="flex flex-col gap-1 pt-3" aria-label="Mobile navigation">
-      <a href="https://app.pulsecro.com/auth/sign-in" class="mb-2 px-3 py-3 text-sm font-medium text-center text-brand-navy border border-brand-navy rounded-lg hover:bg-gray-50 transition-colors">
+      <a href="https://app.pulsecro.com/auth/sign-in" class="mb-2 px-3 py-3 text-sm font-medium text-center text-pulse-ink border border-brand-navy rounded-lg hover:bg-gray-50 transition-colors">
         Sign In
       </a>
       {navLinks.map(link => (
@@ -122,7 +122,7 @@ const navLinks = [
             {link.children.map(child => (
               <a
                 href={child.href}
-                class="block pl-5 pr-3 py-2 text-sm text-gray-700 hover:text-brand-navy hover:bg-gray-50 rounded-lg transition-colors"
+                class="block pl-5 pr-3 py-2 text-sm text-gray-700 hover:text-pulse-ink hover:bg-gray-50 rounded-lg transition-colors"
               >
                 {child.label}
               </a>
@@ -131,7 +131,7 @@ const navLinks = [
         ) : (
           <a
             href={link.href}
-            class="px-3 py-3 text-sm font-medium text-gray-700 hover:text-brand-navy hover:bg-gray-50 rounded-lg transition-colors"
+            class="px-3 py-3 text-sm font-medium text-gray-700 hover:text-pulse-ink hover:bg-gray-50 rounded-lg transition-colors"
           >
             {link.label}
           </a>
@@ -164,7 +164,7 @@ const navLinks = [
   [data-dropdown]:hover .dropdown-chevron,
   [data-dropdown-btn][aria-expanded="true"] .dropdown-chevron {
     transform: rotate(180deg);
-    color: #29294c; /* brand-navy */
+    color: #172554;
   }
 </style>
 

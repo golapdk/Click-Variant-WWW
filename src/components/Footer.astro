@@ -38,7 +38,7 @@ const columns = [
 ];
 ---
 
-<footer class="bg-hero-gradient text-white" role="contentinfo">
+<footer class="bg-pulse-ink text-white" role="contentinfo">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-8">
     <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-6 lg:gap-8 pb-12 border-b border-white/10">
       {columns.map(col => (
@@ -48,8 +48,8 @@ const columns = [
             {col.links.map(link => (
               <li>
                 {link.href
-                  ? <a href={link.href} class="block py-1.5 text-sm text-gray-300 hover:text-white transition-colors">{link.label}</a>
-                  : <span class="block py-1.5 text-sm text-gray-400">{link.label}</span>
+                  ? <a href={link.href} class="block py-1.5 text-sm text-white/75 hover:text-white transition-colors">{link.label}</a>
+                  : <span class="block py-1.5 text-sm text-white/60">{link.label}</span>
                 }
               </li>
             ))}
@@ -61,7 +61,7 @@ const columns = [
     <div class="pt-8 flex flex-col md:flex-row items-center justify-between gap-6">
       <Logo height="h-16" light={true} />
 
-      <p class="text-xs text-gray-400 text-center">No-code CRO platform — convert more visitors, no code required</p>
+      <p class="text-xs text-white/60 text-center">No-code CRO platform — convert more visitors, no code required</p>
 
       <div class="flex items-center gap-3">
         <a href="https://www.saashub.com/pulse-cro?utm_source=badge&utm_campaign=badge&utm_content=pulsecro&badge_variant=color&badge_kind=approved" target="_blank" rel="noopener noreferrer" aria-label="PulseCRO on SaaSHub — Approved">
@@ -73,14 +73,14 @@ const columns = [
       </div>
     </div>
 
-    <div class="mt-6 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-gray-500">
+    <div class="mt-6 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-white/55">
       <p>© 2026 Pulse CRO · Guwahati, Assam, India. <span class="block sm:inline">We use PulseCRO on this site: the exit offer and blog slide-in you may see run on it.</span></p>
       <div class="flex items-center gap-4">
-        <a href="/privacy/" class="hover:text-gray-300 transition-colors">Privacy Policy</a>
-        <a href="/terms/" class="hover:text-gray-300 transition-colors">Terms of Service</a>
-        <a href="/dpa/" class="hover:text-gray-300 transition-colors">DPA</a>
-        <a href="/security/" class="hover:text-gray-300 transition-colors">Security</a>
-        <button type="button" onclick="window.pulsecroCookieSettings && window.pulsecroCookieSettings()" class="hover:text-gray-300 transition-colors">Cookie settings</button>
+        <a href="/privacy/" class="hover:text-white transition-colors">Privacy Policy</a>
+        <a href="/terms/" class="hover:text-white transition-colors">Terms of Service</a>
+        <a href="/dpa/" class="hover:text-white transition-colors">DPA</a>
+        <a href="/security/" class="hover:text-white transition-colors">Security</a>
+        <button type="button" onclick="window.pulsecroCookieSettings && window.pulsecroCookieSettings()" class="hover:text-white transition-colors">Cookie settings</button>
       </div>
     </div>
   </div>
