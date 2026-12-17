@@ -4,15 +4,15 @@ const navLinks = [
   {
     label: 'Product',
     children: [
-      { label: 'All Features',       href: '/features/' },
-      { label: 'Visual Editor',      href: '/features/ab-testing/' },
-      { label: 'A/B Testing',        href: '/features/ab-testing/' },
-      { label: 'Redirect Tests',     href: '/features/ab-testing/#plans' },
-      { label: 'Popups & Banners',   href: '/features/popups/' },
-      { label: 'Inline Lead Forms',  href: '/features/lead-forms/' },
-      { label: 'Click Heatmaps',     href: '/features/heatmaps/' },
-      { label: 'Analytics & Reports',href: '/features/ab-testing/#capabilities' },
-      { label: 'Audience Targeting', href: '/features/popups/#plans' },
+      { label: 'All Features', href: '/features/' },
+      { label: 'Visual Editor', desc: 'Change text, images and layout without code', href: '/features/ab-testing/', icon: 'M16.862 4.487l1.687-1.688a1.875 1.875 0 112.652 2.652L10.582 16.07a4.5 4.5 0 01-1.897 1.13L6 18l.8-2.685a4.5 4.5 0 011.13-1.897l8.932-8.931zm0 0L19.5 7.125M18 14v4.75A2.25 2.25 0 0115.75 21H5.25A2.25 2.25 0 013 18.75V8.25A2.25 2.25 0 015.25 6H10' },
+      { label: 'A/B Testing', desc: 'Split traffic and see which version wins', href: '/features/ab-testing/', icon: 'M7.5 21L3 16.5m0 0L7.5 12M3 16.5h13.5m0-13.5L21 7.5m0 0L16.5 12M21 7.5H7.5' },
+      { label: 'Redirect Tests', desc: 'Compare two completely different pages', href: '/features/ab-testing/#plans', icon: 'M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25' },
+      { label: 'Popups & Banners', desc: 'Exit-intent, timed and scroll popups', href: '/features/popups/', icon: 'M2.25 12.76c0 1.6 1.123 2.994 2.707 3.227 1.087.16 2.185.283 3.293.369V21l4.076-4.076a1.526 1.526 0 011.037-.443 48.282 48.282 0 005.68-.494c1.584-.233 2.707-1.626 2.707-3.228V6.741c0-1.602-1.123-2.995-2.707-3.228A48.394 48.394 0 0012 3c-2.392 0-4.744.175-7.043.513C3.373 3.746 2.25 5.14 2.25 6.741v6.018z' },
+      { label: 'Inline Lead Forms', desc: 'Capture leads right on the page', href: '/features/lead-forms/', icon: 'M9 12h3.75M9 15h3.75M9 18h3.75m3 .75H18a2.25 2.25 0 002.25-2.25V6.108c0-1.135-.845-2.098-1.976-2.192a48.424 48.424 0 00-1.123-.08m-5.801 0c-.065.21-.1.433-.1.664 0 .414.336.75.75.75h4.5a.75.75 0 00.75-.75 2.25 2.25 0 00-.1-.664m-5.8 0A2.251 2.251 0 0113.5 2.25H15c1.012 0 1.867.668 2.15 1.586m-5.8 0c-.376.023-.75.05-1.124.08C9.095 4.01 8.25 4.973 8.25 6.108V8.25m0 0H4.875c-.621 0-1.125.504-1.125 1.125v11.25c0 .621.504 1.125 1.125 1.125h9.75c.621 0 1.125-.504 1.125-1.125V9.375c0-.621-.504-1.125-1.125-1.125H8.25z' },
+      { label: 'Click Heatmaps', desc: 'See where visitors click and scroll', href: '/features/heatmaps/', icon: 'M15.362 5.214A8.252 8.252 0 0112 21 8.25 8.25 0 016.038 7.048 8.287 8.287 0 009 9.6a8.983 8.983 0 013.361-6.867 8.21 8.21 0 003 2.48zM12 18a3.75 3.75 0 00.495-7.467 5.99 5.99 0 00-1.925 3.546 5.974 5.974 0 01-2.133-1A3.75 3.75 0 0012 18z' },
+      { label: 'Analytics & Reports', desc: 'A clear winner, or "too early to call"', href: '/features/ab-testing/#capabilities', icon: 'M3 13.125C3 12.504 3.504 12 4.125 12h2.25c.621 0 1.125.504 1.125 1.125v6.75C7.5 20.496 6.996 21 6.375 21h-2.25A1.125 1.125 0 013 19.875v-6.75zM9.75 8.625c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125v11.25c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 01-1.125-1.125V8.625zM16.5 4.125c0-.621.504-1.125 1.125-1.125h2.25C20.496 3 21 3.504 21 4.125v15.75c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 01-1.125-1.125V4.125z' },
+      { label: 'Audience Targeting', desc: 'Show changes to the right visitors', href: '/features/popups/#plans', icon: 'M15 19.128a9.38 9.38 0 002.625.372 9.337 9.337 0 004.121-.952 4.125 4.125 0 00-7.533-2.493M15 19.128v-.003c0-1.113-.285-2.16-.786-3.07M15 19.128v.106A12.318 12.318 0 018.624 21c-2.331 0-4.512-.645-6.374-1.766l-.001-.109a6.375 6.375 0 0111.964-3.07M12 6.375a3.375 3.375 0 11-6.75 0 3.375 3.375 0 016.75 0zm8.25 2.25a2.625 2.625 0 11-5.25 0 2.625 2.625 0 015.25 0z' },
     ],
   },
   { label: 'Pricing',    href: '/plans-and-pricing/' },
@@ -55,20 +55,34 @@ const navLinks = [
               </button>
               <div
                 id={`dropdown-${i}-menu`}
-                class="dropdown-panel absolute top-full left-0 mt-1 w-52 bg-white rounded-xl shadow-xl border border-gray-100 py-2 z-50"
+                class="dropdown-panel absolute top-full left-1/2 -translate-x-1/2 pt-3 w-[36rem] z-50"
                 role="menu"
                 aria-labelledby={`dropdown-${i}-btn`}
               >
-                {link.children.map(child => (
-                  <a
-                    href={child.href}
-                    class="block px-4 py-3 text-sm text-gray-700 hover:text-pulse-ink hover:bg-gray-50 transition-colors"
-                    role="menuitem"
-                    tabindex="-1"
-                  >
-                    {child.label}
-                  </a>
-                ))}
+                <div class="bg-white rounded-2xl shadow-2xl ring-1 ring-black/5 overflow-hidden">
+                  <div class="grid grid-cols-2 gap-1 p-3">
+                    {link.children.filter(child => child.icon).map(child => (
+                      <a
+                        href={child.href}
+                        class="group flex items-start gap-3 rounded-xl p-3 transition-colors hover:bg-pulse-ice"
+                        role="menuitem"
+                        tabindex="-1"
+                      >
+                        <span class="flex-none w-10 h-10 rounded-lg bg-pulse-ice text-pulse-cobalt grid place-items-center transition-colors group-hover:bg-pulse-cobalt group-hover:text-white group-focus:bg-pulse-cobalt group-focus:text-white">
+                          <svg aria-hidden="true" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d={child.icon}/></svg>
+                        </span>
+                        <span class="min-w-0">
+                          <span class="block text-sm font-semibold text-pulse-ink">{child.label}</span>
+                          <span class="block text-xs leading-snug text-gray-600 mt-0.5">{child.desc}</span>
+                        </span>
+                      </a>
+                    ))}
+                  </div>
+                  <div class="flex items-center justify-between gap-4 bg-pulse-ice border-t border-blue-100 px-6 py-3">
+                    <a href="/features/" class="text-sm font-semibold text-pulse-ink hover:text-pulse-cobalt hover:underline underline-offset-4" role="menuitem" tabindex="-1">All features →</a>
+                    <a href="https://app.pulsecro.com/auth/sign-up" class="text-sm font-bold text-pulse-cobalt hover:underline underline-offset-4" role="menuitem" tabindex="-1">Start free, no credit card →</a>
+                  </div>
+                </div>
               </div>
             </div>
           ) : (
