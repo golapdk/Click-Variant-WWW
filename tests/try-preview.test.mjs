@@ -9,7 +9,7 @@ const c = has('src/components/TryPreview.astro') ? src('src/components/TryPrevie
 
 test('homepage uses the small-business narrative and real product proof', () => {
   const page = src('src/pages/index.astro');
-  assert.match(page, /Turn more of your existing traffic into leads and sales/);
+  assert.match(page, /See why visitors leave\. Fix the page yourself\./);
   assert.match(page, /\/images\/app\/ab-report\.webp/);
   assert.match(page, /Example data/);
   assert.match(page, /Variant B is the winner/);
