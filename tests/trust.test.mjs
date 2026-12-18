@@ -8,6 +8,7 @@ const src = (p) => readFileSync(new URL(`../${p}`, import.meta.url), 'utf8');
 test('about page has a founder note in the owner\'s words, with LinkedIn link and the real start year', () => {
   const s = src('src/pages/about-us.astro');
   assert.match(s, /Golap Hazarika/);
+  assert.match(s, /Milton Talukdar/);
   assert.match(s, /https:\/\/www\.linkedin\.com\/in\/golap-hazarika\//);
   assert.match(s, /Google Optimize/);
   assert.match(s, /2024/);
@@ -18,9 +19,11 @@ test('about page does not name the owner\'s employer (owner can add it later)', 
   assert.doesNotMatch(src('src/pages/about-us.astro'), /Vantage ?Circle/i);
 });
 
-test('about page structured data names the founder with a sameAs link', () => {
+test('about page structured data names both co-founders and keeps Golap\'s sameAs link', () => {
   const s = src('src/pages/about-us.astro');
-  assert.match(s, /"founder":\s*\{[^}]*"@type":\s*"Person"/s);
+  assert.match(s, /"founder":\s*\[/);
+  assert.match(s, /"@type":\s*"Person",\s*"name":\s*"Golap Hazarika",\s*"jobTitle":\s*"Co-founder"/);
+  assert.match(s, /"@type":\s*"Person",\s*"name":\s*"Milton Talukdar",\s*"jobTitle":\s*"Co-founder"/);
   assert.match(s, /"sameAs":\s*\[?\s*"https:\/\/www\.linkedin\.com\/in\/golap-hazarika\//);
 });
 

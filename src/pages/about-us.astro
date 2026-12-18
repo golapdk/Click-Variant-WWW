@@ -4,8 +4,7 @@ import Navbar from '../components/Navbar.astro';
 import CTASection from '../components/CTASection.astro';
 import Footer from '../components/Footer.astro';
 
-// About: the reason and the promises, no company-history claims. Founding year and the founder note wait for the
-// owner (CRO-PLAN items 7 and 78).
+// About: the reason and promises. Golap's note stays in his words; both co-founders are named.
 const aboutSchema = {
   "@context": "https://schema.org",
   "@type": "AboutPage",
@@ -14,7 +13,10 @@ const aboutSchema = {
   "description": "PulseCRO is built in Guwahati, India, to make conversion rate optimization possible for teams without a developer or an enterprise budget.",
   "mainEntity": {
     "@type": "Organization",
-    "founder": { "@type": "Person", "name": "Golap Hazarika", "jobTitle": "Founder", "sameAs": ["https://www.linkedin.com/in/golap-hazarika/"] },
+    "founder": [
+      { "@type": "Person", "name": "Golap Hazarika", "jobTitle": "Co-founder", "sameAs": ["https://www.linkedin.com/in/golap-hazarika/"] },
+      { "@type": "Person", "name": "Milton Talukdar", "jobTitle": "Co-founder" }
+    ],
     "name": "PulseCRO",
     "legalName": "Pulse CRO",
     "url": "https://pulsecro.com",
@@ -57,19 +59,19 @@ const promises = [
         <h2 class="text-3xl font-extrabold text-brand-navy mb-2">Why we built it</h2>
         <p>Small teams pay for every visitor through ads, content and social, then watch most of them leave. Finding out why usually means three separate tools, a developer for every change, and a bill sized for a much bigger company.</p>
         <p>PulseCRO puts the whole loop in one place. A heatmap shows where people get stuck. A popup or lead form catches some of the people who leave. An A/B test tells you which fix really works. You install it once, with one line of code or Google Tag Manager.</p>
-        <p>PulseCRO is built in Guwahati, Assam, India, and runs on servers in India. Prices are in US dollars and Indian rupees.</p>
+        <p>Co-founded by <strong class="text-brand-navy">Golap Hazarika</strong> and <strong class="text-brand-navy">Milton Talukdar</strong>, PulseCRO is built in Guwahati, Assam, India, and runs on servers in India. Prices are in US dollars and Indian rupees.</p>
       </div>
     </section>
 
     <section class="py-16 lg:py-20 bg-white">
       <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
-        <h2 class="text-3xl font-extrabold text-brand-navy mb-6">A note from the founder</h2>
-        <img src="/founder-golap.webp" alt="Golap Hazarika, founder of PulseCRO" width="480" height="480" loading="lazy" decoding="async" class="float-right ml-5 mb-3 w-32 h-32 sm:w-40 sm:h-40 rounded-2xl object-cover shadow-md" />
+        <h2 class="text-3xl font-extrabold text-brand-navy mb-6">A note from Golap</h2>
+        <img src="/founder-golap.webp" alt="Golap Hazarika, co-founder of PulseCRO" width="480" height="480" loading="lazy" decoding="async" class="float-right ml-5 mb-3 w-32 h-32 sm:w-40 sm:h-40 rounded-2xl object-cover shadow-md" />
         <div class="space-y-5 text-gray-700 leading-relaxed">
           <p>I'm Golap Hazarika, a Principal DevOps engineer. I have always liked building things, and PulseCRO is one of those projects.</p>
           <p>I used Google Optimize for A/B testing and often wondered how it worked underneath. When Google shut it down in 2023, I saw a gap and started building my own. I began the code in 2024, then added the domain, the hosting and everything around it step by step.</p>
-          <p>Then AI arrived. With its help, the product is now ready for everyone to use. I still build and run it myself, and if something doesn't work for you, I want to hear about it at <a href="mailto:support@pulsecro.com" class="text-brand-purple underline">support@pulsecro.com</a>.</p>
-          <p class="text-sm text-gray-600">Golap Hazarika · <a href="https://www.linkedin.com/in/golap-hazarika/" class="text-brand-purple underline" rel="me noopener">LinkedIn</a></p>
+          <p>Then AI arrived. With its help, the product is now ready for everyone to use. Milton and I continue to build and run PulseCRO together, and if something doesn't work for you, I want to hear about it at <a href="mailto:support@pulsecro.com" class="text-brand-purple underline">support@pulsecro.com</a>.</p>
+          <p class="text-sm text-gray-600">Golap Hazarika · Co-founder · <a href="https://www.linkedin.com/in/golap-hazarika/" class="text-brand-purple underline" rel="me noopener">LinkedIn</a></p>
         </div>
       </div>
     </section>
