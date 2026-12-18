@@ -4,7 +4,7 @@ export type FeatureLink = {
 };
 
 export type FeatureDetail = {
-  slug: 'ab-testing' | 'heatmaps' | 'popups' | 'lead-forms';
+  slug: 'visual-editor' | 'ab-testing' | 'heatmaps' | 'popups' | 'lead-forms';
   name: string;
   seoTitle: string;
   description: string;
@@ -37,6 +37,13 @@ export const featureSummaries = [
     action: 'Start with your most important page',
   },
   {
+    slug: 'visual-editor',
+    name: 'Visual editor',
+    outcome: 'Change a page variant without waiting for a developer.',
+    description: 'Edit text, images, links and styles directly, then preview your variant at different screen widths.',
+    action: 'Make the change you want to test',
+  },
+  {
     slug: 'popups',
     name: 'Popups',
     outcome: 'Show a useful message at the right moment.',
@@ -60,6 +67,64 @@ export const featureSummaries = [
 ] as const;
 
 export const featurePages: FeatureDetail[] = [
+  {
+    slug: 'visual-editor',
+    name: 'Visual editor',
+    seoTitle: 'No-Code Visual Editor for Website A/B Tests',
+    description: 'Edit headlines, images, links and styles for A/B-test variants without code. Preview desktop, tablet and mobile versions, then save and test.',
+    headline: 'Change the page you want to test, without writing code.',
+    intro: 'Select text, buttons or images on your page and edit a variant directly. Check the result at different screen widths, save your changes and use the variant in an A/B test.',
+    secondaryAction: { label: 'See how the editor works', href: '/help/run-an-ab-test/' },
+    image: {
+      src: '/help/images/run-an-ab-test-1.webp',
+      alt: 'Starting an A/B test with Test a change to a page selected in PulseCRO',
+      width: 512,
+      height: 900,
+      portrait: true,
+    },
+    imageCaption: 'Start by choosing Test a change to a page. Adding a variant opens your page in the visual editor.',
+    capabilities: [
+      { title: 'Select and edit page elements', text: 'Click text, buttons or images on your page. Change the content, image or link, and hide, delete or duplicate elements when the variant needs it.' },
+      { title: 'Adjust the presentation', text: 'Change colors, fonts, styles and layout in the visual editor. HTML editing is also available for more advanced variant changes.' },
+      { title: 'Check every screen width', text: 'Switch between desktop, tablet and mobile widths while editing. Preview the variant on your real page before visitors enter the test.' },
+      { title: 'Reverse a mistaken change', text: 'Use Undo or the change history while you work. Save and close the editor when the variant is ready, then return to edit it later.' },
+    ],
+    useCases: [
+      { title: 'Sharper value proposition', text: 'Rewrite a landing-page headline to make the offer clearer, then compare it with the current message.' },
+      { title: 'More useful call to action', text: 'Change button copy, placement or styling without asking a developer to produce another version of the page.' },
+      { title: 'Different product presentation', text: 'Replace an image, clarify supporting copy or adjust the layout around a product or plan.' },
+      { title: 'Simpler page experience', text: 'Hide or remove distracting elements in a variant and measure whether the focused page performs better.' },
+    ],
+    steps: [
+      { title: 'Create a variant', text: 'Choose Test a change to a page, enter a page on your container’s domain and add a variant to open the editor.' },
+      { title: 'Edit and preview', text: 'Select an element, make a meaningful change and check the variant at desktop, tablet and mobile widths.' },
+      { title: 'Save and test', text: 'Save and close the editor, choose a primary objective and preview the variant before starting the A/B test.' },
+    ],
+    planRows: [
+      { feature: 'Visual variant editing', free: 'Included', pro: 'Included', plus: 'Included' },
+      { feature: 'Text, image, link and style controls', free: 'Included', pro: 'Included', plus: 'Included' },
+      { feature: 'Desktop, tablet and mobile editing widths', free: 'Included', pro: 'Included', plus: 'Included' },
+      { feature: 'A/B tests using edited variants', free: 'Included', pro: 'Included', plus: 'Included' },
+    ],
+    limitations: [
+      'The editor changes an A/B-test variant, not the original page in your CMS or website theme.',
+      'PulseCRO is not a general website builder. Backend changes, custom functionality and some custom event tracking still require a developer.',
+      'The PulseCRO snippet must be installed once, and the editor page must be on your container’s domain.',
+      'No server-side or SDK experiments and no feature flags. The visual editor is for client-side page variants.',
+    ],
+    resources: [
+      { label: 'Run an A/B test with the visual editor', href: '/help/run-an-ab-test/' },
+      { label: 'Preview a variant before going live', href: '/help/preview-a-variant/' },
+      { label: 'Install PulseCRO on your website', href: '/help/install-on-any-website/' },
+      { label: 'Explore A/B testing and reports', href: '/features/ab-testing/' },
+    ],
+    faqs: [
+      { q: 'Is the visual editor available on the free plan?', a: 'Yes. Visual A/B testing is included on Free with one live experience plus one standalone heatmap, one website and 10,000 events per month.' },
+      { q: 'Does the editor change my original website?', a: 'No. You edit a variant used in an A/B test. Your original page remains the control until you choose and deploy a winning variant.' },
+      { q: 'Do I need a developer to use the visual editor?', a: 'Not for everyday text, image, link and style changes. You need the PulseCRO snippet installed once, and custom functionality or event tracking can require developer help.' },
+      { q: 'Can I check the variant on mobile before starting?', a: 'Yes. Switch between desktop, tablet and mobile widths in the editor, then preview the variant on your real page before starting the test.' },
+    ],
+  },
   {
     slug: 'ab-testing',
     name: 'A/B testing',
@@ -220,7 +285,7 @@ export const featurePages: FeatureDetail[] = [
       'Free standard popups use the time trigger only. Scroll, click and additional standard-popup trigger options require Pro.',
       'Mobile exit intent uses a fast upward scroll or a return to the tab because phones have no mouse leaving the window.',
       'PulseCRO does not provide multi-language popups or a template marketplace.',
-      'Free popups, exit popups, slide-ins and banners carry a small Powered by PulseCRO link. Pro removes it.',
+      'On Free, popups, exit-intent popups and slide-ins carry a small Powered by PulseCRO link. Pro removes the branding and adds banners.',
     ],
     resources: [
       { label: 'Create a popup', href: '/help/create-a-popup/' },
@@ -244,12 +309,13 @@ export const featurePages: FeatureDetail[] = [
     intro: 'Add an inline form exactly where you want it, see which fields cause drop-off and keep every submission in PulseCRO. Connect your email tool or CRM when you are ready.',
     secondaryAction: { label: 'Grade your landing page', href: '/tools/landing-page-grader/' },
     image: {
-      src: '/help/images/form-analytics-1.webp',
-      alt: 'Form Analytics setting in a PulseCRO experience on a demo store',
-      width: 1216,
-      height: 1112,
+      src: '/help/images/add-an-inline-lead-form-1.webp',
+      alt: 'Creating an inline lead form with Collect leads with a form selected in PulseCRO',
+      width: 512,
+      height: 900,
+      portrait: true,
     },
-    imageCaption: 'Turn on Form Analytics in an experience to measure field drop-off on a demo store.',
+    imageCaption: 'Start an inline form by choosing Collect leads with a form in New Experience.',
     capabilities: [
       { title: 'Inline form builder', text: 'Choose a quick-start template or build a custom form, style it and paste a small placeholder where the form should appear.' },
       { title: 'Multi-step forms and CAPTCHA', text: 'Pro adds unlimited fields, multi-step flows, CAPTCHA, email notifications and webhooks. Free supports up to three fields.' },

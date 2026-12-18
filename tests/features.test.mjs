@@ -6,9 +6,9 @@ const read = (path) => readFileSync(new URL(`../${path}`, import.meta.url), 'utf
 const data = read('src/data/features.ts');
 const detailData = data.split('export const featurePages')[1];
 const blocks = detailData.split(/\n    slug: '/).slice(1).map((block) => `    slug: '${block}`);
-const expectedRoutes = ['ab-testing', 'heatmaps', 'popups', 'lead-forms'];
+const expectedRoutes = ['visual-editor', 'ab-testing', 'heatmaps', 'popups', 'lead-forms'];
 
-test('the four feature routes are unique and have search-focused metadata', () => {
+test('the five feature routes are unique and have search-focused metadata', () => {
   assert.equal(blocks.length, expectedRoutes.length);
   const routes = blocks.map((block) => /^    slug: '([^']+)'/.exec(block)[1]);
   assert.deepEqual(routes.sort(), expectedRoutes.sort());
@@ -47,6 +47,8 @@ test('plan wording distinguishes heatmap, slide-in and banner entitlements', () 
   assert.match(data, /Free and Pro each include one live standalone heatmap/);
   assert.match(data, /feature: 'Slide-ins', free: 'Included with PulseCRO link'/);
   assert.match(data, /feature: 'Banners', free: 'Not included'/);
+  assert.match(data, /On Free, popups, exit-intent popups and slide-ins carry a small Powered by PulseCRO link\. Pro removes the branding and adds banners\./);
+  assert.match(data, /src: '\/help\/images\/add-an-inline-lead-form-1\.webp'/);
   assert.doesNotMatch(data, /no developer\.'/);
 });
 

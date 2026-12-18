@@ -4,8 +4,8 @@ import Navbar from '../../components/Navbar.astro';
 import Footer from '../../components/Footer.astro';
 import { featureSummaries } from '../../data/features';
 
-const title = 'CRO Features: Heatmaps, A/B Tests, Popups & Forms';
-const description = 'Explore PulseCRO heatmaps, visual A/B testing, popups and lead forms in one no-code platform. Start free with no credit card and no developer for everyday changes.';
+const title = 'CRO Features: Heatmaps, Visual Editor, A/B Tests & Forms';
+const description = 'Explore PulseCRO heatmaps, visual editing, A/B testing, popups and lead forms in one no-code platform. Start free with no credit card required.';
 const signup = 'https://app.pulsecro.com/auth/sign-up';
 const faqs = [
   { q: 'What does PulseCRO include?', a: 'PulseCRO includes click, dead-click, rage-click and scroll heatmaps, visual A/B tests, redirect tests on Pro, popups, exit-intent popups, inline lead forms, slide-ins and banners. Plan limits and advanced options vary.' },
@@ -57,7 +57,7 @@ const faqSchema = {
         <div class="grid items-center gap-12 lg:grid-cols-[0.94fr_1.06fr] lg:gap-16">
           <div>
             <h1 class="max-w-2xl text-4xl font-extrabold leading-[1.05] tracking-[-0.035em] text-pulse-ink text-balance sm:text-5xl lg:text-[60px]">Everything you need to improve the page you already have.</h1>
-            <p class="mt-6 max-w-xl text-lg leading-relaxed text-pulse-ink/70 sm:text-xl">Heatmaps, visual A/B tests, popups and lead forms in one no-code dashboard. Find friction, act on it and learn what works without stitching together separate tools.</p>
+            <p class="mt-6 max-w-xl text-lg leading-relaxed text-pulse-ink/70 sm:text-xl">Heatmaps, a visual editor, A/B tests, popups and lead forms in one no-code dashboard. Find friction, act on it and learn what works without stitching together separate tools.</p>
             <div class="mt-8 flex flex-col gap-3 sm:flex-row">
               <a href={signup} class="inline-flex items-center justify-center rounded-xl bg-pulse-signal px-7 py-3.5 font-semibold text-pulse-ink shadow-lg shadow-pulse-signal/20 transition-colors hover:bg-pulse-amber">Start free</a>
               <a href="#feature-list" class="inline-flex items-center justify-center rounded-xl border border-pulse-cobalt/30 bg-white px-7 py-3.5 font-semibold text-pulse-cobalt transition-colors hover:bg-pulse-cobalt/5">Explore the features</a>
@@ -124,6 +124,7 @@ const faqSchema = {
             <h3 class="mt-5 text-2xl font-bold">Fix</h3>
             <p class="mt-3 leading-relaxed text-white/75">Edit a page visually, add a useful offer or place an inline form where visitors are already engaged.</p>
             <div class="mt-5 flex flex-wrap gap-x-5 gap-y-2">
+              <a href="/features/visual-editor/" class="font-semibold text-pulse-signal underline decoration-pulse-signal/40 underline-offset-4 hover:decoration-pulse-signal">Explore visual editor</a>
               <a href="/features/popups/" class="font-semibold text-pulse-signal underline decoration-pulse-signal/40 underline-offset-4 hover:decoration-pulse-signal">Explore popups</a>
               <a href="/features/lead-forms/" class="font-semibold text-pulse-signal underline decoration-pulse-signal/40 underline-offset-4 hover:decoration-pulse-signal">Explore lead forms</a>
             </div>

@@ -36,6 +36,7 @@ Free plan forever (no credit card). Pro has a 14-day free trial that starts at s
 ## Product pages
 
 - [PulseCRO features](https://pulsecro.com/features/): Overview of the observe, fix and validate workflow.
+- [Visual editor](https://pulsecro.com/features/visual-editor/): Point-and-click variant editing, device previews, undo and change history.
 - [Visual A/B testing](https://pulsecro.com/features/ab-testing/): Visual variants, goals, reports and Pro redirect tests.
 - [Heatmaps](https://pulsecro.com/features/heatmaps/): Click, dead-click, rage-click and scroll maps, with one standalone heatmap free.
 - [Popups](https://pulsecro.com/features/popups/): Templates, triggers, exit-intent popups, slide-ins and banners.
