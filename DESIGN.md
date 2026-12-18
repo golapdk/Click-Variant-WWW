@@ -13,6 +13,8 @@ The marketing site uses navy for structure, cobalt for evidence and links, orang
 
 Primary orange buttons use navy text. Body copy remains dark navy at sufficient contrast on light surfaces; secondary copy on dark surfaces uses white with controlled opacity.
 
+Legacy `brand-*` utilities alias the same palette: brand navy is ink, brand purple is cobalt, and brand coral is signal orange. Dark hero bands use an ink-to-cobalt gradient; action gradients move from signal orange to amber with navy labels. Text emphasis is solid cobalt on light surfaces and cyan on dark surfaces, not gradient text. Code blocks use the high-contrast GitHub Dark theme.
+
 ## Typography and layout
 
 Inter Variable is the site font. Display headings are bold, tightly tracked and balanced, with body copy kept within a readable measure. The shared feature template uses a maximum-width container, responsive horizontal padding and generous section spacing.

@@ -160,14 +160,14 @@ const schemas = [
             b.id = 'cookie-banner';
             b.setAttribute('role', 'dialog');
             b.setAttribute('aria-label', 'Cookie consent');
-            b.style.cssText = 'position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:2147483000;width:min(880px,calc(100% - 32px));display:flex;align-items:center;gap:18px;background:rgba(255,255,255,.96);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);color:#3b3b5c;border:1px solid #e7e1f7;border-radius:20px;box-shadow:0 24px 60px -18px rgba(48,34,107,.45);padding:16px 18px 16px 20px;font:14px/1.5 Inter,system-ui,sans-serif;pointer-events:none;animation:pc-rise .6s ' + (now ? '0s' : '1.2s') + ' cubic-bezier(.2,.7,.2,1) both';
+            b.style.cssText = 'position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:2147483000;width:min(880px,calc(100% - 32px));display:flex;align-items:center;gap:18px;background:rgba(255,255,255,.98);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);color:#172554;border:1px solid #D7E6F8;border-radius:20px;box-shadow:0 24px 60px -18px rgba(23,37,84,.32);padding:16px 18px 16px 20px;font:14px/1.5 Inter,system-ui,sans-serif;pointer-events:none;animation:pc-rise .6s ' + (now ? '0s' : '1.2s') + ' cubic-bezier(.2,.7,.2,1) both';
             // Not clickable until it has faded in, so a tap can never hit an invisible Accept/Decline
             setTimeout(function () { b.style.pointerEvents = 'auto'; }, now ? 600 : 1800);
-            b.innerHTML = '<div aria-hidden="true" style="flex:none;width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(135deg,#9548e5,#5b35b8);font-size:22px">🍪</div>'
-              + '<div class="cb-txt" style="flex:1;min-width:0"><p style="margin:0 0 2px;color:#232347;font-weight:700;font-size:15px">We use cookies</p>'
-              + '<p style="margin:0">A few cookies help us see how pulsecro.com is used, so we can make it better. You can change your mind any time. <a href="/privacy/" style="color:#5b35b8;font-weight:600;text-decoration:underline;text-underline-offset:3px">Privacy policy</a></p></div>'
-              + '<div class="cb-row" style="flex:none;display:flex;gap:8px"><button type="button" data-c="0" style="font:inherit;font-weight:600;padding:10px 20px;border:1.5px solid #dcd6ee;border-radius:999px;background:#fff;color:#232347;cursor:pointer">Decline</button>'
-              + '<button type="button" data-c="1" style="font:inherit;font-weight:600;padding:10px 20px;border:0;border-radius:999px;background:linear-gradient(135deg,#7a3ed6,#5b35b8);color:#fff;cursor:pointer;box-shadow:0 8px 18px -8px rgba(91,53,184,.7)">Accept all</button></div>';
+            b.innerHTML = '<div aria-hidden="true" style="flex:none;width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(135deg,#42EAFF,#0047AB);font-size:22px">🍪</div>'
+              + '<div class="cb-txt" style="flex:1;min-width:0"><p style="margin:0 0 2px;color:#172554;font-weight:700;font-size:15px">We use cookies</p>'
+              + '<p style="margin:0">A few cookies help us see how pulsecro.com is used, so we can make it better. You can change your mind any time. <a href="/privacy/" style="color:#0047AB;font-weight:600;text-decoration:underline;text-underline-offset:3px">Privacy policy</a></p></div>'
+              + '<div class="cb-row" style="flex:none;display:flex;gap:8px"><button type="button" data-c="0" style="font:inherit;font-weight:600;padding:10px 20px;border:1.5px solid #B7C9DE;border-radius:999px;background:#fff;color:#172554;cursor:pointer">Decline</button>'
+              + '<button type="button" data-c="1" style="font:inherit;font-weight:600;padding:10px 20px;border:0;border-radius:999px;background:#FF7E42;color:#172554;cursor:pointer;box-shadow:0 8px 18px -8px rgba(255,126,66,.55)">Accept all</button></div>';
             b.addEventListener('click', function (e) { var c = e.target && e.target.getAttribute && e.target.getAttribute('data-c'); if (c === null) return; set(c === '1'); b.remove(); });
             document.body.appendChild(b);
           };
@@ -209,7 +209,7 @@ const schemas = [
       }
       @media (prefers-reduced-motion: reduce) { #cookie-banner { animation: none !important; } }
     </style>
-    <style>
+    <style is:global>
       * { box-sizing: border-box; }
       html { scroll-behavior: smooth; overflow-x: hidden; }
       /* Prevent horizontal scrollbar without clipping in-flow content */
@@ -231,12 +231,24 @@ const schemas = [
         size-adjust: 107.06%;
       }
       body { font-family: 'Inter Variable', 'Inter', 'Inter Fallback', system-ui, sans-serif; margin: 0; }
+      ::selection { background: #42EAFF; color: #172554; }
+      input, textarea, [contenteditable="true"] { caret-color: #0047AB; }
       .gradient-text {
-        background: linear-gradient(125deg, #d61f39 5%, #d94527 125%);
-        -webkit-background-clip: text;
-        -webkit-text-fill-color: transparent;
-        background-clip: text;
+        color: #0047AB;
+        background: none;
+        -webkit-text-fill-color: currentColor;
       }
+      .bg-hero-gradient .gradient-text,
+      .bg-brand-navy .gradient-text,
+      .bg-pulse-ink .gradient-text { color: #42EAFF; }
+      .bg-brand-gradient,
+      .bg-brand-gradient .text-white,
+      .bg-brand-coral,
+      .bg-brand-coral .text-white { color: #172554; }
+      .text-brand-coral { color: #0047AB; }
+      .bg-hero-gradient .text-brand-coral,
+      .bg-brand-navy .text-brand-coral,
+      .bg-pulse-ink .text-brand-coral { color: #42EAFF; }
       @keyframes fadeUp {
         from { opacity: 0; transform: translateY(24px); }
         to   { opacity: 1; transform: translateY(0); }
@@ -245,6 +257,7 @@ const schemas = [
       .fade-up-2 { animation: fadeUp 0.6s 0.15s ease both; }
       .fade-up-3 { animation: fadeUp 0.6s 0.3s ease both; }
       @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
         *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
       }
     </style>

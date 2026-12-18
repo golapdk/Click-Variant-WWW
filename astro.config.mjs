@@ -10,7 +10,7 @@ const tagOf = (page) => (/\/blog\/tag\/([^/]+)\/?$/.exec(page) || [])[1];
 
 export default defineConfig({
   site: 'https://pulsecro.com',
-  markdown: { rehypePlugins: [rehypeHelpImages] },
+  markdown: { rehypePlugins: [rehypeHelpImages], shikiConfig: { theme: 'github-dark-high-contrast' } },
   redirects: { '/pricing': '/plans-and-pricing/' },
   integrations: [
     tailwind(),

@@ -5,10 +5,10 @@ export default {
     extend: {
       colors: {
         brand: {
-          navy:   '#29294c',
-          purple: '#4f4fa3',
-          coral:  '#d61f39',
-          orange: '#d94527',
+          navy:   '#172554',
+          purple: '#0047AB',
+          coral:  '#FF7E42',
+          orange: '#FFB343',
         },
         pulse: {
           ink:    '#172554',
@@ -23,8 +23,8 @@ export default {
         sans: ['Inter Variable', 'Inter', 'system-ui', 'sans-serif'],
       },
       backgroundImage: {
-        'brand-gradient': 'linear-gradient(125deg, #d61f39 5%, #d94527 125%)',
-        'hero-gradient':  'linear-gradient(135deg, #9548e5 0%, #32236b 50%, #30226b 100%)',
+        'brand-gradient': 'linear-gradient(125deg, #FF7E42 5%, #FFB343 125%)',
+        'hero-gradient':  'linear-gradient(135deg, #172554 0%, #123B78 55%, #0047AB 115%)',
       },
     },
   },
